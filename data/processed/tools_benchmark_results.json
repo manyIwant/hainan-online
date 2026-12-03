@@ -1,0 +1,42 @@
+{
+  "osm2world": {
+    "triangles": 106123,
+    "vertices": 90823,
+    "materials": 6,
+    "objects": 177,
+    "building_footprints": 105,
+    "data_source": "OSM only",
+    "raw_glb_mb": 4.17,
+    "cli_elapsed_s": 19.42
+  },
+  "mapforge_style": {
+    "triangles": 1818,
+    "vertices": 1984,
+    "materials": 3,
+    "objects": 2,
+    "elapsed_s": 33.33,
+    "building_footprints": 105,
+    "data_source": "OSM only (untagged=10m flat)",
+    "raw_glb_mb": 0.1
+  },
+  "blosm_city3d_base": {
+    "triangles": 1346,
+    "vertices": 1040,
+    "materials": 2,
+    "objects": 106,
+    "elapsed_s": 34.67,
+    "building_footprints": 105,
+    "data_source": "OSM only (per-building separate meshes)",
+    "raw_glb_mb": 0.12
+  },
+  "city_forge": {
+    "triangles": 247519,
+    "vertices": 229122,
+    "materials": 37,
+    "objects": 3,
+    "elapsed_s": 60.4,
+    "building_footprints": 164,
+    "data_source": "Fused OSM + Overture Maps (+33% footprints) + CC0 PBR",
+    "raw_glb_mb": 18.81
+  }
+}

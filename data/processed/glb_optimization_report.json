@@ -1,0 +1,981 @@
+{
+  "total_files": 139,
+  "total_raw_mb": 124.44,
+  "total_opt_mb": 39.96,
+  "total_saved_pct": 67.9,
+  "entries": [
+    {
+      "file": "assets/glb/assets/sanya_banyan_tree_lod0.glb",
+      "raw_bytes": 244100,
+      "opt_bytes": 213960,
+      "saved_pct": 12.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_banyan_tree_lod1.glb",
+      "raw_bytes": 205064,
+      "opt_bytes": 200104,
+      "saved_pct": 2.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_banyan_tree_lod2.glb",
+      "raw_bytes": 205064,
+      "opt_bytes": 200104,
+      "saved_pct": 2.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_beach_pavilion_lod0.glb",
+      "raw_bytes": 238864,
+      "opt_bytes": 217764,
+      "saved_pct": 8.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_bougainvillea_lod0.glb",
+      "raw_bytes": 17248,
+      "opt_bytes": 9048,
+      "saved_pct": 47.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_bougainvillea_lod1.glb",
+      "raw_bytes": 5592,
+      "opt_bytes": 4612,
+      "saved_pct": 17.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_bougainvillea_lod2.glb",
+      "raw_bytes": 5592,
+      "opt_bytes": 4612,
+      "saved_pct": 17.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_bus_shelter_lod0.glb",
+      "raw_bytes": 151636,
+      "opt_bytes": 133496,
+      "saved_pct": 12,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coastal_bench_lod0.glb",
+      "raw_bytes": 131084,
+      "opt_bytes": 126576,
+      "saved_pct": 3.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coastal_boulder_lod0.glb",
+      "raw_bytes": 202344,
+      "opt_bytes": 199088,
+      "saved_pct": 1.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_mid_lod0.glb",
+      "raw_bytes": 303472,
+      "opt_bytes": 226372,
+      "saved_pct": 25.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_mid_lod1.glb",
+      "raw_bytes": 214752,
+      "opt_bytes": 202748,
+      "saved_pct": 5.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_mid_lod2.glb",
+      "raw_bytes": 206948,
+      "opt_bytes": 199808,
+      "saved_pct": 3.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_tall_lod0.glb",
+      "raw_bytes": 315084,
+      "opt_bytes": 228748,
+      "saved_pct": 27.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_tall_lod1.glb",
+      "raw_bytes": 218088,
+      "opt_bytes": 204016,
+      "saved_pct": 6.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_tall_lod2.glb",
+      "raw_bytes": 206956,
+      "opt_bytes": 199744,
+      "saved_pct": 3.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_young_lod0.glb",
+      "raw_bytes": 282396,
+      "opt_bytes": 221800,
+      "saved_pct": 21.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_young_lod1.glb",
+      "raw_bytes": 214948,
+      "opt_bytes": 203348,
+      "saved_pct": 5.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_coconut_young_lod2.glb",
+      "raw_bytes": 204272,
+      "opt_bytes": 199440,
+      "saved_pct": 2.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_road_guardrail_lod0.glb",
+      "raw_bytes": 11568,
+      "opt_bytes": 5256,
+      "saved_pct": 54.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_streetlight_twin_lod0.glb",
+      "raw_bytes": 73560,
+      "opt_bytes": 62532,
+      "saved_pct": 15,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/assets/sanya_traffic_signal_lod0.glb",
+      "raw_bytes": 16844,
+      "opt_bytes": 10696,
+      "saved_pct": 36.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_m1_m2_lod0.glb",
+      "raw_bytes": 200408,
+      "opt_bytes": 159756,
+      "saved_pct": 20.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_m1_m2_lod1.glb",
+      "raw_bytes": 22172,
+      "opt_bytes": 9436,
+      "saved_pct": 57.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_m1_m2_lod2.glb",
+      "raw_bytes": 3728,
+      "opt_bytes": 4468,
+      "saved_pct": -19.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_m1_m3_lod0.glb",
+      "raw_bytes": 178360,
+      "opt_bytes": 156972,
+      "saved_pct": 12,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_m1_m3_lod1.glb",
+      "raw_bytes": 13276,
+      "opt_bytes": 8228,
+      "saved_pct": 38,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_m1_m3_lod2.glb",
+      "raw_bytes": 2428,
+      "opt_bytes": 3300,
+      "saved_pct": -35.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m1_lod0.glb",
+      "raw_bytes": 3609516,
+      "opt_bytes": 1176220,
+      "saved_pct": 67.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m1_lod1.glb",
+      "raw_bytes": 654276,
+      "opt_bytes": 162464,
+      "saved_pct": 75.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m1_lod2.glb",
+      "raw_bytes": 23252,
+      "opt_bytes": 8652,
+      "saved_pct": 62.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m2_lod0.glb",
+      "raw_bytes": 2433428,
+      "opt_bytes": 850660,
+      "saved_pct": 65,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m2_lod1.glb",
+      "raw_bytes": 567796,
+      "opt_bytes": 138892,
+      "saved_pct": 75.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m2_lod2.glb",
+      "raw_bytes": 21232,
+      "opt_bytes": 8044,
+      "saved_pct": 62.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m3_lod0.glb",
+      "raw_bytes": 1634944,
+      "opt_bytes": 626668,
+      "saved_pct": 61.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m3_lod1.glb",
+      "raw_bytes": 381288,
+      "opt_bytes": 95604,
+      "saved_pct": 74.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_m3_lod2.glb",
+      "raw_bytes": 17668,
+      "opt_bytes": 7236,
+      "saved_pct": 59,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p0_lod0.glb",
+      "raw_bytes": 2675712,
+      "opt_bytes": 887408,
+      "saved_pct": 66.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p0_lod1.glb",
+      "raw_bytes": 332964,
+      "opt_bytes": 85556,
+      "saved_pct": 74.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p0_lod2.glb",
+      "raw_bytes": 17368,
+      "opt_bytes": 7592,
+      "saved_pct": 56.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p1_lod0.glb",
+      "raw_bytes": 2110792,
+      "opt_bytes": 741624,
+      "saved_pct": 64.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p1_lod1.glb",
+      "raw_bytes": 289844,
+      "opt_bytes": 73672,
+      "saved_pct": 74.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p1_lod2.glb",
+      "raw_bytes": 14740,
+      "opt_bytes": 6784,
+      "saved_pct": 54,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p2_lod0.glb",
+      "raw_bytes": 883892,
+      "opt_bytes": 400344,
+      "saved_pct": 54.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p2_lod1.glb",
+      "raw_bytes": 85688,
+      "opt_bytes": 24904,
+      "saved_pct": 70.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p0_p2_lod2.glb",
+      "raw_bytes": 6108,
+      "opt_bytes": 6084,
+      "saved_pct": 0.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m1_lod0.glb",
+      "raw_bytes": 2490000,
+      "opt_bytes": 817236,
+      "saved_pct": 67.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m1_lod1.glb",
+      "raw_bytes": 270956,
+      "opt_bytes": 69244,
+      "saved_pct": 74.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m1_lod2.glb",
+      "raw_bytes": 23964,
+      "opt_bytes": 8464,
+      "saved_pct": 64.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m2_lod0.glb",
+      "raw_bytes": 4012724,
+      "opt_bytes": 1224120,
+      "saved_pct": 69.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m2_lod1.glb",
+      "raw_bytes": 463160,
+      "opt_bytes": 117916,
+      "saved_pct": 74.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m2_lod2.glb",
+      "raw_bytes": 34304,
+      "opt_bytes": 11328,
+      "saved_pct": 67,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m3_lod0.glb",
+      "raw_bytes": 2779932,
+      "opt_bytes": 902192,
+      "saved_pct": 67.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m3_lod1.glb",
+      "raw_bytes": 373580,
+      "opt_bytes": 94236,
+      "saved_pct": 74.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_m3_lod2.glb",
+      "raw_bytes": 22052,
+      "opt_bytes": 8200,
+      "saved_pct": 62.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p0_lod0.glb",
+      "raw_bytes": 3578184,
+      "opt_bytes": 1091344,
+      "saved_pct": 69.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p0_lod1.glb",
+      "raw_bytes": 466984,
+      "opt_bytes": 116924,
+      "saved_pct": 75,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p0_lod2.glb",
+      "raw_bytes": 35536,
+      "opt_bytes": 11516,
+      "saved_pct": 67.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p1_lod0.glb",
+      "raw_bytes": 5892668,
+      "opt_bytes": 1699608,
+      "saved_pct": 71.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p1_lod1.glb",
+      "raw_bytes": 676984,
+      "opt_bytes": 170220,
+      "saved_pct": 74.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p1_lod2.glb",
+      "raw_bytes": 29056,
+      "opt_bytes": 10424,
+      "saved_pct": 64.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p2_lod0.glb",
+      "raw_bytes": 5896312,
+      "opt_bytes": 1699924,
+      "saved_pct": 71.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p2_lod1.glb",
+      "raw_bytes": 693416,
+      "opt_bytes": 174264,
+      "saved_pct": 74.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p1_p2_lod2.glb",
+      "raw_bytes": 30600,
+      "opt_bytes": 10840,
+      "saved_pct": 64.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m1_lod0.glb",
+      "raw_bytes": 9487412,
+      "opt_bytes": 2615896,
+      "saved_pct": 72.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m1_lod1.glb",
+      "raw_bytes": 1242568,
+      "opt_bytes": 308576,
+      "saved_pct": 75.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m1_lod2.glb",
+      "raw_bytes": 55152,
+      "opt_bytes": 17536,
+      "saved_pct": 68.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m2_lod0.glb",
+      "raw_bytes": 5139668,
+      "opt_bytes": 1466940,
+      "saved_pct": 71.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m2_lod1.glb",
+      "raw_bytes": 597296,
+      "opt_bytes": 150396,
+      "saved_pct": 74.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m2_lod2.glb",
+      "raw_bytes": 35932,
+      "opt_bytes": 12124,
+      "saved_pct": 66.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m3_lod0.glb",
+      "raw_bytes": 6020896,
+      "opt_bytes": 1694332,
+      "saved_pct": 71.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m3_lod1.glb",
+      "raw_bytes": 679316,
+      "opt_bytes": 168036,
+      "saved_pct": 75.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_m3_lod2.glb",
+      "raw_bytes": 34696,
+      "opt_bytes": 11504,
+      "saved_pct": 66.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p0_lod0.glb",
+      "raw_bytes": 8721988,
+      "opt_bytes": 2384920,
+      "saved_pct": 72.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p0_lod1.glb",
+      "raw_bytes": 995676,
+      "opt_bytes": 249104,
+      "saved_pct": 75,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p0_lod2.glb",
+      "raw_bytes": 52212,
+      "opt_bytes": 16276,
+      "saved_pct": 68.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p1_lod0.glb",
+      "raw_bytes": 8268012,
+      "opt_bytes": 2283660,
+      "saved_pct": 72.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p1_lod1.glb",
+      "raw_bytes": 918660,
+      "opt_bytes": 229384,
+      "saved_pct": 75,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p1_lod2.glb",
+      "raw_bytes": 36656,
+      "opt_bytes": 12532,
+      "saved_pct": 65.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p2_lod0.glb",
+      "raw_bytes": 3361408,
+      "opt_bytes": 1047828,
+      "saved_pct": 68.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p2_lod1.glb",
+      "raw_bytes": 402756,
+      "opt_bytes": 102016,
+      "saved_pct": 74.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p2_lod2.glb",
+      "raw_bytes": 24340,
+      "opt_bytes": 8868,
+      "saved_pct": 63.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p3_lod0.glb",
+      "raw_bytes": 406736,
+      "opt_bytes": 210472,
+      "saved_pct": 48.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p3_lod1.glb",
+      "raw_bytes": 38416,
+      "opt_bytes": 14708,
+      "saved_pct": 61.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p2_p3_lod2.glb",
+      "raw_bytes": 3136,
+      "opt_bytes": 3524,
+      "saved_pct": -12.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m1_lod0.glb",
+      "raw_bytes": 2414020,
+      "opt_bytes": 797884,
+      "saved_pct": 66.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m1_lod1.glb",
+      "raw_bytes": 320736,
+      "opt_bytes": 81128,
+      "saved_pct": 74.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m1_lod2.glb",
+      "raw_bytes": 19224,
+      "opt_bytes": 7716,
+      "saved_pct": 59.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m2_lod0.glb",
+      "raw_bytes": 1522668,
+      "opt_bytes": 500144,
+      "saved_pct": 67.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m2_lod1.glb",
+      "raw_bytes": 141248,
+      "opt_bytes": 40900,
+      "saved_pct": 71,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m2_lod2.glb",
+      "raw_bytes": 6480,
+      "opt_bytes": 5360,
+      "saved_pct": 17.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m3_lod0.glb",
+      "raw_bytes": 370748,
+      "opt_bytes": 200080,
+      "saved_pct": 46,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m3_lod1.glb",
+      "raw_bytes": 36036,
+      "opt_bytes": 13984,
+      "saved_pct": 61.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_m3_lod2.glb",
+      "raw_bytes": 2708,
+      "opt_bytes": 3396,
+      "saved_pct": -25.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p0_lod0.glb",
+      "raw_bytes": 5897456,
+      "opt_bytes": 1668404,
+      "saved_pct": 71.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p0_lod1.glb",
+      "raw_bytes": 740608,
+      "opt_bytes": 184740,
+      "saved_pct": 75.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p0_lod2.glb",
+      "raw_bytes": 33624,
+      "opt_bytes": 11860,
+      "saved_pct": 64.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p1_lod0.glb",
+      "raw_bytes": 6981692,
+      "opt_bytes": 1935792,
+      "saved_pct": 72.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p1_lod1.glb",
+      "raw_bytes": 756860,
+      "opt_bytes": 188492,
+      "saved_pct": 75.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p1_lod2.glb",
+      "raw_bytes": 32312,
+      "opt_bytes": 11368,
+      "saved_pct": 64.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p2_lod0.glb",
+      "raw_bytes": 3686948,
+      "opt_bytes": 1164104,
+      "saved_pct": 68.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p2_lod1.glb",
+      "raw_bytes": 500272,
+      "opt_bytes": 125856,
+      "saved_pct": 74.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/chunks/sanya_c_p3_p2_lod2.glb",
+      "raw_bytes": 27092,
+      "opt_bytes": 9824,
+      "saved_pct": 63.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_m1_m2_col.glb",
+      "raw_bytes": 2016,
+      "opt_bytes": 2144,
+      "saved_pct": -6.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_m1_m3_col.glb",
+      "raw_bytes": 1472,
+      "opt_bytes": 1980,
+      "saved_pct": -34.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p0_m1_col.glb",
+      "raw_bytes": 16228,
+      "opt_bytes": 6136,
+      "saved_pct": 62.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p0_m2_col.glb",
+      "raw_bytes": 14192,
+      "opt_bytes": 5508,
+      "saved_pct": 61.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p0_m3_col.glb",
+      "raw_bytes": 11488,
+      "opt_bytes": 4768,
+      "saved_pct": 58.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p0_p0_col.glb",
+      "raw_bytes": 12508,
+      "opt_bytes": 5124,
+      "saved_pct": 59,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p0_p1_col.glb",
+      "raw_bytes": 10072,
+      "opt_bytes": 4316,
+      "saved_pct": 57.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p0_p2_col.glb",
+      "raw_bytes": 3628,
+      "opt_bytes": 2624,
+      "saved_pct": 27.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p1_m1_col.glb",
+      "raw_bytes": 15272,
+      "opt_bytes": 5884,
+      "saved_pct": 61.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p1_m2_col.glb",
+      "raw_bytes": 25560,
+      "opt_bytes": 8788,
+      "saved_pct": 65.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p1_m3_col.glb",
+      "raw_bytes": 14460,
+      "opt_bytes": 5664,
+      "saved_pct": 60.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p1_p0_col.glb",
+      "raw_bytes": 26760,
+      "opt_bytes": 9028,
+      "saved_pct": 66.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p1_p1_col.glb",
+      "raw_bytes": 22628,
+      "opt_bytes": 7972,
+      "saved_pct": 64.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p1_p2_col.glb",
+      "raw_bytes": 24168,
+      "opt_bytes": 8380,
+      "saved_pct": 65.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_m1_col.glb",
+      "raw_bytes": 48672,
+      "opt_bytes": 15100,
+      "saved_pct": 69,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_m2_col.glb",
+      "raw_bytes": 28704,
+      "opt_bytes": 9628,
+      "saved_pct": 66.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_m3_col.glb",
+      "raw_bytes": 26700,
+      "opt_bytes": 9004,
+      "saved_pct": 66.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_p0_col.glb",
+      "raw_bytes": 43432,
+      "opt_bytes": 13764,
+      "saved_pct": 68.3,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_p1_col.glb",
+      "raw_bytes": 30216,
+      "opt_bytes": 10116,
+      "saved_pct": 66.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_p2_col.glb",
+      "raw_bytes": 17180,
+      "opt_bytes": 6404,
+      "saved_pct": 62.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p2_p3_col.glb",
+      "raw_bytes": 2168,
+      "opt_bytes": 2176,
+      "saved_pct": -0.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p3_m1_col.glb",
+      "raw_bytes": 13104,
+      "opt_bytes": 5224,
+      "saved_pct": 60.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p3_m2_col.glb",
+      "raw_bytes": 4732,
+      "opt_bytes": 2908,
+      "saved_pct": 38.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p3_m3_col.glb",
+      "raw_bytes": 1744,
+      "opt_bytes": 2044,
+      "saved_pct": -17.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p3_p0_col.glb",
+      "raw_bytes": 28368,
+      "opt_bytes": 9424,
+      "saved_pct": 66.8,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p3_p1_col.glb",
+      "raw_bytes": 26088,
+      "opt_bytes": 8868,
+      "saved_pct": 66,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/collision/sanya_c_p3_p2_col.glb",
+      "raw_bytes": 20684,
+      "opt_bytes": 7344,
+      "saved_pct": 64.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/landmarks/jiefang_qilou_hero_lod0.glb",
+      "raw_bytes": 300632,
+      "opt_bytes": 178480,
+      "saved_pct": 40.6,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/landmarks/phoenix_island_bridge_lod0.glb",
+      "raw_bytes": 350228,
+      "opt_bytes": 266388,
+      "saved_pct": 23.9,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/landmarks/phoenix_island_towers_lod0.glb",
+      "raw_bytes": 2328316,
+      "opt_bytes": 580136,
+      "saved_pct": 75.1,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/landmarks/phoenix_island_towers_lod1.glb",
+      "raw_bytes": 442228,
+      "opt_bytes": 116292,
+      "saved_pct": 73.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/landmarks/sanya_river_bridge_lod0.glb",
+      "raw_bytes": 328244,
+      "opt_bytes": 261252,
+      "saved_pct": 20.4,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/terrain/sanya_phoenix_platform.glb",
+      "raw_bytes": 198324,
+      "opt_bytes": 196924,
+      "saved_pct": 0.7,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/terrain/sanya_roads.glb",
+      "raw_bytes": 767492,
+      "opt_bytes": 328588,
+      "saved_pct": 57.2,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/terrain/sanya_terrain_core.glb",
+      "raw_bytes": 1018200,
+      "opt_bytes": 371748,
+      "saved_pct": 63.5,
+      "codec": "EXT_meshopt_compression"
+    },
+    {
+      "file": "assets/glb/terrain/sanya_terrain_macro.glb",
+      "raw_bytes": 573516,
+      "opt_bytes": 361988,
+      "saved_pct": 36.9,
+      "codec": "EXT_meshopt_compression"
+    }
+  ]
+}

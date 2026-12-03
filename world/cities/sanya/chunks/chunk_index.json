@@ -13,136 +13,6 @@
   },
   "chunks": [
     {
-      "chunk_id": "sanya_c_m5_p0",
-      "cx": -5,
-      "cz": 0,
-      "bounds_gltf_xz": [
-        -1250.0,
-        -1000.0,
-        0.0,
-        250.0
-      ],
-      "building_count": 1,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m5_p1",
-      "cx": -5,
-      "cz": 1,
-      "bounds_gltf_xz": [
-        -1250.0,
-        -1000.0,
-        250.0,
-        500.0
-      ],
-      "building_count": 6,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m5_p2",
-      "cx": -5,
-      "cz": 2,
-      "bounds_gltf_xz": [
-        -1250.0,
-        -1000.0,
-        500.0,
-        750.0
-      ],
-      "building_count": 4,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m4_p0",
-      "cx": -4,
-      "cz": 0,
-      "bounds_gltf_xz": [
-        -1000.0,
-        -750.0,
-        0.0,
-        250.0
-      ],
-      "building_count": 8,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m4_p1",
-      "cx": -4,
-      "cz": 1,
-      "bounds_gltf_xz": [
-        -1000.0,
-        -750.0,
-        250.0,
-        500.0
-      ],
-      "building_count": 23,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m4_p2",
-      "cx": -4,
-      "cz": 2,
-      "bounds_gltf_xz": [
-        -1000.0,
-        -750.0,
-        500.0,
-        750.0
-      ],
-      "building_count": 1,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m3_m1",
-      "cx": -3,
-      "cz": -1,
-      "bounds_gltf_xz": [
-        -750.0,
-        -500.0,
-        -250.0,
-        0.0
-      ],
-      "building_count": 1,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m3_p0",
-      "cx": -3,
-      "cz": 0,
-      "bounds_gltf_xz": [
-        -750.0,
-        -500.0,
-        0.0,
-        250.0
-      ],
-      "building_count": 3,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m3_p1",
-      "cx": -3,
-      "cz": 1,
-      "bounds_gltf_xz": [
-        -750.0,
-        -500.0,
-        250.0,
-        500.0
-      ],
-      "building_count": 8,
-      "has_landmarks": true
-    },
-    {
-      "chunk_id": "sanya_c_m2_m1",
-      "cx": -2,
-      "cz": -1,
-      "bounds_gltf_xz": [
-        -500.0,
-        -250.0,
-        -250.0,
-        0.0
-      ],
-      "building_count": 1,
-      "has_landmarks": true
-    },
-    {
       "chunk_id": "sanya_c_m1_m3",
       "cx": -1,
       "cz": -3,
@@ -153,7 +23,24 @@
         -500.0
       ],
       "building_count": 1,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_m1_m3_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_m1_m3_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_m1_m3_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_m1_m3_col.glb"
+      },
+      "triangles": {
+        "lod0": 514,
+        "lod1": 182,
+        "lod2": 10,
+        "collision": 10
+      },
+      "center_gltf": [
+        -125.0,
+        0.0,
+        -625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_m1_m2",
@@ -166,7 +53,24 @@
         -250.0
       ],
       "building_count": 2,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_m1_m2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_m1_m2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_m1_m2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_m1_m2_col.glb"
+      },
+      "triangles": {
+        "lod0": 752,
+        "lod1": 316,
+        "lod2": 20,
+        "collision": 20
+      },
+      "center_gltf": [
+        -125.0,
+        0.0,
+        -375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p0_m3",
@@ -179,7 +83,24 @@
         -500.0
       ],
       "building_count": 18,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p0_m3_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p0_m3_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p0_m3_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p0_m3_col.glb"
+      },
+      "triangles": {
+        "lod0": 20126,
+        "lod1": 6870,
+        "lod2": 198,
+        "collision": 198
+      },
+      "center_gltf": [
+        125.0,
+        0.0,
+        -625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p0_m2",
@@ -192,7 +113,24 @@
         -250.0
       ],
       "building_count": 23,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p0_m2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p0_m2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p0_m2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p0_m2_col.glb"
+      },
+      "triangles": {
+        "lod0": 31512,
+        "lod1": 10308,
+        "lod2": 248,
+        "collision": 248
+      },
+      "center_gltf": [
+        125.0,
+        0.0,
+        -375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p0_m1",
@@ -205,7 +143,24 @@
         0.0
       ],
       "building_count": 26,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p0_m1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p0_m1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p0_m1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p0_m1_col.glb"
+      },
+      "triangles": {
+        "lod0": 48315,
+        "lod1": 11911,
+        "lod2": 287,
+        "collision": 287
+      },
+      "center_gltf": [
+        125.0,
+        0.0,
+        -125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p0_p0",
@@ -218,7 +173,24 @@
         250.0
       ],
       "building_count": 14,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p0_p0_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p0_p0_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p0_p0_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p0_p0_col.glb"
+      },
+      "triangles": {
+        "lod0": 35055,
+        "lod1": 6025,
+        "lod2": 227,
+        "collision": 227
+      },
+      "center_gltf": [
+        125.0,
+        0.0,
+        125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p0_p1",
@@ -231,7 +203,24 @@
         500.0
       ],
       "building_count": 10,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p0_p1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p0_p1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p0_p1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p0_p1_col.glb"
+      },
+      "triangles": {
+        "lod0": 27029,
+        "lod1": 5229,
+        "lod2": 181,
+        "collision": 181
+      },
+      "center_gltf": [
+        125.0,
+        0.0,
+        375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p0_p2",
@@ -244,7 +233,24 @@
         750.0
       ],
       "building_count": 5,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p0_p2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p0_p2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p0_p2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p0_p2_col.glb"
+      },
+      "triangles": {
+        "lod0": 9534,
+        "lod1": 1478,
+        "lod2": 50,
+        "collision": 50
+      },
+      "center_gltf": [
+        125.0,
+        0.0,
+        625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p1_m3",
@@ -257,7 +263,24 @@
         -500.0
       ],
       "building_count": 23,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p1_m3_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p1_m3_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p1_m3_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p1_m3_col.glb"
+      },
+      "triangles": {
+        "lod0": 36446,
+        "lod1": 6702,
+        "lod2": 254,
+        "collision": 254
+      },
+      "center_gltf": [
+        375.0,
+        0.0,
+        -625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p1_m2",
@@ -270,7 +293,24 @@
         -250.0
       ],
       "building_count": 42,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p1_m2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p1_m2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p1_m2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p1_m2_col.glb"
+      },
+      "triangles": {
+        "lod0": 54016,
+        "lod1": 8342,
+        "lod2": 462,
+        "collision": 462
+      },
+      "center_gltf": [
+        375.0,
+        0.0,
+        -375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p1_m1",
@@ -283,7 +323,24 @@
         0.0
       ],
       "building_count": 24,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p1_m1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p1_m1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p1_m1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p1_m1_col.glb"
+      },
+      "triangles": {
+        "lod0": 32254,
+        "lod1": 4782,
+        "lod2": 270,
+        "collision": 270
+      },
+      "center_gltf": [
+        375.0,
+        0.0,
+        -125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p1_p0",
@@ -296,7 +353,24 @@
         250.0
       ],
       "building_count": 34,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p1_p0_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p1_p0_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p1_p0_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p1_p0_col.glb"
+      },
+      "triangles": {
+        "lod0": 47826,
+        "lod1": 8430,
+        "lod2": 502,
+        "collision": 502
+      },
+      "center_gltf": [
+        375.0,
+        0.0,
+        125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p1_p1",
@@ -309,7 +383,24 @@
         500.0
       ],
       "building_count": 32,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p1_p1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p1_p1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p1_p1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p1_p1_col.glb"
+      },
+      "triangles": {
+        "lod0": 76990,
+        "lod1": 12368,
+        "lod2": 416,
+        "collision": 416
+      },
+      "center_gltf": [
+        375.0,
+        0.0,
+        375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p1_p2",
@@ -322,7 +413,24 @@
         750.0
       ],
       "building_count": 43,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p1_p2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p1_p2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p1_p2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p1_p2_col.glb"
+      },
+      "triangles": {
+        "lod0": 77070,
+        "lod1": 12658,
+        "lod2": 430,
+        "collision": 430
+      },
+      "center_gltf": [
+        375.0,
+        0.0,
+        625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_m3",
@@ -335,7 +443,24 @@
         -500.0
       ],
       "building_count": 39,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_m3_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_m3_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_m3_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_m3_col.glb"
+      },
+      "triangles": {
+        "lod0": 78818,
+        "lod1": 12368,
+        "lod2": 492,
+        "collision": 492
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        -625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_m2",
@@ -348,7 +473,24 @@
         -250.0
       ],
       "building_count": 45,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_m2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_m2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_m2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_m2_col.glb"
+      },
+      "triangles": {
+        "lod0": 67059,
+        "lod1": 10859,
+        "lod2": 525,
+        "collision": 525
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        -375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_m1",
@@ -361,7 +503,24 @@
         0.0
       ],
       "building_count": 83,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_m1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_m1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_m1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_m1_col.glb"
+      },
+      "triangles": {
+        "lod0": 125971,
+        "lod1": 22835,
+        "lod2": 893,
+        "collision": 893
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        -125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_p0",
@@ -374,7 +533,24 @@
         250.0
       ],
       "building_count": 71,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_p0_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_p0_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_p0_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_p0_col.glb"
+      },
+      "triangles": {
+        "lod0": 115656,
+        "lod1": 18210,
+        "lod2": 800,
+        "collision": 800
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_p1",
@@ -387,7 +563,24 @@
         500.0
       ],
       "building_count": 45,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_p1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_p1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_p1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_p1_col.glb"
+      },
+      "triangles": {
+        "lod0": 109312,
+        "lod1": 16830,
+        "lod2": 558,
+        "collision": 558
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_p2",
@@ -400,7 +593,24 @@
         750.0
       ],
       "building_count": 27,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_p2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_p2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_p2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_p2_col.glb"
+      },
+      "triangles": {
+        "lod0": 44770,
+        "lod1": 7252,
+        "lod2": 306,
+        "collision": 306
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p2_p3",
@@ -413,7 +623,24 @@
         1000.0
       ],
       "building_count": 1,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p2_p3_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p2_p3_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p2_p3_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p2_p3_col.glb"
+      },
+      "triangles": {
+        "lod0": 3975,
+        "lod1": 649,
+        "lod2": 25,
+        "collision": 25
+      },
+      "center_gltf": [
+        625.0,
+        0.0,
+        875.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p3_m3",
@@ -426,7 +653,24 @@
         -500.0
       ],
       "building_count": 1,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p3_m3_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p3_m3_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p3_m3_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p3_m3_col.glb"
+      },
+      "triangles": {
+        "lod0": 3460,
+        "lod1": 604,
+        "lod2": 16,
+        "collision": 16
+      },
+      "center_gltf": [
+        875.0,
+        0.0,
+        -625.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p3_m2",
@@ -439,7 +683,24 @@
         -250.0
       ],
       "building_count": 6,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p3_m2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p3_m2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p3_m2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p3_m2_col.glb"
+      },
+      "triangles": {
+        "lod0": 19896,
+        "lod1": 2538,
+        "lod2": 72,
+        "collision": 72
+      },
+      "center_gltf": [
+        875.0,
+        0.0,
+        -375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p3_m1",
@@ -452,7 +713,24 @@
         0.0
       ],
       "building_count": 22,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p3_m1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p3_m1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p3_m1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p3_m1_col.glb"
+      },
+      "triangles": {
+        "lod0": 31254,
+        "lod1": 5748,
+        "lod2": 226,
+        "collision": 226
+      },
+      "center_gltf": [
+        875.0,
+        0.0,
+        -125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p3_p0",
@@ -465,7 +743,24 @@
         250.0
       ],
       "building_count": 50,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p3_p0_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p3_p0_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p3_p0_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p3_p0_col.glb"
+      },
+      "triangles": {
+        "lod0": 77123,
+        "lod1": 13555,
+        "lod2": 509,
+        "collision": 509
+      },
+      "center_gltf": [
+        875.0,
+        0.0,
+        125.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p3_p1",
@@ -478,7 +773,24 @@
         500.0
       ],
       "building_count": 44,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p3_p1_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p3_p1_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p3_p1_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p3_p1_col.glb"
+      },
+      "triangles": {
+        "lod0": 91934,
+        "lod1": 13826,
+        "lod2": 470,
+        "collision": 470
+      },
+      "center_gltf": [
+        875.0,
+        0.0,
+        375.0
+      ]
     },
     {
       "chunk_id": "sanya_c_p3_p2",
@@ -491,7 +803,24 @@
         750.0
       ],
       "building_count": 34,
-      "has_landmarks": false
+      "has_landmarks": false,
+      "glb": {
+        "lod0": "assets/glb/chunks/sanya_c_p3_p2_lod0.glb",
+        "lod1": "assets/glb/chunks/sanya_c_p3_p2_lod1.glb",
+        "lod2": "assets/glb/chunks/sanya_c_p3_p2_lod2.glb",
+        "collision": "assets/glb/collision/sanya_c_p3_p2_col.glb"
+      },
+      "triangles": {
+        "lod0": 49452,
+        "lod1": 9086,
+        "lod2": 370,
+        "collision": 370
+      },
+      "center_gltf": [
+        875.0,
+        0.0,
+        625.0
+      ]
     }
   ]
 }

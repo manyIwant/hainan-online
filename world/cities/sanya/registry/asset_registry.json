@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0.0",
+  "city_id": "sanya",
+  "generator": "CITY FORGE v2 (Blender 4.2.23 LTS)",
+  "total_registered_assets": 16,
+  "assets": [
+    {
+      "asset_id": "sanya_coconut_tall",
+      "category": "tropical_flora",
+      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 4328,
+        "lod1": 873,
+        "lod2": 441
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_coconut_tall_lod0.glb",
+        "lod1": "assets/glb/assets/sanya_coconut_tall_lod1.glb",
+        "lod2": "assets/glb/assets/sanya_coconut_tall_lod2.glb"
+      },
+      "blend_source": "assets/blend/sanya_flora_library.blend"
+    },
+    {
+      "asset_id": "sanya_coconut_mid",
+      "category": "tropical_flora",
+      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 3764,
+        "lod1": 819,
+        "lod2": 441
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_coconut_mid_lod0.glb",
+        "lod1": "assets/glb/assets/sanya_coconut_mid_lod1.glb",
+        "lod2": "assets/glb/assets/sanya_coconut_mid_lod2.glb"
+      },
+      "blend_source": "assets/blend/sanya_flora_library.blend"
+    },
+    {
+      "asset_id": "sanya_coconut_young",
+      "category": "tropical_flora",
+      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 3248,
+        "lod1": 765,
+        "lod2": 387
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_coconut_young_lod0.glb",
+        "lod1": "assets/glb/assets/sanya_coconut_young_lod1.glb",
+        "lod2": "assets/glb/assets/sanya_coconut_young_lod2.glb"
+      },
+      "blend_source": "assets/blend/sanya_flora_library.blend"
+    },
+    {
+      "asset_id": "sanya_banyan_tree",
+      "category": "tropical_flora",
+      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 4580,
+        "lod1": 940,
+        "lod2": 940
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_banyan_tree_lod0.glb",
+        "lod1": "assets/glb/assets/sanya_banyan_tree_lod1.glb",
+        "lod2": "assets/glb/assets/sanya_banyan_tree_lod2.glb"
+      },
+      "blend_source": "assets/blend/sanya_flora_library.blend"
+    },
+    {
+      "asset_id": "sanya_bougainvillea",
+      "category": "tropical_flora",
+      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 624,
+        "lod1": 244,
+        "lod2": 244
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_bougainvillea_lod0.glb",
+        "lod1": "assets/glb/assets/sanya_bougainvillea_lod1.glb",
+        "lod2": "assets/glb/assets/sanya_bougainvillea_lod2.glb"
+      },
+      "blend_source": "assets/blend/sanya_flora_library.blend"
+    },
+    {
+      "asset_id": "sanya_coastal_boulder",
+      "category": "tropical_flora",
+      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 320
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_coastal_boulder_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_flora_library.blend"
+    },
+    {
+      "asset_id": "sanya_streetlight_twin",
+      "category": "street_furniture",
+      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 316
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_streetlight_twin_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_street_kit.blend"
+    },
+    {
+      "asset_id": "sanya_bus_shelter",
+      "category": "street_furniture",
+      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 412
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_bus_shelter_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_street_kit.blend"
+    },
+    {
+      "asset_id": "sanya_traffic_signal",
+      "category": "street_furniture",
+      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 268
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_traffic_signal_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_street_kit.blend"
+    },
+    {
+      "asset_id": "sanya_beach_pavilion",
+      "category": "street_furniture",
+      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 492
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_beach_pavilion_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_street_kit.blend"
+    },
+    {
+      "asset_id": "sanya_coastal_bench",
+      "category": "street_furniture",
+      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 120
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_coastal_bench_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_street_kit.blend"
+    },
+    {
+      "asset_id": "sanya_road_guardrail",
+      "category": "street_furniture",
+      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
+      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
+      "instanced": true,
+      "triangles": {
+        "lod0": 180
+      },
+      "glb": {
+        "lod0": "assets/glb/assets/sanya_road_guardrail_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_street_kit.blend"
+    },
+    {
+      "asset_id": "sanya_landmark_phoenix_island",
+      "name_zh": "凤凰岛五栋标志性异形建筑群与邮轮码头",
+      "category": "hero_landmark",
+      "coordinates_wgs84": [
+        109.4898,
+        18.2416
+      ],
+      "height_provenance": "verified_architectural_spec (99.8m, 28F, MAD Architects)",
+      "source": "CITY FORGE Handcrafted Landmark (Blender 4.2)",
+      "license": "MIT",
+      "triangles": {
+        "lod0": 62826,
+        "lod1": 16666
+      },
+      "glb": {
+        "lod0": "assets/glb/landmarks/phoenix_island_towers_lod0.glb",
+        "lod1": "assets/glb/landmarks/phoenix_island_towers_lod1.glb"
+      },
+      "blend_source": "assets/blend/sanya_landmarks.blend"
+    },
+    {
+      "asset_id": "sanya_landmark_phoenix_bridge",
+      "name_zh": "凤凰岛大桥（三亚湾大桥）",
+      "category": "hero_landmark",
+      "coordinates_wgs84": [
+        109.4953,
+        18.2462
+      ],
+      "osm_ref": "way/145743176",
+      "source": "CITY FORGE Handcrafted Marine Arch Bridge",
+      "license": "MIT",
+      "triangles": {
+        "lod0": 1808
+      },
+      "glb": {
+        "lod0": "assets/glb/landmarks/phoenix_island_bridge_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_landmarks.blend"
+    },
+    {
+      "asset_id": "sanya_landmark_sanya_river_bridge",
+      "name_zh": "三亚河入海口典型拱桥",
+      "category": "hero_landmark",
+      "coordinates_wgs84": [
+        109.5028,
+        18.2396
+      ],
+      "source": "CITY FORGE Handcrafted Waterfront Arch Bridge",
+      "license": "MIT",
+      "triangles": {
+        "lod0": 1608
+      },
+      "glb": {
+        "lod0": "assets/glb/landmarks/sanya_river_bridge_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_landmarks.blend"
+    },
+    {
+      "asset_id": "sanya_landmark_jiefang_qilou",
+      "name_zh": "解放路典型骑楼临街商业建筑",
+      "category": "hero_landmark",
+      "coordinates_wgs84": [
+        109.5011,
+        18.2435
+      ],
+      "source": "CITY FORGE Handcrafted Jiefang Qilou Shophouse",
+      "license": "MIT",
+      "triangles": {
+        "lod0": 2244
+      },
+      "glb": {
+        "lod0": "assets/glb/landmarks/jiefang_qilou_hero_lod0.glb"
+      },
+      "blend_source": "assets/blend/sanya_landmarks.blend"
+    }
+  ]
+}
