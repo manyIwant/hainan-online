@@ -1,0 +1,18 @@
+{
+  "dataset": "GlobalBuildingAtlas (TUM zhu-xlab)",
+  "paper_doi": "10.5194/essd-17-6647-2025",
+  "checked_url": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/representative/lod1.geojson",
+  "sanya_tiles": [
+    {
+      "tile": "asiawest/e105_n20_e110_n15"
+    }
+  ],
+  "license_boundary": {
+    "GBA.ODbLPolygon": "ODbL 1.0 (OSM + Microsoft ML Building Footprints)",
+    "GBA.Polygon": "CC BY-NC 4.0 (Non-Commercial)",
+    "GBA.Height": "CC BY-NC 4.0 (Non-Commercial, 3m x 3m PlanetScope ML height)",
+    "GBA.LoD1": "CC BY-NC 4.0 (Non-Commercial)"
+  },
+  "hainan_online_policy": "Audited for coverage and benchmark reference ONLY. Excluded from publishable game runtime assets because GBA.Height and GBA.LoD1 carry a CC BY-NC 4.0 restriction that conflicts with open commercializable game publishing and ODbL Share-Alike fusion.",
+  "status": "verified_available"
+}

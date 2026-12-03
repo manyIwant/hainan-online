@@ -1,0 +1,30 @@
+# Raw GIS downloads (reproducibly fetched via gis/fetch_sanya_gis.py)
+data/raw/
+data/cache/
+*.tif
+*.tiff
+*.osm.pbf
+*.parquet
+*.geoparquet
+*.state
+
+# Build / runtime artifacts
+node_modules/
+runtime/dist/
+.vite/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Blender backups & temp files
+*.blend1
+*.blend2
+*.blend@
+/tmp/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "world_id": "hainan-online",
+  "display_name": {
+    "zh": "海南 Online",
+    "en": "Hainan Online"
+  },
+  "coordinate_system": {
+    "geographic_crs": "EPSG:4326",
+    "projected_crs": "EPSG:32649",
+    "projected_crs_name": "WGS 84 / UTM zone 49N (covers entire Hainan Island 108.6E-111.1E with <0.04% scale distortion)",
+    "vertical_datum": "EGM2008 / Copernicus DEM mean sea level (meters)",
+    "world_origin_wgs84": {
+      "lon": 109.75,
+      "lat": 19.20,
+      "elevation_m": 0.0,
+      "note": "Hainan Island central reference anchor; each city module declares its own local ENU anchor in UTM 49N to eliminate single-precision float jitter."
+    },
+    "runtime_axes": {
+      "blender": "+X East, +Y North, +Z Up (meters)",
+      "gltf_threejs": "+X East, +Y Up, -Z North (meters, standard glTF 2.0 right-handed Y-up)"
+    }
+  },
+  "chunk_spec": {
+    "chunk_size_m": 250,
+    "lod_distances_m": {
+      "lod0_max": 220,
+      "lod1_max": 650,
+      "lod2_max": 2200,
+      "unload_beyond": 2600
+    },
+    "collision_format": "glb_trimesh_and_aabb_manifest"
+  },
+  "intercity_corridors": [
+    {
+      "id": "g98-hainan-ring-east",
+      "name": "G98 海南环岛高速（东线）",
+      "connects": ["haikou", "wenchang", "qionghai", "wanning", "sanya"],
+      "status": "reserved_corridor_anchor"
+    },
+    {
+      "id": "g98-hainan-ring-west",
+      "name": "G98 海南环岛高速（西线）",
+      "connects": ["haikou", "danzhou", "dongfang", "ledong", "sanya"],
+      "status": "reserved_corridor_anchor"
+    },
+    {
+      "id": "hainan-ring-hsr",
+      "name": "海南环岛高铁",
+      "connects": ["haikou", "qionghai", "wanning", "sanya"],
+      "status": "reserved_corridor_anchor"
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "sanya",
+      "name_zh": "三亚",
+      "name_en": "Sanya",
+      "status": "active",
+      "config_path": "world/cities/sanya/city.config.json",
+      "anchor_wgs84": { "lon": 109.4970, "lat": 18.2440, "elevation_m": 0.0 },
+      "maintainer": "hainan-online-sanya-team"
+    },
+    {
+      "city_id": "haikou",
+      "name_zh": "海口",
+      "name_en": "Haikou",
+      "status": "external_partner_reserved",
+      "config_path": "world/cities/haikou/city.config.json",
+      "anchor_wgs84": { "lon": 110.3312, "lat": 20.0319, "elevation_m": 0.0 },
+      "maintainer": "external-haikou-developers",
+      "notes": "Reserved module mount point for future consensual merge with independent Haikou developers. Zero third-party Haikou assets or code included."
+    },
+    {
+      "city_id": "wenchang",
+      "name_zh": "文昌",
+      "name_en": "Wenchang",
+      "status": "planned",
+      "anchor_wgs84": { "lon": 110.7539, "lat": 19.6129, "elevation_m": 0.0 }
+    },
+    {
+      "city_id": "qionghai",
+      "name_zh": "琼海",
+      "name_en": "Qionghai",
+      "status": "planned",
+      "anchor_wgs84": { "lon": 110.4667, "lat": 19.2460, "elevation_m": 0.0 }
+    },
+    {
+      "city_id": "wanning",
+      "name_zh": "万宁",
+      "name_en": "Wanning",
+      "status": "planned",
+      "anchor_wgs84": { "lon": 110.3887, "lat": 18.7962, "elevation_m": 0.0 }
+    }
+  ]
+}

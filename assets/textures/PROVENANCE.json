@@ -1,0 +1,252 @@
+{
+  "generated_at_utc": "2026-12-03T05:31:51Z",
+  "license_summary": "All PBR textures and HDRIs listed here are CC0 1.0 Universal (Public Domain) from Poly Haven.",
+  "textures": [
+    {
+      "slot": "asphalt_road",
+      "polyhaven_id": "asphalt_02",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/asphalt_road/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+          "bytes": 731707
+        },
+        "normal": {
+          "file": "assets/textures/asphalt_road/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+          "bytes": 1240122
+        },
+        "roughness": {
+          "file": "assets/textures/asphalt_road/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+          "bytes": 544032
+        }
+      }
+    },
+    {
+      "slot": "coastal_sand",
+      "polyhaven_id": "aerial_sand",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_sand",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/coastal_sand/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_diff_1k.jpg",
+          "bytes": 490916
+        },
+        "normal": {
+          "file": "assets/textures/coastal_sand/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_nor_gl_1k.jpg",
+          "bytes": 665488
+        },
+        "roughness": {
+          "file": "assets/textures/coastal_sand/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_sand/aerial_sand_rough_1k.jpg",
+          "bytes": 205159
+        }
+      }
+    },
+    {
+      "slot": "tropical_plaster",
+      "polyhaven_id": "plastered_wall",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/plastered_wall",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/tropical_plaster/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+          "bytes": 617080
+        },
+        "normal": {
+          "file": "assets/textures/tropical_plaster/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg",
+          "bytes": 1072153
+        },
+        "roughness": {
+          "file": "assets/textures/tropical_plaster/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_rough_1k.jpg",
+          "bytes": 387134
+        }
+      }
+    },
+    {
+      "slot": "weathered_concrete",
+      "polyhaven_id": "concrete_wall_004",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/concrete_wall_004",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/weathered_concrete/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_diff_1k.jpg",
+          "bytes": 531968
+        },
+        "normal": {
+          "file": "assets/textures/weathered_concrete/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_nor_gl_1k.jpg",
+          "bytes": 993350
+        },
+        "roughness": {
+          "file": "assets/textures/weathered_concrete/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_rough_1k.jpg",
+          "bytes": 233170
+        }
+      }
+    },
+    {
+      "slot": "coastal_rock",
+      "polyhaven_id": "aerial_rocks_02",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_rocks_02",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/coastal_rock/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_02/aerial_rocks_02_diff_1k.jpg",
+          "bytes": 785923
+        },
+        "normal": {
+          "file": "assets/textures/coastal_rock/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_02/aerial_rocks_02_nor_gl_1k.jpg",
+          "bytes": 1177932
+        },
+        "roughness": {
+          "file": "assets/textures/coastal_rock/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_02/aerial_rocks_02_rough_1k.jpg",
+          "bytes": 381745
+        }
+      }
+    },
+    {
+      "slot": "palm_bark",
+      "polyhaven_id": "bark_brown_02",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/bark_brown_02",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/palm_bark/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg",
+          "bytes": 659592
+        },
+        "normal": {
+          "file": "assets/textures/palm_bark/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_nor_gl_1k.jpg",
+          "bytes": 1015623
+        },
+        "roughness": {
+          "file": "assets/textures/palm_bark/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_rough_1k.jpg",
+          "bytes": 337946
+        }
+      }
+    },
+    {
+      "slot": "boardwalk_wood",
+      "polyhaven_id": "wood_planks",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wood_planks",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/boardwalk_wood/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_diff_1k.jpg",
+          "bytes": 609525
+        },
+        "normal": {
+          "file": "assets/textures/boardwalk_wood/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_nor_gl_1k.jpg",
+          "bytes": 652441
+        },
+        "roughness": {
+          "file": "assets/textures/boardwalk_wood/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_rough_1k.jpg",
+          "bytes": 299757
+        }
+      }
+    },
+    {
+      "slot": "tropical_grass",
+      "polyhaven_id": "aerial_grass_rock",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_grass_rock",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/tropical_grass/albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+          "bytes": 666655
+        },
+        "normal": {
+          "file": "assets/textures/tropical_grass/normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+          "bytes": 904956
+        },
+        "roughness": {
+          "file": "assets/textures/tropical_grass/roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.jpg",
+          "bytes": 362214
+        }
+      }
+    },
+    {
+      "slot": "oldtown_tile",
+      "ambientcg_id": "Tiles141",
+      "source": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Tiles141",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1K-JPG",
+      "maps": {
+        "albedo": {
+          "file": "assets/textures/oldtown_tile/albedo.jpg",
+          "bytes": 1135438
+        },
+        "normal": {
+          "file": "assets/textures/oldtown_tile/normal.jpg",
+          "bytes": 703536
+        },
+        "roughness": {
+          "file": "assets/textures/oldtown_tile/roughness.jpg",
+          "bytes": 578826
+        }
+      }
+    }
+  ],
+  "hdris": [
+    {
+      "slot": "tropical_sunny",
+      "polyhaven_id": "aristea_wreck_puresky",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aristea_wreck_puresky",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "file": "assets/textures/hdri/tropical_sunny.hdr",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/aristea_wreck_puresky_1k.hdr",
+      "bytes": 1453254
+    },
+    {
+      "slot": "phoenix_sunset",
+      "polyhaven_id": "belfast_sunset_puresky",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0 1.0 Universal",
+      "resolution": "1k",
+      "file": "assets/textures/hdri/phoenix_sunset.hdr",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/belfast_sunset_puresky_1k.hdr",
+      "bytes": 1190247
+    }
+  ]
+}

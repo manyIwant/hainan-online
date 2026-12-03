@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0.0",
+  "city_id": "sanya",
+  "display_name": {
+    "zh": "三亚 · 中心城区样板区",
+    "en": "Sanya · Core Waterfront & Old Town Showcase"
+  },
+  "crs": {
+    "geographic": "EPSG:4326",
+    "projected": "EPSG:32649",
+    "local_origin_wgs84": {
+      "lon": 109.497,
+      "lat": 18.244,
+      "elevation_m": 0.0
+    },
+    "local_origin_utm49n": {
+      "easting_m": 341093.994,
+      "northing_m": 2017833.701
+    },
+    "scale_factor_note": "Local ENU coordinates are exact metric offsets (East, North) from local_origin_utm49n in EPSG:32649; glTF maps East->+X, Up->+Y, North->-Z."
+  },
+  "bounds": {
+    "showcase_core_wgs84": {
+      "west": 109.4848,
+      "south": 18.2375,
+      "east": 109.5052,
+      "north": 18.2505,
+      "approx_area_km2": 2.95,
+      "active_land_island_km2": 0.98
+    },
+    "benchmark_block_wgs84": {
+      "west": 109.496,
+      "south": 18.2422,
+      "east": 109.5025,
+      "north": 18.2476,
+      "description": "400m x 550m controlled benchmark district covering Sanya Bay Rd, Bridgehead Park, and Jiefang Rd South"
+    },
+    "macro_terrain_wgs84": {
+      "west": 109.472,
+      "south": 18.215,
+      "east": 109.528,
+      "north": 18.262,
+      "description": "Macro Copernicus DEM GLO-30 backdrop including Phoenix Island, Sanya Bay, Coconut Dream Corridor, Jiefang Rd, Sanya River, Luhuitou Mountain, and Dadonghai"
+    }
+  },
+  "districts": [
+    {
+      "id": "phoenix_island",
+      "name_zh": "凤凰岛",
+      "name_en": "Phoenix Island",
+      "center_wgs84": [
+        109.4898,
+        18.2416
+      ],
+      "priority": "hero_landmark"
+    },
+    {
+      "id": "sanya_bay_coconut_corridor",
+      "name_zh": "三亚湾 · 椰梦长廊",
+      "name_en": "Sanya Bay & Coconut Dream Corridor",
+      "center_wgs84": [
+        109.4958,
+        18.2478
+      ],
+      "priority": "hero_waterfront"
+    },
+    {
+      "id": "jiefang_road_old_town",
+      "name_zh": "解放路 · 老城区",
+      "name_en": "Jiefang Road & Old Town",
+      "center_wgs84": [
+        109.5015,
+        18.2442
+      ],
+      "priority": "hero_urban"
+    },
+    {
+      "id": "sanya_river_mouth",
+      "name_zh": "三亚河入海口",
+      "name_en": "Sanya River Mouth",
+      "center_wgs84": [
+        109.5038,
+        18.2392
+      ],
+      "priority": "hero_bridge_waterfront"
+    },
+    {
+      "id": "luhuitou_dadonghai_backdrop",
+      "name_zh": "鹿回头 · 大东海远景山体",
+      "name_en": "Luhuitou & Dadonghai Macro Backdrop",
+      "center_wgs84": [
+        109.502,
+        18.2255
+      ],
+      "priority": "macro_skyline"
+    }
+  ],
+  "chunk_index_path": "world/cities/sanya/chunks/chunk_index.json",
+  "asset_registry_path": "world/cities/sanya/registry/asset_registry.json",
+  "intercity_gateways": [
+    {
+      "id": "sanya-north-g98",
+      "corridor_id": "g98-hainan-ring-east",
+      "wgs84": [
+        109.512,
+        18.285
+      ],
+      "heading_deg": 18
+    },
+    {
+      "id": "sanya-west-g98",
+      "corridor_id": "g98-hainan-ring-west",
+      "wgs84": [
+        109.455,
+        18.278
+      ],
+      "heading_deg": 305
+    }
+  ],
+  "camera_presets": [
+    {
+      "id": "aerial_overview",
+      "label_zh": "航拍全景 · 凤凰岛与三亚湾",
+      "position_enu": [
+        -150,
+        260,
+        480
+      ],
+      "target_enu": [
+        -120,
+        15,
+        -60
+      ],
+      "lighting": "tropical_sunny"
+    },
+    {
+      "id": "coastal_road_sunny",
+      "label_zh": "晴天滨海道路 · 三亚湾路",
+      "position_enu": [
+        -30,
+        2.2,
+        -395
+      ],
+      "target_enu": [
+        -190,
+        12,
+        -260
+      ],
+      "lighting": "tropical_sunny"
+    },
+    {
+      "id": "phoenix_sunset",
+      "label_zh": "傍晚凤凰岛与海面",
+      "position_enu": [
+        -55,
+        18,
+        -320
+      ],
+      "target_enu": [
+        -720,
+        48,
+        260
+      ],
+      "lighting": "phoenix_sunset"
+    },
+    {
+      "id": "jiefang_old_town",
+      "label_zh": "老城区生活街道 · 解放路",
+      "position_enu": [
+        410,
+        1.75,
+        120
+      ],
+      "target_enu": [
+        485,
+        8,
+        -40
+      ],
+      "lighting": "old_town_afternoon"
+    },
+    {
+      "id": "coconut_boardwalk",
+      "label_zh": "椰林与沙滩公共步道 · 椰梦长廊",
+      "position_enu": [
+        -140,
+        1.75,
+        -455
+      ],
+      "target_enu": [
+        -280,
+        6,
+        -340
+      ],
+      "lighting": "tropical_sunny"
+    },
+    {
+      "id": "skyline_luhuitou",
+      "label_zh": "城市建筑与远方鹿回头山体天际线",
+      "position_enu": [
+        -420,
+        42,
+        -520
+      ],
+      "target_enu": [
+        180,
+        25,
+        650
+      ],
+      "lighting": "tropical_sunny"
+    }
+  ]
+}

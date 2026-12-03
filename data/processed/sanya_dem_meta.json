@@ -1,0 +1,17 @@
+{
+  "source": "Copernicus DEM GLO-30 Public (AWS Open Data S3)",
+  "tile": "Copernicus_DSM_COG_10_N18_00_E109_00_DEM",
+  "license": "ESA Copernicus Free License (DOI: 10.5270/ESA-c5d3d65)",
+  "crs": "EPSG:4326",
+  "rows": 169,
+  "cols": 202,
+  "bounds_wgs84": [
+    109.47180555555556,
+    18.215138888888887,
+    109.52791666666667,
+    18.262083333333333
+  ],
+  "min_elev_m": -8.794232368469238,
+  "max_elev_m": 212.05465698242188,
+  "mean_land_elev_m": 29.454484939575195
+}

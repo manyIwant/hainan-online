@@ -1,0 +1,94 @@
+{
+  "fetched_at_utc": "2026-12-03T05:31:50Z",
+  "sources": {
+    "osm_core": {
+      "nodes": 4998,
+      "ways": 759,
+      "relations": 9,
+      "bytes": 1262595
+    },
+    "osm_benchmark_block": {
+      "nodes": 1469,
+      "ways": 154,
+      "relations": 5,
+      "bytes": 400607
+    },
+    "overture_maps": {
+      "building": {
+        "status": "ok",
+        "features": 842,
+        "bytes": 478988
+      },
+      "segment": {
+        "status": "ok",
+        "features": 198,
+        "bytes": 191908
+      },
+      "water": {
+        "status": "ok",
+        "features": 5,
+        "bytes": 4467231
+      },
+      "land_cover": {
+        "status": "ok",
+        "features": 24,
+        "bytes": 818905
+      },
+      "land_use": {
+        "status": "ok",
+        "features": 20,
+        "bytes": 137802
+      },
+      "place": {
+        "status": "ok",
+        "features": 14,
+        "bytes": 17309
+      },
+      "infrastructure": {
+        "status": "ok",
+        "features": 65,
+        "bytes": 40944
+      },
+      "macro_water": {
+        "status": "ok",
+        "features": 46,
+        "bytes": 4523227
+      }
+    },
+    "copernicus_dem": {
+      "source": "Copernicus DEM GLO-30 Public (AWS Open Data S3)",
+      "tile": "Copernicus_DSM_COG_10_N18_00_E109_00_DEM",
+      "license": "ESA Copernicus Free License (DOI: 10.5270/ESA-c5d3d65)",
+      "crs": "EPSG:4326",
+      "rows": 169,
+      "cols": 202,
+      "bounds_wgs84": [
+        109.47180555555556,
+        18.215138888888887,
+        109.52791666666667,
+        18.262083333333333
+      ],
+      "min_elev_m": -8.794232368469238,
+      "max_elev_m": 212.05465698242188,
+      "mean_land_elev_m": 29.454484939575195
+    },
+    "global_building_atlas_audit": {
+      "dataset": "GlobalBuildingAtlas (TUM zhu-xlab)",
+      "paper_doi": "10.5194/essd-17-6647-2025",
+      "checked_url": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/representative/lod1.geojson",
+      "sanya_tiles": [
+        {
+          "tile": "asiawest/e105_n20_e110_n15"
+        }
+      ],
+      "license_boundary": {
+        "GBA.ODbLPolygon": "ODbL 1.0 (OSM + Microsoft ML Building Footprints)",
+        "GBA.Polygon": "CC BY-NC 4.0 (Non-Commercial)",
+        "GBA.Height": "CC BY-NC 4.0 (Non-Commercial, 3m x 3m PlanetScope ML height)",
+        "GBA.LoD1": "CC BY-NC 4.0 (Non-Commercial)"
+      },
+      "hainan_online_policy": "Audited for coverage and benchmark reference ONLY. Excluded from publishable game runtime assets because GBA.Height and GBA.LoD1 carry a CC BY-NC 4.0 restriction that conflicts with open commercializable game publishing and ODbL Share-Alike fusion.",
+      "status": "verified_available"
+    }
+  }
+}
