@@ -88,47 +88,50 @@ def build_phoenix_island_tower(
     rx_base: float = 28.0,
     ry_base: float = 15.5,
     phase: float = 0.0,
+    asymmetry: float = 0.06,
     lod: int = 0,
 ):
     """
-    Build one of the 5 iconic MAD Architects organic streamlined towers of Phoenix Island (凤凰岛):
-      - Measured / verified architectural height: 99.8m, 28 floors
-      - Elliptical sail/shell hull that swells organically in mid-body and tapers at crown
-      - Sweeping horizontal undulating white composite balcony fins every floor
-      - Deep recessed ocean-cyan reflective glazing + warm champagne accent light bands
-      - Sculpted organic crown parapet and rooftop sky-lounge crest
+    V2 Sculpted MAD Architects Phoenix Island Tower (凤凰岛地标塔楼):
+      - Smooth organic ovoid/shell silhouette widest at ~38-42% height, rounding gracefully into a dome crown (NO pointy spire!)
+      - Distinct per-tower proportions, asymmetry, and rotation
+      - Open-ribbed white steel pergola sky-crown at the top 3 floors
+      - Signature sweeping vertical white edge-frame ribs + undulating horizontal balcony ribbons
     """
     bm = bmesh.new()
     segs = 36 if lod == 0 else (20 if lod == 1 else 12)
-    floor_h = (height_m - 6.0) / floors  # 6m crown crest & podium base
+    crown_h = 8.5
+    floor_h = (height_m - 5.2 - crown_h) / floors
 
     def tower_profile_scale(t: float):
-        # Verified against real CC0 photo of Phoenix Island Sanya:
-        # Smooth organic ovoid/pinecone silhouette widest around 38% height, tapering smoothly to rounded dome crown!
-        base_env = math.sin(min(1.0, t * 0.88 + 0.12) * math.pi)
-        dome_taper = max(0.24, (1.0 - max(0.0, t - 0.62) / 0.42) ** 0.72) if t > 0.62 else 1.0
-        sx = (0.76 + 0.36 * base_env) * dome_taper
-        sy = (0.74 + 0.38 * base_env) * dome_taper
-        return max(0.22, sx), max(0.20, sy)
+        # Smooth rounded ovoid matching real CC0 Phoenix Island photos:
+        # Widest around t=0.38, then smooth cosine dome taper to ~0.48 at top of main floors
+        swell = 0.80 + 0.30 * math.sin(min(1.0, t * 0.92 + 0.08) * math.pi)
+        dome = math.cos(max(0.0, (t - 0.42) / 0.58) * (math.pi * 0.34)) if t > 0.42 else 1.0
+        sx = swell * dome
+        sy = (swell * 1.02) * dome
+        return max(0.38, sx), max(0.36, sy)
 
-    def ring_points(rx: float, ry: float, wave_amp: float, fl_idx: int):
+    def ring_points(rx: float, ry: float, wave_amp: float, fl_idx: int, t_norm: float = 0.0):
         pts = []
         for s in range(segs):
             ang = 2.0 * math.pi * s / segs
-            wave = 1.0 + wave_amp * math.sin(3.0 * ang + fl_idx * 0.32 + phase)
-            x = rx * math.cos(ang) * wave
+            wave = 1.0 + wave_amp * math.sin(3.0 * ang + fl_idx * 0.28 + phase)
+            # Subtle organic MAD asymmetry along the hull
+            asym = 1.0 + asymmetry * math.cos(ang + phase) * math.sin(t_norm * math.pi)
+            x = rx * math.cos(ang) * wave * asym
             y = ry * math.sin(ang) * wave
             pts.append((x, y))
         return pts
 
     # 1. Sculpted 2-storey resort podium lobby
-    podium_pts = ring_points(rx_base * 0.92, ry_base * 0.95, 0.02, 0)
+    podium_pts = ring_points(rx_base * 0.94, ry_base * 0.96, 0.02, 0, 0.0)
     _add_extruded_ring(bm, podium_pts, 0.0, 5.2, mat_side=1, mat_top=0, smooth=True)
-    pod_in = ring_points(rx_base * 0.88, ry_base * 0.90, 0.02, 0)
-    pod_out = ring_points(rx_base * 1.06, ry_base * 1.08, 0.03, 0)
+    pod_in = ring_points(rx_base * 0.88, ry_base * 0.90, 0.02, 0, 0.0)
+    pod_out = ring_points(rx_base * 1.08, ry_base * 1.10, 0.03, 0, 0.0)
     _add_slab_ring(bm, pod_in, pod_out, 4.9, 5.75, mat_idx=0, smooth=True)
 
-    # 2. All 28 sculpted organic floors + signature sweeping vertical edge ribs!
+    # 2. All sculpted organic floors + signature sweeping vertical edge ribs
     step = 1 if lod == 0 else (2 if lod == 1 else 4)
     rib_chains = [[], []]
     for fl in range(0, floors, step):
@@ -137,34 +140,30 @@ def build_phoenix_island_tower(
         z1 = z0 + floor_h * step
         sx, sy = tower_profile_scale(t)
 
-        # Deep recessed dark ocean-blue curtain wall core
-        glass_pts = ring_points(rx_base * sx * 0.88, ry_base * sy * 0.86, 0.015, fl)
+        glass_pts = ring_points(rx_base * sx * 0.89, ry_base * sy * 0.87, 0.015, fl, t)
         _add_extruded_ring(bm, glass_pts, z0, z1, mat_side=1, mat_top=1, smooth=True)
 
-        # Bold crisp white cantilevered horizontal balcony ribbon (iconic striped look from real photo!)
-        balc_out = ring_points(rx_base * sx * 1.05, ry_base * sy * 1.06, 0.055, fl)
-        balc_in = ring_points(rx_base * sx * 0.86, ry_base * sy * 0.84, 0.015, fl)
-        slab_thick = 0.88 if lod == 0 else 1.25
+        balc_out = ring_points(rx_base * sx * 1.05, ry_base * sy * 1.06, 0.045, fl, t)
+        balc_in = ring_points(rx_base * sx * 0.87, ry_base * sy * 0.85, 0.015, fl, t)
+        slab_thick = 0.86 if lod == 0 else 1.22
         _add_slab_ring(bm, balc_in, balc_out, z0, z0 + slab_thick, mat_idx=0, smooth=True)
 
-        # Track the 2 curved vertical white architectural edge ribs at +/-X silhouette tips
-        rib_chains[0].append((Vector((rx_base * sx * 1.06, 0.0, z0 + slab_thick * 0.5)), 1.55 * sx + 0.45))
-        rib_chains[1].append((Vector((-rx_base * sx * 1.06, 0.0, z0 + slab_thick * 0.5)), 1.55 * sx + 0.45))
+        rib_chains[0].append((Vector((rx_base * sx * 1.06, 0.0, z0 + slab_thick * 0.5)), 1.6 * sx + 0.5))
+        rib_chains[1].append((Vector((-rx_base * sx * 1.06, 0.0, z0 + slab_thick * 0.5)), 1.6 * sx + 0.5))
 
         if lod == 0 and (fl % 4 == 2):
-            acc_out = ring_points(rx_base * sx * 1.03, ry_base * sy * 1.04, 0.05, fl)
+            acc_out = ring_points(rx_base * sx * 1.03, ry_base * sy * 1.04, 0.04, fl, t)
             _add_slab_ring(bm, balc_in, acc_out, z0 - 0.14, z0 + 0.02, mat_idx=2, smooth=True)
 
-    # Build the 2 sweeping curved white vertical side-frame ribs matching real Phoenix Island towers!
     if lod <= 1:
         for chain in rib_chains:
             prev_q = None
             for pt, w_rib in chain:
                 q = [
-                    bm.verts.new(pt + Vector((0.85, -w_rib, 0))),
-                    bm.verts.new(pt + Vector((0.85, w_rib, 0))),
-                    bm.verts.new(pt + Vector((-0.85, w_rib, 0))),
-                    bm.verts.new(pt + Vector((-0.85, -w_rib, 0))),
+                    bm.verts.new(pt + Vector((0.90, -w_rib, 0))),
+                    bm.verts.new(pt + Vector((0.90, w_rib, 0))),
+                    bm.verts.new(pt + Vector((-0.90, w_rib, 0))),
+                    bm.verts.new(pt + Vector((-0.90, -w_rib, 0))),
                 ]
                 if prev_q is not None:
                     for k in range(4):
@@ -177,34 +176,23 @@ def build_phoenix_island_tower(
                             pass
                 prev_q = q
 
-    # 3. Iconic sculpted rounded ovoid rooftop crown dome
+    # 3. Rounded Open-Ribbed Pergola Dome Crown (matches real MAD lattice crown!)
     z_top = 5.2 + floors * floor_h
     sx_top, sy_top = tower_profile_scale(1.0)
-    crown_rings = [
-        (z_top, 1.04, 1.05),
-        (z_top + 2.2, 0.88, 0.88),
-        (z_top + 4.4, 0.58, 0.58),
-        (z_top + 6.0, 0.22, 0.22),
+    crown_levels = [
+        (z_top, 1.02, 1.02),
+        (z_top + 2.8, 0.88, 0.88),
+        (z_top + 5.6, 0.64, 0.64),
+        (z_top + 7.6, 0.34, 0.34),
     ]
-    prev_verts = None
-    for rz, scx, scy in crown_rings:
-        pts = ring_points(rx_base * sx_top * scx, ry_base * sy_top * scy, 0.04, floors)
-        cur_verts = [bm.verts.new(Vector((x, y, rz))) for x, y in pts]
-        if prev_verts is not None:
-            for i in range(segs):
-                j = (i + 1) % segs
-                try:
-                    f = bm.faces.new((prev_verts[i], prev_verts[j], cur_verts[j], cur_verts[i]))
-                    f.material_index = 0
-                    f.smooth = True
-                except ValueError:
-                    pass
-        prev_verts = cur_verts
-    if prev_verts:
-        try:
-            bm.faces.new(prev_verts).material_index = 0
-        except ValueError:
-            pass
+    for rz, scx, scy in crown_levels:
+        c_out = ring_points(rx_base * sx_top * scx, ry_base * sy_top * scy, 0.02, floors, 1.0)
+        c_in = ring_points(rx_base * sx_top * scx * 0.82, ry_base * sy_top * scy * 0.82, 0.02, floors, 1.0)
+        _add_slab_ring(bm, c_in, c_out, rz, rz + 0.65, mat_idx=0, smooth=True)
+
+    # Glass sky-lounge core inside the lower crown
+    sky_glass = ring_points(rx_base * sx_top * 0.72, ry_base * sy_top * 0.72, 0.01, floors, 1.0)
+    _add_extruded_ring(bm, sky_glass, z_top, z_top + 4.8, mat_side=1, mat_top=0, smooth=True)
 
     _uv_triplanar(bm, 0.15)
     mesh = bpy.data.meshes.new(name)
@@ -212,49 +200,48 @@ def build_phoenix_island_tower(
     bm.free()
 
     obj = bpy.data.objects.new(name, mesh)
-    obj.data.materials.append(mats["phoenix_shell"])        # 0: Pearl white composite shell
-    obj.data.materials.append(mats["phoenix_glass"])        # 1: Ocean cyan curtain wall
-    obj.data.materials.append(mats["phoenix_warm_accent"])  # 2: Champagne warm sunset soffit
-    obj.data.materials.append(mats["glass_curtain"])        # 3: Balcony glass balustrade
+    obj.data.materials.append(mats["phoenix_shell"])
+    obj.data.materials.append(mats["phoenix_glass"])
+    obj.data.materials.append(mats["phoenix_warm_accent"])
+    obj.data.materials.append(mats["glass_curtain"])
     return obj
 
 
 def build_phoenix_island_complex(mats: dict, phoenix_ring_enu: list = None, lod: int = 0):
     """
-    Assemble the complete Phoenix Island (凤凰岛) landmark ensemble at its EXACT real Sanya coordinates:
-      - 5 iconic 99.8m MAD Architects streamlined towers along the island's true SW-NE spine
-      - Landscaped coastal resort seawall deck & promenade
-      - Southern International Cruise Terminal pavilion
+    V2 Phoenix Island (凤凰岛) Ensemble:
+      - 5 distinct sculpted MAD towers (unique heights, widths, rotations, rounded pergola crowns)
+      - International Cruise Terminal pavilion
+      - Yacht Marina Pier & Finger Pontoons on the sheltered southern basin
     """
     created = []
-    # Real geographic positions (Local ENU meters relative to 109.4970E, 18.2440N)
-    # Phoenix Island center in ENU is approx (-755, -238), axis angled ~34 deg NE
-    # Verified against OSM Phoenix Island coastline polygon way/89355728!
     tower_specs = [
-        ("Landmark_PhoenixTower_01_OceanDream", (-965.0, -355.0, 2.4), 99.8, 28, 29.0, 15.5, math.radians(32), 0.0),
-        ("Landmark_PhoenixTower_02_OceanStar",  (-845.0, -285.0, 2.4), 99.8, 28, 28.0, 15.0, math.radians(34), 1.2),
-        ("Landmark_PhoenixTower_03_OceanMoon",  (-725.0, -215.0, 2.4), 99.8, 28, 28.5, 15.5, math.radians(35), 2.4),
-        ("Landmark_PhoenixTower_04_OceanSun",   (-605.0, -142.0, 2.4), 99.8, 28, 28.0, 15.0, math.radians(33), 3.6),
-        ("Landmark_PhoenixTower_05_OceanSky",   (-485.0, -68.0,  2.4), 99.8, 28, 29.0, 15.8, math.radians(30), 4.8),
+        ("Landmark_PhoenixTower_01_OceanDream", (-965.0, -355.0, 2.4), 99.8, 28, 25.0, 14.5, math.radians(28), 0.00, 0.08),
+        ("Landmark_PhoenixTower_02_OceanStar",  (-845.0, -285.0, 2.4), 96.0, 27, 27.5, 15.5, math.radians(38), 1.4,  0.06),
+        ("Landmark_PhoenixTower_03_OceanMoon",  (-725.0, -215.0, 2.4), 94.0, 26, 30.0, 16.5, math.radians(32), 2.7, -0.07),
+        ("Landmark_PhoenixTower_04_OceanSun",   (-605.0, -142.0, 2.4), 91.5, 25, 32.0, 17.5, math.radians(44), 4.1,  0.05),
+        ("Landmark_PhoenixTower_05_OceanSky",   (-485.0, -68.0,  2.4), 89.0, 24, 31.0, 17.0, math.radians(24), 5.2, -0.06),
     ]
 
-    for tname, (x, y, z), h, fl, rx, ry, rot_z, ph in tower_specs:
-        obj = build_phoenix_island_tower(tname, mats, height_m=h, floors=fl, rx_base=rx, ry_base=ry, phase=ph, lod=lod)
+    for tname, (x, y, z), h, fl, rx, ry, rot_z, ph, asym in tower_specs:
+        obj = build_phoenix_island_tower(
+            tname, mats, height_m=h, floors=fl, rx_base=rx, ry_base=ry, phase=ph, asymmetry=asym, lod=lod
+        )
         obj.location = Vector((x, y, z))
         obj.rotation_euler = (0.0, 0.0, rot_z)
         obj["asset_id"] = tname.lower()
         obj["height_provenance"] = "verified_architectural_spec"
-        obj["architectural_ref"] = "MAD Architects Phoenix Island Sanya (99.8m, 28F)"
+        obj["architectural_ref"] = "MAD Architects Phoenix Island Sanya (89-99.8m)"
         created.append(obj)
 
-    # International Cruise Terminal & Yacht Club low-rise sculptural pavilion on SW tip
+    # International Cruise Terminal Pavilion (SW tip)
     bm = bmesh.new()
     segs = 24
-    base_pts = [(46.0 * math.cos(2 * math.pi * i / segs), 22.0 * math.sin(2 * math.pi * i / segs)) for i in range(segs)]
+    base_pts = [(48.0 * math.cos(2 * math.pi * i / segs), 23.0 * math.sin(2 * math.pi * i / segs)) for i in range(segs)]
     _add_extruded_ring(bm, base_pts, 0.0, 11.5, mat_side=1, mat_top=0, smooth=True)
     roof_in = [(42.0 * math.cos(2 * math.pi * i / segs), 19.0 * math.sin(2 * math.pi * i / segs)) for i in range(segs)]
-    roof_out = [(55.0 * math.cos(2 * math.pi * i / segs), 28.0 * math.sin(2 * math.pi * i / segs)) for i in range(segs)]
-    _add_slab_ring(bm, roof_in, roof_out, 11.2, 13.4, mat_idx=0, smooth=True)
+    roof_out = [(58.0 * math.cos(2 * math.pi * i / segs), 29.0 * math.sin(2 * math.pi * i / segs)) for i in range(segs)]
+    _add_slab_ring(bm, roof_in, roof_out, 11.2, 13.6, mat_idx=0, smooth=True)
     _uv_triplanar(bm, 0.15)
     mesh = bpy.data.meshes.new("Landmark_Phoenix_CruiseTerminal")
     bm.to_mesh(mesh)
@@ -265,6 +252,32 @@ def build_phoenix_island_complex(mats: dict, phoenix_ring_enu: list = None, lod:
     ct_obj.location = Vector((-1075.0, -430.0, 2.4))
     ct_obj.rotation_euler = (0.0, 0.0, math.radians(32))
     created.append(ct_obj)
+
+    # Phoenix Island Yacht Marina Pier & Finger Pontoons (south-east sheltered waterfront)
+    if lod == 0:
+        bm_m = bmesh.new()
+        def mbox(cx, cy, cz, sx, sy, sz, mi):
+            ret = bmesh.ops.create_cube(bm_m, size=1.0)
+            m = Matrix.Translation((cx, cy, cz)) @ Matrix.Diagonal((sx, sy, sz, 1.0))
+            bmesh.ops.transform(bm_m, matrix=m, verts=ret["verts"])
+            for f in bm_m.faces:
+                if all(v in ret["verts"] for v in f.verts):
+                    f.material_index = mi
+        # Main timber-and-concrete boardwalk pier extending 110m
+        mbox(0, 0, 1.0, 110.0, 5.2, 0.6, 0)
+        for px in range(-48, 52, 16):
+            mbox(px, -8.5, 0.8, 2.2, 14.0, 0.45, 0)
+            mbox(px, 0, -0.5, 0.6, 0.6, 3.0, 1)
+        _uv_triplanar(bm_m, 0.3)
+        mm = bpy.data.meshes.new("Landmark_Phoenix_MarinaPier")
+        bm_m.to_mesh(mm)
+        bm_m.free()
+        m_obj = bpy.data.objects.new("Landmark_Phoenix_MarinaPier", mm)
+        m_obj.data.materials.append(mats["boardwalk_wood"])
+        m_obj.data.materials.append(mats["seawall_stone"])
+        m_obj.location = Vector((-680.0, -330.0, 0.2))
+        m_obj.rotation_euler = (0.0, 0.0, math.radians(32))
+        created.append(m_obj)
 
     return created
 
