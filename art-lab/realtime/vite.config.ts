@@ -1,0 +1,66 @@
+import { defineConfig } from "vite";
+import path from "node:path";
+import fs from "node:fs";
+
+const REPO_ROOT = path.resolve(__dirname, "../..");
+
+const MIME: Record<string, string> = {
+  ".glb": "model/gltf-binary",
+  ".gltf": "model/gltf+json",
+  ".json": "application/json",
+  ".hdr": "application/octet-stream",
+  ".exr": "application/octet-stream",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".png": "image/png",
+  ".webp": "image/webp",
+  ".ktx2": "image/ktx2",
+  ".bin": "application/octet-stream",
+  ".mp4": "video/mp4",
+  ".webm": "video/webm",
+};
+
+function serveLabStatic() {
+  const prefixes = ["/art-lab/", "/assets/"];
+  return {
+    name: "hainan-art-lab-static",
+    configureServer(server: any) {
+      server.middlewares.use((req: any, res: any, next: any) => {
+        const urlPath = (req.url || "").split("?")[0];
+        if (!prefixes.some((p) => urlPath.startsWith(p))) return next();
+        const safeRel = path.normalize(decodeURIComponent(urlPath)).replace(/^(\.\.[/\\])+/, "");
+        const filePath = path.join(REPO_ROOT, safeRel);
+        if (!filePath.startsWith(REPO_ROOT)) return next();
+        if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
+          const ext = path.extname(filePath).toLowerCase();
+          res.setHeader("Content-Type", MIME[ext] || "application/octet-stream");
+          res.setHeader("Cache-Control", "no-cache");
+          fs.createReadStream(filePath).pipe(res);
+          return;
+        }
+        next();
+      });
+    },
+  };
+}
+
+export default defineConfig({
+  plugins: [serveLabStatic()],
+  server: {
+    host: "127.0.0.1",
+    port: 5190,
+    strictPort: true,
+    fs: {
+      allow: [REPO_ROOT],
+    },
+  },
+  build: {
+    target: "es2022",
+    outDir: "dist",
+    rollupOptions: {
+      input: {
+        lab: path.resolve(__dirname, "lab.html"),
+      },
+    },
+  },
+});

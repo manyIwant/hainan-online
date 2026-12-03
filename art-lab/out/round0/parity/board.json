@@ -1,0 +1,41 @@
+{
+  "title": "HAINAN ONLINE · ROUND 0 PARITY ACCEPTANCE BOARD",
+  "subtitle": "Blender 5.2.3 LTS (Cycles Metal + AgX/None) vs Three.js r170 (WebGL2 Metal + AgX exposure=0.90)",
+  "out": "/Users/a11/manyiwant/hainan-online/art-lab/review/round0/parity_board.png",
+  "columns": [
+    { "id": "eye", "label": "Eye Level (1.7m, fovY=45°)" },
+    { "id": "angle", "label": "3/4 Angle (2.8m, fovY=45°)" }
+  ],
+  "rows": [
+    {
+      "id": "blender",
+      "label": "Blender Cycles",
+      "note": "Metal GPU · 128 samples · OIDN · AgX (look=None, exp=0.0)",
+      "cells": {
+        "eye": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/parity/blender_eye.png",
+          "engine": "blender"
+        },
+        "angle": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/parity/blender_angle.png",
+          "engine": "blender"
+        }
+      }
+    },
+    {
+      "id": "three",
+      "label": "Three.js r170",
+      "note": "WebGL2 ANGLE Metal · AgXToneMapping (exp=0.90) · PMREM + PCFSoft",
+      "cells": {
+        "eye": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/parity/three_eye.png",
+          "engine": "three"
+        },
+        "angle": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/parity/three_angle.png",
+          "engine": "three"
+        }
+      }
+    }
+  ]
+}

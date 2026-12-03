@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAINAN ONLINE · Art Direction Lab</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #101418;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        color: #e8eef4;
+      }
+      #app {
+        position: fixed;
+        inset: 0;
+      }
+      #hud {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 10;
+        background: rgba(12, 16, 22, 0.72);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-size: 12px;
+        line-height: 1.5;
+        pointer-events: auto;
+        max-width: 380px;
+      }
+      body.clean-hud #hud {
+        display: none;
+      }
+      #hud-title {
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        margin-bottom: 4px;
+      }
+      #hud-controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 6px;
+      }
+      #hud-controls button {
+        background: rgba(255, 255, 255, 0.08);
+        color: #e8eef4;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 4px;
+        padding: 3px 8px;
+        font-size: 11px;
+        cursor: pointer;
+      }
+      #hud-controls button.active {
+        background: #2f7de1;
+        border-color: #5ca2ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <div id="hud-title">HAINAN ART LAB</div>
+      <div id="hud-meta">Initializing...</div>
+      <div id="hud-perf"></div>
+      <div id="hud-controls"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

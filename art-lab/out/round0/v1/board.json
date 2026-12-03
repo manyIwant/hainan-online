@@ -1,0 +1,56 @@
+{
+  "title": "HAINAN ONLINE · V1 REAL GPU BASELINE BOARD (ROUND 0)",
+  "subtitle": "6 Showcase Presets · 1600×900 DPR 1 · Hardware Metal GPU (SwiftShader Strictly Rejected)",
+  "out": "/Users/a11/manyiwant/hainan-online/art-lab/review/round0/v1_baseline_board.png",
+  "columns": [
+    { "id": "c1", "label": "View A" },
+    { "id": "c2", "label": "View B" },
+    { "id": "c3", "label": "View C" }
+  ],
+  "rows": [
+    {
+      "id": "v1_aerial_coastal",
+      "label": "V1 · 宏观与滨海 (1–3)",
+      "note": "aerial_overview / phoenix_sunset / coastal_road_sunny",
+      "cells": {
+        "c1": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/v1/aerial_overview.png",
+          "engine": "three",
+          "caption": "1 · 航拍全景 (aerial_overview)"
+        },
+        "c2": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/v1/phoenix_sunset.png",
+          "engine": "three",
+          "caption": "2 · 傍晚凤凰岛 (phoenix_sunset)"
+        },
+        "c3": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/v1/coastal_road_sunny.png",
+          "engine": "three",
+          "caption": "3 · 晴天滨海路 (coastal_road_sunny)"
+        }
+      }
+    },
+    {
+      "id": "v1_street_skyline",
+      "label": "V1 · 步道老城与天际线 (4–6)",
+      "note": "coconut_boardwalk / jiefang_old_town / skyline_luhuitou",
+      "cells": {
+        "c1": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/v1/coconut_boardwalk.png",
+          "engine": "three",
+          "caption": "4 · 椰梦长廊步道 (coconut_boardwalk)"
+        },
+        "c2": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/v1/jiefang_old_town.png",
+          "engine": "three",
+          "caption": "5 · 解放路老城 (jiefang_old_town)"
+        },
+        "c3": {
+          "image": "/Users/a11/manyiwant/hainan-online/art-lab/out/round0/v1/skyline_luhuitou.png",
+          "engine": "three",
+          "caption": "6 · 天际线与鹿回头 (skyline_luhuitou)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "mode": "v1",
+  "preset": "coastal_road_sunny",
+  "lighting": "tropical_sunny",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 5,
+  "sample_frames": 301,
+  "fps": 60.1,
+  "frame_ms_mean": 16.644,
+  "frame_ms_p50": 16.7,
+  "frame_ms_p95": 17,
+  "draw_calls": 85,
+  "triangles": 605663,
+  "geometries": 125,
+  "textures": 115,
+  "chunks_loaded": 27,
+  "chunks_total": 27,
+  "instanced_objects": 915,
+  "js_heap_mb": 24.8,
+  "captured_at": "2026-12-03T10:31:33.972Z",
+  "url": "http://127.0.0.1:4185/?preset=coastal_road_sunny",
+  "console_errors": []
+}

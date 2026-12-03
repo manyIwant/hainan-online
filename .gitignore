@@ -10,11 +10,15 @@ data/cache/
 
 # Build / runtime artifacts
 node_modules/
+**/node_modules/
 runtime/dist/
 .vite/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Art Direction Lab local-only refs
+art-lab/refs/local-only/
 
 # Blender backups & temp files
 *.blend1

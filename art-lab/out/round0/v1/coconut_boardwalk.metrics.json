@@ -1,0 +1,29 @@
+{
+  "mode": "v1",
+  "preset": "coconut_boardwalk",
+  "lighting": "tropical_sunny",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 5,
+  "sample_frames": 301,
+  "fps": 60.2,
+  "frame_ms_mean": 16.619,
+  "frame_ms_p50": 16.7,
+  "frame_ms_p95": 17.2,
+  "draw_calls": 67,
+  "triangles": 576311,
+  "geometries": 119,
+  "textures": 87,
+  "chunks_loaded": 27,
+  "chunks_total": 27,
+  "instanced_objects": 915,
+  "js_heap_mb": 24.8,
+  "captured_at": "2026-12-03T10:31:42.006Z",
+  "url": "http://127.0.0.1:4185/?preset=coconut_boardwalk",
+  "console_errors": []
+}

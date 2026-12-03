@@ -1,0 +1,29 @@
+{
+  "mode": "v1",
+  "preset": "jiefang_old_town",
+  "lighting": "old_town_afternoon",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 5,
+  "sample_frames": 301,
+  "fps": 60.2,
+  "frame_ms_mean": 16.622,
+  "frame_ms_p50": 16.7,
+  "frame_ms_p95": 17.2,
+  "draw_calls": 64,
+  "triangles": 643820,
+  "geometries": 134,
+  "textures": 90,
+  "chunks_loaded": 27,
+  "chunks_total": 27,
+  "instanced_objects": 915,
+  "js_heap_mb": 42.63,
+  "captured_at": "2026-12-03T10:31:50.208Z",
+  "url": "http://127.0.0.1:4185/?preset=jiefang_old_town",
+  "console_errors": []
+}
