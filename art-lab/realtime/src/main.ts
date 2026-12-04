@@ -209,7 +209,9 @@ async function boot() {
     }
 
     currentHandle?.update?.(dtSec, elapsedSec);
+    perfSampler.beginGpuFrame();
     renderer.render(scene, camera);
+    perfSampler.endGpuFrame();
 
     const meta = { exp, variant, camera: camName, light: lightName };
     perfSampler.recordFrame(dtMs, meta);

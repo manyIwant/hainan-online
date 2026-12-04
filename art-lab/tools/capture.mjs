@@ -24,6 +24,7 @@ function parseArgs(argv) {
     sampleSec: 5,
     waitMs: 800,
     hideHud: false,
+    uncapped: true,
     timeoutMs: 60000,
   };
   for (let i = 2; i < argv.length; i++) {
@@ -40,9 +41,11 @@ function parseArgs(argv) {
     else if (k === "--wait-ms") { args.waitMs = Number(v); i++; }
     else if (k === "--timeout-ms") { args.timeoutMs = Number(v); i++; }
     else if (k === "--hide-hud") { args.hideHud = true; }
+    else if (k === "--uncapped") { args.uncapped = true; }
+    else if (k === "--capped") { args.uncapped = false; }
   }
   if (!args.url || !args.out) {
-    console.error("Usage: node capture.mjs --url <url> --out <out.png> [--metrics <out.metrics.json>] [--cam <id>] [--variant <v>] [--light <l>] [--sample-sec 5] [--hide-hud]");
+    console.error("Usage: node capture.mjs --url <url> --out <out.png> [--metrics <out.metrics.json>] [--cam <id>] [--variant <v>] [--light <l>] [--sample-sec 5] [--uncapped|--capped] [--hide-hud]");
     process.exit(2);
   }
   if (!args.metrics) {
@@ -56,14 +59,19 @@ async function main() {
   fs.mkdirSync(path.dirname(path.resolve(args.out)), { recursive: true });
   fs.mkdirSync(path.dirname(path.resolve(args.metrics)), { recursive: true });
 
+  const launchArgs = [
+    "--headless=new",
+    "--use-angle=metal",
+    "--enable-webgl",
+    "--ignore-gpu-blocklist",
+  ];
+  if (args.uncapped) {
+    launchArgs.push("--disable-gpu-vsync", "--disable-frame-rate-limit");
+  }
+
   const browser = await chromium.launch({
     headless: true,
-    args: [
-      "--headless=new",
-      "--use-angle=metal",
-      "--enable-webgl",
-      "--ignore-gpu-blocklist",
-    ],
+    args: launchArgs,
   });
 
   const consoleErrors = [];
@@ -142,8 +150,13 @@ async function main() {
     let metrics;
     if (detectedMode === "lab") {
       metrics = await page.evaluate((sec) => window.__LAB__.metrics(sec), args.sampleSec);
+      metrics.vsync_capped = !args.uncapped;
+      metrics.uncapped_frame_ms_p50 = args.uncapped ? (metrics.uncapped_frame_ms_p50 ?? metrics.frame_ms_p50) : null;
+      metrics.uncapped_frame_ms_p95 = args.uncapped ? (metrics.uncapped_frame_ms_p95 ?? metrics.frame_ms_p95) : null;
+      metrics.gpu_ms_p50 = metrics.gpu_ms_p50 ?? null;
+      metrics.gpu_ms_p95 = metrics.gpu_ms_p95 ?? null;
     } else {
-      metrics = await page.evaluate(async ({ sec, gpuInfo, presetId }) => {
+      metrics = await page.evaluate(async ({ sec, gpuInfo, presetId, uncapped }) => {
         const deltas = [];
         const endAt = performance.now() + sec * 1000;
         await new Promise((resolve) => {
@@ -160,8 +173,13 @@ async function main() {
         const sorted = [...deltas].sort((a, b) => a - b);
         const pct = (p) => sorted.length ? Number(sorted[Math.min(sorted.length - 1, Math.max(0, Math.ceil(sorted.length * p) - 1))].toFixed(3)) : 0;
         const mean = deltas.length ? deltas.reduce((a, b) => a + b, 0) / deltas.length : 0;
+        const p50 = pct(0.5);
+        const p95 = pct(0.95);
         const appSnap = window.__HAINAN_APP__.getMetrics() || {};
         const perfMem = performance.memory;
+        const canvas = document.querySelector("canvas");
+        const gl = canvas?.getContext("webgl2");
+        const gpuTimerSupported = Boolean(gl && gl.getExtension("EXT_disjoint_timer_query_webgl2"));
         return {
           mode: "v1",
           preset: presetId || new URLSearchParams(location.search).get("preset") || "aerial_overview",
@@ -174,8 +192,14 @@ async function main() {
           sample_frames: deltas.length,
           fps: Number((mean > 0 ? 1000 / mean : 0).toFixed(1)),
           frame_ms_mean: Number(mean.toFixed(3)),
-          frame_ms_p50: pct(0.5),
-          frame_ms_p95: pct(0.95),
+          frame_ms_p50: p50,
+          frame_ms_p95: p95,
+          uncapped_frame_ms_p50: uncapped ? p50 : null,
+          uncapped_frame_ms_p95: uncapped ? p95 : null,
+          gpu_ms_p50: null,
+          gpu_ms_p95: null,
+          gpu_timer_supported: gpuTimerSupported,
+          vsync_capped: !uncapped,
           draw_calls: appSnap.drawCalls ?? 0,
           triangles: appSnap.triangles ?? 0,
           geometries: appSnap.geometries ?? 0,
@@ -185,7 +209,7 @@ async function main() {
           instanced_objects: appSnap.instancedObjects ?? 0,
           js_heap_mb: perfMem ? Number((perfMem.usedJSHeapSize / (1024 * 1024)).toFixed(2)) : null,
         };
-      }, { sec: args.sampleSec, gpuInfo: gpu, presetId: args.cam });
+      }, { sec: args.sampleSec, gpuInfo: gpu, presetId: args.cam, uncapped: args.uncapped });
     }
 
     metrics.captured_at = new Date().toISOString();
@@ -194,7 +218,8 @@ async function main() {
 
     await page.screenshot({ path: args.out });
     fs.writeFileSync(args.metrics, JSON.stringify(metrics, null, 2));
-    console.log(`[capture.mjs] OK: ${args.out} | GPU=${metrics.gpu_renderer} | p50=${metrics.frame_ms_p50}ms p95=${metrics.frame_ms_p95}ms | calls=${metrics.draw_calls} tris=${metrics.triangles}`);
+    const gpuStr = metrics.gpu_ms_p95 !== null ? `gpu_p95=${metrics.gpu_ms_p95}ms` : "gpu_p95=null";
+    console.log(`[capture.mjs] OK: ${args.out} | GPU=${metrics.gpu_renderer} | uncapped=${!metrics.vsync_capped} p50=${metrics.uncapped_frame_ms_p50 ?? metrics.frame_ms_p50}ms p95=${metrics.uncapped_frame_ms_p95 ?? metrics.frame_ms_p95}ms ${gpuStr} | calls=${metrics.draw_calls} tris=${metrics.triangles}`);
   } finally {
     await browser.close();
   }

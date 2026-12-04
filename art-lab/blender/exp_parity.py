@@ -130,10 +130,16 @@ def setup_parity_sun(preset: dict):
     return sun_obj
 
 
+STANDARD_LIGHTS = {"noon_std", "dusk_std", "overcast_std", "post_rain_std"}
+
+
 def build_parity_scene(light_name: str):
-    preset = LIGHT_PRESETS.get(light_name, LIGHT_PRESETS["noon"])
-    setup_parity_world(preset)
-    setup_parity_sun(preset)
+    if light_name in STANDARD_LIGHTS:
+        common.setup_standard_light(light_name)
+    else:
+        preset = LIGHT_PRESETS.get(light_name, LIGHT_PRESETS["noon"])
+        setup_parity_world(preset)
+        setup_parity_sun(preset)
 
     # 20m x 20m neutral ground plane at y = 0
     ground_mat = common.make_principled_material("Mat_NeutralGround", (0.36, 0.36, 0.36), roughness=0.90, metallic=0.0)
@@ -162,7 +168,13 @@ def main():
         if cam_id not in cams:
             raise KeyError(f"Unknown camera '{cam_id}' in parity.json")
         scene.camera = cams[cam_id]
-        out_path = out_dir / f"blender_{cam_id}.png"
+        if args.out_file and len(target_cams) == 1:
+            out_path = Path(args.out_file)
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+        elif args.light in STANDARD_LIGHTS:
+            out_path = out_dir / (f"blender_{args.light}.png" if cam_id == "eye" else f"blender_{cam_id}_{args.light}.png")
+        else:
+            out_path = out_dir / f"blender_{cam_id}.png"
         scene.render.filepath = str(out_path)
         bpy.ops.render.render(write_still=True)
         print(f"[exp_parity.py] Rendered {out_path}")

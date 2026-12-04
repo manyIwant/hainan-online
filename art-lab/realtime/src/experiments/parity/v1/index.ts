@@ -1,6 +1,9 @@
 import * as THREE from "three";
 import { createCalibrationSpheres, createHumanProxy } from "../../../core/calibration";
+import { applyStandardLight, type StandardLightHandle } from "../../../core/standardLight";
 import type { ExperimentHandle, LabContext, LightPresetName } from "../../../core/types";
+
+const STANDARD_LIGHTS = new Set(["noon_std", "dusk_std", "overcast_std", "post_rain_std"]);
 
 interface ParityLightPreset {
   sunDir: [number, number, number];
@@ -129,8 +132,37 @@ export async function mount(ctx: LabContext): Promise<ExperimentHandle> {
   const envDome = new THREE.Mesh(new THREE.SphereGeometry(50, 32, 20), envDomeMat);
   envScene.add(envDome);
   let envRT: THREE.WebGLRenderTarget | null = null;
+  let stdHandle: StandardLightHandle | null = null;
+  let activeLightName = "";
+
+  const sceneBounds = new THREE.Box3(new THREE.Vector3(-10, 0, -10), new THREE.Vector3(10, 2.5, 10));
 
   function applyLight(lightName: LightPresetName) {
+    if (lightName === activeLightName) return;
+    activeLightName = lightName;
+
+    if (STANDARD_LIGHTS.has(lightName)) {
+      sun.visible = false;
+      sun.intensity = 0;
+      sun.castShadow = false;
+      skyDome.visible = false;
+      if (envRT) {
+        envRT.dispose();
+        envRT = null;
+      }
+      stdHandle = applyStandardLight(scene, renderer, lightName, sceneBounds);
+      return;
+    }
+
+    if (stdHandle) {
+      stdHandle.dispose();
+      stdHandle = null;
+    }
+    sun.visible = true;
+    sun.castShadow = true;
+    skyDome.visible = true;
+    scene.fog = null;
+
     const p = LIGHT_PRESETS[lightName] ?? LIGHT_PRESETS.noon;
     const dir = new THREE.Vector3(...p.sunDir).normalize();
     sun.position.copy(dir).multiplyScalar(20);
@@ -159,6 +191,10 @@ export async function mount(ctx: LabContext): Promise<ExperimentHandle> {
       applyLight(l);
     },
     dispose() {
+      if (stdHandle) {
+        stdHandle.dispose();
+        stdHandle = null;
+      }
       if (envRT) envRT.dispose();
       pmrem.dispose();
       groundGeo.dispose();

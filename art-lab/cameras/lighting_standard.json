@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "location": "Sanya, Hainan (18.25°N, 109.51°E)",
+  "conventions": {
+    "azimuth_deg": "Clockwise from true North (0°=North, 90°=East, 180°=South, 270°=West)",
+    "elevation_deg": "Altitude above horizon (0°=horizon, 90°=zenith)",
+    "threejs_axes": "East=+X, Up=+Y, North=-Z (South=+Z); sunDir = [cos(elev)*sin(az), sin(elev), -cos(elev)*cos(az)]",
+    "blender_axes": "East=+X, North=+Y, Up=+Z; sunDir = [cos(elev)*sin(az), cos(elev)*cos(az), sin(elev)]; ShaderNodeTexSky.sun_rotation = radians(azimuth_deg)",
+    "blender_5_2_sky_api": "Blender 5.2.3 LTS ShaderNodeTexSky sky_type enum is ['SINGLE_SCATTERING', 'MULTIPLE_SCATTERING', 'PREETHAM', 'HOSEK_WILKIE'] (legacy 'NISHITA' removed; 'dust_density' renamed to 'aerosol_density'). Empirically verified sun_rotation=0° -> +Y (North), 90° -> +X (East), 180° -> -Y (South), 270° -> -X (West)."
+  },
+  "conditions": {
+    "noon": {
+      "label": "三亚正午晴空 (Sanya Tropical Noon)",
+      "description": "清澈热带晴空，高太阳角，轻微湿热雾霾",
+      "sun_elevation_deg": 70.0,
+      "sun_azimuth_deg": 120.0,
+      "sun_angular_diameter_deg": 0.53,
+      "has_direct_sun": true,
+      "sun_color_linear": [1.0, 0.97, 0.92],
+      "blender": {
+        "sky_type": "MULTIPLE_SCATTERING",
+        "sun_disc": false,
+        "altitude_m": 10.0,
+        "air_density": 1.0,
+        "aerosol_density": 1.35,
+        "ozone_density": 1.2,
+        "ground_albedo": 0.25,
+        "sky_strength": 0.14,
+        "sun_energy": 3.8
+      },
+      "three": {
+        "sky_mode": "preetham",
+        "sky_turbidity": 2.0,
+        "sky_rayleigh": 1.0,
+        "sky_mie_coefficient": 0.0035,
+        "sky_mie_directional_g": 0.78,
+        "sun_intensity": 3.8,
+        "env_intensity": 0.85,
+        "fog_color_srgb": "#b9d4e6",
+        "fog_density": 0.00055,
+        "ground_env_color_linear": [0.16, 0.17, 0.16]
+      }
+    },
+    "dusk": {
+      "label": "三亚湾海上日落 (Sanya Bay Sunset Dusk)",
+      "description": "三亚湾朝西南偏西，落日在海上，低太阳角暖金霞光与热带海雾",
+      "sun_elevation_deg": 3.0,
+      "sun_azimuth_deg": 295.0,
+      "sun_angular_diameter_deg": 0.53,
+      "has_direct_sun": true,
+      "sun_color_linear": [1.0, 0.44, 0.16],
+      "blender": {
+        "sky_type": "MULTIPLE_SCATTERING",
+        "sun_disc": false,
+        "altitude_m": 10.0,
+        "air_density": 1.15,
+        "aerosol_density": 2.2,
+        "ozone_density": 1.6,
+        "ground_albedo": 0.18,
+        "sky_strength": 0.22,
+        "sun_energy": 2.6
+      },
+      "three": {
+        "sky_mode": "preetham",
+        "sky_turbidity": 6.5,
+        "sky_rayleigh": 2.6,
+        "sky_mie_coefficient": 0.012,
+        "sky_mie_directional_g": 0.86,
+        "sun_intensity": 2.6,
+        "env_intensity": 0.72,
+        "fog_color_srgb": "#d89c74",
+        "fog_density": 0.00085,
+        "ground_env_color_linear": [0.12, 0.09, 0.08]
+      }
+    },
+    "overcast": {
+      "label": "热带阴天 (Tropical CIE Overcast)",
+      "description": "无直射光，近似 CIE 标准阴天天空 L(α)=Lz*(1+2*sin(α))/3，均匀灰白天空漫射",
+      "sun_elevation_deg": 55.0,
+      "sun_azimuth_deg": 180.0,
+      "sun_angular_diameter_deg": 0.53,
+      "has_direct_sun": false,
+      "sun_color_linear": [0.95, 0.97, 1.0],
+      "blender": {
+        "sky_type": "CIE_OVERCAST",
+        "sun_disc": false,
+        "cie_zenith_linear": [0.78, 0.82, 0.86],
+        "cie_ground_linear": [0.15, 0.16, 0.17],
+        "sky_strength": 1.15,
+        "sun_energy": 0.0
+      },
+      "three": {
+        "sky_mode": "cie_overcast",
+        "cie_zenith_linear": [0.78, 0.82, 0.86],
+        "cie_ground_linear": [0.15, 0.16, 0.17],
+        "sky_strength": 1.15,
+        "sky_turbidity": 10.0,
+        "sky_rayleigh": 0.4,
+        "sky_mie_coefficient": 0.02,
+        "sky_mie_directional_g": 0.4,
+        "sun_intensity": 0.0,
+        "env_intensity": 1.0,
+        "fog_color_srgb": "#aeb8c2",
+        "fog_density": 0.0011,
+        "ground_env_color_linear": [0.15, 0.16, 0.17]
+      }
+    },
+    "post_rain": {
+      "label": "热带雨后放晴 (Sanya Post-Rain Clear)",
+      "description": "雨后空气通透，碎积云感，低雾霾，清澈中低太阳角",
+      "sun_elevation_deg": 35.0,
+      "sun_azimuth_deg": 250.0,
+      "sun_angular_diameter_deg": 0.53,
+      "has_direct_sun": true,
+      "sun_color_linear": [1.0, 0.91, 0.8],
+      "blender": {
+        "sky_type": "MULTIPLE_SCATTERING",
+        "sun_disc": false,
+        "altitude_m": 10.0,
+        "air_density": 0.95,
+        "aerosol_density": 0.65,
+        "ozone_density": 1.35,
+        "ground_albedo": 0.22,
+        "sky_strength": 0.16,
+        "sun_energy": 4.0
+      },
+      "three": {
+        "sky_mode": "preetham",
+        "sky_turbidity": 2.0,
+        "sky_rayleigh": 1.6,
+        "sky_mie_coefficient": 0.003,
+        "sky_mie_directional_g": 0.76,
+        "sun_intensity": 4.0,
+        "env_intensity": 0.75,
+        "fog_color_srgb": "#a9cde4",
+        "fog_density": 0.00028,
+        "ground_env_color_linear": [0.14, 0.16, 0.17]
+      }
+    }
+  }
+}

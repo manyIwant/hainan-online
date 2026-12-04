@@ -61,10 +61,12 @@ function buildBadgeText(cell, m) {
     return "BLENDER CYCLES 离线";
   }
   const gpuShort = shortGpuName(m?.gpu_renderer);
-  const p95 = m?.frame_ms_p95 !== undefined ? `p95 ${m.frame_ms_p95}ms` : "p95 -";
+  const p95Val = m?.uncapped_frame_ms_p95 ?? m?.frame_ms_p95;
+  const p95 = p95Val !== undefined && p95Val !== null ? `p95 ${p95Val}ms` : "p95 -";
+  const gpuP95 = m?.gpu_ms_p95 !== undefined && m?.gpu_ms_p95 !== null ? ` · gpu ${m.gpu_ms_p95}ms` : "";
   const calls = m?.draw_calls !== undefined ? `${m.draw_calls} calls` : "- calls";
   const tris = m?.triangles !== undefined ? `${formatTris(m.triangles)} tris` : "- tris";
-  return `THREE.JS r170 实时 · ${gpuShort} · ${p95} · ${calls} · ${tris}`;
+  return `THREE.JS r170 实时 · ${gpuShort} · ${p95}${gpuP95} · ${calls} · ${tris}`;
 }
 
 function buildHtml(spec) {
@@ -101,8 +103,10 @@ function buildHtml(spec) {
           engine: isBlender ? "Cycles" : "Three.js r170",
           gpu: m.gpu_renderer || "-",
           fps: m.fps ?? "-",
-          p50: m.frame_ms_p50 ?? "-",
-          p95: m.frame_ms_p95 ?? "-",
+          p50: m.uncapped_frame_ms_p50 ?? m.frame_ms_p50 ?? "-",
+          p95: m.uncapped_frame_ms_p95 ?? m.frame_ms_p95 ?? "-",
+          gpuP95: m.gpu_ms_p95 !== undefined && m.gpu_ms_p95 !== null ? m.gpu_ms_p95 : "N/A",
+          vsync: m.vsync_capped === false ? "uncapped" : (m.vsync_capped === true ? "capped" : "-"),
           calls: m.draw_calls ?? "-",
           tris: m.triangles ?? "-",
           textures: m.textures ?? "-",
@@ -120,9 +124,11 @@ function buildHtml(spec) {
       <td>${escapeHtml(r.col)}</td>
       <td>${escapeHtml(r.engine)}</td>
       <td class="mono">${escapeHtml(r.gpu)}</td>
+      <td class="num">${escapeHtml(r.vsync)}</td>
       <td class="num">${escapeHtml(r.fps)}</td>
       <td class="num">${escapeHtml(r.p50)}</td>
       <td class="num ${Number(r.p95) > 16.7 ? "warn" : "ok"}">${escapeHtml(r.p95)}</td>
+      <td class="num ${r.gpuP95 !== "N/A" ? (Number(r.gpuP95) > 12.0 ? "warn" : "ok") : ""}">${escapeHtml(r.gpuP95)}</td>
       <td class="num">${escapeHtml(r.calls)}</td>
       <td class="num">${escapeHtml(formatTris(Number(r.tris)))} (${escapeHtml(r.tris)})</td>
       <td class="num">${escapeHtml(r.textures)}</td>
@@ -283,7 +289,9 @@ function buildHtml(spec) {
         <thead>
           <tr>
             <th>Row</th><th>View</th><th>Engine</th><th>GPU Renderer</th>
-            <th style="text-align:right">FPS</th><th style="text-align:right">p50 (ms)</th><th style="text-align:right">p95 (ms)</th>
+            <th style="text-align:right">Mode</th><th style="text-align:right">FPS</th>
+            <th style="text-align:right">Uncapped p50</th><th style="text-align:right">Uncapped p95</th>
+            <th style="text-align:right">GPU p95</th>
             <th style="text-align:right">Calls</th><th style="text-align:right">Tris</th>
             <th style="text-align:right">Textures</th><th style="text-align:right">Geoms</th>
           </tr>

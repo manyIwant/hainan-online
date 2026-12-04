@@ -65,6 +65,12 @@ export interface PerfMetricsReport {
   frame_ms_mean: number;
   frame_ms_p50: number;
   frame_ms_p95: number;
+  uncapped_frame_ms_p50: number;
+  uncapped_frame_ms_p95: number;
+  gpu_ms_p50: number | null;
+  gpu_ms_p95: number | null;
+  gpu_timer_supported: boolean;
+  vsync_capped: boolean;
   draw_calls: number;
   triangles: number;
   geometries: number;

@@ -176,12 +176,39 @@ function analyzeImage(img, camSpec) {
   };
 }
 
+function parseCliArgs(argv, repoRoot) {
+  const args = {
+    blender: path.join(repoRoot, "art-lab/out/round0/parity/blender_eye.png"),
+    three: path.join(repoRoot, "art-lab/out/round0/parity/three_eye.png"),
+    cam: "eye",
+    out: path.join(repoRoot, "art-lab/out/round0/parity/parity_report.json"),
+  };
+  const positional = [];
+  for (let i = 2; i < argv.length; i++) {
+    const k = argv[i];
+    const v = argv[i + 1];
+    if (k === "--blender") { args.blender = path.resolve(v); i++; }
+    else if (k === "--three") { args.three = path.resolve(v); i++; }
+    else if (k === "--cam") { args.cam = v; i++; }
+    else if (k === "--out") { args.out = path.resolve(v); i++; }
+    else if (!k.startsWith("--")) { positional.push(k); }
+  }
+  if (positional[0]) args.blender = path.resolve(positional[0]);
+  if (positional[1]) args.three = path.resolve(positional[1]);
+  if (positional[2]) args.out = path.resolve(positional[2]);
+  return args;
+}
+
 async function main() {
   const repoRoot = path.resolve(import.meta.dirname, "../..");
-  const blenderImgPath = path.join(repoRoot, "art-lab/out/round0/parity/blender_eye.png");
-  const threeImgPath = path.join(repoRoot, "art-lab/out/round0/parity/three_eye.png");
+  const cli = parseCliArgs(process.argv, repoRoot);
+  const blenderImgPath = cli.blender;
+  const threeImgPath = cli.three;
   const camCfg = JSON.parse(fs.readFileSync(path.join(repoRoot, "art-lab/cameras/parity.json"), "utf-8"));
-  const camEye = camCfg.cameras.eye;
+  const camEye = camCfg.cameras[cli.cam];
+  if (!camEye) {
+    throw new Error(`Unknown camera '${cli.cam}' in parity.json`);
+  }
 
   const browser = await chromium.launch({ headless: true });
   try {
@@ -204,6 +231,11 @@ async function main() {
     const luminancePass = Math.abs(grayLinRelPct) <= 8.0 && Math.abs(graySrgbRelPct) <= 8.0;
 
     const report = {
+      inputs: {
+        blender: blenderImgPath,
+        three: threeImgPath,
+        camera: cli.cam,
+      },
       blender: bl,
       three: th,
       comparison: {
@@ -219,7 +251,8 @@ async function main() {
       },
     };
 
-    const outPath = path.join(repoRoot, "art-lab/out/round0/parity/parity_report.json");
+    const outPath = cli.out;
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
     fs.writeFileSync(outPath, JSON.stringify(report, null, 2));
     console.log(JSON.stringify(report, null, 2));
     if (!report.comparison.overall_pass) {
