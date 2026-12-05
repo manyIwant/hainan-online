@@ -1,0 +1,50 @@
+{
+  "exp_a": {
+    "label": "Experiment A: Precision Geometry Modeling",
+    "build_sec": 8.065,
+    "lod0_tris": 24548,
+    "lod0_verts": 14532,
+    "lod1_tris": 6608,
+    "lod2_tris": 136,
+    "material_slots": 18,
+    "glb_lod0": "assets/glb/v4_experiments/sanya_jiefang_exp_a_lod0.glb",
+    "glb_lod1": "assets/glb/v4_experiments/sanya_jiefang_exp_a_lod1.glb",
+    "glb_lod2": "assets/glb/v4_experiments/sanya_jiefang_exp_a_lod2.glb"
+  },
+  "exp_b": {
+    "label": "Experiment B: Image-Driven 3D Reconstruction",
+    "build_sec": 0.065,
+    "lod0_tris": 6326,
+    "lod0_verts": 3293,
+    "lod1_tris": 1022,
+    "lod2_tris": 62,
+    "material_slots": 5,
+    "glb_lod0": "assets/glb/v4_experiments/sanya_jiefang_exp_b_lod0.glb",
+    "glb_lod1": "assets/glb/v4_experiments/sanya_jiefang_exp_b_lod1.glb",
+    "glb_lod2": "assets/glb/v4_experiments/sanya_jiefang_exp_b_lod2.glb"
+  },
+  "exp_c": {
+    "label": "Experiment C: Reference Split-Grammar Procedural",
+    "build_sec": 1.463,
+    "lod0_tris": 10782,
+    "lod0_verts": 6424,
+    "lod1_tris": 3262,
+    "lod2_tris": 216,
+    "material_slots": 14,
+    "glb_lod0": "assets/glb/v4_experiments/sanya_jiefang_exp_c_lod0.glb",
+    "glb_lod1": "assets/glb/v4_experiments/sanya_jiefang_exp_c_lod1.glb",
+    "glb_lod2": "assets/glb/v4_experiments/sanya_jiefang_exp_c_lod2.glb"
+  },
+  "exp_d": {
+    "label": "Experiment D: AAA Game Hybrid (Trim+Atlas+Decals)",
+    "build_sec": 13.069,
+    "lod0_tris": 24574,
+    "lod0_verts": 14584,
+    "lod1_tris": 6608,
+    "lod2_tris": 136,
+    "material_slots": 18,
+    "glb_lod0": "assets/glb/v4_experiments/sanya_jiefang_exp_d_lod0.glb",
+    "glb_lod1": "assets/glb/v4_experiments/sanya_jiefang_exp_d_lod1.glb",
+    "glb_lod2": "assets/glb/v4_experiments/sanya_jiefang_exp_d_lod2.glb"
+  }
+}

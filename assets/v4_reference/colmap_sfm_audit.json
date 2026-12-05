@@ -1,0 +1,23 @@
+{
+  "input_images": 8,
+  "total_sift_keypoints": 72148,
+  "matched_image_pairs": 10,
+  "max_inliers_pair": 2503,
+  "sparse_models_reconstructed": 1,
+  "registered_cameras": 2,
+  "sparse_3d_points": 54,
+  "logs": {
+    "feature_extractor": {
+      "rc": 0,
+      "tail": "]   Features:        8546\nI20261205 02:39:56.889444 55433 feature_extraction.cc:254] Processed file [7/8]\nI20261205 02:39:56.889503 55433 feature_extraction.cc:257]   Name:            ref_07_jiefang_skybridge_facade.jpg\nI20261205 02:39:56.889514 55433 feature_extraction.cc:283]   Dimensions:      1280 x 960\nI20261205 02:39:56.889523 55433 feature_extraction.cc:286]   Camera:          #7 - SIMPLE_RADIAL\nI20261205 02:39:56.889532 55433 feature_extraction.cc:289]   Focal Length:    1536.00px\nI20261205 02:39:56.889576 55433 feature_extraction.cc:302]   Features:        11729\nI20261205 02:39:57.269184 55433 feature_extraction.cc:254] Processed file [8/8]\nI20261205 02:39:57.269309 55433 feature_extraction.cc:257]   Name:            ref_08_jiefang_kiosk_detail.jpg\nI20261205 02:39:57.269337 55433 feature_extraction.cc:283]   Dimensions:      1280 x 960\nI20261205 02:39:57.269359 55433 feature_extraction.cc:286]   Camera:          #8 - SIMPLE_RADIAL\nI20261205 02:39:57.269382 55433 feature_extraction.cc:289]   Focal Length:    1536.00px\nI20261205 02:39:57.269408 55433 feature_extraction.cc:302]   Features:        9223\nI20261205 02:39:57.292647 55428 timer.cc:91] Elapsed time: 0.237 [minutes]\n"
+    },
+    "exhaustive_matcher": {
+      "rc": 0,
+      "tail": "\nI20261205 02:39:57.329826 55484 misc.cc:198] \n==============================================================================\nExhaustive feature matching\n==============================================================================\nI20261205 02:39:57.330828 55484 feature_matching.cc:231] Matching block [1/1, 1/1]\nI20261205 02:40:16.316639 55484 feature_matching.cc:46]  in 18.986s\nI20261205 02:40:16.317307 55484 timer.cc:91] Elapsed time: 0.316 [minutes]\n"
+    },
+    "mapper": {
+      "rc": 0,
+      "tail": "============================================================\nI20261205 02:40:16.650949 55548 misc.cc:198] \n==============================================================================\nGlobal bundle adjustment\n==============================================================================\nI20261205 02:40:16.678030 55548 misc.cc:205] \nBundle adjustment report\n------------------------\nI20261205 02:40:16.678120 55548 bundle_adjustment.cc:942] \n    Residuals : 216\n   Parameters : 171\n   Iterations : 101\n         Time : 0.026746 [s]\n Initial cost : 37.5827 [px]\n   Final cost : 0.674777 [px]\n  Termination : No convergence\n\nI20261205 02:40:16.678256 55548 incremental_mapper.cc:160] => Filtered observations: 0\nI20261205 02:40:16.678293 55548 incremental_mapper.cc:167] => Filtered images: 0\nI20261205 02:40:16.693465 55548 misc.cc:198] \n==============================================================================\nFinding good initial image pair\n==============================================================================\nI20261205 02:40:16.694942 55548 incremental_mapper.cc:404] => No good initial image pair found.\nI20261205 02:40:16.694991 55548 timer.cc:91] Elapsed time: 0.006 [minutes]\n"
+    }
+  }
+}

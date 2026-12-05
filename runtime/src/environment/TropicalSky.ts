@@ -141,19 +141,33 @@ export class TropicalSky {
     this.sunLight.target.position.set(-120, 0, 40);
     this.skyMat.uniforms.uSunDir.value.copy(this.sunDirection);
 
-    // Load & cache CC0 Poly Haven HDRI for physical PBR IBL reflections
+    // Load & cache CC0 Poly Haven HDRI for physical PBR IBL reflections.
+    // Guard against Three.js r170 DataTextureLoader.load() missing-return bug where a non-HDRI
+    // response (HTML 404 or Git LFS pointer) causes `texData` to be undefined -> `reading 'image'`.
     try {
       let envTex = this.envCache.get(hdriFile);
       if (!envTex) {
-        const hdr = await this.rgbeLoader.loadAsync(hdriFile);
+        const res = await fetch(hdriFile);
+        if (!res.ok) throw new Error(`HTTP ${res.status} loading ${hdriFile}`);
+        const buf = await res.arrayBuffer();
+        const header = new TextDecoder("ascii").decode(new Uint8Array(buf.slice(0, 16)));
+        if (!header.startsWith("#?RADIANCE") && !header.startsWith("#?RGBE")) {
+          throw new Error(`Invalid HDRI magic header (${header.slice(0, 12)}) — LFS pointer or HTML fallback`);
+        }
+        const texData = this.rgbeLoader.parse(buf);
+        if (!texData || !texData.data) throw new Error("RGBELoader.parse returned empty data");
+        const hdr = new THREE.DataTexture(texData.data as any, texData.width, texData.height, THREE.RGBAFormat, texData.type);
+        hdr.mapping = THREE.EquirectangularReflectionMapping;
+        hdr.needsUpdate = true;
         envTex = this.pmrem.fromEquirectangular(hdr).texture;
         hdr.dispose();
         this.envCache.set(hdriFile, envTex);
       }
       this.scene.environment = envTex;
       this.scene.environmentIntensity = preset === "phoenix_sunset" ? 0.85 : 0.72;
-    } catch {
-      // Graceful fallback if HDRI unavailable
+    } catch (err) {
+      console.warn("[TropicalSky] HDRI IBL fallback active:", err);
+      this.scene.environment = null;
     }
   }
 

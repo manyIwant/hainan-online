@@ -1,0 +1,88 @@
+{
+  "subject_osm_id": "osm_w548104592",
+  "subject_name": "三亚解放路步行街临街商住楼 (Unit A)",
+  "wgs84": [
+    109.5025642,
+    18.2495855
+  ],
+  "reference_photo": "assets/v4_reference/photos/ref_01_jiefang_pedestrian_oblique.jpg",
+  "module_dimensions_m": {
+    "width": 21.6,
+    "depth": 14.4,
+    "height": 22.6,
+    "roof_peak": 25.4
+  },
+  "extracted_vertical_zones": [
+    {
+      "zone": "ground_retail_colonnade",
+      "floors": 1,
+      "z_start": 0.0,
+      "z_end": 4.2,
+      "setback_y": 1.65,
+      "sign_frieze_h": 1.05
+    },
+    {
+      "zone": "commercial_podium_billboard",
+      "floors": 2,
+      "z_start": 4.2,
+      "z_end": 10.6,
+      "setback_y": 0.0,
+      "pilaster_bays": 4
+    },
+    {
+      "zone": "residential_curved_balconies",
+      "floors": 3,
+      "z_start": 10.6,
+      "z_end": 20.5,
+      "setback_y": 0.85,
+      "balcony_bays": 3
+    },
+    {
+      "zone": "tropical_cornice_hip_crown",
+      "floors": 0,
+      "z_start": 20.5,
+      "z_end": 22.6,
+      "eave_overhang": 0.95
+    }
+  ],
+  "sampled_photo_palette_srgb": {
+    "upper_ochre_stucco": [
+      0.61,
+      0.547,
+      0.531
+    ],
+    "podium_warm_mosaic": [
+      0.527,
+      0.485,
+      0.501
+    ],
+    "ground_acp_fascia": [
+      0.49,
+      0.421,
+      0.418
+    ],
+    "hexi_weathered_concrete": [
+      0.351,
+      0.335,
+      0.304
+    ]
+  },
+  "edge_energy_summary": {
+    "horiz_peak_rows_norm": [
+      0.893,
+      0.881,
+      0.878,
+      0.864,
+      0.888,
+      0.885
+    ],
+    "vert_peak_cols_norm": [
+      0.212,
+      0.298,
+      0.171,
+      0.292,
+      0.301,
+      0.222
+    ]
+  }
+}
