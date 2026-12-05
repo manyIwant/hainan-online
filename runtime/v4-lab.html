@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAINAN ONLINE · CITY FORGE V4 — RECONSTRUCTION LAB</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f1318;
+      --panel: #161b23;
+      --panel2: #1d232e;
+      --border: #2a3240;
+      --text: #e6ecf4;
+      --muted: #8b96a8;
+      --accent: #38bdf8;
+      --accent-bg: rgba(56, 189, 248, 0.16);
+      --ok: #34d399;
+      --amber: #fbbf24;
+    }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; font-size: 12px; }
+    .layout { display: grid; grid-template-rows: 46px 1fr 146px; width: 100vw; height: 100vh; }
+
+    /* Top Control Bar */
+    .topbar {
+      background: var(--panel); border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; padding: 0 12px; gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: 0.3px; }
+    .tag { background: var(--accent-bg); color: var(--accent); border: 1px solid rgba(56,189,248,0.4); padding: 2px 7px; border-radius: 3px; font-size: 10px; }
+    .nav-links { display: flex; gap: 8px; margin-left: 8px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 11px; padding: 2px 6px; border-radius: 3px; border: 1px solid var(--border); }
+    .nav-links a:hover { color: var(--accent); border-color: var(--accent); }
+    .ctrl-group { display: flex; align-items: center; gap: 4px; }
+    .sep { width: 1px; height: 20px; background: var(--border); margin: 0 4px; }
+    button, select {
+      background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+      padding: 4px 8px; border-radius: 3px; font-size: 11px; cursor: pointer;
+    }
+    button:hover, select:hover { border-color: #4f5b70; }
+    button.active { background: var(--accent-bg); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+    button.primary { background: #0284c7; border-color: #0ea5e9; color: #fff; font-weight: 600; }
+
+    /* Dual Synchronized 3D Viewports */
+    .viewports { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #0a0d12; position: relative; min-height: 0; }
+    .vp-pane { position: relative; background: #141921; overflow: hidden; display: flex; flex-direction: column; }
+    .vp-header {
+      position: absolute; top: 8px; left: 8px; right: 8px; z-index: 5;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; pointer-events: none;
+    }
+    .vp-header select, .vp-header button { pointer-events: auto; background: rgba(22, 27, 35, 0.92); }
+    .vp-badge {
+      background: rgba(15, 19, 24, 0.88); border: 1px solid var(--border); padding: 4px 8px;
+      border-radius: 3px; font-family: ui-monospace, monospace; font-size: 11px; color: var(--accent);
+    }
+    .vp-canvas { width: 100%; height: 100%; display: block; }
+    .vp-loading {
+      position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+      background: rgba(15, 19, 24, 0.65); color: var(--accent); font-weight: 600; z-index: 4;
+    }
+
+    /* Reference Photo Overlay */
+    .ref-panel {
+      position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); z-index: 10;
+      background: rgba(15, 19, 24, 0.94); border: 1px solid var(--accent); border-radius: 5px;
+      padding: 8px; width: 420px; display: none; flex-direction: column; gap: 6px;
+    }
+    .ref-panel img { width: 100%; height: auto; border-radius: 3px; display: block; }
+    .ref-bar { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 10px; color: var(--muted); }
+
+    /* Bottom Telemetry Comparison Deck */
+    .telemetry {
+      background: var(--panel); border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: 1fr 1fr 310px; gap: 8px; padding: 8px 12px; overflow: hidden;
+    }
+    .stat-card {
+      background: var(--panel2); border: 1px solid var(--border); border-radius: 4px; padding: 7px 10px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .stat-title { font-size: 11px; font-weight: 700; color: var(--accent); display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 4px; margin-bottom: 5px; }
+    .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 10px; }
+    .kv { display: flex; flex-direction: column; }
+    .kv .k { font-size: 9px; color: var(--muted); text-transform: uppercase; }
+    .kv .v { font-family: ui-monospace, monospace; font-size: 11px; font-weight: 600; color: var(--text); }
+    .kv .v.ok { color: var(--ok); }
+    .path-line { font-family: ui-monospace, monospace; font-size: 10px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 4px; }
+    .ref-controls { display: flex; flex-direction: column; gap: 5px; }
+    .ref-row { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <div class="brand">
+        <span>CITY FORGE V4 · RECONSTRUCTION LAB</span>
+        <span class="tag">DUAL SYNC 3D</span>
+        <div class="nav-links">
+          <a href="/index.html">City Runtime</a>
+          <a href="/inspector.html">V3 Inspector</a>
+        </div>
+      </div>
+
+      <div class="ctrl-group" id="mode-bar">
+        <button data-mode="pbr" class="active">1 PBR</button>
+        <button data-mode="clay">2 Clay</button>
+        <button data-mode="wireframe">3 Wire</button>
+        <button data-mode="normals">4 Norm</button>
+        <button data-mode="uv">5 UV</button>
+      </div>
+
+      <div class="ctrl-group" id="lod-bar">
+        <button data-lod="lod0" class="active">LOD0</button>
+        <button data-lod="lod1">LOD1</button>
+        <button data-lod="lod2">LOD2</button>
+      </div>
+
+      <div class="ctrl-group" id="cam-bar">
+        <button data-cam="oblique" class="active">Oblique</button>
+        <button data-cam="front">Front</button>
+        <button data-cam="rear">Side/Rear</button>
+        <button data-cam="eye">1.7m FPS</button>
+        <button data-cam="closeup">Close-Up</button>
+        <button data-cam="top">Top</button>
+        <span class="sep"></span>
+        <button id="btn-sync" class="active">Sync Cam</button>
+        <button id="btn-ref">Ref Photo</button>
+        <button id="btn-shot" class="primary">Export PNG</button>
+      </div>
+    </header>
+
+    <main class="viewports">
+      <section class="vp-pane">
+        <div class="vp-header">
+          <select id="select-left"></select>
+          <span class="vp-badge" id="badge-left">LEFT · PBR · LOD0</span>
+        </div>
+        <canvas class="vp-canvas" id="canvas-left"></canvas>
+        <div class="vp-loading" id="load-left">Loading GLB...</div>
+      </section>
+
+      <section class="vp-pane">
+        <div class="vp-header">
+          <select id="select-right"></select>
+          <span class="vp-badge" id="badge-right">RIGHT · PBR · LOD0</span>
+        </div>
+        <canvas class="vp-canvas" id="canvas-right"></canvas>
+        <div class="vp-loading" id="load-right">Loading GLB...</div>
+      </section>
+
+      <div class="ref-panel" id="ref-panel">
+        <img id="ref-img" src="/assets/v4_reference/photos/ref_01_jiefang_pedestrian_oblique.jpg" alt="Real Sanya Reference" />
+        <div class="ref-bar">
+          <span id="ref-label">ref_01: 三亚解放路步行街 (osm_w548104592 · CC BY-SA 3.0)</span>
+          <input id="ref-opacity" type="range" min="30" max="100" value="95" style="width:80px;" />
+        </div>
+      </div>
+    </main>
+
+    <footer class="telemetry">
+      <div class="stat-card" id="card-left">
+        <div class="stat-title"><span id="tl-name">LEFT MODEL</span><span id="tl-ver">—</span></div>
+        <div class="stat-grid">
+          <div class="kv"><span class="k">Triangles</span><span class="v" id="tl-tris">—</span></div>
+          <div class="kv"><span class="k">Vertices</span><span class="v" id="tl-verts">—</span></div>
+          <div class="kv"><span class="k">Draw Calls</span><span class="v ok" id="tl-dc">—</span></div>
+          <div class="kv"><span class="k">Materials</span><span class="v" id="tl-mats">—</span></div>
+          <div class="kv"><span class="k">Textures</span><span class="v" id="tl-tex">—</span></div>
+          <div class="kv"><span class="k">Est VRAM</span><span class="v" id="tl-vram">—</span></div>
+          <div class="kv"><span class="k">File Size</span><span class="v" id="tl-kb">—</span></div>
+          <div class="kv"><span class="k">Dimensions</span><span class="v" id="tl-dims">—</span></div>
+        </div>
+        <div class="path-line" id="tl-path">—</div>
+      </div>
+
+      <div class="stat-card" id="card-right">
+        <div class="stat-title"><span id="tr-name">RIGHT MODEL</span><span id="tr-ver">—</span></div>
+        <div class="stat-grid">
+          <div class="kv"><span class="k">Triangles</span><span class="v" id="tr-tris">—</span></div>
+          <div class="kv"><span class="k">Vertices</span><span class="v" id="tr-verts">—</span></div>
+          <div class="kv"><span class="k">Draw Calls</span><span class="v ok" id="tr-dc">—</span></div>
+          <div class="kv"><span class="k">Materials</span><span class="v" id="tr-mats">—</span></div>
+          <div class="kv"><span class="k">Textures</span><span class="v" id="tr-tex">—</span></div>
+          <div class="kv"><span class="k">Est VRAM</span><span class="v" id="tr-vram">—</span></div>
+          <div class="kv"><span class="k">File Size</span><span class="v" id="tr-kb">—</span></div>
+          <div class="kv"><span class="k">Dimensions</span><span class="v" id="tr-dims">—</span></div>
+        </div>
+        <div class="path-line" id="tr-path">—</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-title"><span>Reference & Quick Pairs</span><span>osm_w548104592</span></div>
+        <div class="ref-controls">
+          <div class="ref-row">
+            <button data-pair="v3_vs_d">V3 vs Exp D</button>
+            <button data-pair="a_vs_d">Exp A vs D</button>
+            <button data-pair="b_vs_c">Exp B vs C</button>
+            <button data-pair="flora_term">V3 vs V4 小叶榄仁</button>
+            <button data-pair="flora_coco">V3 vs V4 椰子树</button>
+          </div>
+          <div class="ref-row">
+            <select id="ref-select" style="width:100%;">
+              <option value="assets/v4_reference/photos/ref_01_jiefang_pedestrian_oblique.jpg">Photo 1: 解放路步行街实景 (CC BY-SA 3.0)</option>
+              <option value="assets/v4_reference/photos/ref_06_jiefang_walkway_shopfronts.jpg">Photo 6: 步行街底层商铺走廊 (CC BY 3.0)</option>
+              <option value="assets/v4_reference/photos/ref_09_hexi_district_side_rear_context.jpg">Photo 9: 河西区侧背立面与屋顶参考 (CC BY 3.0)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/v4lab/V4LabApp.ts"></script>
+</body>
+</html>

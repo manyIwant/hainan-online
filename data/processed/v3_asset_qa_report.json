@@ -1,11 +1,11 @@
 {
-  "total_glbs_audited": 315,
+  "total_glbs_audited": 336,
   "hard_failures": 0,
   "uv_warnings": 0,
   "registry_issues": 0,
-  "total_size_mb": 74.39,
-  "total_triangles": 2289860,
-  "meshopt_compressed_count": 315,
+  "total_size_mb": 109.49,
+  "total_triangles": 2380094,
+  "meshopt_compressed_count": 336,
   "self_contained_pct": 100.0,
   "failed_entries": [],
   "warning_entries": [],
@@ -11550,6 +11550,783 @@
         60294.0,
         2736.0,
         65534.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_a_lod0.glb",
+      "valid": true,
+      "bytes": 1847576,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 44852,
+      "triangles": 24544,
+      "materials": 6,
+      "textures": 14,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -28939.0,
+        -32767.0,
+        -22378.0
+      ],
+      "bbox_max": [
+        28939.0,
+        32767.0,
+        22378.0
+      ],
+      "dimensions_xyz": [
+        57878.0,
+        65534.0,
+        44756.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_a_lod1.glb",
+      "valid": true,
+      "bytes": 1627824,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 12470,
+      "triangles": 6600,
+      "materials": 6,
+      "textures": 14,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29947.0,
+        -32767.0,
+        -23158.0
+      ],
+      "bbox_max": [
+        29947.0,
+        32767.0,
+        23158.0
+      ],
+      "dimensions_xyz": [
+        59894.0,
+        65534.0,
+        46316.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_a_lod2.glb",
+      "valid": true,
+      "bytes": 1524448,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 272,
+      "triangles": 136,
+      "materials": 7,
+      "textures": 12,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -30495.0,
+        -32767.0,
+        -20918.0
+      ],
+      "bbox_max": [
+        30495.0,
+        32767.0,
+        20918.0
+      ],
+      "dimensions_xyz": [
+        60990.0,
+        65534.0,
+        41836.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_b_lod0.glb",
+      "valid": true,
+      "bytes": 1562400,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 12651,
+      "triangles": 6326,
+      "materials": 4,
+      "textures": 7,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29355.0,
+        -32767.0,
+        -21374.0
+      ],
+      "bbox_max": [
+        29355.0,
+        32767.0,
+        21374.0
+      ],
+      "dimensions_xyz": [
+        58710.0,
+        65534.0,
+        42748.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_b_lod1.glb",
+      "valid": true,
+      "bytes": 1462528,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 2044,
+      "triangles": 1022,
+      "materials": 4,
+      "textures": 7,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29355.0,
+        -32767.0,
+        -21374.0
+      ],
+      "bbox_max": [
+        29355.0,
+        32767.0,
+        21374.0
+      ],
+      "dimensions_xyz": [
+        58710.0,
+        65534.0,
+        42748.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_b_lod2.glb",
+      "valid": true,
+      "bytes": 1440972,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 118,
+      "triangles": 60,
+      "materials": 4,
+      "textures": 7,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29355.0,
+        -32767.0,
+        -21374.0
+      ],
+      "bbox_max": [
+        29355.0,
+        32767.0,
+        21374.0
+      ],
+      "dimensions_xyz": [
+        58710.0,
+        65534.0,
+        42748.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_c_lod0.glb",
+      "valid": true,
+      "bytes": 1907156,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 18882,
+      "triangles": 10776,
+      "materials": 8,
+      "textures": 18,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29859.0,
+        -32767.0,
+        -21670.0
+      ],
+      "bbox_max": [
+        29859.0,
+        32767.0,
+        21670.0
+      ],
+      "dimensions_xyz": [
+        59718.0,
+        65534.0,
+        43340.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_c_lod1.glb",
+      "valid": true,
+      "bytes": 1817688,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 5605,
+      "triangles": 3255,
+      "materials": 8,
+      "textures": 18,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29859.0,
+        -32767.0,
+        -21670.0
+      ],
+      "bbox_max": [
+        29859.0,
+        32767.0,
+        21670.0
+      ],
+      "dimensions_xyz": [
+        59718.0,
+        65534.0,
+        43340.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_c_lod2.glb",
+      "valid": true,
+      "bytes": 1526768,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 432,
+      "triangles": 216,
+      "materials": 7,
+      "textures": 12,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29859.0,
+        -32767.0,
+        -21670.0
+      ],
+      "bbox_max": [
+        29859.0,
+        32767.0,
+        21670.0
+      ],
+      "dimensions_xyz": [
+        59718.0,
+        65534.0,
+        43340.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_d_lod0.glb",
+      "valid": true,
+      "bytes": 2259220,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 44904,
+      "triangles": 24570,
+      "materials": 9,
+      "textures": 19,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -28939.0,
+        -32767.0,
+        -22378.0
+      ],
+      "bbox_max": [
+        28939.0,
+        32767.0,
+        22378.0
+      ],
+      "dimensions_xyz": [
+        57878.0,
+        65534.0,
+        44756.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_d_lod1.glb",
+      "valid": true,
+      "bytes": 1879800,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 12470,
+      "triangles": 6600,
+      "materials": 8,
+      "textures": 18,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -29947.0,
+        -32767.0,
+        -23158.0
+      ],
+      "bbox_max": [
+        29947.0,
+        32767.0,
+        23158.0
+      ],
+      "dimensions_xyz": [
+        59894.0,
+        65534.0,
+        46316.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_experiments/sanya_jiefang_exp_d_lod2.glb",
+      "valid": true,
+      "bytes": 1774164,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 272,
+      "triangles": 136,
+      "materials": 7,
+      "textures": 16,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -30495.0,
+        -32767.0,
+        -20918.0
+      ],
+      "bbox_max": [
+        30495.0,
+        32767.0,
+        20918.0
+      ],
+      "dimensions_xyz": [
+        60990.0,
+        65534.0,
+        41836.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_coconut_palm_lod0.glb",
+      "valid": true,
+      "bytes": 2065132,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 2856,
+      "triangles": 1342,
+      "materials": 3,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -19286.0,
+        -32767.0,
+        -18162.0
+      ],
+      "bbox_max": [
+        19286.0,
+        32767.0,
+        18162.0
+      ],
+      "dimensions_xyz": [
+        38572.0,
+        65534.0,
+        36324.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_coconut_palm_lod1.glb",
+      "valid": true,
+      "bytes": 2043220,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 934,
+      "triangles": 428,
+      "materials": 3,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -19782.0,
+        -32767.0,
+        -17758.0
+      ],
+      "bbox_max": [
+        19782.0,
+        32767.0,
+        17758.0
+      ],
+      "dimensions_xyz": [
+        39564.0,
+        65534.0,
+        35516.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_coconut_palm_lod2.glb",
+      "valid": true,
+      "bytes": 2035680,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 278,
+      "triangles": 140,
+      "materials": 2,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -20398.0,
+        -32767.0,
+        -17606.0
+      ],
+      "bbox_max": [
+        20398.0,
+        32767.0,
+        17606.0
+      ],
+      "dimensions_xyz": [
+        40796.0,
+        65534.0,
+        35212.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_royal_palm_lod0.glb",
+      "valid": true,
+      "bytes": 669612,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 1514,
+      "triangles": 766,
+      "materials": 3,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -18798.0,
+        -32767.0,
+        -18526.0
+      ],
+      "bbox_max": [
+        18798.0,
+        32767.0,
+        18526.0
+      ],
+      "dimensions_xyz": [
+        37596.0,
+        65534.0,
+        37052.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_royal_palm_lod1.glb",
+      "valid": true,
+      "bytes": 658884,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 542,
+      "triangles": 274,
+      "materials": 3,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -18434.0,
+        -32767.0,
+        -18598.0
+      ],
+      "bbox_max": [
+        18434.0,
+        32767.0,
+        18598.0
+      ],
+      "dimensions_xyz": [
+        36868.0,
+        65534.0,
+        37196.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_royal_palm_lod2.glb",
+      "valid": true,
+      "bytes": 656896,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 366,
+      "triangles": 186,
+      "materials": 3,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -18770.0,
+        -32767.0,
+        -16470.0
+      ],
+      "bbox_max": [
+        18770.0,
+        32767.0,
+        16470.0
+      ],
+      "dimensions_xyz": [
+        37540.0,
+        65534.0,
+        32940.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_terminalia_mantaly_lod0.glb",
+      "valid": true,
+      "bytes": 2131892,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 3564,
+      "triangles": 1802,
+      "materials": 2,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -30783.0,
+        -32767.0,
+        -30799.0
+      ],
+      "bbox_max": [
+        30783.0,
+        32767.0,
+        30799.0
+      ],
+      "dimensions_xyz": [
+        61566.0,
+        65534.0,
+        61598.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_terminalia_mantaly_lod1.glb",
+      "valid": true,
+      "bytes": 2108896,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 1603,
+      "triangles": 815,
+      "materials": 2,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -27855.0,
+        -32767.0,
+        -26839.0
+      ],
+      "bbox_max": [
+        27855.0,
+        32767.0,
+        26839.0
+      ],
+      "dimensions_xyz": [
+        55710.0,
+        65534.0,
+        53678.0
+      ],
+      "issues": []
+    },
+    {
+      "file": "assets/glb/v4_flora/v4_terminalia_mantaly_lod2.glb",
+      "valid": true,
+      "bytes": 2092624,
+      "has_bin": true,
+      "nodes": 1,
+      "meshes": 1,
+      "vertices": 478,
+      "triangles": 240,
+      "materials": 2,
+      "textures": 5,
+      "has_normals": true,
+      "has_uvs": true,
+      "meshopt": true,
+      "quantized": true,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "bbox_min": [
+        -27855.0,
+        -32767.0,
+        -26839.0
+      ],
+      "bbox_max": [
+        27855.0,
+        32767.0,
+        26839.0
+      ],
+      "dimensions_xyz": [
+        55710.0,
+        65534.0,
+        53678.0
       ],
       "issues": []
     }

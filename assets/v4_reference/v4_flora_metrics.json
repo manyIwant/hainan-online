@@ -1,0 +1,20 @@
+{
+  "v4_coconut_palm": {
+    "label": "V4 椰子树 (Alpha-Cutout 3D Fronds)",
+    "lod0_tris": 1342,
+    "lod1_tris": 428,
+    "lod2_tris": 140
+  },
+  "v4_terminalia_mantaly": {
+    "label": "V4 小叶榄仁 (Branch + Rosette Cards)",
+    "lod0_tris": 1802,
+    "lod1_tris": 815,
+    "lod2_tris": 240
+  },
+  "v4_royal_palm": {
+    "label": "V4 大王椰子 (Bottle Trunk + Plumose)",
+    "lod0_tris": 766,
+    "lod1_tris": 274,
+    "lod2_tris": 186
+  }
+}
