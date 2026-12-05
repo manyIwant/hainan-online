@@ -8,7 +8,7 @@ const REPO_ROOT = path.resolve(__dirname, "..");
  * Serve ../assets and ../world directly during dev & preview without duplicating GBs of assets.
  */
 function serveRepoStatic() {
-  const prefixes = ["/assets/", "/world/"];
+  const prefixes = ["/assets/", "/world/", "/renders/"];
   const mime: Record<string, string> = {
     ".glb": "model/gltf-binary",
     ".gltf": "model/gltf+json",
@@ -50,5 +50,11 @@ export default defineConfig({
   build: {
     target: "es2022",
     outDir: "dist",
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, "index.html"),
+        inspector: path.resolve(__dirname, "inspector.html"),
+      },
+    },
   },
 });

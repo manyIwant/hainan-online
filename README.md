@@ -6,7 +6,26 @@
 
 ---
 
-## 实机与 Cycles 渲染成果展示
+## CITY FORGE V3 · 城市资产重建与建模生产专项（`experiment/city-forge-v3-modeling`）
+
+> 完整 V3 验收报告见 [docs/07_city_forge_v3_report.md](docs/07_city_forge_v3_report.md)，空间对齐与 824 vs 765 账本见 [docs/06_v3_spatial_and_gis_audit.md](docs/06_v3_spatial_and_gis_audit.md)。
+> 严格自动化质检（`python3 city_forge/pipeline/audit_assets.py --strict`）：**315/315 GLB 100% 自包含、315/315 Meshopt（74.39 MB / 2,289,860 tris）、0 硬错误、0 UV 告警、0 注册表异常、85 项 V3 资产已同步至 MODEL INSPECTOR（`runtime/inspector.html`）**。
+
+| 凤凰岛 V3 曲线放样五塔（实景对照 + 纯白模） | 12 类三亚写实建筑原型（PBR / 纯白模） |
+|---|---|
+| ![凤凰岛 V3 对照](renders/v3_phoenix_vs_real.png) | ![12 类建筑纯白模](renders/v3_12_archetypes_clay.png) |
+
+| 样板段 A · 椰梦长廊滨海连续样板段（PBR + 白模） | 样板段 B · 解放路老城区连续样板段（PBR + 白模） |
+|---|---|
+| ![椰梦长廊样板段](renders/v3_showcase_a_coconut.png) | ![解放路老城样板段](renders/v3_showcase_b_jiefang.png) |
+
+| 25 套模块化建筑构件库（防盗网/花格砖/水箱/太阳能/骑楼山花） | 10 类海南真三维热带植被库（小叶榄仁/大王椰子/旅人蕉/榕树/椰林） |
+|---|---|
+| ![25 套模块化构件](renders/v3_modular_kit_qa.png) | ![10 类热带植被库](renders/v3_flora_10species_qa.png) |
+
+---
+
+## V1/V2 基线实机与 Cycles 渲染成果展示
 
 ### 1. 椰梦长廊人眼视角（1.75m）· 真三维椰林、观海木亭、三角梅、凤凰岛大桥与五栋地标塔楼
 ![椰梦长廊人眼视角](renders/qa_06_coconut_boardwalk_eyelevel.png)

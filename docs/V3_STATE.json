@@ -1,0 +1,32 @@
+{
+  "project": "HAINAN ONLINE · CITY FORGE V3",
+  "branch": "experiment/city-forge-v3-modeling",
+  "base_commit": "3c7342d",
+  "status": "completed_pending_optional_browser_quota",
+  "milestones": {
+    "0_branch_and_baselines": "done",
+    "1_deep_qa_auditor": "done",
+    "2_phoenix_island_v3": "done",
+    "3_modular_kit_25": "done",
+    "4_archetypes_12_plus_varB": "done",
+    "5_flora_10_species": "done",
+    "6_street_kit_18_assets": "done",
+    "7_spatial_fixes_and_2_showcases": "done",
+    "8_model_inspector_app": "done",
+    "9_registry_audit_and_git_push": "done",
+    "10_live_browser_subagent_capture": "blocked_by_platform_quota_exhaustion"
+  },
+  "metrics": {
+    "total_glbs_audited": 315,
+    "total_size_mb": 74.39,
+    "total_triangles": 2289860,
+    "meshopt_ratio": "315/315",
+    "self_contained_pct": 100.0,
+    "hard_failures": 0,
+    "uv_notices": 0,
+    "registry_issues": 0,
+    "registered_v3_assets": 85,
+    "v3_blend_files": 6,
+    "spatial_overlaps_post_fix": 0
+  }
+}

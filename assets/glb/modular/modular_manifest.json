@@ -1,0 +1,327 @@
+[
+  {
+    "id": "mod_win_sliding",
+    "name": "推拉窗",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      1.64,
+      0.28,
+      1.5
+    ],
+    "tris": 224,
+    "glb": "assets/glb/modular/mod_win_sliding_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_win_casement",
+    "name": "平开窗",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      1.32,
+      0.26,
+      1.5
+    ],
+    "tris": 272,
+    "glb": "assets/glb/modular/mod_win_casement_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_win_aluminum",
+    "name": "铝合金三联窗",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      2.32,
+      0.24,
+      1.45
+    ],
+    "tris": 344,
+    "glb": "assets/glb/modular/mod_win_aluminum_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_win_floor_glass",
+    "name": "海景落地玻璃窗",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      2.8,
+      0.18,
+      2.75
+    ],
+    "tris": 136,
+    "glb": "assets/glb/modular/mod_win_floor_glass_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_win_security_grille",
+    "name": "不锈钢防盗网窗",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      1.64,
+      0.622,
+      1.628
+    ],
+    "tris": 648,
+    "glb": "assets/glb/modular/mod_win_security_grille_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_win_louver",
+    "name": "热带百叶窗",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      1.5,
+      0.24,
+      1.5
+    ],
+    "tris": 392,
+    "glb": "assets/glb/modular/mod_win_louver_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_door_shop_glass",
+    "name": "临街商铺玻璃门",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      2.4,
+      0.18,
+      2.65
+    ],
+    "tris": 488,
+    "glb": "assets/glb/modular/mod_door_shop_glass_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_door_roller_shutter",
+    "name": "商业波纹卷帘门",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      3.08,
+      0.34,
+      2.85
+    ],
+    "tris": 620,
+    "glb": "assets/glb/modular/mod_door_roller_shutter_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_door_lobby_entry",
+    "name": "住宅单元门头大门",
+    "group": "Doors & Windows",
+    "dimensions_m": [
+      3.46,
+      0.95,
+      3.1
+    ],
+    "tris": 396,
+    "glb": "assets/glb/modular/mod_door_lobby_entry_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_balc_cantilever",
+    "name": "悬挑现代阳台",
+    "group": "Balconies",
+    "dimensions_m": [
+      3.4,
+      1.45,
+      1.363
+    ],
+    "tris": 244,
+    "glb": "assets/glb/modular/mod_balc_cantilever_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_balc_metal_rail",
+    "name": "金属栏杆阳台",
+    "group": "Balconies",
+    "dimensions_m": [
+      3.0,
+      1.25,
+      1.274
+    ],
+    "tris": 584,
+    "glb": "assets/glb/modular/mod_balc_metal_rail_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_balc_glass_rail",
+    "name": "玻璃栏杆海景阳台",
+    "group": "Balconies",
+    "dimensions_m": [
+      3.6,
+      1.5,
+      1.325
+    ],
+    "tris": 272,
+    "glb": "assets/glb/modular/mod_balc_glass_rail_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_balc_enclosed",
+    "name": "封闭铝合金阳台",
+    "group": "Balconies",
+    "dimensions_m": [
+      3.2,
+      1.25,
+      2.85
+    ],
+    "tris": 280,
+    "glb": "assets/glb/modular/mod_balc_enclosed_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_balc_corner",
+    "name": "转角 L 型阳台",
+    "group": "Balconies",
+    "dimensions_m": [
+      3.2,
+      3.2,
+      1.303
+    ],
+    "tris": 196,
+    "glb": "assets/glb/modular/mod_balc_corner_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_balc_old_residential",
+    "name": "老式花格砖阳台",
+    "group": "Balconies",
+    "dimensions_m": [
+      2.84,
+      1.54,
+      1.115
+    ],
+    "tris": 1236,
+    "glb": "assets/glb/modular/mod_balc_old_residential_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_ac_unit",
+    "name": "空调外机与支架",
+    "group": "Attachments",
+    "dimensions_m": [
+      0.936,
+      0.44,
+      0.802
+    ],
+    "tris": 352,
+    "glb": "assets/glb/modular/mod_att_ac_unit_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_drainpipe",
+    "name": "外墙 PVC 雨水管",
+    "group": "Attachments",
+    "dimensions_m": [
+      0.22,
+      0.273,
+      3.152
+    ],
+    "tris": 404,
+    "glb": "assets/glb/modular/mod_att_drainpipe_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_sun_awning",
+    "name": "商铺折臂遮阳棚",
+    "group": "Attachments",
+    "dimensions_m": [
+      3.24,
+      1.435,
+      0.72
+    ],
+    "tris": 400,
+    "glb": "assets/glb/modular/mod_att_sun_awning_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_rain_canopy",
+    "name": "不锈钢玻璃雨棚",
+    "group": "Attachments",
+    "dimensions_m": [
+      2.86,
+      1.283,
+      0.617
+    ],
+    "tris": 192,
+    "glb": "assets/glb/modular/mod_att_rain_canopy_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_roof_tank",
+    "name": "屋顶不锈钢水箱",
+    "group": "Attachments",
+    "dimensions_m": [
+      1.264,
+      1.196,
+      2.142
+    ],
+    "tris": 684,
+    "glb": "assets/glb/modular/mod_att_roof_tank_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_solar_heater",
+    "name": "真空管太阳能热水器",
+    "group": "Attachments",
+    "dimensions_m": [
+      2.12,
+      1.821,
+      1.375
+    ],
+    "tris": 940,
+    "glb": "assets/glb/modular/mod_att_solar_heater_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_stair_penthouse",
+    "name": "屋顶楼梯机房",
+    "group": "Attachments",
+    "dimensions_m": [
+      4.04,
+      3.86,
+      2.91
+    ],
+    "tris": 232,
+    "glb": "assets/glb/modular/mod_att_stair_penthouse_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_hvac_vent",
+    "name": "商业空调排风冷机",
+    "group": "Attachments",
+    "dimensions_m": [
+      1.66,
+      0.91,
+      1.39
+    ],
+    "tris": 452,
+    "glb": "assets/glb/modular/mod_att_hvac_vent_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_shop_signboard",
+    "name": "立体发光商铺招牌",
+    "group": "Attachments",
+    "dimensions_m": [
+      3.64,
+      0.347,
+      0.96
+    ],
+    "tris": 512,
+    "glb": "assets/glb/modular/mod_att_shop_signboard_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  },
+  {
+    "id": "mod_att_facade_trim",
+    "name": "骑楼南洋山花檐口",
+    "group": "Attachments",
+    "dimensions_m": [
+      3.76,
+      0.47,
+      1.24
+    ],
+    "tris": 660,
+    "glb": "assets/glb/modular/mod_att_facade_trim_lod0.glb",
+    "blend": "assets/blend/sanya_modular_kit_v3.blend"
+  }
+]

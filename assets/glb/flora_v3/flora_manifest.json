@@ -1,0 +1,212 @@
+[
+  {
+    "id": "flora_coconut_tall",
+    "name": "高大成熟椰子树",
+    "group": "Palm",
+    "dimensions_m": [
+      7.91,
+      7.6,
+      13.36
+    ],
+    "tris": {
+      "lod0": 3700,
+      "lod1": 1182,
+      "lod2": 496,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_coconut_tall_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_coconut_tall_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_coconut_tall_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_coconut_tall_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_coconut_medium",
+    "name": "中龄海滨椰子树",
+    "group": "Palm",
+    "dimensions_m": [
+      8.31,
+      7.49,
+      10.15
+    ],
+    "tris": {
+      "lod0": 3116,
+      "lod1": 1002,
+      "lod2": 496,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_coconut_medium_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_coconut_medium_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_coconut_medium_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_coconut_medium_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_coconut_young",
+    "name": "幼龄低矮椰子树",
+    "group": "Palm",
+    "dimensions_m": [
+      6.23,
+      5.88,
+      6.22
+    ],
+    "tris": {
+      "lod0": 2532,
+      "lod1": 1002,
+      "lod2": 496,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_coconut_young_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_coconut_young_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_coconut_young_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_coconut_young_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_banyan_v3",
+    "name": "热带大榕树 V3",
+    "group": "CanopyTree",
+    "dimensions_m": [
+      14.16,
+      14.91,
+      10.96
+    ],
+    "tris": {
+      "lod0": 8961,
+      "lod1": 1473,
+      "lod2": 631,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_banyan_v3_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_banyan_v3_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_banyan_v3_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_banyan_v3_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_terminalia_mantaly",
+    "name": "小叶榄仁",
+    "group": "StreetTree",
+    "dimensions_m": [
+      10.2,
+      9.87,
+      9.78
+    ],
+    "tris": {
+      "lod0": 3721,
+      "lod1": 1380,
+      "lod2": 713,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_terminalia_mantaly_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_terminalia_mantaly_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_terminalia_mantaly_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_terminalia_mantaly_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_royal_palm",
+    "name": "大王椰子",
+    "group": "Palm",
+    "dimensions_m": [
+      6.87,
+      6.37,
+      13.18
+    ],
+    "tris": {
+      "lod0": 2722,
+      "lod1": 1017,
+      "lod2": 549,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_royal_palm_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_royal_palm_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_royal_palm_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_royal_palm_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_travelers_palm",
+    "name": "旅人蕉",
+    "group": "Ornamental",
+    "dimensions_m": [
+      8.3,
+      0.56,
+      6.9
+    ],
+    "tris": {
+      "lod0": 597,
+      "lod1": 317,
+      "lod2": 255,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_travelers_palm_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_travelers_palm_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_travelers_palm_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_travelers_palm_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_areca_palm",
+    "name": "散尾葵",
+    "group": "Ornamental",
+    "dimensions_m": [
+      4.24,
+      4.09,
+      4.08
+    ],
+    "tris": {
+      "lod0": 3488,
+      "lod1": 920,
+      "lod2": 736,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_areca_palm_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_areca_palm_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_areca_palm_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_areca_palm_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_bougainvillea_v3",
+    "name": "三角梅花丛 V3",
+    "group": "Shrub",
+    "dimensions_m": [
+      2.37,
+      2.5,
+      2.09
+    ],
+    "tris": {
+      "lod0": 1115,
+      "lod1": 355,
+      "lod2": 295,
+      "col": 28
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_bougainvillea_v3_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_bougainvillea_v3_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_bougainvillea_v3_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_bougainvillea_v3_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  },
+  {
+    "id": "flora_coastal_shrub_rock",
+    "name": "滨海灌丛与礁石",
+    "group": "Coastal",
+    "dimensions_m": [
+      3.61,
+      2.51,
+      1.15
+    ],
+    "tris": {
+      "lod0": 580,
+      "lod1": 140,
+      "lod2": 140,
+      "col": 20
+    },
+    "glb_lod0": "assets/glb/flora_v3/flora_coastal_shrub_rock_lod0.glb",
+    "glb_lod1": "assets/glb/flora_v3/flora_coastal_shrub_rock_lod1.glb",
+    "glb_lod2": "assets/glb/flora_v3/flora_coastal_shrub_rock_lod2.glb",
+    "glb_col": "assets/glb/collision/flora_coastal_shrub_rock_col.glb",
+    "blend": "assets/blend/sanya_flora_v3.blend"
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "arch_01_old_multistory",
+    "name": "老旧多层住宅",
+    "group": "Residential",
+    "dimensions_m": [
+      18.18,
+      12.65,
+      20.56
+    ],
+    "tris": {
+      "lod0": 10244,
+      "lod1": 3368,
+      "lod2": 48,
+      "col": 12,
+      "varB_lod0": 8804
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_01_old_multistory_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_01_old_multistory_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_01_old_multistory_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_01_old_multistory_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_01_old_multistory_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_02_urban_village",
+    "name": "城中村自建房",
+    "group": "Residential",
+    "dimensions_m": [
+      10.05,
+      11.81,
+      19.16
+    ],
+    "tris": {
+      "lod0": 3328,
+      "lod1": 624,
+      "lod2": 36,
+      "col": 12,
+      "varB_lod0": 2668
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_02_urban_village_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_02_urban_village_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_02_urban_village_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_02_urban_village_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_02_urban_village_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_03_qilou_arcade",
+    "name": "热带骑楼商业",
+    "group": "Heritage",
+    "dimensions_m": [
+      14.38,
+      12.41,
+      13.73
+    ],
+    "tris": {
+      "lod0": 3212,
+      "lod1": 1160,
+      "lod2": 608,
+      "col": 12,
+      "varB_lod0": 1724
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_03_qilou_arcade_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_03_qilou_arcade_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_03_qilou_arcade_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_03_qilou_arcade_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_03_qilou_arcade_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_04_oldtown_shop",
+    "name": "老城区临街商铺",
+    "group": "Commercial",
+    "dimensions_m": [
+      16.16,
+      12.38,
+      16.26
+    ],
+    "tris": {
+      "lod0": 3900,
+      "lod1": 2276,
+      "lod2": 24,
+      "col": 12,
+      "varB_lod0": 3840
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_04_oldtown_shop_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_04_oldtown_shop_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_04_oldtown_shop_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_04_oldtown_shop_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_04_oldtown_shop_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_05_modern_seaview",
+    "name": "现代海景公寓",
+    "group": "Residential",
+    "dimensions_m": [
+      26.2,
+      16.4,
+      48.16
+    ],
+    "tris": {
+      "lod0": 2696,
+      "lod1": 980,
+      "lod2": 60,
+      "col": 12,
+      "varB_lod0": 2096
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_05_modern_seaview_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_05_modern_seaview_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_05_modern_seaview_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_05_modern_seaview_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_05_modern_seaview_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_06_tropical_resort",
+    "name": "热带度假酒店",
+    "group": "Hospitality",
+    "dimensions_m": [
+      36.2,
+      22.5,
+      30.02
+    ],
+    "tris": {
+      "lod0": 5408,
+      "lod1": 4148,
+      "lod2": 620,
+      "col": 12,
+      "varB_lod0": 3356
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_06_tropical_resort_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_06_tropical_resort_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_06_tropical_resort_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_06_tropical_resort_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_06_tropical_resort_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_07_highrise_res",
+    "name": "高层住宅",
+    "group": "Residential",
+    "dimensions_m": [
+      26.65,
+      17.18,
+      60.25
+    ],
+    "tris": {
+      "lod0": 4800,
+      "lod1": 3780,
+      "lod2": 60,
+      "col": 12,
+      "varB_lod0": 3960
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_07_highrise_res_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_07_highrise_res_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_07_highrise_res_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_07_highrise_res_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_07_highrise_res_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_08_commercial_mall",
+    "name": "商业综合体",
+    "group": "Commercial",
+    "dimensions_m": [
+      34.4,
+      26.6,
+      23.3
+    ],
+    "tris": {
+      "lod0": 456,
+      "lod1": 228,
+      "lod2": 60,
+      "col": 12,
+      "varB_lod0": 444
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_08_commercial_mall_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_08_commercial_mall_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_08_commercial_mall_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_08_commercial_mall_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_08_commercial_mall_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_09_glass_office",
+    "name": "玻璃幕墙办公楼",
+    "group": "Office",
+    "dimensions_m": [
+      24.52,
+      19.96,
+      51.89
+    ],
+    "tris": {
+      "lod0": 792,
+      "lod1": 312,
+      "lod2": 168,
+      "col": 12,
+      "varB_lod0": 708
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_09_glass_office_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_09_glass_office_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_09_glass_office_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_09_glass_office_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_09_glass_office_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_10_public_campus",
+    "name": "公共建筑及校园",
+    "group": "Civic",
+    "dimensions_m": [
+      32.6,
+      15.4,
+      17.42
+    ],
+    "tris": {
+      "lod0": 1896,
+      "lod1": 456,
+      "lod2": 312,
+      "col": 12,
+      "varB_lod0": 1092
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_10_public_campus_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_10_public_campus_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_10_public_campus_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_10_public_campus_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_10_public_campus_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_11_tropical_villa",
+    "name": "热带低层别墅",
+    "group": "Residential",
+    "dimensions_m": [
+      14.4,
+      13.2,
+      10.42
+    ],
+    "tris": {
+      "lod0": 408,
+      "lod1": 288,
+      "lod2": 192,
+      "col": 12,
+      "varB_lod0": 504
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_11_tropical_villa_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_11_tropical_villa_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_11_tropical_villa_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_11_tropical_villa_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_11_tropical_villa_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  },
+  {
+    "id": "arch_12_coastal_pavilion",
+    "name": "滨海特色建筑",
+    "group": "Coastal",
+    "dimensions_m": [
+      24.77,
+      15.69,
+      7.3
+    ],
+    "tris": {
+      "lod0": 1320,
+      "lod1": 732,
+      "lod2": 684,
+      "col": 12,
+      "varB_lod0": 1176
+    },
+    "glb_lod0": "assets/glb/archetypes/arch_12_coastal_pavilion_lod0.glb",
+    "glb_lod1": "assets/glb/archetypes/arch_12_coastal_pavilion_lod1.glb",
+    "glb_lod2": "assets/glb/archetypes/arch_12_coastal_pavilion_lod2.glb",
+    "glb_col": "assets/glb/collision/arch_12_coastal_pavilion_col.glb",
+    "glb_varB": "assets/glb/archetypes/arch_12_coastal_pavilion_varB_lod0.glb",
+    "blend": "assets/blend/sanya_archetypes_v3.blend"
+  }
+]

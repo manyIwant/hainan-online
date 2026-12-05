@@ -1,272 +1,1079 @@
 {
-  "schema_version": "1.0.0",
-  "city_id": "sanya",
-  "generator": "CITY FORGE v2 (Blender 4.2.23 LTS)",
-  "total_registered_assets": 16,
+  "schema_version": "3.0.0",
+  "project": "HAINAN ONLINE · CITY FORGE V3",
+  "city": "Sanya, Hainan",
+  "coordinate_system": "EPSG:32649 local meters centered at (18.2450N, 109.5050E)",
+  "total_registered_assets": 85,
+  "categories": {
+    "Archetypes": 24,
+    "Flora V3": 10,
+    "Landmarks": 6,
+    "Modular Kit": 25,
+    "Showcases": 2,
+    "Street Kit": 18
+  },
   "assets": [
     {
-      "asset_id": "sanya_coconut_tall",
-      "category": "tropical_flora",
-      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 4328,
-        "lod1": 873,
-        "lod2": 441
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_coconut_tall_lod0.glb",
-        "lod1": "assets/glb/assets/sanya_coconut_tall_lod1.glb",
-        "lod2": "assets/glb/assets/sanya_coconut_tall_lod2.glb"
-      },
-      "blend_source": "assets/blend/sanya_flora_library.blend"
+      "id": "phoenix_island_ensemble_v3",
+      "name": "凤凰岛五塔地标建筑群 V3",
+      "category": "Landmarks",
+      "group": "Phoenix Island",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "source": "Curve-Lofted Spline Towers + Cruise Terminal + Marina",
+      "blend": "assets/blend/sanya_phoenix_v3.blend",
+      "glb_lod0": "assets/glb/landmarks/phoenix_island_towers_lod0.glb",
+      "glb_lod1": "assets/glb/landmarks/phoenix_island_towers_lod1.glb",
+      "glb_lod2": "assets/glb/landmarks/phoenix_island_towers_lod2.glb",
+      "glb_col": "assets/glb/collision/phoenix_island_towers_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/phoenix_v2_lod0.glb",
+      "ref_photo": "renders/ref_photos/phoenix_island_real.jpg",
+      "ref_caption": "Sanya Phoenix Island Real Photo (Wikimedia CC0)",
+      "size_kb": 1153.3
     },
     {
-      "asset_id": "sanya_coconut_mid",
-      "category": "tropical_flora",
-      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 3764,
-        "lod1": 819,
-        "lod2": 441
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_coconut_mid_lod0.glb",
-        "lod1": "assets/glb/assets/sanya_coconut_mid_lod1.glb",
-        "lod2": "assets/glb/assets/sanya_coconut_mid_lod2.glb"
-      },
-      "blend_source": "assets/blend/sanya_flora_library.blend"
+      "id": "sanya_phoenix_tower_01_oceandream",
+      "name": "PhoenixV3_T01_OceanDream",
+      "category": "Landmarks",
+      "group": "Phoenix Tower",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "source": "8-Station Cubic Spline Tower (28F, 99.8m)",
+      "blend": "assets/blend/sanya_phoenix_v3.blend",
+      "glb_lod0": "assets/glb/landmarks/sanya_phoenix_tower_01_oceandream_lod0.glb",
+      "glb_lod1": "assets/glb/landmarks/sanya_phoenix_tower_01_oceandream_lod1.glb",
+      "glb_lod2": "assets/glb/landmarks/sanya_phoenix_tower_01_oceandream_lod2.glb",
+      "glb_col": "assets/glb/collision/sanya_phoenix_tower_01_oceandream_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/phoenix_v2_lod0.glb",
+      "ref_photo": "renders/ref_photos/phoenix_island_real.jpg",
+      "ref_caption": "Phoenix Island Real MAD Towers (Wikimedia CC0)",
+      "size_kb": 309.5
     },
     {
-      "asset_id": "sanya_coconut_young",
-      "category": "tropical_flora",
-      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 3248,
-        "lod1": 765,
-        "lod2": 387
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_coconut_young_lod0.glb",
-        "lod1": "assets/glb/assets/sanya_coconut_young_lod1.glb",
-        "lod2": "assets/glb/assets/sanya_coconut_young_lod2.glb"
-      },
-      "blend_source": "assets/blend/sanya_flora_library.blend"
+      "id": "sanya_phoenix_tower_02_oceanstar",
+      "name": "PhoenixV3_T02_OceanStar",
+      "category": "Landmarks",
+      "group": "Phoenix Tower",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "source": "8-Station Cubic Spline Tower (27F, 96.4m)",
+      "blend": "assets/blend/sanya_phoenix_v3.blend",
+      "glb_lod0": "assets/glb/landmarks/sanya_phoenix_tower_02_oceanstar_lod0.glb",
+      "glb_lod1": "assets/glb/landmarks/sanya_phoenix_tower_02_oceanstar_lod1.glb",
+      "glb_lod2": "assets/glb/landmarks/sanya_phoenix_tower_02_oceanstar_lod2.glb",
+      "glb_col": "assets/glb/collision/sanya_phoenix_tower_02_oceanstar_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/phoenix_v2_lod0.glb",
+      "ref_photo": "renders/ref_photos/phoenix_island_real.jpg",
+      "ref_caption": "Phoenix Island Real MAD Towers (Wikimedia CC0)",
+      "size_kb": 302.6
     },
     {
-      "asset_id": "sanya_banyan_tree",
-      "category": "tropical_flora",
-      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 4580,
-        "lod1": 940,
-        "lod2": 940
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_banyan_tree_lod0.glb",
-        "lod1": "assets/glb/assets/sanya_banyan_tree_lod1.glb",
-        "lod2": "assets/glb/assets/sanya_banyan_tree_lod2.glb"
-      },
-      "blend_source": "assets/blend/sanya_flora_library.blend"
+      "id": "sanya_phoenix_tower_03_oceanmoon",
+      "name": "PhoenixV3_T03_OceanMoon",
+      "category": "Landmarks",
+      "group": "Phoenix Tower",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "source": "8-Station Cubic Spline Tower (26F, 94.5m)",
+      "blend": "assets/blend/sanya_phoenix_v3.blend",
+      "glb_lod0": "assets/glb/landmarks/sanya_phoenix_tower_03_oceanmoon_lod0.glb",
+      "glb_lod1": "assets/glb/landmarks/sanya_phoenix_tower_03_oceanmoon_lod1.glb",
+      "glb_lod2": "assets/glb/landmarks/sanya_phoenix_tower_03_oceanmoon_lod2.glb",
+      "glb_col": "assets/glb/collision/sanya_phoenix_tower_03_oceanmoon_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/phoenix_v2_lod0.glb",
+      "ref_photo": "renders/ref_photos/phoenix_island_real.jpg",
+      "ref_caption": "Phoenix Island Real MAD Towers (Wikimedia CC0)",
+      "size_kb": 294.6
     },
     {
-      "asset_id": "sanya_bougainvillea",
-      "category": "tropical_flora",
-      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 624,
-        "lod1": 244,
-        "lod2": 244
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_bougainvillea_lod0.glb",
-        "lod1": "assets/glb/assets/sanya_bougainvillea_lod1.glb",
-        "lod2": "assets/glb/assets/sanya_bougainvillea_lod2.glb"
-      },
-      "blend_source": "assets/blend/sanya_flora_library.blend"
+      "id": "sanya_phoenix_tower_04_oceansun",
+      "name": "PhoenixV3_T04_OceanSun",
+      "category": "Landmarks",
+      "group": "Phoenix Tower",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "source": "8-Station Cubic Spline Tower (25F, 91.8m)",
+      "blend": "assets/blend/sanya_phoenix_v3.blend",
+      "glb_lod0": "assets/glb/landmarks/sanya_phoenix_tower_04_oceansun_lod0.glb",
+      "glb_lod1": "assets/glb/landmarks/sanya_phoenix_tower_04_oceansun_lod1.glb",
+      "glb_lod2": "assets/glb/landmarks/sanya_phoenix_tower_04_oceansun_lod2.glb",
+      "glb_col": "assets/glb/collision/sanya_phoenix_tower_04_oceansun_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/phoenix_v2_lod0.glb",
+      "ref_photo": "renders/ref_photos/phoenix_island_real.jpg",
+      "ref_caption": "Phoenix Island Real MAD Towers (Wikimedia CC0)",
+      "size_kb": 286.3
     },
     {
-      "asset_id": "sanya_coastal_boulder",
-      "category": "tropical_flora",
-      "source": "CITY FORGE Procedural 3D Botanical Generator (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Bark/Rock PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 320
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_coastal_boulder_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_flora_library.blend"
+      "id": "sanya_phoenix_tower_05_oceansky",
+      "name": "PhoenixV3_T05_OceanSky",
+      "category": "Landmarks",
+      "group": "Phoenix Tower",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "source": "8-Station Cubic Spline Tower (24F, 89.2m)",
+      "blend": "assets/blend/sanya_phoenix_v3.blend",
+      "glb_lod0": "assets/glb/landmarks/sanya_phoenix_tower_05_oceansky_lod0.glb",
+      "glb_lod1": "assets/glb/landmarks/sanya_phoenix_tower_05_oceansky_lod1.glb",
+      "glb_lod2": "assets/glb/landmarks/sanya_phoenix_tower_05_oceansky_lod2.glb",
+      "glb_col": "assets/glb/collision/sanya_phoenix_tower_05_oceansky_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/phoenix_v2_lod0.glb",
+      "ref_photo": "renders/ref_photos/phoenix_island_real.jpg",
+      "ref_caption": "Phoenix Island Real MAD Towers (Wikimedia CC0)",
+      "size_kb": 282.2
     },
     {
-      "asset_id": "sanya_streetlight_twin",
-      "category": "street_furniture",
-      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 316
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_streetlight_twin_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_street_kit.blend"
+      "id": "showcase_a_coconut_corridor",
+      "name": "样板段A · 椰梦长廊滨海样板段",
+      "category": "Showcases",
+      "group": "Continuous Corridor",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_showcase_v3.blend",
+      "glb_lod0": "assets/glb/showcase_v3/coconut_corridor_v3.glb",
+      "ref_photo": "renders/v2_ref_photos/sanya_coconut_corridor_real.jpg",
+      "ref_caption": "Sanya Bay Coconut Dream Corridor (Wikimedia CC0)",
+      "size_kb": 2424.8
     },
     {
-      "asset_id": "sanya_bus_shelter",
-      "category": "street_furniture",
-      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 412
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_bus_shelter_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_street_kit.blend"
+      "id": "showcase_b_jiefang_oldtown",
+      "name": "样板段B · 解放路老城区样板段",
+      "category": "Showcases",
+      "group": "Continuous Corridor",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_showcase_v3.blend",
+      "glb_lod0": "assets/glb/showcase_v3/jiefang_oldtown_v3.glb",
+      "ref_caption": "Sanya Urban Street & Skyline (Wikimedia CC0)",
+      "size_kb": 2126.7
     },
     {
-      "asset_id": "sanya_traffic_signal",
-      "category": "street_furniture",
-      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 268
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_traffic_signal_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_street_kit.blend"
+      "id": "arch_01_old_multistory",
+      "name": "老旧多层住宅",
+      "category": "Archetypes",
+      "group": "Residential",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_01_old_multistory_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_01_old_multistory_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_01_old_multistory_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_01_old_multistory_col.glb",
+      "size_kb": 384.9
     },
     {
-      "asset_id": "sanya_beach_pavilion",
-      "category": "street_furniture",
-      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 492
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_beach_pavilion_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_street_kit.blend"
+      "id": "arch_01_old_multistory_varB",
+      "name": "老旧多层住宅 (变体B)",
+      "category": "Archetypes",
+      "group": "Residential · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_01_old_multistory_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_01_old_multistory_col.glb",
+      "size_kb": 371.4
     },
     {
-      "asset_id": "sanya_coastal_bench",
-      "category": "street_furniture",
-      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 120
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_coastal_bench_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_street_kit.blend"
+      "id": "arch_02_urban_village",
+      "name": "城中村自建房",
+      "category": "Archetypes",
+      "group": "Residential",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_02_urban_village_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_02_urban_village_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_02_urban_village_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_02_urban_village_col.glb",
+      "size_kb": 179.3
     },
     {
-      "asset_id": "sanya_road_guardrail",
-      "category": "street_furniture",
-      "source": "CITY FORGE Modular Street Kit (Blender 4.2)",
-      "license": "MIT (Geometry) + CC0 1.0 (Poly Haven Wood/Stone PBR)",
-      "instanced": true,
-      "triangles": {
-        "lod0": 180
-      },
-      "glb": {
-        "lod0": "assets/glb/assets/sanya_road_guardrail_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_street_kit.blend"
+      "id": "arch_02_urban_village_varB",
+      "name": "城中村自建房 (变体B)",
+      "category": "Archetypes",
+      "group": "Residential · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_02_urban_village_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_02_urban_village_col.glb",
+      "size_kb": 171.7
     },
     {
-      "asset_id": "sanya_landmark_phoenix_island",
-      "name_zh": "凤凰岛五栋标志性异形建筑群与邮轮码头",
-      "category": "hero_landmark",
-      "coordinates_wgs84": [
-        109.4898,
-        18.2416
-      ],
-      "height_provenance": "verified_architectural_spec (99.8m, 28F, MAD Architects)",
-      "source": "CITY FORGE Handcrafted Landmark (Blender 4.2)",
-      "license": "MIT",
-      "triangles": {
-        "lod0": 62826,
-        "lod1": 16666
-      },
-      "glb": {
-        "lod0": "assets/glb/landmarks/phoenix_island_towers_lod0.glb",
-        "lod1": "assets/glb/landmarks/phoenix_island_towers_lod1.glb"
-      },
-      "blend_source": "assets/blend/sanya_landmarks.blend"
+      "id": "arch_03_qilou_arcade",
+      "name": "热带骑楼商业",
+      "category": "Archetypes",
+      "group": "Heritage",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_03_qilou_arcade_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_03_qilou_arcade_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_03_qilou_arcade_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_03_qilou_arcade_col.glb",
+      "size_kb": 273.1
     },
     {
-      "asset_id": "sanya_landmark_phoenix_bridge",
-      "name_zh": "凤凰岛大桥（三亚湾大桥）",
-      "category": "hero_landmark",
-      "coordinates_wgs84": [
-        109.4953,
-        18.2462
-      ],
-      "osm_ref": "way/145743176",
-      "source": "CITY FORGE Handcrafted Marine Arch Bridge",
-      "license": "MIT",
-      "triangles": {
-        "lod0": 1808
-      },
-      "glb": {
-        "lod0": "assets/glb/landmarks/phoenix_island_bridge_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_landmarks.blend"
+      "id": "arch_03_qilou_arcade_varB",
+      "name": "热带骑楼商业 (变体B)",
+      "category": "Archetypes",
+      "group": "Heritage · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_03_qilou_arcade_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_03_qilou_arcade_col.glb",
+      "size_kb": 243.5
     },
     {
-      "asset_id": "sanya_landmark_sanya_river_bridge",
-      "name_zh": "三亚河入海口典型拱桥",
-      "category": "hero_landmark",
-      "coordinates_wgs84": [
-        109.5028,
-        18.2396
-      ],
-      "source": "CITY FORGE Handcrafted Waterfront Arch Bridge",
-      "license": "MIT",
-      "triangles": {
-        "lod0": 1608
-      },
-      "glb": {
-        "lod0": "assets/glb/landmarks/sanya_river_bridge_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_landmarks.blend"
+      "id": "arch_04_oldtown_shop",
+      "name": "老城区临街商铺",
+      "category": "Archetypes",
+      "group": "Commercial",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_04_oldtown_shop_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_04_oldtown_shop_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_04_oldtown_shop_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_04_oldtown_shop_col.glb",
+      "size_kb": 183.4
     },
     {
-      "asset_id": "sanya_landmark_jiefang_qilou",
-      "name_zh": "解放路典型骑楼临街商业建筑",
-      "category": "hero_landmark",
-      "coordinates_wgs84": [
-        109.5011,
-        18.2435
-      ],
-      "source": "CITY FORGE Handcrafted Jiefang Qilou Shophouse",
-      "license": "MIT",
-      "triangles": {
-        "lod0": 2244
-      },
-      "glb": {
-        "lod0": "assets/glb/landmarks/jiefang_qilou_hero_lod0.glb"
-      },
-      "blend_source": "assets/blend/sanya_landmarks.blend"
+      "id": "arch_04_oldtown_shop_varB",
+      "name": "老城区临街商铺 (变体B)",
+      "category": "Archetypes",
+      "group": "Commercial · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_04_oldtown_shop_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_04_oldtown_shop_col.glb",
+      "size_kb": 183.1
+    },
+    {
+      "id": "arch_05_modern_seaview",
+      "name": "现代海景公寓",
+      "category": "Archetypes",
+      "group": "Residential",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_05_modern_seaview_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_05_modern_seaview_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_05_modern_seaview_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_05_modern_seaview_col.glb",
+      "size_kb": 346.3
+    },
+    {
+      "id": "arch_05_modern_seaview_varB",
+      "name": "现代海景公寓 (变体B)",
+      "category": "Archetypes",
+      "group": "Residential · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_05_modern_seaview_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_05_modern_seaview_col.glb",
+      "size_kb": 339.3
+    },
+    {
+      "id": "arch_06_tropical_resort",
+      "name": "热带度假酒店",
+      "category": "Archetypes",
+      "group": "Hospitality",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_06_tropical_resort_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_06_tropical_resort_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_06_tropical_resort_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_06_tropical_resort_col.glb",
+      "size_kb": 621.3
+    },
+    {
+      "id": "arch_06_tropical_resort_varB",
+      "name": "热带度假酒店 (变体B)",
+      "category": "Archetypes",
+      "group": "Hospitality · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_06_tropical_resort_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_06_tropical_resort_col.glb",
+      "size_kb": 589.0
+    },
+    {
+      "id": "arch_07_highrise_res",
+      "name": "高层住宅",
+      "category": "Archetypes",
+      "group": "Residential",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_07_highrise_res_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_07_highrise_res_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_07_highrise_res_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_07_highrise_res_col.glb",
+      "size_kb": 309.5
+    },
+    {
+      "id": "arch_07_highrise_res_varB",
+      "name": "高层住宅 (变体B)",
+      "category": "Archetypes",
+      "group": "Residential · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_07_highrise_res_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_07_highrise_res_col.glb",
+      "size_kb": 299.7
+    },
+    {
+      "id": "arch_08_commercial_mall",
+      "name": "商业综合体",
+      "category": "Archetypes",
+      "group": "Commercial",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_08_commercial_mall_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_08_commercial_mall_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_08_commercial_mall_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_08_commercial_mall_col.glb",
+      "size_kb": 62.4
+    },
+    {
+      "id": "arch_08_commercial_mall_varB",
+      "name": "商业综合体 (变体B)",
+      "category": "Archetypes",
+      "group": "Commercial · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_08_commercial_mall_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_08_commercial_mall_col.glb",
+      "size_kb": 62.3
+    },
+    {
+      "id": "arch_09_glass_office",
+      "name": "玻璃幕墙办公楼",
+      "category": "Archetypes",
+      "group": "Office",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_09_glass_office_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_09_glass_office_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_09_glass_office_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_09_glass_office_col.glb",
+      "size_kb": 259.5
+    },
+    {
+      "id": "arch_09_glass_office_varB",
+      "name": "玻璃幕墙办公楼 (变体B)",
+      "category": "Archetypes",
+      "group": "Office · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_09_glass_office_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_09_glass_office_col.glb",
+      "size_kb": 258.6
+    },
+    {
+      "id": "arch_10_public_campus",
+      "name": "公共建筑及校园",
+      "category": "Archetypes",
+      "group": "Civic",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_10_public_campus_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_10_public_campus_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_10_public_campus_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_10_public_campus_col.glb",
+      "size_kb": 356.1
+    },
+    {
+      "id": "arch_10_public_campus_varB",
+      "name": "公共建筑及校园 (变体B)",
+      "category": "Archetypes",
+      "group": "Civic · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_10_public_campus_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_10_public_campus_col.glb",
+      "size_kb": 345.8
+    },
+    {
+      "id": "arch_11_tropical_villa",
+      "name": "热带低层别墅",
+      "category": "Archetypes",
+      "group": "Residential",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_11_tropical_villa_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_11_tropical_villa_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_11_tropical_villa_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_11_tropical_villa_col.glb",
+      "size_kb": 539.9
+    },
+    {
+      "id": "arch_11_tropical_villa_varB",
+      "name": "热带低层别墅 (变体B)",
+      "category": "Archetypes",
+      "group": "Residential · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_11_tropical_villa_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_11_tropical_villa_col.glb",
+      "size_kb": 541.0
+    },
+    {
+      "id": "arch_12_coastal_pavilion",
+      "name": "滨海特色建筑",
+      "category": "Archetypes",
+      "group": "Coastal",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_12_coastal_pavilion_lod0.glb",
+      "glb_lod1": "assets/glb/archetypes/arch_12_coastal_pavilion_lod1.glb",
+      "glb_lod2": "assets/glb/archetypes/arch_12_coastal_pavilion_lod2.glb",
+      "glb_col": "assets/glb/collision/arch_12_coastal_pavilion_col.glb",
+      "size_kb": 284.1
+    },
+    {
+      "id": "arch_12_coastal_pavilion_varB",
+      "name": "滨海特色建筑 (变体B)",
+      "category": "Archetypes",
+      "group": "Coastal · VarB",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_archetypes_v3.blend",
+      "glb_lod0": "assets/glb/archetypes/arch_12_coastal_pavilion_varB_lod0.glb",
+      "glb_col": "assets/glb/collision/arch_12_coastal_pavilion_col.glb",
+      "size_kb": 282.4
+    },
+    {
+      "id": "mod_win_sliding",
+      "name": "推拉窗",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_win_sliding_lod0.glb",
+      "size_kb": 60.7
+    },
+    {
+      "id": "mod_win_casement",
+      "name": "平开窗",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_win_casement_lod0.glb",
+      "size_kb": 61.2
+    },
+    {
+      "id": "mod_win_aluminum",
+      "name": "铝合金三联窗",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_win_aluminum_lod0.glb",
+      "size_kb": 60.9
+    },
+    {
+      "id": "mod_win_floor_glass",
+      "name": "海景落地玻璃窗",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_win_floor_glass_lod0.glb",
+      "size_kb": 5.7
+    },
+    {
+      "id": "mod_win_security_grille",
+      "name": "不锈钢防盗网窗",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_win_security_grille_lod0.glb",
+      "size_kb": 12.8
+    },
+    {
+      "id": "mod_win_louver",
+      "name": "热带百叶窗",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_win_louver_lod0.glb",
+      "size_kb": 131.1
+    },
+    {
+      "id": "mod_door_shop_glass",
+      "name": "临街商铺玻璃门",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_door_shop_glass_lod0.glb",
+      "size_kb": 9.5
+    },
+    {
+      "id": "mod_door_roller_shutter",
+      "name": "商业波纹卷帘门",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_door_roller_shutter_lod0.glb",
+      "size_kb": 11.2
+    },
+    {
+      "id": "mod_door_lobby_entry",
+      "name": "住宅单元门头大门",
+      "category": "Modular Kit",
+      "group": "Doors & Windows",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_door_lobby_entry_lod0.glb",
+      "size_kb": 66.5
+    },
+    {
+      "id": "mod_balc_cantilever",
+      "name": "悬挑现代阳台",
+      "category": "Modular Kit",
+      "group": "Balconies",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_balc_cantilever_lod0.glb",
+      "size_kb": 61.0
+    },
+    {
+      "id": "mod_balc_metal_rail",
+      "name": "金属栏杆阳台",
+      "category": "Modular Kit",
+      "group": "Balconies",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_balc_metal_rail_lod0.glb",
+      "size_kb": 63.9
+    },
+    {
+      "id": "mod_balc_glass_rail",
+      "name": "玻璃栏杆海景阳台",
+      "category": "Modular Kit",
+      "group": "Balconies",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_balc_glass_rail_lod0.glb",
+      "size_kb": 128.4
+    },
+    {
+      "id": "mod_balc_enclosed",
+      "name": "封闭铝合金阳台",
+      "category": "Modular Kit",
+      "group": "Balconies",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_balc_enclosed_lod0.glb",
+      "size_kb": 62.5
+    },
+    {
+      "id": "mod_balc_corner",
+      "name": "转角 L 型阳台",
+      "category": "Modular Kit",
+      "group": "Balconies",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_balc_corner_lod0.glb",
+      "size_kb": 6.6
+    },
+    {
+      "id": "mod_balc_old_residential",
+      "name": "老式花格砖阳台",
+      "category": "Modular Kit",
+      "group": "Balconies",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_balc_old_residential_lod0.glb",
+      "size_kb": 85.8
+    },
+    {
+      "id": "mod_att_ac_unit",
+      "name": "空调外机与支架",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_ac_unit_lod0.glb",
+      "size_kb": 9.8
+    },
+    {
+      "id": "mod_att_drainpipe",
+      "name": "外墙 PVC 雨水管",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_drainpipe_lod0.glb",
+      "size_kb": 7.9
+    },
+    {
+      "id": "mod_att_sun_awning",
+      "name": "商铺折臂遮阳棚",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_sun_awning_lod0.glb",
+      "size_kb": 9.8
+    },
+    {
+      "id": "mod_att_rain_canopy",
+      "name": "不锈钢玻璃雨棚",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_rain_canopy_lod0.glb",
+      "size_kb": 6.7
+    },
+    {
+      "id": "mod_att_roof_tank",
+      "name": "屋顶不锈钢水箱",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_roof_tank_lod0.glb",
+      "size_kb": 12.7
+    },
+    {
+      "id": "mod_att_solar_heater",
+      "name": "真空管太阳能热水器",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_solar_heater_lod0.glb",
+      "size_kb": 17.3
+    },
+    {
+      "id": "mod_att_stair_penthouse",
+      "name": "屋顶楼梯机房",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_stair_penthouse_lod0.glb",
+      "size_kb": 62.8
+    },
+    {
+      "id": "mod_att_hvac_vent",
+      "name": "商业空调排风冷机",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_hvac_vent_lod0.glb",
+      "size_kb": 9.7
+    },
+    {
+      "id": "mod_att_shop_signboard",
+      "name": "立体发光商铺招牌",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_shop_signboard_lod0.glb",
+      "size_kb": 11.4
+    },
+    {
+      "id": "mod_att_facade_trim",
+      "name": "骑楼南洋山花檐口",
+      "category": "Modular Kit",
+      "group": "Attachments",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_modular_kit_v3.blend",
+      "glb_lod0": "assets/glb/modular/mod_att_facade_trim_lod0.glb",
+      "size_kb": 153.4
+    },
+    {
+      "id": "flora_coconut_tall",
+      "name": "高大成熟椰子树",
+      "category": "Flora V3",
+      "group": "Palm",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_coconut_tall_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_coconut_tall_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_coconut_tall_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_coconut_tall_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/coconut_v2_lod0.glb",
+      "size_kb": 266.9
+    },
+    {
+      "id": "flora_coconut_medium",
+      "name": "中龄海滨椰子树",
+      "category": "Flora V3",
+      "group": "Palm",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_coconut_medium_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_coconut_medium_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_coconut_medium_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_coconut_medium_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/coconut_v2_lod0.glb",
+      "size_kb": 259.7
+    },
+    {
+      "id": "flora_coconut_young",
+      "name": "幼龄低矮椰子树",
+      "category": "Flora V3",
+      "group": "Palm",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_coconut_young_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_coconut_young_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_coconut_young_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_coconut_young_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/coconut_v2_lod0.glb",
+      "size_kb": 248.5
+    },
+    {
+      "id": "flora_banyan_v3",
+      "name": "热带大榕树 V3",
+      "category": "Flora V3",
+      "group": "CanopyTree",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_banyan_v3_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_banyan_v3_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_banyan_v3_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_banyan_v3_col.glb",
+      "glb_v2_baseline": "assets/glb/baselines/banyan_v2_lod0.glb",
+      "size_kb": 409.1
+    },
+    {
+      "id": "flora_terminalia_mantaly",
+      "name": "小叶榄仁",
+      "category": "Flora V3",
+      "group": "StreetTree",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_terminalia_mantaly_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_terminalia_mantaly_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_terminalia_mantaly_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_terminalia_mantaly_col.glb",
+      "size_kb": 278.8
+    },
+    {
+      "id": "flora_royal_palm",
+      "name": "大王椰子",
+      "category": "Flora V3",
+      "group": "Palm",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_royal_palm_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_royal_palm_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_royal_palm_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_royal_palm_col.glb",
+      "size_kb": 101.7
+    },
+    {
+      "id": "flora_travelers_palm",
+      "name": "旅人蕉",
+      "category": "Flora V3",
+      "group": "Ornamental",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_travelers_palm_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_travelers_palm_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_travelers_palm_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_travelers_palm_col.glb",
+      "size_kb": 200.5
+    },
+    {
+      "id": "flora_areca_palm",
+      "name": "散尾葵",
+      "category": "Flora V3",
+      "group": "Ornamental",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_areca_palm_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_areca_palm_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_areca_palm_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_areca_palm_col.glb",
+      "size_kb": 57.5
+    },
+    {
+      "id": "flora_bougainvillea_v3",
+      "name": "三角梅花丛 V3",
+      "category": "Flora V3",
+      "group": "Shrub",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_bougainvillea_v3_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_bougainvillea_v3_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_bougainvillea_v3_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_bougainvillea_v3_col.glb",
+      "size_kb": 219.8
+    },
+    {
+      "id": "flora_coastal_shrub_rock",
+      "name": "滨海灌丛与礁石",
+      "category": "Flora V3",
+      "group": "Coastal",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_flora_v3.blend",
+      "glb_lod0": "assets/glb/flora_v3/flora_coastal_shrub_rock_lod0.glb",
+      "glb_lod1": "assets/glb/flora_v3/flora_coastal_shrub_rock_lod1.glb",
+      "glb_lod2": "assets/glb/flora_v3/flora_coastal_shrub_rock_lod2.glb",
+      "glb_col": "assets/glb/collision/flora_coastal_shrub_rock_col.glb",
+      "size_kb": 211.6
+    },
+    {
+      "id": "street_palm_lamp",
+      "name": "椰风双臂路灯",
+      "category": "Street Kit",
+      "group": "Lighting",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_palm_lamp_lod0.glb",
+      "size_kb": 62.9
+    },
+    {
+      "id": "street_traffic_light",
+      "name": "中国悬臂信号灯",
+      "category": "Street Kit",
+      "group": "Traffic",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_traffic_light_lod0.glb",
+      "size_kb": 15.3
+    },
+    {
+      "id": "street_bus_shelter",
+      "name": "三亚公交候车亭",
+      "category": "Street Kit",
+      "group": "Transit",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_bus_shelter_lod0.glb",
+      "size_kb": 76.3
+    },
+    {
+      "id": "street_coastal_bench",
+      "name": "滨海防腐木长椅",
+      "category": "Street Kit",
+      "group": "Seating",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_coastal_bench_lod0.glb",
+      "size_kb": 77.0
+    },
+    {
+      "id": "street_coastal_bollard",
+      "name": "滨海防撞警示柱",
+      "category": "Street Kit",
+      "group": "Safety",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_coastal_bollard_lod0.glb",
+      "size_kb": 59.6
+    },
+    {
+      "id": "street_beach_umbrella",
+      "name": "三亚湾茅草沙滩伞",
+      "category": "Street Kit",
+      "group": "Coastal",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_beach_umbrella_lod0.glb",
+      "size_kb": 211.3
+    },
+    {
+      "id": "street_cn_traffic_sign",
+      "name": "中国蓝底交通指示牌",
+      "category": "Street Kit",
+      "group": "Traffic",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_cn_traffic_sign_lod0.glb",
+      "size_kb": 9.0
+    },
+    {
+      "id": "street_curb_drain",
+      "name": "花岗岩路缘石与雨水口",
+      "category": "Street Kit",
+      "group": "RoadEdge",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_curb_drain_lod0.glb",
+      "size_kb": 232.5
+    },
+    {
+      "id": "street_tree_pit",
+      "name": "行道树池与镂空树箅",
+      "category": "Street Kit",
+      "group": "Landscape",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_tree_pit_lod0.glb",
+      "size_kb": 252.8
+    },
+    {
+      "id": "street_utility_cabinet",
+      "name": "市政配电通信交接箱",
+      "category": "Street Kit",
+      "group": "Utility",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_utility_cabinet_lod0.glb",
+      "size_kb": 61.9
+    },
+    {
+      "id": "street_fire_hydrant",
+      "name": "中国地上红色消火栓",
+      "category": "Street Kit",
+      "group": "Safety",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_fire_hydrant_lod0.glb",
+      "size_kb": 62.3
+    },
+    {
+      "id": "street_trash_bin_dual",
+      "name": "分类双桶垃圾箱",
+      "category": "Street Kit",
+      "group": "Sanitation",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_trash_bin_dual_lod0.glb",
+      "size_kb": 60.7
+    },
+    {
+      "id": "street_bike_rack",
+      "name": "共享单车停放架",
+      "category": "Street Kit",
+      "group": "Transit",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_bike_rack_lod0.glb",
+      "size_kb": 9.1
+    },
+    {
+      "id": "street_shop_canopy",
+      "name": "临街折叠遮阳棚",
+      "category": "Street Kit",
+      "group": "Commercial",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_shop_canopy_lod0.glb",
+      "size_kb": 5.8
+    },
+    {
+      "id": "street_planter_box",
+      "name": "市政石材花箱",
+      "category": "Street Kit",
+      "group": "Landscape",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_planter_box_lod0.glb",
+      "size_kb": 128.1
+    },
+    {
+      "id": "street_boardwalk_railing",
+      "name": "滨海木栈道护栏",
+      "category": "Street Kit",
+      "group": "Coastal",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_boardwalk_railing_lod0.glb",
+      "size_kb": 75.8
+    },
+    {
+      "id": "street_parking_barrier",
+      "name": "智能小区道闸栏杆",
+      "category": "Street Kit",
+      "group": "Traffic",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_parking_barrier_lod0.glb",
+      "size_kb": 5.5
+    },
+    {
+      "id": "street_bus_stop_pole",
+      "name": "老城区公交站牌柱",
+      "category": "Street Kit",
+      "group": "Transit",
+      "version": "V3",
+      "license": "Self-Authored (CITY FORGE V3)",
+      "blend": "assets/blend/sanya_street_v3.blend",
+      "glb_lod0": "assets/glb/street_v3/street_bus_stop_pole_lod0.glb",
+      "size_kb": 6.5
     }
   ]
 }
