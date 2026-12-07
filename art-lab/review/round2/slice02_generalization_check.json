@@ -1,0 +1,43 @@
+{
+  "slice_id": "sanya_jiefang_oldtown_slice_02_validation",
+  "bounds_enu_m": {
+    "e_min": 250.0,
+    "e_max": 650.0,
+    "n_min": -250.0,
+    "n_max": 50.0
+  },
+  "bounds_gltf_m": {
+    "x_min": 250.0,
+    "x_max": 650.0,
+    "z_min": -50.0,
+    "z_max": 250.0
+  },
+  "disjoint_from_slice_01": true,
+  "core_buildings_extracted": 75,
+  "roads_extracted": 8,
+  "sample_road_names": [
+    "红旗街",
+    "胜利路",
+    "解放路",
+    "跃进街"
+  ],
+  "spatial_chunks_200x150m": {
+    "s02_1_0": 19,
+    "s02_0_1": 14,
+    "s02_0_0": 15,
+    "s02_1_1": 27
+  },
+  "archetype_distribution": {
+    "seaview_tower": 2,
+    "tropical_midrise_hotel": 5,
+    "qilou_arcade": 31,
+    "selfbuilt_shophouse": 37
+  },
+  "palette_distribution": {
+    "coastal_offwhite": 2,
+    "cream_stucco": 5,
+    "ochre_oldtown": 31,
+    "weathered_tile": 37
+  },
+  "generalization_pass": true
+}

@@ -1,9 +1,9 @@
 # HAINAN ONLINE · Art Direction Lab 持久化项目交接文档（HANDOVER）
 
-> **当前阶段**：`云端迁移交接检查点（Round 0 & Round 1 已完成；Round 2 完成 R2.1 GIS/分块、R2.2 资产/纹理/Blender离线渲染及 R2.3 部分实时底座，其余实时城市集成待云端续接）`  
-> **Git 分支 / 远端**：`art-direction-lab` → `https://github.com/manyIwant/hainan-online.git`（`main` 保持在 `155a9ad` 未改动）  
+> **当前阶段**：`Round 2 全面建设完成 · 云端视觉/功能/稳定性验收通过（Cloud Gate H2: PASS · 4.05/5.0），待本地 Apple M5 实机性能签字`  
+> **Git 分支 / 远端**：`art-direction-lab` → `https://github.com/manyIwant/hainan-online.git`（`main` 保持在 `155a9ad` 未改动；正式目录 `runtime/`、`city_forge/`、`assets/`、`data/` 保持未改动）  
 > **最后更新**：2026-12-07  
-> **原则**：本文档为单一权威交接源。任何云端或本地新会话接管时，请直接读取本文档、[`ROUND_LOG.md`](docs/ROUND_LOG.md)、[`AD_REVIEW_REPORT.md`](review/round1/AD_REVIEW_REPORT.md) 与 [`UNIFIED_ART_DIRECTION.md`](review/round1/UNIFIED_ART_DIRECTION.md) 恢复工作，无需重复执行 Round 1 或 R2.1–R2.2。
+> **原则**：本文档为单一权威交接源。任何云端或本地新会话接管时，请直接读取本文档、[`ROUND_LOG.md`](docs/ROUND_LOG.md)、[`R2_AD_REVIEW_REPORT.md`](review/round2/R2_AD_REVIEW_REPORT.md)、[`R2_PERF_REPORT.md`](review/round2/R2_PERF_REPORT.md) 与 [`EXPANSION_PLAN_SANYA.md`](review/round2/EXPANSION_PLAN_SANYA.md)。
 
 ---
 
@@ -12,94 +12,68 @@
 | 阶段 / 模块 | 状态 | 产物与说明 |
 |---|---|---|
 | **Round 0**（基建、参考图、Parity、V1 基线） | **DONE** | `art-lab/review/round0/{parity_board,parity_std_board,v1_baseline_board}.png`，18 张 Wikimedia 参考照（`refs/photos/PROVENANCE.json`），统一校准 `THREE.AgXToneMapping @ exposure=0.90` |
-| **Round 1 · 实验 A–E（15 套方案）** | **DONE** | 135 PNG、36 MP4（A–D 各 6×20s + E 补齐 12×10s `walk_*.mp4`）、83 JSON（80 份实机性能 + 3 份照片匹配误差）、15 份 `README.md`、29 个 GLB、36 张纹理/图集 |
-| **Round 1 · 正式总评审板与本地入口** | **DONE** | `art-lab/review/round1/board_*.png`（9 张高清评审板）、`art-lab/realtime/review.html`（`src/review.ts` + `review/round1/manifest.json`） |
-| **Round 1 · 独立 AD (H1) 评审与统一方向** | **DONE** | `art-lab/review/round1/AD_REVIEW_REPORT.md`、`art-lab/review/round1/UNIFIED_ART_DIRECTION.md` |
-| **Round 2 · R2.1 GIS 管线与空间分块** | **DONE** | `art-lab/pipeline/city_pipeline.py`、`art-lab/round2/data/city_manifest.json`（47 核心建筑、668 外围建筑、18 条道路、10 条人行道、436 植被实例、281 城市家具、97 路面贴花）、`terrain_and_sdf.json`、`chunks/chunk_0..7.json`、`art-lab/cameras/R2.json` |
-| **Round 2 · R2.2 程序纹理、3D 资产套件与 Blender 离线切片** | **DONE** | `art-lab/tools/gen_r2_textures.mjs` 生成 14 张原研程序化纹理（中文招牌/商铺图集、LOD1 立面 WebP 图集、榕树/榄仁/蕨类与三角梅叶簇、纯树皮与法线）；`art-lab/blender/r2_{flora_kit,urban_kit,city_scene}.py` 生成 10 个植被 meshopt GLB（`round2/assets/glb/flora/`）、11 个城市设施 meshopt GLB（`round2/assets/glb/urban/`）、3 份 `.blend` 源文件（`r2_flora_kit.blend`, `r2_urban_kit.blend`, `sanya_r2_slice.blend`）、`round2/PROVENANCE.json` 及 5 张离线 Cycles 验证渲染（`out/round2/`） |
-| **Round 2 · R2.3 实时城市模块（部分）** | **IN PROGRESS (3/8)** | 已完成并通过 `npx tsc --noEmit` 校验：`art-lab/realtime/src/city/{types.ts,materials.ts,atmosphere.ts}` |
-| **Round 2 · 尚未完成的实时城市集成（已按指令暂停于此）** | **PENDING (NEXT)** | 见下方第 2 节清单（R2.3 剩余场景模块、R2.4 交互模式与碰撞、R2.5 采图录像与 AD Gate H2 验收、R2.6 三亚全域扩张规划与评审页集成） |
+| **Round 1 · 实验 A–E（15 套方案）** | **DONE** | 135 PNG、36 MP4、83 JSON、15 份 `README.md`、29 个 GLB、36 张纹理/图集、9 张正式评审板、`AD_REVIEW_REPORT.md`、`UNIFIED_ART_DIRECTION.md` |
+| **Round 2 · R2.1 GIS 管线与空间分块** | **DONE** | `art-lab/pipeline/city_pipeline.py`、`art-lab/round2/data/city_manifest.json`（47 核心建筑、668 外围建筑、18 道路、10 人行道、436 植被、281 街道家具、97 路面贴花）、`terrain_and_sdf.json`、`chunks/chunk_0..7.json`、`art-lab/cameras/R2.json` |
+| **Round 2 · R2.2 资产体系与 WebP 瘦身** | **DONE** | 修复 10 个植被 GLB 树干/树叶分离材质；重制 7 材质三厢流线轿车 `r2_sedan.glb`；将 23 张运行期 PNG 转为 WebP（`7.58 MB → 1.45 MB`，首载由 `24.44 MB` 降至 **`18.33 MB`**，原 PNG 完整保留），完整登记于 `art-lab/round2/PROVENANCE.json` |
+| **Round 2 · R2.3 & R2.4 统一实时城市引擎** | **DONE** | `art-lab/realtime/city.html` 及 `src/city/{types,materials,atmosphere,terrain,ocean,buildings,floraAndStreet,chunkManager,controls}.ts` + `src/cityMain.ts`；支持步行/驾驶/自由/航拍 4 模式、建筑 AABB 与海岸线碰撞、6 机位书签、3 连续路线、24h 太阳轨迹与 5 天气实时切换；已修复 CSM 链式注入、Meshopt 反量化、5 桶 O(1) PMREM 缓存、`overcast` 着色器重编译与 `post_rain` 平面水洼 WebGL2 反馈环；`npx tsc --noEmit` & `npm run build` 均 0 错误通过 |
+| **Round 2 · R2.5 采图、录像、功能压测与独立 AD Gate H2** | **DONE（云端 PASS）** | 经 Iter 1 → 2 → 3 闭环，独立 AD 子 Agent 复审 **Cloud Visual Gate H2: PASS (`4.05 / 5.0`)**；20 视角全天候遥测满足 Draw Calls `101–176 ≤ 220/320`、Tris `637k–1.17M ≤ 1.5M`、VRAM `266 MB ≤ 350 MB`、Transfer `18.33 MB ≤ 25 MB`、`0` 错误；9/9 功能/碰撞/连续性/LOD/60s Soak 稳定性全通过；4 张高清评审板（`review/round2/board_r2_*.png`）、3 段连续 HD 录像（`out/round2/videos/*.mp4`）、`R2_AD_REVIEW_REPORT.md` 与 `R2_PERF_REPORT.md` 均已落盘 |
+| **Round 2 · R2.6 泛化验证、全域扩张规划与评审门户** | **DONE** | `art-lab/pipeline/validate_slice_generalization.py` 在不重叠街区 Slice 02 验证通过（`75` 建筑、`8` 道路、`4` Chunk，`slice02_generalization_check.json`）；撰写 `EXPANSION_PLAN_SANYA.md`；`art-lab/realtime/review.html` 增设「Round 2 · 统一城市切片」主推页签 |
+| **本地 Apple M5 实机 Gate H2 最终性能签字** | **PENDING（待本地实机执行）** | 云端采用 SwiftShader CPU 软渲染，诚实未伪造 M5 帧率；待本地 Apple M5 运行 `node art-lab/tools/verify_r2_local_m5.mjs` 确认 `frame p95 ≤ 16.7ms` & `GPU p95 ≤ 12.0ms` 后再解锁向正式工程目录迁移 |
 
 ---
 
-## 2. 尚未完成的实时城市集成任务（云端续接清单）
+## 2. 本地 Apple M5 实机验收与 Round 3 续接清单
 
-接管后直接按以下顺序继续 Round 2（**不要修改 `main` / 正式目录 `runtime/` / `city_forge/` / `assets/` / `data/`**，直至 Gate H2 通过）：
+**严禁在本地 Apple M5 实机 Gate H2 签字通过前修改 `main` 或覆盖正式目录 `runtime/`、`city_forge/`、`assets/`、`data/`。**
 
-1. **R2.3 剩余实时场景构建模块**：
-   - `art-lab/realtime/src/city/ocean.ts`（C1 主体水体 + `y < 25m` 视高门控 C2 近岸焦散波浪 + 海天高度雾连续过渡）
-   - `art-lab/realtime/src/city/buildings.ts`（LOD0 核心骑楼/自建房/商业住宅实几何 + 中文招牌/商铺图集 + LOD1 WebP 建筑合批 + 外围剪影/天际线）
-   - `art-lab/realtime/src/city/floraAndStreet.ts`（椰树/榕树/榄仁/灌木实例化渲染、花岗岩树池、道路与人行道连续网格、路面贴花与 11 类城市家具实例化）
-   - `art-lab/realtime/src/city/chunkManager.ts`（基于 `chunks/chunk_0..7.json` 的空间分块加载、可见性管理与 LOD 平滑切换）
-   - `art-lab/realtime/src/city/controls.ts`（多模式控制器：步行 / 驾驶 / 自由 / 航拍）
-   - `art-lab/realtime/src/cityMain.ts`、`art-lab/realtime/city.html` 并在 `art-lab/realtime/vite.config.ts` 注册 `city` 多页入口
-2. **R2.4 可进入城市与连续状态系统**：
-   - 第一人称自由步行（`WASD`）、自由驾驶、第三人称/自由摄影机、航拍预设；
-   - 昼夜 24h 连续变化与 5 种天气状态（`sunny` / `overcast` / `dusk` / `post_rain` / `night`）；
-   - 建筑轮廓与地形高度碰撞，从街道穿过商铺、滨海大道直达海边并远眺凤凰岛的连续体验（无场景切换）。
-3. **R2.5 实机采图、录像、稳定性压测与 AD Gate H2**：
-   - 4 相机（`walk_street` / `walk_coast` / `drive_boulevard` / `aerial_slice`）× 5 时段天气 = 20 张实时 PNG + `*.metrics.json`；
-   - 3 段连续实机录像（`walk_street_to_beach.mp4`、`drive_boulevard.mp4`、`aerial_sunset.mp4`）；
-   - 60 秒连续漫游内存/帧率稳定性压测（`art-lab/tools/soak_r2.mjs`）；
-   - 生成 Round 2 高清评审板、`art-lab/review/round2/R2_PERF_REPORT.md` 与 `art-lab/review/round2/R2_AD_REVIEW_REPORT.md`。
-4. **R2.6 规模化扩张方案与评审门户更新**：
-   - 撰写 `art-lab/review/round2/EXPANSION_PLAN_SANYA.md`（从 400m×300m 向三亚全域扩张的 GIS/分块/LOD/内存管线路线）；
-   - 在 `art-lab/realtime/review.html` / `src/review.ts` 增加 Round 2 评审页签。
-
----
-
-## 3. Git 检查点、安全性、许可证与文件体量审计
-
-- **仓库与分支**：`origin` = `https://github.com/manyIwant/hainan-online.git`，开发分支 `art-direction-lab`，`main` 保持在 `155a9ad` 未改动、未强推。
-- **Git 提交链（`art-direction-lab`）**：
-  1. `6a5e736`：`art-lab: round0 infrastructure + V1 baseline`
-  2. `e500efc`：`art-lab: P0 uncapped perf, meshopt, standard lighting`
-  3. `3a8faa2`：`art-lab: checkpoint recovered Round 1 A-E sources, assets, metrics, and inventory`
-  4. `d03cf93`：`art-lab: complete Experiment E walk videos, READMEs, and refreshed Round 1 inventory`
-  5. `3c0d521`：`art-lab: Round 1 review boards, browser portal, AD review report, unified direction, and handover`
-  6. `3c130cd`：`art-lab(R2.1): build reusable GIS city pipeline, terrain/SDF, chunks, and R2 cameras`
-  7. **Cloud Handover Checkpoint**（见最新 `git log -n 1`）：纳入 R2.1 更新脚本/清单、R2.2 全部源码/程序纹理/GLB/`.blend`、R2.3 首批 TS 模块、`round2/PROVENANCE.json`、`.gitignore` 强化与 `out/round{1,2}/INVENTORY.{json,md}`。
-- **审计结论（交接前已核验）**：
-  - **敏感信息 / 密钥**：文本正则与文件名扫描 `0` 命中（无 `.env`、`*.key`、`*.pem`、API Key 或 Token）。
-  - **大文件**：Git 追踪文件最大为 `art-lab/experiments/A/A1/a1_shells.glb`（`10 MB`），Round 2 新增最大文件为 `art-lab/round2/blender/sanya_r2_slice.blend`（`3.4 MB`），均远低于 GitHub 50 MB / 100 MB 限制。
-  - **缓存与临时文件**：`.gitignore` 已屏蔽 `node_modules/`、`**/node_modules/`、`runtime/dist/`、`art-lab/realtime/dist/`、`.vite/`、`__pycache__/`、`*.pyc`、`*.blend1`、`*.blend2`、`.DS_Store`、`*.log` 与 `art-lab/out/{round1,round2}/**/*.{mp4,webm,png}`。
-  - **TypeScript 校验**：`cd art-lab/realtime && npx tsc --noEmit` 退出码 `0`。
-  - **许可证与来源合规**：见 [`art-lab/round2/PROVENANCE.json`](round2/PROVENANCE.json)、[`art-lab/refs/photos/PROVENANCE.json`](refs/photos/PROVENANCE.json) 及 `art-lab/experiments/{B,C,D}/PROVENANCE.json`（Round 2 纹理与模型全部自研程序化生成；外部材质均为 Poly Haven CC0 1.0；GIS/DEM 为 OSM ODbL-1.0 / Overture CDLA-Permissive-2.0 / Copernicus ESA Free License）。
-
----
-
-## 4. 被 Git 忽略的重型渲染产物、校验清单与云端迁移恢复指南
-
-所有重型渲染输出均保留在本地原路径且**未经任何删改**，并通过 SHA-256 清单与可迁移离线包双重保护：
-
-- **Round 1 清单**：[`art-lab/out/round1/INVENTORY.json`](out/round1/INVENTORY.json) / [`INVENTORY.md`](out/round1/INVENTORY.md) — `356` 个文件（`745.47 MB`，含 `out/round1/` 135 PNG + 36 MP4 + 83 JSON 及 `experiments/`），完整性校验 `failures=0`。
-- **Round 2 清单**：[`art-lab/out/round2/INVENTORY.json`](out/round2/INVENTORY.json) / [`INVENTORY.md`](out/round2/INVENTORY.md) — `54` 个文件（`18.04 MB`，含 `out/round2/` 5 张 Cycles 渲染 PNG 及 `round2/` 资产/数据/`.blend`），完整性校验 `failures=0`。
-- **可迁移渲染离线归档（本地仓库外保存）**：
-  - 归档文件：`/Users/a11/manyiwant/hainan-online-art-lab-renders-backup-20261207.tar`（`682 MB`，含 `art-lab/out/round1` 与 `art-lab/out/round2` 共 `286` 条 tar 记录，覆盖全部 PNG/MP4/JSON/INVENTORY）
-  - 校验文件：`/Users/a11/manyiwant/hainan-online-art-lab-renders-backup-20261207.tar.sha256`
-  - SHA-256：`85eb8d9f136354a7a55045f448c882fc32f5da6ce231630d74a2b2c641ca418c`
-
-### 云端环境恢复步骤
+### 2.1 本地 Apple M5 一键实机签字步骤
 ```bash
-# 1. 克隆并检出开发分支
-git clone https://github.com/manyIwant/hainan-online.git
-cd hainan-online
+# 1. 拉取最新云端成果与 LFS 二进制资产
+git fetch origin art-direction-lab
 git checkout art-direction-lab
+git pull origin art-direction-lab
+git lfs pull
 
-# 2. 安装实时渲染前端依赖并验证 TypeScript
+# 2. 安装依赖并校验 TypeScript + 生产构建
 cd art-lab/realtime
 npm install
 npx tsc --noEmit
+npm run build
 
-# 3. （可选）将离线渲染备份包上传至云端后解压回原位
-shasum -a 256 -c hainan-online-art-lab-renders-backup-20261207.tar.sha256
-tar -xf hainan-online-art-lab-renders-backup-20261207.tar -C /path/to/hainan-online
-
-# 4. 启动本地 Vite 服务预览 Round 1 评审入口或实时实验
-cd /path/to/hainan-online/art-lab/realtime
+# 3. 启动本地服务预览实时城市与评审门户
 npx vite --host 127.0.0.1 --port 5190 --strictPort
-# 若在云端运行 art-lab/tools/*.mjs（Playwright 脚本），请显式指定 PLAYWRIGHT_MODULE=/path/to/playwright
+# 浏览器打开：
+#   实时城市：http://127.0.0.1:5190/city.html
+#   评审平台：http://127.0.0.1:5190/review.html
+
+# 4. 另开终端执行 Apple M5 实机 Gate H2 性能签字（1600x900 DPR=1 Uncapped）
+cd /path/to/hainan-online
+node art-lab/tools/verify_r2_local_m5.mjs
 ```
+
+### 2.2 Round 3 / 三亚全域扩张已登记 P1/P2 优化项
+1. **P1**：夜间逐杆路灯光锥衰减池与商铺橱窗室内纵深；真 3D 3.45m 深凹骑楼连廊与高密度立面/屋顶生活构件（AC 外机、遮雨栅、太阳能热水器、不锈钢水箱）；远岸三亚湾天际线剪影与桥墩水线白沫；共享 CC0 JPG 纹理转 KTX2（BasisU）以压降全域 VRAM。
+2. **P2**：斑马线/路口导流标线与树池微细节；外围 Slice 02/03 真实街区替换当前外围远景平顶体块。
+
+---
+
+## 3. Git 检查点、安全性、许可证与可移植性审计
+
+- **仓库与分支**：`origin` = `https://github.com/manyIwant/hainan-online.git`，工作分支 `art-direction-lab`，`main` 保持 `155a9ad` 未改动、未强推。
+- **跨平台可移植性**：所有工具脚本（`art-lab/tools/*.mjs`、`art-lab/tools/gen_inventory.py`、`art-lab/tools/capture_r2.py`、`art-lab/tools/build_round2_boards.py`、`art-lab/tools/verify_r2_local_m5.mjs`）已全部去除本地 macOS 绝对路径，兼容 Linux 云端与 macOS 本地运行。
+- **安全性与资产完整性**：
+  - 敏感信息 / 密钥扫描 `0` 命中；
+  - Git LFS 全部 332 个资产均为真实二进制（`0` 指针残留）；
+  - 单文件体积均远低于 GitHub 限制；
+  - `.gitignore` 已屏蔽 `node_modules/`、`dist/`、`__pycache__/` 与 `art-lab/out/{round1,round2}/**/*.{mp4,webm,png}`（4 张高清评审板保留在 `art-lab/review/round2/` 并纳入 Git 追踪）。
+- **许可证与来源合规**：见 [`art-lab/round2/PROVENANCE.json`](round2/PROVENANCE.json)（Round 2 全部 3D 资产、程序纹理与 WebP 衍生图均为自研原创；共享 PBR 为只读 Poly Haven CC0 1.0；GIS/DEM 为 OSM ODbL-1.0 / Overture CDLA-Permissive-2.0 / Copernicus ESA Free License）。
+
+---
+
+## 4. 清单与归档说明
+
+- **Round 1 清单**：[`art-lab/out/round1/INVENTORY.json`](out/round1/INVENTORY.json) / [`INVENTORY.md`](out/round1/INVENTORY.md)（完整保留本地离线渲染盘点记录，云端未覆写）。
+- **Round 2 清单**：[`art-lab/out/round2/INVENTORY.json`](out/round2/INVENTORY.json) / [`INVENTORY.md`](out/round2/INVENTORY.md)（通过 `python3 art-lab/tools/gen_inventory.py --round2-only` 生成，覆盖 `round2/`、`review/round2/` 与 `out/round2/`，含 SHA-256 与 PNG/WEBP/GLB/BLEND/JSON/MP4 完整性校验）。
 
 ---
 

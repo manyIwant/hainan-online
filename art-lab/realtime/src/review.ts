@@ -54,7 +54,8 @@ interface PortalManifest {
 }
 
 const TABS = [
-  { id: "overview", label: "总览与评审板" },
+  { id: "round2", label: "Round 2 · 统一城市切片" },
+  { id: "overview", label: "Round 1 总览与评审板" },
   { id: "compare", label: "同机位对照 (含拉杆)" },
   { id: "variants", label: "15 方案与视频库" },
   { id: "perf", label: "性能与资源矩阵" },
@@ -139,18 +140,18 @@ async function main() {
   const manifest: PortalManifest = await res.json();
 
   const metaEl = document.getElementById("portal-meta")!;
-  metaEl.textContent = `${manifest.hardware} · 15 方案 · 9 张评审板 · ${manifest.variants.reduce((a, v) => a + v.videos.length, 0)} 段视频`;
+  metaEl.textContent = `Round 2 统一三亚湾城市切片 (400m×300m) + Round 1 15 方案 · 评审门户`;
 
   const state = {
-    tab: (new URLSearchParams(location.search).get("tab") as TabId) || "overview",
+    tab: (new URLSearchParams(location.search).get("tab") as TabId) || "round2",
     compareId: manifest.comparePresets[0]?.id || "A_eye",
     compareMode: "side" as "side" | "wipe",
     wipeLeftIdx: 0,
     wipeRightIdx: 1,
     wipePct: 50,
     variantId: new URLSearchParams(location.search).get("v") || "A1",
-    liveUrl: "/lab.html?exp=E&v=E1&cam=eye&light=post_rain",
-    reportUrl: manifest.reports[0]?.url || "/art-lab/review/round1/AD_REVIEW_REPORT.md",
+    liveUrl: "/city.html?cam=walk_street&weather=noon",
+    reportUrl: "/art-lab/review/round2/R2_AD_REVIEW_REPORT.md",
     perfSortKey: "id",
     perfSortAsc: true,
     perfFilterExp: "ALL",
@@ -628,8 +629,122 @@ async function main() {
     });
   }
 
+  function renderRound2() {
+    const r2Boards = [
+      {
+        title: "Round 2 · 四大核心实景视点总览 (Hero Views)",
+        desc: "光明街骑楼商业步行 · 三亚湾滨海木栈道望凤凰岛黄昏 · 三亚湾路雨后水洼驾驶 · 400m×300m 完整切片航拍。",
+        url: "/art-lab/review/round2/board_r2_hero_views.png",
+      },
+      {
+        title: "Round 2 · 20 视图全天候矩阵 (4 机位 × 5 天气)",
+        desc: "正午晴 / 阴天 / 黄昏 / 雨后 / 夜景 × 步行街景 / 海岸步道 / 滨海驾驶 / 城市航拍 完整 20 组实时渲染对照与遥测。",
+        url: "/art-lab/review/round2/board_r2_all_weather_matrix.png",
+      },
+      {
+        title: "Round 2 · 美术迭代前后对照 (Iter 1 vs Iter 2)",
+        desc: "逐项整改实证：补全首层中文商铺与灯箱遮阳棚、修复外围 668 栋 LOD1 屋顶与海岸远景地平线、消除木栈道栏杆与长椅穿模。",
+        url: "/art-lab/review/round2/board_r2_before_after.png",
+      },
+      {
+        title: "Round 2 · 雨后物理反射与夜景媒体立面",
+        desc: "E1 RainShelter 骑楼干湿边界 + 平面水洼反射 + 中文商业灯箱自发光 + 凤凰岛 D3 昼夜隔离 LED 波浪。",
+        url: "/art-lab/review/round2/board_r2_night_and_rain.png",
+      },
+    ];
+
+    const r2Videos = [
+      { title: "连续步行：光明街骑楼 → 滨海大道 → 三亚湾沙滩", url: "/art-lab/out/round2/videos/walk_street_to_beach.mp4" },
+      { title: "连续驾驶：市区街道 → 三亚湾路雨后滨海大道", url: "/art-lab/out/round2/videos/drive_boulevard.mp4" },
+      { title: "连续航拍：400m×300m 城市切片日落至入夜全天候环绕", url: "/art-lab/out/round2/videos/aerial_sunset.mp4" },
+    ];
+
+    mainEl.innerHTML = `
+      <div class="toolbar" style="justify-content:space-between;">
+        <div>
+          <div style="font-size:15px;font-weight:700;">HAINAN ONLINE · Round 2 三亚湾统一实时城市切片 (400m × 300m)</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px;">47 栋 LOD0 核心建筑 + 668 栋 LOD1 外围城市 + 436 株真三维热带植被 + 281 件街道设施 + 凤凰岛 D1/D3 + E1/E3 全天候光照</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="/city.html?cam=walk_street&weather=noon" target="_blank">进入实时城市漫游 (city.html) ↗</a>
+          <a class="btn" href="/city.html?cam=walk_coast&weather=dusk" target="_blank">黄昏海滨望凤凰岛 ↗</a>
+          <a class="btn" href="/city.html?cam=drive_boulevard&weather=post_rain" target="_blank">雨后滨海大道驾驶 ↗</a>
+          <a class="btn" href="/city.html?cam=aerial_slice&weather=noon" target="_blank">城市切片航拍 ↗</a>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div class="section-title">Round 2 高清评审板（点击放大审查）</div>
+        <div class="section-sub">云端 WebGL2 功能/视觉/稳定性验收通过 · 本地 Apple M5 实机签字脚本：<code>node art-lab/tools/verify_r2_local_m5.mjs</code></div>
+      </div>
+      <div class="grid-2">
+        ${r2Boards
+          .map(
+            (b) => `
+          <div class="card">
+            <div class="card-thumb" data-lb-url="${esc(b.url)}" data-lb-title="${esc(b.title)}">
+              <img src="${esc(b.url)}" loading="lazy" />
+              <div class="overlay-tl">ROUND 2 HD BOARD · CLICK TO ZOOM</div>
+            </div>
+            <div class="card-body">
+              <div class="card-title">${esc(b.title)}</div>
+              <div class="card-desc">${esc(b.desc)}</div>
+            </div>
+          </div>`
+          )
+          .join("")}
+      </div>
+
+      <div class="section-head" style="margin-top:24px;">
+        <div class="section-title">连续路线实机录像（无场景切换）</div>
+        <div class="section-sub">检验从街道商业、滨海大道、木栈道到海滩远眺凤凰岛及日落入夜的连续空间体验</div>
+      </div>
+      <div class="grid-3">
+        ${r2Videos
+          .map(
+            (v) => `
+          <div class="card">
+            <div class="card-body">
+              <div class="card-title">${esc(v.title)}</div>
+              <video controls preload="metadata" src="${esc(v.url)}"></video>
+            </div>
+          </div>`
+          )
+          .join("")}
+      </div>
+
+      <div class="section-head" style="margin-top:24px;">
+        <div class="section-title">Round 2 权威交付文档</div>
+        <div class="section-sub">点击在「AD 评审报告」页签中阅读完整 Markdown 报告</div>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-primary" data-open-doc="/art-lab/review/round2/R2_AD_REVIEW_REPORT.md">独立 AD (H2) 审片报告</button>
+        <button class="btn" data-open-doc="/art-lab/review/round2/R2_PERF_REPORT.md">性能与功能压测报告</button>
+        <button class="btn" data-open-doc="/art-lab/review/round2/EXPANSION_PLAN_SANYA.md">三亚全域扩张规划 (含 Slice 02 泛化验证)</button>
+        <button class="btn" data-open-doc="/art-lab/HANDOVER.md">持久化工程交接文档 (HANDOVER)</button>
+      </div>
+    `;
+
+    bindLightboxTriggers();
+    mainEl.querySelectorAll<HTMLButtonElement>("[data-open-doc]").forEach((btn) => {
+      btn.onclick = () => {
+        state.reportUrl = btn.dataset.openDoc!;
+        state.tab = "reports";
+        renderNav();
+        renderBody();
+      };
+    });
+  }
+
   async function renderReports() {
+    const r2Docs = [
+      { id: "r2_ad", title: "R2 · 独立 AD (H2) 审片报告", url: "/art-lab/review/round2/R2_AD_REVIEW_REPORT.md" },
+      { id: "r2_perf", title: "R2 · 性能与功能压测报告", url: "/art-lab/review/round2/R2_PERF_REPORT.md" },
+      { id: "r2_exp", title: "R2 · 三亚全域扩张规划", url: "/art-lab/review/round2/EXPANSION_PLAN_SANYA.md" },
+      { id: "handover", title: "工程交接文档 (HANDOVER)", url: "/art-lab/HANDOVER.md" },
+    ];
     const docButtons = [
+      ...r2Docs,
       ...manifest.reports,
       ...manifest.variants.map((v) => ({ id: v.id, title: `${v.id} README`, url: v.readmeUrl })),
     ];
@@ -649,7 +764,8 @@ async function main() {
   }
 
   function renderBody() {
-    if (state.tab === "overview") renderOverview();
+    if (state.tab === "round2") renderRound2();
+    else if (state.tab === "overview") renderOverview();
     else if (state.tab === "compare") renderCompare();
     else if (state.tab === "variants") renderVariants();
     else if (state.tab === "perf") renderPerf();

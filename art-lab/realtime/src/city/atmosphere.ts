@@ -84,10 +84,10 @@ function kf(
 
 const KEYFRAMES = {
   night: kf(
-    "#091533", "#122652", "#223b6c", "#0f151d", "#7298d9", 10.0, 0.22,
-    0.42, 0.28, 1.35, "#334d7a", "#121d38", 0.58,
-    "#9dbef5", 0.42, 0.36, "#2c4982", "#161a24", 0.42,
-    "#182b4d", "#335488", 0.00052, 0.22
+    "#0b1a3d", "#183062", "#2c4a82", "#1e2a3c", "#8ab2ed", 10.0, 0.28,
+    0.42, 0.28, 1.35, "#3e5c8e", "#192646", 0.58,
+    "#b8d2fa", 1.05, 0.64, "#3f629c", "#32303c", 0.92,
+    "#1c3258", "#3d6096", 0.00050, 0.24
   ),
   dawn: kf(
     "#1d3c78", "#5c7cb8", "#f0a068", "#3a3532", "#ffb878", 14.0, 0.95,
@@ -98,13 +98,13 @@ const KEYFRAMES = {
   noon: kf(
     "#1656ad", "#4e97db", "#c2deee", "#525856", "#fff8e8", 38.0, 0.42,
     0.48, 0.22, 1.38, "#ffffff", "#8aa4be", 0.88,
-    "#fff7eb", 3.85, 0.84, "#92c4ee", "#6d6558", 0.42,
+    "#fff7eb", 3.85, 0.92, "#9ecdf2", "#8e7e68", 0.58,
     "#b8d4e8", "#fff5e2", 0.00046, 0.30
   ),
   post_rain: kf(
     "#144898", "#4286cc", "#b0d3e8", "#444c50", "#fff0d2", 28.0, 0.52,
     0.62, 0.18, 1.45, "#f9fcff", "#5c7391", 0.94,
-    "#ffedd4", 3.85, 0.80, "#88bce8", "#52585c", 0.45,
+    "#ffedd4", 3.85, 0.86, "#94c4ec", "#6c6860", 0.56,
     "#a4cbe2", "#ffe8c6", 0.00034, 0.34
   ),
   dusk: kf(
@@ -236,6 +236,7 @@ function createCumulusSkyMaterial(noiseTex: THREE.DataTexture, toneMapped: boole
         float hGlow = pow(1.0 - h, 4.2) * pow(max(dot(normalize(vec3(d.x, 0.0, d.z) + vec3(1e-4)), normalize(vec3(sDir.x, 0.0, sDir.z) + vec3(1e-4))), 0.0), 3.0) * uSunHaloStrength * 0.42;
         skyCol += uSunHaloColor * (halo + hGlow);
 
+        ${toneMapped ? `
         if (d.y > 0.01) {
           float shellY = d.y + 0.16;
           vec2 cloudUv = (d.xz / shellY) * (uCloudScale * 0.16) + vec2(uTime * 0.0018, -uTime * 0.0009);
@@ -254,9 +255,13 @@ function createCumulusSkyMaterial(noiseTex: THREE.DataTexture, toneMapped: boole
 
           float horizonFade = smoothstep(0.01, 0.15, d.y);
           skyCol = mix(skyCol, cloudCol, cloudMask * horizonFade);
-        }
-        float below = smoothstep(0.0, -0.18, d.y);
-        vec3 col = mix(skyCol, uGround, below);
+        }` : `
+        if (d.y > 0.01) {
+          vec3 cloudAvg = mix(uCloudShadow, uCloudLit, clamp(0.55 + 0.35 * sunCos, 0.0, 1.0));
+          skyCol = mix(skyCol, cloudAvg, clamp(uCloudCoverage * uCloudDensity * 0.45, 0.0, 0.85) * smoothstep(0.01, 0.18, d.y));
+        }`}
+        float below = smoothstep(-0.02, -0.35, d.y);
+        vec3 col = mix(skyCol, mix(uHorizon, uGround, 0.35), below);
         gl_FragColor = vec4(col, 1.0);
         ${toneMapped ? "#include <tonemapping_fragment>\n        #include <colorspace_fragment>" : ""}
       }
@@ -361,7 +366,23 @@ export interface AtmosphereController {
   setHour: (hour: number, opts?: { overcast?: boolean; rain?: boolean }) => void;
   update: (dtSec: number, elapsedSec: number, hiddenForPlanar: THREE.Object3D[]) => void;
   bakeRainShelter: (shelterCasters: THREE.Object3D[]) => void;
+  setupMaterial: (mat: THREE.Material) => void;
   dispose: () => void;
+}
+
+function setupCsmChained(csm: CSM, mat: THREE.Material): void {
+  if (mat.userData.__csmChained) return;
+  mat.userData.__csmChained = true;
+  const prevOnBefore = mat.onBeforeCompile;
+  const prevKeyFn = mat.customProgramCacheKey;
+  const prevKey = prevKeyFn ? prevKeyFn.call(mat) : "";
+  csm.setupMaterial(mat);
+  const csmOnBefore = mat.onBeforeCompile;
+  mat.onBeforeCompile = (shader, renderer) => {
+    if (csmOnBefore) csmOnBefore.call(mat, shader, renderer);
+    if (prevOnBefore) prevOnBefore.call(mat, shader, renderer);
+  };
+  mat.customProgramCacheKey = () => `${prevKey}_CSM`;
 }
 
 function lerpKeyframes(a: CloudKeyframe, b: CloudKeyframe, t: number): CloudKeyframe {
@@ -421,7 +442,7 @@ export function createAtmosphereSystem(
     l.shadow.normalBias = 0.018;
   }
   for (const m of mats.allLitMaterials) {
-    csm.setupMaterial(m);
+    setupCsmChained(csm, m);
   }
 
   const hemi = new THREE.HemisphereLight(0x92c4ee, 0x6d6558, 0.42);
@@ -442,9 +463,8 @@ export function createAtmosphereSystem(
 
   const pmrem = new THREE.PMREMGenerator(renderer);
   pmrem.compileEquirectangularShader();
-  let activeEnvRT: THREE.WebGLRenderTarget | null = null;
-  let lastPmremHour = -999;
-  let lastPmremOvercast = -1;
+  const pmremCache = new Map<string, THREE.WebGLRenderTarget>();
+  let activePmremKey = "";
 
   // Height-adaptive half-res planar puddle RT (only rendered in post_rain when camera.y < 18m)
   const planarRT = new THREE.WebGLRenderTarget(800, 450, {
@@ -457,6 +477,9 @@ export function createAtmosphereSystem(
   });
   mats.wetnessUniforms.uPlanarTex.value = planarRT.texture;
   const reflCam = new THREE.PerspectiveCamera();
+
+  const planarDummyTex = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1, THREE.RGBAFormat);
+  planarDummyTex.needsUpdate = true;
 
   let shelterRT: THREE.WebGLRenderTarget | null = null;
 
@@ -473,6 +496,10 @@ export function createAtmosphereSystem(
     rainFactor: 0.0,
     currentWeather: "noon",
     currentHour: 11.5,
+
+    setupMaterial(mat: THREE.Material) {
+      setupCsmChained(csm, mat);
+    },
 
     bakeRainShelter(shelterCasters: THREE.Object3D[]) {
       if (shelterRT) shelterRT.dispose();
@@ -558,23 +585,33 @@ export function createAtmosphereSystem(
       applyToU(skyU);
       applyToU(envU);
 
-      // Re-bake PMREM only when sky changes noticeably (> 0.35h or weather toggle) to avoid frame hitching
-      if (Math.abs(h - lastPmremHour) > 0.35 || lastPmremOvercast !== ctrl.overcastFactor) {
-        lastPmremHour = h;
-        lastPmremOvercast = ctrl.overcastFactor;
-        const nextRT = pmrem.fromScene(envScene, 0.04);
-        if (activeEnvRT) activeEnvRT.dispose();
-        activeEnvRT = nextRT;
-        scene.environment = activeEnvRT.texture;
+      // O(1) cached PMREM lookup across 5 canonical sky buckets (zero synchronous re-bake stalls on weather/time switches)
+      const pmremKey = isOvercast
+        ? "overcast"
+        : isRain
+          ? "post_rain"
+          : h < 5.8 || h >= 19.2
+            ? "night"
+            : h < 8.2 || h >= 16.8
+              ? "dusk"
+              : "noon";
+      if (pmremKey !== activePmremKey) {
+        activePmremKey = pmremKey;
+        let cachedRT = pmremCache.get(pmremKey);
+        if (!cachedRT) {
+          cachedRT = pmrem.fromScene(envScene, 0.04);
+          pmremCache.set(pmremKey, cachedRT);
+        }
+        scene.environment = cachedRT.texture;
       }
       scene.environmentIntensity = frame.envIntensity;
 
-      // Update CSM
+      // Update CSM (keep castShadow=true constant so Three.js never recompiles scene shaders when intensity hits 0 in overcast!)
       csm.lightDirection.copy(ctrl.sunDir).negate().normalize();
       for (const l of csm.lights) {
         l.color.copy(frame.sunColor);
         l.intensity = frame.sunIntensity;
-        l.castShadow = frame.sunIntensity > 0.05;
+        l.castShadow = true;
       }
 
       hemi.color.copy(frame.hemiSky);
@@ -603,7 +640,6 @@ export function createAtmosphereSystem(
 
     applyWeather(preset: WeatherPreset) {
       ctrl.currentWeather = preset;
-      lastPmremHour = -999; // force fresh PMREM on explicit preset change
       if (preset === "noon") ctrl.setHour(11.5);
       else if (preset === "dusk") ctrl.setHour(18.35);
       else if (preset === "overcast") ctrl.setHour(13.5, { overcast: true });
@@ -643,6 +679,7 @@ export function createAtmosphereSystem(
           hiddenForPlanar.forEach((o) => { o.visible = false; });
           const prevStr = mats.wetnessUniforms.uPlanarStrength.value;
           mats.wetnessUniforms.uPlanarStrength.value = 0.0;
+          mats.wetnessUniforms.uPlanarTex.value = planarDummyTex;
 
           const prevTgt = renderer.getRenderTarget();
           const prevAuto = renderer.shadowMap.autoUpdate;
@@ -654,6 +691,7 @@ export function createAtmosphereSystem(
           renderer.shadowMap.autoUpdate = prevAuto;
 
           hiddenForPlanar.forEach((o, i) => { o.visible = prevVis[i]; });
+          mats.wetnessUniforms.uPlanarTex.value = planarRT.texture;
           mats.wetnessUniforms.uPlanarStrength.value = prevStr;
         }
       } else {
@@ -674,8 +712,10 @@ export function createAtmosphereSystem(
       noiseTex.dispose();
       pmrem.dispose();
       planarRT.dispose();
+      planarDummyTex.dispose();
       if (shelterRT) shelterRT.dispose();
-      if (activeEnvRT) activeEnvRT.dispose();
+      for (const rt of pmremCache.values()) rt.dispose();
+      pmremCache.clear();
     },
   };
 

@@ -1,0 +1,319 @@
+{
+  "tests": {
+    "zero_console_errors": true,
+    "zero_failed_requests": true,
+    "download_under_25mb": true,
+    "navigation_modes": true,
+    "building_collision": true,
+    "ground_height_continuity": true,
+    "weather_and_24h_sweep": true,
+    "chunk_lod_switching": true,
+    "soak_60s_stable": true
+  },
+  "soak": {
+    "duration_sec": 154.0,
+    "target_sec": 60,
+    "total_stepped_frames": 6,
+    "sample_count": 6,
+    "samples": [
+      {
+        "t_sec": 0.0,
+        "step_frames": 1,
+        "fps": 30,
+        "frame_ms_p95": 33.33,
+        "draw_calls": 175,
+        "triangles": 1161921,
+        "geometries": 212,
+        "textures": 58,
+        "js_heap_mb": 62.12
+      },
+      {
+        "t_sec": 8.0,
+        "step_frames": 2,
+        "fps": 30,
+        "frame_ms_p95": 33.33,
+        "draw_calls": 175,
+        "triangles": 1161921,
+        "geometries": 212,
+        "textures": 58,
+        "js_heap_mb": 62.46
+      },
+      {
+        "t_sec": 16.1,
+        "step_frames": 3,
+        "fps": 30,
+        "frame_ms_p95": 33.33,
+        "draw_calls": 175,
+        "triangles": 1161921,
+        "geometries": 212,
+        "textures": 58,
+        "js_heap_mb": 62.38
+      },
+      {
+        "t_sec": 24.1,
+        "step_frames": 4,
+        "fps": 30,
+        "frame_ms_p95": 33.33,
+        "draw_calls": 175,
+        "triangles": 1161921,
+        "geometries": 212,
+        "textures": 58,
+        "js_heap_mb": 62.35
+      },
+      {
+        "t_sec": 32.1,
+        "step_frames": 5,
+        "fps": 30,
+        "frame_ms_p95": 33.33,
+        "draw_calls": 175,
+        "triangles": 1161921,
+        "geometries": 212,
+        "textures": 58,
+        "js_heap_mb": 62.67
+      },
+      {
+        "t_sec": 40.2,
+        "step_frames": 6,
+        "fps": 30,
+        "frame_ms_p95": 33.33,
+        "draw_calls": 175,
+        "triangles": 1161921,
+        "geometries": 212,
+        "textures": 58,
+        "js_heap_mb": 67.02
+      }
+    ],
+    "heap_start_mb": 62.12,
+    "heap_end_mb": 67.02,
+    "heap_delta_mb": 4.9,
+    "geometries_min_max": [
+      212,
+      212
+    ],
+    "textures_min_max": [
+      58,
+      58
+    ],
+    "console_errors_after_soak": 0,
+    "stable": true
+  },
+  "network": {
+    "boot_sec": 74.39,
+    "console_errors": [],
+    "failed_requests": [],
+    "transfer_mb": 18.33,
+    "asset_breakdown_mb": {
+      ".glb": 0.903,
+      ".html": 0.009,
+      ".jpg": 12.994,
+      ".js": 1.36,
+      ".json": 0.781,
+      ".mjs": 0.004,
+      ".ts": 0.631,
+      ".webp": 1.521,
+      "other": 0.131
+    }
+  },
+  "collision_detail": {
+    "hitAny": true,
+    "penetrated": false,
+    "finalPos": [
+      264.43,
+      3.74,
+      -280.69
+    ],
+    "box": {
+      "id": "osm_w548374408",
+      "min_x": 264.98,
+      "max_x": 294.19,
+      "min_z": -302.06,
+      "max_z": -259.33,
+      "max_y": 24.7
+    }
+  },
+  "route_ground_profile": [
+    {
+      "x": 200,
+      "z": -446,
+      "height": 2,
+      "sdf": 251.315
+    },
+    {
+      "x": 150,
+      "z": -440,
+      "height": 2,
+      "sdf": 202.405
+    },
+    {
+      "x": 100,
+      "z": -434,
+      "height": 2,
+      "sdf": 153.495
+    },
+    {
+      "x": 50,
+      "z": -428,
+      "height": 2,
+      "sdf": 104.585
+    },
+    {
+      "x": 20,
+      "z": -424,
+      "height": 2,
+      "sdf": 75.16
+    },
+    {
+      "x": 0,
+      "z": -418,
+      "height": 2,
+      "sdf": 54.355000000000004
+    },
+    {
+      "x": -22,
+      "z": -412,
+      "height": 1.979,
+      "sdf": 31.689999999999998
+    },
+    {
+      "x": -38,
+      "z": -408,
+      "height": 1.24,
+      "sdf": 15.34
+    }
+  ],
+  "lod_detail": {
+    "street": {
+      "totalChunks": 8,
+      "loadedChunks": 8,
+      "visibleChunks": 6,
+      "lod0Active": 4,
+      "lod1Active": 2,
+      "totalBuildings": 715,
+      "chunks": [
+        {
+          "id": "core_0_0",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD0",
+          "distanceM": 121
+        },
+        {
+          "id": "core_0_1",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD0",
+          "distanceM": 53
+        },
+        {
+          "id": "core_1_0",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD0",
+          "distanceM": 72
+        },
+        {
+          "id": "core_1_1",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD0",
+          "distanceM": 0
+        },
+        {
+          "id": "outer_0_0",
+          "isCore": false,
+          "visible": false,
+          "lod": "CULLED",
+          "distanceM": 247
+        },
+        {
+          "id": "outer_0_1",
+          "isCore": false,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 59
+        },
+        {
+          "id": "outer_1_0",
+          "isCore": false,
+          "visible": false,
+          "lod": "CULLED",
+          "distanceM": 235
+        },
+        {
+          "id": "outer_1_1",
+          "isCore": false,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 0
+        }
+      ]
+    },
+    "far": {
+      "totalChunks": 8,
+      "loadedChunks": 8,
+      "visibleChunks": 8,
+      "lod0Active": 0,
+      "lod1Active": 8,
+      "totalBuildings": 715,
+      "chunks": [
+        {
+          "id": "core_0_0",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 762
+        },
+        {
+          "id": "core_0_1",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 821
+        },
+        {
+          "id": "core_1_0",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 581
+        },
+        {
+          "id": "core_1_1",
+          "isCore": true,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 667
+        },
+        {
+          "id": "outer_0_0",
+          "isCore": false,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 507
+        },
+        {
+          "id": "outer_0_1",
+          "isCore": false,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 900
+        },
+        {
+          "id": "outer_1_0",
+          "isCore": false,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 62
+        },
+        {
+          "id": "outer_1_1",
+          "isCore": false,
+          "visible": true,
+          "lod": "LOD1",
+          "distanceM": 382
+        }
+      ]
+    }
+  },
+  "all_passed": true
+}

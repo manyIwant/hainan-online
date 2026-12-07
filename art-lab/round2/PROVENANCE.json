@@ -51,7 +51,8 @@
         "art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.png",
         "art-lab/round2/assets/textures/banyan_bark_albedo.png",
         "art-lab/round2/assets/textures/banyan_bark_normal.png"
-      ]
+      ],
+      "webp_runtime_derivatives": "All 12 R2 PNG atlases/foliage maps plus 11 reused Round 1 B/D2 procedural textures are encoded as high-quality WebP (q88 albedo/emissive, q90 normals) under art-lab/round2/assets/textures/ and art-lab/round2/assets/textures/shared_webp/ to maintain <=25 MB realtime core download budget without modifying original PNGs or Round 1 archives."
     },
     "glb_models_meshopt": {
       "generators": [

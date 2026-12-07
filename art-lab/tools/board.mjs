@@ -4,7 +4,7 @@ import path from "node:path";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const PW_PATH = process.env.PLAYWRIGHT_MODULE || "/Users/a11/manyiwant/haiz-gpt-audit-functional-20261108/node_modules/playwright";
+const PW_PATH = process.env.PLAYWRIGHT_MODULE || path.resolve(path.dirname(new URL(import.meta.url).pathname), "../realtime/node_modules/playwright");
 let chromium;
 try {
   ({ chromium } = require("playwright"));

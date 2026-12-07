@@ -117,13 +117,18 @@ def make_pbr_mat(name: str, albedo_path: Path, normal_path: Path = None, roughne
 
 
 def make_uv_stub_mat(name: str):
-    """Lightweight placeholder material referencing 4x4 PNG so GLB keeps UVs & material names at minimal size."""
+    """Lightweight placeholder material referencing 4x4 PNG so GLB keeps UVs & distinct material names at minimal size."""
     mat = bpy.data.materials.new(name=name)
     mat.use_nodes = True
     nt = mat.node_tree
     nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    # Assign a deterministic unique roughness/metallic signature per material name so
+    # gltf-transform optimize never deduplicates/merges Mat_Bark with Mat_BanyanLeaf!
+    h = sum((idx + 1) * ord(ch) for idx, ch in enumerate(name)) % 997
+    bsdf.inputs["Roughness"].default_value = 0.25 + (h / 997.0) * 0.65
+    bsdf.inputs["Metallic"].default_value = 0.01 + ((h * 7) % 100) * 0.0005
     tex = nt.nodes.new("ShaderNodeTexImage")
     tex.image = load_img(UV_KEEP_4X4, "sRGB")
     nt.links.new(tex.outputs["Color"], bsdf.inputs["Base Color"])
@@ -449,7 +454,7 @@ def export_objects_as_glb(objs: list, out_glb: Path):
         export_materials="EXPORT",
     )
     import subprocess, os
-    cmd = common._gltf_transform_cmd() + ["optimize", str(raw), str(out_glb), "--compress", "meshopt", "--texture-compress", "false"]
+    cmd = common._gltf_transform_cmd() + ["optimize", str(raw), str(out_glb), "--compress", "meshopt", "--texture-compress", "false", "--join", "false"]
     env = dict(os.environ)
     env["PATH"] = env.get("PATH", "") + ":/opt/homebrew/bin:/usr/local/bin"
     proc = subprocess.run(cmd, capture_output=True, text=True, env=env)
@@ -464,12 +469,13 @@ def export_objects_as_glb(objs: list, out_glb: Path):
 
 
 def main():
+    glb_only = "--glb-only" in sys.argv
     GLB_FLORA_DIR.mkdir(parents=True, exist_ok=True)
     BLEND_DIR.mkdir(parents=True, exist_ok=True)
     OUT_QA.parent.mkdir(parents=True, exist_ok=True)
 
     common.clear_scene()
-    scene = common.setup_render_engine(1600, 900, samples=48)
+    scene = bpy.context.scene if glb_only else common.setup_render_engine(1600, 900, samples=48)
 
     bark_mat = make_pbr_mat("Mat_Bark", TEX_DIR / "banyan_bark_albedo.png", TEX_DIR / "banyan_bark_normal.png", roughness=0.86)
     banyan_leaf_mat = make_alpha_card_mat("Mat_BanyanLeaf", TEX_DIR / "banyan_leaf_cluster_albedo.png", TEX_DIR / "banyan_leaf_cluster_normal.png")
@@ -510,6 +516,10 @@ def main():
         for o in lst:
             scene.collection.objects.link(o)
         export_objects_as_glb(lst, GLB_FLORA_DIR / fname)
+
+    if glb_only:
+        print("[r2_flora_kit.py] --glb-only OK ->", GLB_FLORA_DIR)
+        return
 
     # Arrange showcase lineup for QA render + save .blend
     # Put banyan_1 at x=-6, terminalia_1 at x=+3.5, bougainvillea at x=-1.2, fern at x=-2.8, planter at x=+0.4, tree pit under banyan_1

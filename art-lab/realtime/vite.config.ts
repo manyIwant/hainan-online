@@ -24,25 +24,27 @@ const MIME: Record<string, string> = {
 
 function serveLabStatic() {
   const prefixes = ["/art-lab/", "/assets/"];
+  const attach = (server: any) => {
+    server.middlewares.use((req: any, res: any, next: any) => {
+      const urlPath = (req.url || "").split("?")[0];
+      if (!prefixes.some((p) => urlPath.startsWith(p))) return next();
+      const safeRel = path.normalize(decodeURIComponent(urlPath)).replace(/^(\.\.[/\\])+/, "");
+      const filePath = path.join(REPO_ROOT, safeRel);
+      if (!filePath.startsWith(REPO_ROOT)) return next();
+      if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
+        const ext = path.extname(filePath).toLowerCase();
+        res.setHeader("Content-Type", MIME[ext] || "application/octet-stream");
+        res.setHeader("Cache-Control", "no-cache");
+        fs.createReadStream(filePath).pipe(res);
+        return;
+      }
+      next();
+    });
+  };
   return {
     name: "hainan-art-lab-static",
-    configureServer(server: any) {
-      server.middlewares.use((req: any, res: any, next: any) => {
-        const urlPath = (req.url || "").split("?")[0];
-        if (!prefixes.some((p) => urlPath.startsWith(p))) return next();
-        const safeRel = path.normalize(decodeURIComponent(urlPath)).replace(/^(\.\.[/\\])+/, "");
-        const filePath = path.join(REPO_ROOT, safeRel);
-        if (!filePath.startsWith(REPO_ROOT)) return next();
-        if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
-          const ext = path.extname(filePath).toLowerCase();
-          res.setHeader("Content-Type", MIME[ext] || "application/octet-stream");
-          res.setHeader("Cache-Control", "no-cache");
-          fs.createReadStream(filePath).pipe(res);
-          return;
-        }
-        next();
-      });
-    },
+    configureServer: attach,
+    configurePreviewServer: attach,
   };
 }
 
@@ -61,6 +63,7 @@ export default defineConfig({
     outDir: "dist",
     rollupOptions: {
       input: {
+        city: path.resolve(__dirname, "city.html"),
         lab: path.resolve(__dirname, "lab.html"),
         review: path.resolve(__dirname, "review.html"),
       },

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAINAN ONLINE · 三亚湾实景城市探索 (Round 2)</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%231964a8'/><path d='M6 20 Q16 14 26 20' stroke='%23ffe08a' stroke-width='3' fill='none'/></svg>" />
+    <style>
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+        background: #0b1420; color: #eef3f8;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+        user-select: none;
+      }
+      #app { position: fixed; inset: 0; }
+      #app canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+      #app canvas:active { cursor: grabbing; }
+
+      /* Loading overlay */
+      #loading-screen {
+        position: fixed; inset: 0; z-index: 100;
+        background: radial-gradient(circle at 50% 42%, #132842 0%, #09121e 100%);
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+        transition: opacity 0.32s ease;
+      }
+      #loading-screen.hidden { opacity: 0; pointer-events: none; }
+      .load-title { font-size: 22px; font-weight: 700; letter-spacing: 0.08em; }
+      .load-sub { font-size: 13px; color: #96b4d2; }
+
+      /* Clean UI mode for screenshot/video capture */
+      body.clean-ui .ui-chrome { display: none !important; }
+
+      /* Minimalist top-left brand pill */
+      .brand-bar {
+        position: fixed; top: 14px; left: 16px; z-index: 20;
+        display: flex; align-items: center; gap: 10px;
+        background: rgba(11, 18, 28, 0.62); backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
+        padding: 6px 14px;
+      }
+      .brand-name { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; }
+      .brand-sep { width: 1px; height: 13px; background: rgba(255, 255, 255, 0.2); }
+      #status-chip { font-size: 12px; color: #b7cde4; font-variant-numeric: tabular-nums; }
+
+      /* Top-right quiet utility buttons */
+      .top-actions {
+        position: fixed; top: 14px; right: 16px; z-index: 20;
+        display: flex; gap: 8px; align-items: center;
+      }
+      .icon-btn {
+        background: rgba(11, 18, 28, 0.62); backdrop-filter: blur(12px);
+        color: #dce7f2; border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600;
+        cursor: pointer; text-decoration: none; transition: all 0.14s ease;
+      }
+      .icon-btn:hover { background: rgba(28, 45, 68, 0.85); border-color: rgba(255, 255, 255, 0.3); }
+
+      /* Restrained bottom dock: Mode + Weather + Time + Tour + Bookmarks */
+      .bottom-dock {
+        position: fixed; left: 16px; right: 16px; bottom: 14px; z-index: 20;
+        display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+      }
+      .dock-row {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 8px; pointer-events: auto;
+      }
+      .pill-group {
+        display: inline-flex; align-items: center; gap: 4px;
+        background: rgba(11, 18, 28, 0.68); backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 10px;
+        padding: 4px 6px;
+      }
+      .pill-btn, .chip-btn {
+        background: transparent; color: #c7d6e6; border: 1px solid transparent;
+        border-radius: 7px; padding: 5px 10px; font-size: 12px; font-weight: 600;
+        cursor: pointer; transition: all 0.12s ease;
+      }
+      .pill-btn:hover, .chip-btn:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+      .pill-btn.active { background: #2678d9; color: #fff; border-color: rgba(135, 195, 255, 0.45); }
+
+      .time-box {
+        display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px;
+        background: rgba(11, 18, 28, 0.68); backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 10px;
+        font-size: 12px;
+      }
+      #time-slider { width: 112px; accent-color: #4aa3ff; cursor: pointer; }
+      #time-readout { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 38px; color: #ffe0a8; }
+
+      #tour-select {
+        background: rgba(11, 18, 28, 0.72); color: #e2ecf6;
+        border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 10px;
+        padding: 6px 10px; font-size: 12px; font-family: inherit; cursor: pointer;
+      }
+
+      #bookmark-bar {
+        display: inline-flex; flex-wrap: wrap; gap: 4px;
+        background: rgba(11, 18, 28, 0.56); backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 10px;
+        padding: 3px 5px;
+      }
+      .chip-btn { font-size: 11.5px; padding: 4px 8px; color: #b9cbe0; }
+
+      /* Collapsible Help & Separate Debug Drawer */
+      .side-drawer {
+        position: fixed; top: 56px; right: 16px; z-index: 25; width: 320px;
+        background: rgba(10, 16, 24, 0.86); backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 10px;
+        padding: 12px 14px; font-size: 12px; line-height: 1.55; display: none;
+      }
+      .side-drawer h4 { margin: 0 0 8px; font-size: 12.5px; color: #8ec5ff; letter-spacing: 0.04em; }
+      body.show-help #help-drawer { display: block; }
+      body.show-debug #debug-drawer { display: block; }
+      body.show-help.show-debug #debug-drawer { top: 235px; }
+      .kbd {
+        display: inline-block; padding: 1px 5px; border-radius: 4px;
+        background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
+        font-family: ui-monospace, monospace; font-size: 11px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="loading-screen">
+      <div class="load-title">HAINAN ONLINE · 三亚湾</div>
+      <div id="loading-msg" class="load-sub">正在初始化城市世界...</div>
+    </div>
+
+    <div class="brand-bar ui-chrome">
+      <span class="brand-name">海南 Online · 三亚湾光明街切片</span>
+      <span class="brand-sep"></span>
+      <span id="status-chip">步行 · 11:30</span>
+    </div>
+
+    <div class="top-actions ui-chrome">
+      <button id="btn-help" class="icon-btn" title="操作说明 (H)">操作 (H)</button>
+      <button id="btn-debug" class="icon-btn" title="开发者遥测面板 (D)">调试 (D)</button>
+      <a class="icon-btn" href="/review.html" title="打开艺术评审平台">评审平台</a>
+    </div>
+
+    <div id="help-drawer" class="side-drawer ui-chrome">
+      <h4>探索操作指南</h4>
+      <div><span class="kbd">WASD</span> / 方向键：移动、驾驶油门/转向或航拍平移</div>
+      <div><span class="kbd">鼠标拖拽</span>：环视视角 / 航拍旋转；<span class="kbd">滚轮</span>：航拍缩放</div>
+      <div><span class="kbd">Shift</span>：快跑 / 加速；<span class="kbd">Space</span>：手刹；<span class="kbd">Q/E</span>：自由升降</div>
+      <div><span class="kbd">1</span>–<span class="kbd">6</span>：快速前往骑楼街区、滨海大道、沙滩与航拍视角</div>
+      <div><span class="kbd">H</span>：显隐说明 · <span class="kbd">D</span>：显隐性能与分块调试面板</div>
+    </div>
+
+    <div id="debug-drawer" class="side-drawer ui-chrome">
+      <h4>技术与分块遥测 (Debug)</h4>
+      <div id="debug-body">等待采样...</div>
+    </div>
+
+    <div class="bottom-dock ui-chrome">
+      <div class="dock-row">
+        <div id="bookmark-bar" title="快捷键 1-6 快速跳转"></div>
+      </div>
+      <div class="dock-row">
+        <div class="pill-group" role="group" aria-label="探索模式">
+          <button class="pill-btn active" data-mode="walk">步行</button>
+          <button class="pill-btn" data-mode="drive">驾驶</button>
+          <button class="pill-btn" data-mode="free">自由</button>
+          <button class="pill-btn" data-mode="aerial">航拍</button>
+        </div>
+
+        <div class="pill-group" role="group" aria-label="天气与时段">
+          <button class="pill-btn active" data-weather="noon">正午晴</button>
+          <button class="pill-btn" data-weather="overcast">阴天</button>
+          <button class="pill-btn" data-weather="dusk">黄昏</button>
+          <button class="pill-btn" data-weather="post_rain">雨后</button>
+          <button class="pill-btn" data-weather="night">夜景</button>
+        </div>
+
+        <div class="time-box" title="连续昼夜时间滑块">
+          <span>时刻</span>
+          <input id="time-slider" type="range" min="0" max="24" step="0.05" value="11.5" />
+          <span id="time-readout">11:30</span>
+        </div>
+
+        <select id="tour-select" aria-label="连续路线导览">
+          <option value="">自动导览：关</option>
+          <option value="walk_street_to_sea">步行：光明街骑楼 → 三亚湾海滩</option>
+          <option value="drive_continuous">驾驶：市区 → 三亚湾滨海大道</option>
+          <option value="aerial_orbit">航拍：400×300m 城市切片环绕</option>
+        </select>
+      </div>
+    </div>
+
+    <script type="module" src="/src/cityMain.ts"></script>
+  </body>
+</html>

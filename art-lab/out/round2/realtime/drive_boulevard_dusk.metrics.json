@@ -1,0 +1,105 @@
+{
+  "exp": "R2",
+  "variant": "sanya_bay_slice_01",
+  "camera": "drive_boulevard",
+  "light": "dusk",
+  "gpu_vendor": "Google Inc. (Google)",
+  "gpu_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 0,
+  "sample_frames": 14,
+  "fps": 59.21,
+  "frame_ms_mean": 33.3,
+  "frame_ms_p50": 16.89,
+  "frame_ms_p95": 16.89,
+  "uncapped_frame_ms_p50": 33.3,
+  "uncapped_frame_ms_p95": 33.3,
+  "gpu_ms_p50": 21731.891,
+  "gpu_ms_p95": 56473.688,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 162,
+  "triangles": 1169005,
+  "geometries": 205,
+  "textures": 54,
+  "js_heap_mb": 71.54,
+  "vram_est_mb": 266,
+  "chunks": {
+    "totalChunks": 8,
+    "loadedChunks": 8,
+    "visibleChunks": 7,
+    "lod0Active": 4,
+    "lod1Active": 3,
+    "totalBuildings": 715,
+    "chunks": [
+      {
+        "id": "core_0_0",
+        "isCore": true,
+        "visible": true,
+        "lod": "LOD0",
+        "distanceM": 107
+      },
+      {
+        "id": "core_0_1",
+        "isCore": true,
+        "visible": true,
+        "lod": "LOD0",
+        "distanceM": 0
+      },
+      {
+        "id": "core_1_0",
+        "isCore": true,
+        "visible": true,
+        "lod": "LOD0",
+        "distanceM": 117
+      },
+      {
+        "id": "core_1_1",
+        "isCore": true,
+        "visible": true,
+        "lod": "LOD0",
+        "distanceM": 81
+      },
+      {
+        "id": "outer_0_0",
+        "isCore": false,
+        "visible": true,
+        "lod": "LOD1",
+        "distanceM": 255
+      },
+      {
+        "id": "outer_0_1",
+        "isCore": false,
+        "visible": false,
+        "lod": "CULLED",
+        "distanceM": 58
+      },
+      {
+        "id": "outer_1_0",
+        "isCore": false,
+        "visible": true,
+        "lod": "LOD1",
+        "distanceM": 292
+      },
+      {
+        "id": "outer_1_1",
+        "isCore": false,
+        "visible": true,
+        "lod": "LOD1",
+        "distanceM": 151
+      }
+    ]
+  },
+  "flora_instances": 436,
+  "furniture_instances": 281,
+  "building_prop_instances": 650,
+  "sw_single_frame_ms": 16.89,
+  "console_errors": [],
+  "failed_requests": [],
+  "transfer_mb": 18.33,
+  "hardware_note": "cloud_swiftshader_sw_webgl2"
+}

@@ -1,60 +1,101 @@
 {
-  "generated_at_utc": "2026-12-07T15:01:24.593857+00:00",
-  "total_files": 54,
-  "total_bytes": 18919153,
-  "total_mb": 18.04,
+  "generated_at_utc": "2026-12-07T19:21:40.752805+00:00",
+  "total_files": 133,
+  "total_bytes": 92181660,
+  "total_mb": 87.91,
   "out_round2_summary": {
-    "png": 5,
-    "mp4": 0,
-    "json": 0,
+    "png": 28,
+    "mp4": 3,
+    "json": 22,
     "glb": 0,
     "webp": 0,
     "blend": 0,
     "md": 0,
     "other": 0,
-    "bytes": 10363373
+    "bytes": 70613277
   },
   "round2_assets_and_data_summary": {
     "png": 12,
     "mp4": 0,
     "json": 11,
     "glb": 21,
-    "webp": 2,
+    "webp": 25,
     "blend": 3,
     "md": 0,
     "other": 0,
-    "bytes": 8555780
+    "bytes": 10102105
+  },
+  "review_round2_summary": {
+    "png": 4,
+    "mp4": 0,
+    "json": 1,
+    "glb": 0,
+    "webp": 0,
+    "blend": 0,
+    "md": 3,
+    "other": 0,
+    "bytes": 11466278
   },
   "by_extension": {
-    ".png": {
-      "count": 17,
-      "bytes": 14152769
-    },
     ".json": {
-      "count": 11,
-      "bytes": 662888
+      "count": 34,
+      "bytes": 727530
+    },
+    ".png": {
+      "count": 44,
+      "bytes": 76553675
+    },
+    ".mp4": {
+      "count": 3,
+      "bytes": 9222389
     },
     ".glb": {
       "count": 21,
-      "bytes": 180412
+      "bytes": 205232
     },
     ".webp": {
-      "count": 2,
-      "bytes": 73624
+      "count": 25,
+      "bytes": 1594752
     },
     ".blend": {
       "count": 3,
       "bytes": 3849460
+    },
+    ".md": {
+      "count": 3,
+      "bytes": 28622
     }
   },
   "integrity_failures_count": 0,
   "integrity_failures": [],
   "files": [
     {
-      "path": "out/round2/blender/blender_aerial_slice.png",
-      "bytes": 2154310,
-      "mtime_utc": "2026-12-07T14:53:30.707638+00:00",
-      "sha256": "da9632149b53b7a893b9de91050de8bbca32609f79f78a1015c6fbe368619baa",
+      "path": "out/round2/functional_and_soak_report.json",
+      "bytes": 6516,
+      "mtime_utc": "2026-12-07T18:52:13.391262+00:00",
+      "sha256": "d3b088daffda172f9c0c4e09d21f71dafe7cf0851a50c1208bec97b9c476bf28",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/matrix_summary.json",
+      "bytes": 10880,
+      "mtime_utc": "2026-12-07T17:02:06.533211+00:00",
+      "sha256": "b835c54b9193f92db59ee061d5ce1cfeab977e40966168cd276d4de9948a47a7",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/quick_iter1/aerial_slice_noon.png",
+      "bytes": 2474668,
+      "mtime_utc": "2026-12-07T15:56:12.070822+00:00",
+      "sha256": "c3afef7f84e264780b28da4134b3aada4c802e4aa78fee5e461f0a93e1265bce",
       "ext": ".png",
       "integrity": {
         "ok": true,
@@ -63,10 +104,10 @@
       }
     },
     {
-      "path": "out/round2/blender/blender_drive_boulevard.png",
-      "bytes": 2132061,
-      "mtime_utc": "2026-12-07T14:53:24.833160+00:00",
-      "sha256": "4b43d53ab35c50db6b1aeb73ee12493bf5e11dbd93ab9d03e7142da028af59f0",
+      "path": "out/round2/quick_iter1/drive_boulevard_noon.png",
+      "bytes": 2607090,
+      "mtime_utc": "2026-12-07T15:55:46.968932+00:00",
+      "sha256": "b1d7246b77dbd2df31f0fe3f9dd413ac65be34fda14031583b0026854d3701ed",
       "ext": ".png",
       "integrity": {
         "ok": true,
@@ -75,10 +116,10 @@
       }
     },
     {
-      "path": "out/round2/blender/blender_walk_coast.png",
-      "bytes": 1800892,
-      "mtime_utc": "2026-12-07T14:53:18.746720+00:00",
-      "sha256": "181225772203cdf3359682d3c492e65037001b9000012add906ae14a6fca3ab2",
+      "path": "out/round2/quick_iter1/walk_coast_dusk.png",
+      "bytes": 1793815,
+      "mtime_utc": "2026-12-07T15:57:12.153365+00:00",
+      "sha256": "9f5f60f813f2910f5bedc0cb7f664256fb78505ae721807220f35a3b89620c4b",
       "ext": ".png",
       "integrity": {
         "ok": true,
@@ -87,10 +128,10 @@
       }
     },
     {
-      "path": "out/round2/blender/blender_walk_street.png",
-      "bytes": 2186390,
-      "mtime_utc": "2026-12-07T14:53:12.922100+00:00",
-      "sha256": "265a0c90db5f21d805d816d79cdf7816fc83e72671451cd8d6a24600464be573",
+      "path": "out/round2/quick_iter1/walk_coast_night.png",
+      "bytes": 1272092,
+      "mtime_utc": "2026-12-07T15:57:22.428704+00:00",
+      "sha256": "57f69c0abb985be77b7c568e86560cd7fd5497969c0d51b1cdbc5aa5963488e7",
       "ext": ".png",
       "integrity": {
         "ok": true,
@@ -99,22 +140,560 @@
       }
     },
     {
-      "path": "out/round2/qa_flora_kit.png",
-      "bytes": 2089720,
-      "mtime_utc": "2026-12-07T14:44:40.512758+00:00",
-      "sha256": "a8f9457e323aefc03ae6e4bbd535f4fcf724262254e98ddfcabf475d7756faa7",
+      "path": "out/round2/quick_iter1/walk_coast_noon.png",
+      "bytes": 1545494,
+      "mtime_utc": "2026-12-07T15:55:19.987777+00:00",
+      "sha256": "e8e0bf19b822016156431ee036b6d39db9a32f07b1fd27dd848590a2bfe255ab",
       "ext": ".png",
       "integrity": {
         "ok": true,
         "width": 1600,
         "height": 900
+      }
+    },
+    {
+      "path": "out/round2/quick_iter1/walk_street_noon.png",
+      "bytes": 2541867,
+      "mtime_utc": "2026-12-07T15:55:10.062056+00:00",
+      "sha256": "5ff97f1c984b2183aa244516b41519d1f90cf64bbe0474af15b4825749de44a4",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/quick_iter1/walk_street_noon_ui.png",
+      "bytes": 2541799,
+      "mtime_utc": "2026-12-07T15:58:00.628133+00:00",
+      "sha256": "a75e6396e66c33dd89a9afea75eb8791f80421e62d7b49a58bc7a2ef70384e99",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/quick_iter1/walk_street_post_rain.png",
+      "bytes": 2724209,
+      "mtime_utc": "2026-12-07T15:57:01.388361+00:00",
+      "sha256": "4fa76c96fbe6b7a879d7a217344bfc56370fd974fd03fa2fb2de01fd249d2569",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_dusk.metrics.json",
+      "bytes": 2292,
+      "mtime_utc": "2026-12-07T17:01:17.576617+00:00",
+      "sha256": "57230a9082afc8d6dae18b5907af7825bf403942e77d06f03bbc8db7527e02f8",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_dusk.png",
+      "bytes": 2356175,
+      "mtime_utc": "2026-12-07T17:01:17.574916+00:00",
+      "sha256": "ce4040c1bab96489027598dcedee0d56980924648d9b4f4af01170a0a729291e",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_night.metrics.json",
+      "bytes": 2292,
+      "mtime_utc": "2026-12-07T17:02:06.531976+00:00",
+      "sha256": "f1baf6b10288636c5b7c1bd5c054e56fbe3c6566307bc780968592b0de15922f",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_night.png",
+      "bytes": 2119900,
+      "mtime_utc": "2026-12-07T17:02:06.529726+00:00",
+      "sha256": "16632b5348e513f0b0bfde77d222de60ef92d0461347ed85c876bb14761ce66d",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_noon.metrics.json",
+      "bytes": 2292,
+      "mtime_utc": "2026-12-07T17:00:33.067482+00:00",
+      "sha256": "1e7014146ffaf3722515802b827a16f3d1ac8718ba6aa11d7e252d71fc891b01",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_noon.png",
+      "bytes": 2302604,
+      "mtime_utc": "2026-12-07T17:00:33.065836+00:00",
+      "sha256": "2451415ed52dc137b94075e8158528a17a75fc0c16519887b32091d9be372166",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_overcast.metrics.json",
+      "bytes": 2296,
+      "mtime_utc": "2026-12-07T17:00:53.226693+00:00",
+      "sha256": "895c815afd88bc3a094b4d94c8001351b51dad5d3fd9e2f77ef431151406a55c",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_overcast.png",
+      "bytes": 2151350,
+      "mtime_utc": "2026-12-07T17:00:53.224791+00:00",
+      "sha256": "9f250cd282e0962306ab17de552782f25b9d473d24b8e27ffead25a6a5b3b697",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_post_rain.metrics.json",
+      "bytes": 2297,
+      "mtime_utc": "2026-12-07T17:01:42.107899+00:00",
+      "sha256": "988644803f276b176f939e0eb1405345750f38640df7ec808a5e6f8fcfdc8c2a",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/aerial_slice_post_rain.png",
+      "bytes": 2279975,
+      "mtime_utc": "2026-12-07T17:01:42.106210+00:00",
+      "sha256": "85f5d92dd682172ce505e15a642ac9def10636d008d434aa19dfbabeebba4984",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_dusk.metrics.json",
+      "bytes": 2296,
+      "mtime_utc": "2026-12-07T16:59:11.326320+00:00",
+      "sha256": "55442365b2edfbf8ade27f40e5dcbb558f6425afa31232c4331fd6b5480ffd3e",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_dusk.png",
+      "bytes": 2492537,
+      "mtime_utc": "2026-12-07T16:59:11.324331+00:00",
+      "sha256": "7cb4df91cfac8bd3ff7c0bf8f7166bb951e29187d2eba07478cb78913d3e44ea",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_night.metrics.json",
+      "bytes": 2297,
+      "mtime_utc": "2026-12-07T17:00:08.377025+00:00",
+      "sha256": "64bffdb74ebc856893cfa66f8c8e337ea9a76139684e8d290d5ed2d66e705068",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_night.png",
+      "bytes": 2145505,
+      "mtime_utc": "2026-12-07T17:00:08.373503+00:00",
+      "sha256": "e71fa5d37b6ce1a1c61bf4c4cfd86d9ae4b9b99a5781e2faac8c2148e5386b96",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_noon.metrics.json",
+      "bytes": 2296,
+      "mtime_utc": "2026-12-07T16:58:23.179695+00:00",
+      "sha256": "021941a415920a69d972f7c3a7643cdcf990e55ded1e087e80ea853a7dd4d077",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_noon.png",
+      "bytes": 2523391,
+      "mtime_utc": "2026-12-07T16:58:23.177884+00:00",
+      "sha256": "19a8b1106f6c6791432018be25d9fbf8bc66644f250a974fb04191d4d2eb1718",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_overcast.metrics.json",
+      "bytes": 2297,
+      "mtime_utc": "2026-12-07T16:58:44.309378+00:00",
+      "sha256": "3bea25d5fca31afaaa511a18f7f2b548ebec04f6822fb1e62255e29ab3eb0fb0",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_overcast.png",
+      "bytes": 2459306,
+      "mtime_utc": "2026-12-07T16:58:44.307511+00:00",
+      "sha256": "1cbe20a25f077a09ca52e6a848e03291bea03a8a232386e13cbd260a1e7f7fa0",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_post_rain.metrics.json",
+      "bytes": 2303,
+      "mtime_utc": "2026-12-07T16:59:42.086949+00:00",
+      "sha256": "ae25ae54b0c5605815594262efe641539e03aaab781de6de7240d29c902447fa",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/drive_boulevard_post_rain.png",
+      "bytes": 2737993,
+      "mtime_utc": "2026-12-07T16:59:42.080987+00:00",
+      "sha256": "c073c8890f525e63d69e84fb8d7d8528039e5a75f78ec7b6e062f2d929416eae",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_dusk.metrics.json",
+      "bytes": 2309,
+      "mtime_utc": "2026-12-07T16:57:35.267896+00:00",
+      "sha256": "ca0781b9b7384e503fbe07439515c03a75ff04604680245350e74d0605074d36",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_dusk.png",
+      "bytes": 1756888,
+      "mtime_utc": "2026-12-07T16:57:35.266448+00:00",
+      "sha256": "e9b9895242dbb660f3383253124a8091dd41d92ef6cf39a986dd5fbf5187e9d9",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_night.metrics.json",
+      "bytes": 2311,
+      "mtime_utc": "2026-12-07T16:57:56.877173+00:00",
+      "sha256": "aa5eac6781754fd11f0d5a7953c97e563727b1e66c0ffc5164bb85bcc20a56c9",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_night.png",
+      "bytes": 1417986,
+      "mtime_utc": "2026-12-07T16:57:56.876033+00:00",
+      "sha256": "52f2a3fcffd774982d8b9bbc2af4d490ee875a3e5d37fb5ee3ec57aa218a2732",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_noon.metrics.json",
+      "bytes": 2309,
+      "mtime_utc": "2026-12-07T16:57:15.763416+00:00",
+      "sha256": "e50f988bce3fc09dc18ab4f37f220140272e0e8fab48a700e81317c181e938eb",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_noon.png",
+      "bytes": 1457888,
+      "mtime_utc": "2026-12-07T16:57:15.761617+00:00",
+      "sha256": "af614b906fe7cfb5d024ef0b916aa6a91c2c000443df45ba8bb064891640febc",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_overcast.metrics.json",
+      "bytes": 2310,
+      "mtime_utc": "2026-12-07T16:57:25.142403+00:00",
+      "sha256": "9c48431e407f66adc3c6cdad33c2a253badf4eb3410a99d29714d0d2be57228e",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_overcast.png",
+      "bytes": 1584310,
+      "mtime_utc": "2026-12-07T16:57:25.141175+00:00",
+      "sha256": "f765e9e475605db64a40026f6f75412ce4744f2c398cad43c72195512eeb8c48",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_post_rain.metrics.json",
+      "bytes": 2315,
+      "mtime_utc": "2026-12-07T16:57:46.189939+00:00",
+      "sha256": "ab850a76223de13f7fe6efa8acf351936fcf76b7c768e56e1327e6144ec79b7b",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_coast_post_rain.png",
+      "bytes": 1831865,
+      "mtime_utc": "2026-12-07T16:57:46.188339+00:00",
+      "sha256": "77125ff3a5fae5b8a3d9d2534c9d3b0e6077b2cca98691eda9ae56fa4e7764e7",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_dusk.metrics.json",
+      "bytes": 2290,
+      "mtime_utc": "2026-12-07T16:55:47.333869+00:00",
+      "sha256": "ac96b3915805e87d2144c8316be7e83957e8fa1c5f81303292ab655967c5a72b",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_dusk.png",
+      "bytes": 2602502,
+      "mtime_utc": "2026-12-07T16:55:47.331530+00:00",
+      "sha256": "b61aafbd7e71bb1d68f4190d01235f485aca24d8146191bc528c074bddd01b50",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_night.metrics.json",
+      "bytes": 2292,
+      "mtime_utc": "2026-12-07T16:57:05.318013+00:00",
+      "sha256": "bd6db22b297386a27953a741e236bd612063ffba8ac7c2b97bb171671c804282",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_night.png",
+      "bytes": 1882296,
+      "mtime_utc": "2026-12-07T16:57:05.316692+00:00",
+      "sha256": "e41da96fdd88cbabf1418ff602923ac064eb0fdb8f04fbab665a3cf59751ee4d",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_noon.metrics.json",
+      "bytes": 2288,
+      "mtime_utc": "2026-12-07T16:54:34.229261+00:00",
+      "sha256": "95949534197b5215add1696f6edd2737fad23705191dc69448d57a62d8ae4755",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_noon.png",
+      "bytes": 2538342,
+      "mtime_utc": "2026-12-07T16:54:34.227205+00:00",
+      "sha256": "5b410363e8dcee8580ac1e06a3364c8e6505015a13f55ca4e2866b8567500b8f",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_overcast.metrics.json",
+      "bytes": 2303,
+      "mtime_utc": "2026-12-07T16:55:18.453072+00:00",
+      "sha256": "678c9813b48cc828df1fda6b17bb303e9cc9198fa9d5db5a54c399e1cd34c7f8",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_overcast.png",
+      "bytes": 2450493,
+      "mtime_utc": "2026-12-07T16:55:18.451531+00:00",
+      "sha256": "6f3b4ca5004d42bc586162c4fd6758242a3cc7993546fe6364e71b24fe6cb4cf",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_post_rain.metrics.json",
+      "bytes": 2304,
+      "mtime_utc": "2026-12-07T16:56:39.219852+00:00",
+      "sha256": "f9b354f6804fd6079f859bf1f97953016aa404f6f229bc9ec6472ba791456f19",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "out/round2/realtime/walk_street_post_rain.png",
+      "bytes": 2735163,
+      "mtime_utc": "2026-12-07T16:56:39.217597+00:00",
+      "sha256": "4bf4b2bf1e7955ceaf337c07522eabb922c0342c8dffaf0d9a75184d167346c5",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "path": "out/round2/videos/aerial_sunset.mp4",
+      "bytes": 3684260,
+      "mtime_utc": "2026-12-07T19:21:03.477180+00:00",
+      "sha256": "6420b7b93bfc75acac40e797c8ffbbdcd61108acd62363b92ae94d1f655b9a19",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration_sec": 4.33
+      }
+    },
+    {
+      "path": "out/round2/videos/drive_boulevard.mp4",
+      "bytes": 2674258,
+      "mtime_utc": "2026-12-07T19:10:24.057980+00:00",
+      "sha256": "a64ecb56a109a880dacfaef2151bcedefcb018a5d289d98536bcdee4fdb514b7",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration_sec": 4.0
+      }
+    },
+    {
+      "path": "out/round2/videos/walk_street_to_beach.mp4",
+      "bytes": 2863871,
+      "mtime_utc": "2026-12-07T18:59:04.976821+00:00",
+      "sha256": "0167f421ccbaa0df3584752391acc49e34bb51cc7780022e5428575b9bb3801e",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "duration_sec": 5.0
       }
     },
     {
       "path": "round2/PROVENANCE.json",
-      "bytes": 3767,
-      "mtime_utc": "2026-12-07T15:00:47.875098+00:00",
-      "sha256": "0729cb1909937d0c491b93e50722fcee61ef0cefe29c73671dfb7506bf8a068b",
+      "bytes": 4144,
+      "mtime_utc": "2026-12-07T16:38:45.179138+00:00",
+      "sha256": "2ebf4e73301b65d5abd0ab40a55012164f120c024108629d60ddf94dec1a2646",
       "ext": ".json",
       "integrity": {
         "ok": true,
@@ -123,128 +702,128 @@
     },
     {
       "path": "round2/assets/glb/flora/r2_banyan_01.glb",
-      "bytes": 18660,
-      "mtime_utc": "2026-12-07T14:44:30.583509+00:00",
-      "sha256": "481e73b7a7cd72c9fd67bf65b4dc4a91df9a68cf586d169b0299b3f2b50edb1c",
+      "bytes": 20464,
+      "mtime_utc": "2026-12-07T15:21:14.239857+00:00",
+      "sha256": "4e5afcdd15ae4de45ba69ca728a35fbdf9c0f92f0cffa16844c28d67be48455f",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 18660
+        "declared_bytes": 20464
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_banyan_02.glb",
-      "bytes": 16592,
-      "mtime_utc": "2026-12-07T14:44:30.738982+00:00",
-      "sha256": "f91ce55affc7e4b14c68791e2586ad7eec850bf5f6e2c0b462ca253865caa940",
+      "bytes": 18324,
+      "mtime_utc": "2026-12-07T15:21:14.943917+00:00",
+      "sha256": "13021ba48314b38dd7240e70772dc612d73a2d3ef120eb5113db1445d234371f",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 16592
+        "declared_bytes": 18324
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_banyan_03.glb",
-      "bytes": 18684,
-      "mtime_utc": "2026-12-07T14:44:30.886167+00:00",
-      "sha256": "4dbac30d0d5042275cb57cbecd0bf4254738ef5a1a201c1b69fa4f5b32057cc7",
+      "bytes": 20424,
+      "mtime_utc": "2026-12-07T15:21:15.659977+00:00",
+      "sha256": "f87c410d71ea8a224e7c2d2a6ac8ebe4f1337765126786273e8215451fb6518f",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 18684
+        "declared_bytes": 20424
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_planter_qilou.glb",
-      "bytes": 5944,
-      "mtime_utc": "2026-12-07T14:44:31.768986+00:00",
-      "sha256": "50b7ce24cf72a4c6b232f9b37606d9d96f5fe340250a305b2b2130e63f38b322",
+      "bytes": 6016,
+      "mtime_utc": "2026-12-07T15:21:19.832330+00:00",
+      "sha256": "c6761991877af92dcfc8ac616b2b3454d1a808148fe0b9d702cf74cc22a2db5d",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 5944
+        "declared_bytes": 6016
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_shrub_bougainvillea.glb",
-      "bytes": 3440,
-      "mtime_utc": "2026-12-07T14:44:31.623878+00:00",
-      "sha256": "eccff9abc76b875c2fd6d62ac078b34d3dac6e865c2cca9c539211074b15dbc1",
+      "bytes": 3472,
+      "mtime_utc": "2026-12-07T15:21:19.208277+00:00",
+      "sha256": "f9c2200b9593dba081a651ba1d71dad435e3109a1fc2a092a4c5aba715b16872",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 3440
+        "declared_bytes": 3472
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_shrub_fern.glb",
-      "bytes": 3204,
-      "mtime_utc": "2026-12-07T14:44:31.482190+00:00",
-      "sha256": "cc2bbcc9644e7a600840318322f445280a3ec67204737c54543cc32380b02b2d",
+      "bytes": 3240,
+      "mtime_utc": "2026-12-07T15:21:18.536220+00:00",
+      "sha256": "584c996115d248640ed6a1c3b676f50e53877e580e99725079004969e4101a40",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 3204
+        "declared_bytes": 3240
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_terminalia_01.glb",
-      "bytes": 15160,
-      "mtime_utc": "2026-12-07T14:44:31.032639+00:00",
-      "sha256": "68bf3d2cfc500cced02367a349100468a110ea8ae06c56abd9c9a4529bebf23b",
+      "bytes": 16860,
+      "mtime_utc": "2026-12-07T15:21:16.440043+00:00",
+      "sha256": "9f2bfc11c61f8d12a3556b2e57e01111220478c5530de0300dcddf6318b2c19c",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 15160
+        "declared_bytes": 16860
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_terminalia_02.glb",
-      "bytes": 15116,
-      "mtime_utc": "2026-12-07T14:44:31.179335+00:00",
-      "sha256": "dca638f965494b4aef50332b89324d995ff19905d9513b07d5a7c3b521355fd9",
+      "bytes": 16824,
+      "mtime_utc": "2026-12-07T15:21:17.120100+00:00",
+      "sha256": "ca0cc99ca7fda5dff00c32415240fe8c48d97fe63333925a6fed3ea109fa22e0",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 15116
+        "declared_bytes": 16824
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_terminalia_03.glb",
-      "bytes": 15084,
-      "mtime_utc": "2026-12-07T14:44:31.339612+00:00",
-      "sha256": "b688dcc7e984f0d1a895edeb1a1852e6b1c8d9693ec513825ae503813b9e3b2b",
+      "bytes": 16780,
+      "mtime_utc": "2026-12-07T15:21:17.896166+00:00",
+      "sha256": "76dc17d87ec75311e948fe42fe9d0126728e59218cb928f394f2daed222680d0",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 15084
+        "declared_bytes": 16780
       }
     },
     {
       "path": "round2/assets/glb/flora/r2_tree_pit.glb",
-      "bytes": 4364,
-      "mtime_utc": "2026-12-07T14:44:31.915486+00:00",
-      "sha256": "53f013c4bfbf2be47084f9623774978c79d53547ce4fc6a0878d44ef147fb1ed",
+      "bytes": 5656,
+      "mtime_utc": "2026-12-07T15:21:20.496386+00:00",
+      "sha256": "9ad771f6aee705949a21371219dcc00e1ea846edbf91de6bed0674c14ce3f224",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 4364
+        "declared_bytes": 5656
       }
     },
     {
       "path": "round2/assets/glb/urban/r2_ac_unit.glb",
       "bytes": 4860,
-      "mtime_utc": "2026-12-07T14:39:33.345396+00:00",
+      "mtime_utc": "2026-12-07T15:14:37.024238+00:00",
       "sha256": "b1152d2dda846bfe76e2132804ad9b66df58aca0dc16d6117e8085f9f1f29fa4",
       "ext": ".glb",
       "integrity": {
@@ -256,7 +835,7 @@
     {
       "path": "round2/assets/glb/urban/r2_beach_umbrella.glb",
       "bytes": 5040,
-      "mtime_utc": "2026-12-07T14:39:34.682920+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.988233+00:00",
       "sha256": "ee80e5266522e4a0a466a16d198cb5a8491d7163ad24a609929a2f6b7a11c7dd",
       "ext": ".glb",
       "integrity": {
@@ -268,7 +847,7 @@
     {
       "path": "round2/assets/glb/urban/r2_bench.glb",
       "bytes": 4540,
-      "mtime_utc": "2026-12-07T14:39:34.077533+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.992234+00:00",
       "sha256": "2b2fe3283f3099a453b15bc9be08650230deef46191abf47d824e2599b0e07bc",
       "ext": ".glb",
       "integrity": {
@@ -280,7 +859,7 @@
     {
       "path": "round2/assets/glb/urban/r2_bus_shelter.glb",
       "bytes": 6876,
-      "mtime_utc": "2026-12-07T14:39:33.929708+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.988233+00:00",
       "sha256": "e9a4d7641bdb963fac6d63c784bcfcf89710919e212d7bc92039a57b6b73219b",
       "ext": ".glb",
       "integrity": {
@@ -292,7 +871,7 @@
     {
       "path": "round2/assets/glb/urban/r2_lifeguard_post.glb",
       "bytes": 5336,
-      "mtime_utc": "2026-12-07T14:39:34.841706+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.988233+00:00",
       "sha256": "b76f0ed5c3c437db60d1b1add6f7e7dbfef5e20c12526c6d73e887dd65e5037e",
       "ext": ".glb",
       "integrity": {
@@ -304,7 +883,7 @@
     {
       "path": "round2/assets/glb/urban/r2_scooter.glb",
       "bytes": 8224,
-      "mtime_utc": "2026-12-07T14:39:34.376065+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.802650+00:00",
       "sha256": "32b71581e510b74bfb39b934cb694f84965fa993740e0facb18c0a989e27c40a",
       "ext": ".glb",
       "integrity": {
@@ -315,20 +894,20 @@
     },
     {
       "path": "round2/assets/glb/urban/r2_sedan.glb",
-      "bytes": 8096,
-      "mtime_utc": "2026-12-07T14:39:34.530964+00:00",
-      "sha256": "69711e8383aa512e6a59fa347490d9db80be18d08fd3cf906fbf597d9d795274",
+      "bytes": 21104,
+      "mtime_utc": "2026-12-07T16:37:23.479646+00:00",
+      "sha256": "c407c510b64069b32e7b8a6c808afd53f391a2abcdc06ad9013653db61f18ceb",
       "ext": ".glb",
       "integrity": {
         "ok": true,
         "gltf_version": 2,
-        "declared_bytes": 8096
+        "declared_bytes": 21104
       }
     },
     {
       "path": "round2/assets/glb/urban/r2_solar_heater.glb",
       "bytes": 5504,
-      "mtime_utc": "2026-12-07T14:39:33.492248+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.988233+00:00",
       "sha256": "29cb53ad8978334d4ba4a49119c9d798b40d32dcd112005d6ffbccede8c22e78",
       "ext": ".glb",
       "integrity": {
@@ -340,7 +919,7 @@
     {
       "path": "round2/assets/glb/urban/r2_traffic_light.glb",
       "bytes": 6664,
-      "mtime_utc": "2026-12-07T14:39:33.781829+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.988233+00:00",
       "sha256": "94f06630273620873006e58decda99329eb6436e4cd07cbbee374fd2c1710f8f",
       "ext": ".glb",
       "integrity": {
@@ -352,7 +931,7 @@
     {
       "path": "round2/assets/glb/urban/r2_trash_bin.glb",
       "bytes": 5060,
-      "mtime_utc": "2026-12-07T14:39:34.228529+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.988233+00:00",
       "sha256": "5b9f157e52bcbac4e99215665ca8c60bd18c8dadfbcd67d26fa99641a940ab52",
       "ext": ".glb",
       "integrity": {
@@ -364,7 +943,7 @@
     {
       "path": "round2/assets/glb/urban/r2_water_tank.glb",
       "bytes": 3964,
-      "mtime_utc": "2026-12-07T14:39:33.635369+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.992234+00:00",
       "sha256": "1225e96e77da8c36d7d6b66d15eb2ea26afe62f995c7a7cba9e6882cf6f37256",
       "ext": ".glb",
       "integrity": {
@@ -376,7 +955,7 @@
     {
       "path": "round2/assets/textures/banyan_bark_albedo.png",
       "bytes": 46453,
-      "mtime_utc": "2026-12-07T14:44:29.914832+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.931495+00:00",
       "sha256": "a7e847e4a859feb9dd6ab06831dceb467d078153f1b43788d02da5d887966ab5",
       "ext": ".png",
       "integrity": {
@@ -386,9 +965,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/banyan_bark_albedo.webp",
+      "bytes": 11786,
+      "mtime_utc": "2026-12-07T16:37:46.497759+00:00",
+      "sha256": "01cc22f9cf3dcfe113b834ac94d294984c9f0c6c819bb7cce51d342bb6351891",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/banyan_bark_normal.png",
       "bytes": 44579,
-      "mtime_utc": "2026-12-07T14:44:29.914920+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.932800+00:00",
       "sha256": "7c7208c628168d740e045c4368df23e79aeca18deb081b2ef080022583be324f",
       "ext": ".png",
       "integrity": {
@@ -398,9 +987,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/banyan_bark_normal.webp",
+      "bytes": 22838,
+      "mtime_utc": "2026-12-07T16:37:46.593768+00:00",
+      "sha256": "5ae95af7e88bf784e636f154d1cb6f7ef4b2eddd8732c2009a5f97e49a0da3d4",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/banyan_leaf_cluster_albedo.png",
       "bytes": 378936,
-      "mtime_utc": "2026-12-07T14:44:29.869202+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.932800+00:00",
       "sha256": "b63784ae7b1f10d99b71680fcb63b67ccfd6fa39c31ba6f6eea173a58700dae6",
       "ext": ".png",
       "integrity": {
@@ -410,9 +1009,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/banyan_leaf_cluster_albedo.webp",
+      "bytes": 92958,
+      "mtime_utc": "2026-12-07T16:37:56.222651+00:00",
+      "sha256": "78b2d89f4cdcd2c02325d842f91be3a5b039537b42ad1f29b134d7caa747ecc3",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/banyan_leaf_cluster_normal.png",
       "bytes": 186236,
-      "mtime_utc": "2026-12-07T14:44:29.869354+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.936517+00:00",
       "sha256": "1b2e874efee7bc3cf67e68bb7562ee160e5b2987aea6f73c0e7e0b0da49d9c5e",
       "ext": ".png",
       "integrity": {
@@ -422,9 +1031,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/banyan_leaf_cluster_normal.webp",
+      "bytes": 24300,
+      "mtime_utc": "2026-12-07T16:37:56.358664+00:00",
+      "sha256": "ac34b009181878e5fb1ead2fa15b477f09144d4ea0a2370bb6965713afdb847a",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/lod1_facade_atlas_albedo.webp",
       "bytes": 62122,
-      "mtime_utc": "2026-12-07T14:44:29.850302+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.936517+00:00",
       "sha256": "06b3db0644d8d8b8051c4a523f126e13a1fa4f518134aeea8ec713259e8dbc66",
       "ext": ".webp",
       "integrity": {
@@ -434,8 +1053,118 @@
     {
       "path": "round2/assets/textures/lod1_facade_atlas_emissive.webp",
       "bytes": 11502,
-      "mtime_utc": "2026-12-07T14:44:29.850407+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.936517+00:00",
       "sha256": "b7d81c0f2b6b39a37660d428c1d09f257c89aa5ab4bc566f4b515869253f53c8",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/palm_frond_albedo.webp",
+      "bytes": 128220,
+      "mtime_utc": "2026-12-07T16:38:19.588793+00:00",
+      "sha256": "f1fd2b2ecacd7fc956a5377c75b33aaebd023f6972fc511226fe588c6af560d6",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/palm_frond_normal.webp",
+      "bytes": 113038,
+      "mtime_utc": "2026-12-07T16:38:19.888821+00:00",
+      "sha256": "f20be858515a73f706d5a769fe9be50ec09eca3303555c18dca66f2860a18a1d",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/palm_trunk_albedo.webp",
+      "bytes": 25136,
+      "mtime_utc": "2026-12-07T16:38:12.780169+00:00",
+      "sha256": "03e9665ebd9e069968e3157351ea0765ebecb55cd54423bb41de0c4a6c94cb36",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/palm_trunk_normal.webp",
+      "bytes": 59056,
+      "mtime_utc": "2026-12-07T16:38:12.972187+00:00",
+      "sha256": "1b1ee2c63755bd4037ac9f4f01987f3fe84ddadddc84365d59e2c1d1deb4e96f",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/road_decal_manhole.webp",
+      "bytes": 13206,
+      "mtime_utc": "2026-12-07T16:38:40.846741+00:00",
+      "sha256": "12e1851c42098d15a50e912df526c67b4fb7f56dafc11442b6613da65528e9ac",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/road_decal_markings.webp",
+      "bytes": 78446,
+      "mtime_utc": "2026-12-07T16:38:33.230043+00:00",
+      "sha256": "7ec8cc0a81410c51dfb218d5d12419d26224f5906cde06db3f29121bff83bdb6",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/road_decal_patch.webp",
+      "bytes": 16682,
+      "mtime_utc": "2026-12-07T16:38:37.394425+00:00",
+      "sha256": "9dd92fe71e59cd044431a383efa3d0df8243813c0efab6186e7b091d908f47db",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/road_decal_sand_drift.webp",
+      "bytes": 17882,
+      "mtime_utc": "2026-12-07T16:38:45.695185+00:00",
+      "sha256": "7ab993013df7bd9a734f7a3a007b4286bdf100c243b64b0b7c918692e0906429",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/sidewalk_paver_albedo.webp",
+      "bytes": 11144,
+      "mtime_utc": "2026-12-07T16:38:19.984830+00:00",
+      "sha256": "54a4b99a2425d4e38c724c253d1d284bf4212e17f866b05542a69c2a5d0417d7",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/sidewalk_paver_normal.webp",
+      "bytes": 11650,
+      "mtime_utc": "2026-12-07T16:38:20.072838+00:00",
+      "sha256": "88db3d718a750407687f2e1a7fd41d0e852da9e5c2d20b3a756e2dcba8f323b5",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "round2/assets/textures/shared_webp/skyline_impostor_atlas.webp",
+      "bytes": 79896,
+      "mtime_utc": "2026-12-07T16:38:46.623270+00:00",
+      "sha256": "68d0eeb364f38adb6cdc54c98b29e103827222a7bfeb226a6e2f67f6c85a444d",
       "ext": ".webp",
       "integrity": {
         "ok": true
@@ -444,7 +1173,7 @@
     {
       "path": "round2/assets/textures/shrub_fern_bougainvillea_albedo.png",
       "bytes": 327581,
-      "mtime_utc": "2026-12-07T14:44:29.909463+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.940614+00:00",
       "sha256": "5680b0f6fd107a935b643f4bba0fed373af8a2427948624036b007ac0e8a42f4",
       "ext": ".png",
       "integrity": {
@@ -454,9 +1183,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/shrub_fern_bougainvillea_albedo.webp",
+      "bytes": 82452,
+      "mtime_utc": "2026-12-07T16:38:03.927358+00:00",
+      "sha256": "af672b3372bd3b472a401e79418309762667e1cee03f325fddbf2d0c8e470783",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/shrub_fern_bougainvillea_normal.png",
       "bytes": 164459,
-      "mtime_utc": "2026-12-07T14:44:29.909598+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.940614+00:00",
       "sha256": "520356cf739c0e7dfc687109245e49daa961418f31e9b9449ed8c95c9d260b93",
       "ext": ".png",
       "integrity": {
@@ -466,9 +1205,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/shrub_fern_bougainvillea_normal.webp",
+      "bytes": 24844,
+      "mtime_utc": "2026-12-07T16:38:04.051369+00:00",
+      "sha256": "0d1a56f5ae489d0acef3353be0e9ac734087e30e80a16eda7bdda08297853cef",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/signage_atlas_albedo.png",
       "bytes": 882977,
-      "mtime_utc": "2026-12-07T14:44:29.704791+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.952904+00:00",
       "sha256": "085be0b95133e591f75c9e2514f644aa6f5a7d0f87fa5cc563b56659b66d5e85",
       "ext": ".png",
       "integrity": {
@@ -478,9 +1227,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/signage_atlas_albedo.webp",
+      "bytes": 274416,
+      "mtime_utc": "2026-12-07T16:38:04.971453+00:00",
+      "sha256": "fc9f8995361344f5ff1cfacde440ca440cbe7ad92d2cd16494e328c97f519386",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/signage_atlas_emissive.png",
       "bytes": 467732,
-      "mtime_utc": "2026-12-07T14:44:29.705143+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.961097+00:00",
       "sha256": "1a80458a5d32c9d8949dbdc6791589abb3e5603175acdee8718bf2067c3c300d",
       "ext": ".png",
       "integrity": {
@@ -490,9 +1249,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/signage_atlas_emissive.webp",
+      "bytes": 176100,
+      "mtime_utc": "2026-12-07T16:38:05.555507+00:00",
+      "sha256": "7115b7f8536c27de0fe17f1a8ec3697a5cf01ceb573e40acb2187fc561e6cdec",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/storefront_atlas_albedo.png",
       "bytes": 463075,
-      "mtime_utc": "2026-12-07T14:44:29.728381+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.965194+00:00",
       "sha256": "d86fa2f8a942af21b11d59a29e72ea97a1e4bb745b0aac6e5403edd282360a03",
       "ext": ".png",
       "integrity": {
@@ -502,9 +1271,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/storefront_atlas_albedo.webp",
+      "bytes": 101020,
+      "mtime_utc": "2026-12-07T16:38:07.379674+00:00",
+      "sha256": "dcd054df92d8a67cf83c2963876fa45e510a15ea11148d524aa2507a2f8cffc7",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/storefront_atlas_emissive.png",
       "bytes": 44744,
-      "mtime_utc": "2026-12-07T14:44:29.728496+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.969291+00:00",
       "sha256": "41cbc145c037f0f8da851e82394191da4cfc818725ed511cc7af82fa4fe17ce1",
       "ext": ".png",
       "integrity": {
@@ -514,9 +1293,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/storefront_atlas_emissive.webp",
+      "bytes": 6204,
+      "mtime_utc": "2026-12-07T16:38:07.555690+00:00",
+      "sha256": "a31affed8ffd901497ccc9ea42b0a2085695c7b0d78b4a5be536574e71ba43e7",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/terminalia_leaf_cluster_albedo.png",
       "bytes": 530949,
-      "mtime_utc": "2026-12-07T14:44:29.893353+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.973387+00:00",
       "sha256": "162b4bdbfdbe42a9eb3dd72eabbbe20e8c2a6c427c4e6c04c9942c0d73372d70",
       "ext": ".png",
       "integrity": {
@@ -526,9 +1315,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/terminalia_leaf_cluster_albedo.webp",
+      "bytes": 117996,
+      "mtime_utc": "2026-12-07T16:38:12.500144+00:00",
+      "sha256": "3fbefdaf2ab4450dfa84bfcdbca5ca3cc2e89df0296470cddacaa139dc2b8428",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/assets/textures/terminalia_leaf_cluster_normal.png",
       "bytes": 251675,
-      "mtime_utc": "2026-12-07T14:44:29.893507+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.977484+00:00",
       "sha256": "45ba86b0246c0b0426fbe87abd8941ec9a1d23be82414937089e4ff5da28f8d7",
       "ext": ".png",
       "integrity": {
@@ -538,9 +1337,19 @@
       }
     },
     {
+      "path": "round2/assets/textures/terminalia_leaf_cluster_normal.webp",
+      "bytes": 31858,
+      "mtime_utc": "2026-12-07T16:38:12.644157+00:00",
+      "sha256": "26deda7b290176f8e71c1ad8c838894f7077a3a3a4696d0e27f2fb78e70190e9",
+      "ext": ".webp",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "round2/blender/r2_flora_kit.blend",
       "bytes": 211141,
-      "mtime_utc": "2026-12-07T14:44:31.923528+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.120792+00:00",
       "sha256": "fc58f2d23d5b6b30ecb4ae80277fd75ad565efb815207106dcea895c9809e33d",
       "ext": ".blend",
       "integrity": {
@@ -550,7 +1359,7 @@
     {
       "path": "round2/blender/r2_urban_kit.blend",
       "bytes": 122875,
-      "mtime_utc": "2026-12-07T14:39:34.846996+00:00",
+      "mtime_utc": "2026-12-07T15:14:36.446625+00:00",
       "sha256": "2ff8545ff6fd413d9865ab34f24321bc623acc6f8402cc7a26e8f6889d818341",
       "ext": ".blend",
       "integrity": {
@@ -560,7 +1369,7 @@
     {
       "path": "round2/blender/sanya_r2_slice.blend",
       "bytes": 3515444,
-      "mtime_utc": "2026-12-07T14:53:03.014674+00:00",
+      "mtime_utc": "2026-12-07T15:14:35.868088+00:00",
       "sha256": "cd236951ad26f0d566e5e07771ecdb78d050d063b65edd046534fb7100559a9c",
       "ext": ".blend",
       "integrity": {
@@ -570,7 +1379,7 @@
     {
       "path": "round2/data/chunks/chunk_core_0_0.json",
       "bytes": 1675,
-      "mtime_utc": "2026-12-07T14:33:09.825690+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.980260+00:00",
       "sha256": "2e520471afbdf8e80987a57e7303dfbbc57be7d13b97f05a99d420b93d23502a",
       "ext": ".json",
       "integrity": {
@@ -581,7 +1390,7 @@
     {
       "path": "round2/data/chunks/chunk_core_0_1.json",
       "bytes": 4743,
-      "mtime_utc": "2026-12-07T14:33:09.825841+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981300+00:00",
       "sha256": "65e023f05f360b02a852cefb54c93e1b2fd72a18203517aa3c8346f3d654da05",
       "ext": ".json",
       "integrity": {
@@ -592,7 +1401,7 @@
     {
       "path": "round2/data/chunks/chunk_core_1_0.json",
       "bytes": 10570,
-      "mtime_utc": "2026-12-07T14:33:09.826022+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981300+00:00",
       "sha256": "ebd88e5a6956f8720c56579b17ea62d1b37de3247c38bef8332e59803078e5da",
       "ext": ".json",
       "integrity": {
@@ -603,7 +1412,7 @@
     {
       "path": "round2/data/chunks/chunk_core_1_1.json",
       "bytes": 7921,
-      "mtime_utc": "2026-12-07T14:33:09.826173+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981300+00:00",
       "sha256": "6bddaded49bd028ebcac785dbd9ab10b1e5f84f8a2a830e19ae1db7747b016cd",
       "ext": ".json",
       "integrity": {
@@ -614,7 +1423,7 @@
     {
       "path": "round2/data/chunks/chunk_outer_0_0.json",
       "bytes": 16377,
-      "mtime_utc": "2026-12-07T14:33:09.826394+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981300+00:00",
       "sha256": "6013337bf8cae0d39808f2a23e9d321e2138577970a4c5b208b1548cbe0497e3",
       "ext": ".json",
       "integrity": {
@@ -625,7 +1434,7 @@
     {
       "path": "round2/data/chunks/chunk_outer_0_1.json",
       "bytes": 6336,
-      "mtime_utc": "2026-12-07T14:33:09.826532+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981300+00:00",
       "sha256": "6c0fd7a5da9a7e528164cba4214a1f42de3478a42ad11fcacfff9218cb66710a",
       "ext": ".json",
       "integrity": {
@@ -636,7 +1445,7 @@
     {
       "path": "round2/data/chunks/chunk_outer_1_0.json",
       "bytes": 242482,
-      "mtime_utc": "2026-12-07T14:33:09.828839+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981581+00:00",
       "sha256": "6d87b3ada026b65fbfdcda35c39154b4f0f191b970e0b9abad7492f546ccd1d1",
       "ext": ".json",
       "integrity": {
@@ -647,7 +1456,7 @@
     {
       "path": "round2/data/chunks/chunk_outer_1_1.json",
       "bytes": 88004,
-      "mtime_utc": "2026-12-07T14:33:09.829841+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981581+00:00",
       "sha256": "46b7d2363ec855c8625faadb1d4d493d79347c02017c48cf7a9fffb23674c1d4",
       "ext": ".json",
       "integrity": {
@@ -658,7 +1467,7 @@
     {
       "path": "round2/data/city_manifest.json",
       "bytes": 82938,
-      "mtime_utc": "2026-12-07T14:33:09.833991+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.981581+00:00",
       "sha256": "5c2b820f5b296302badbc483d3af4d7f6990d9a17f10deb7b758ebe43e5b2acc",
       "ext": ".json",
       "integrity": {
@@ -669,8 +1478,97 @@
     {
       "path": "round2/data/terrain_and_sdf.json",
       "bytes": 198075,
-      "mtime_utc": "2026-12-07T14:33:09.832988+00:00",
+      "mtime_utc": "2026-12-07T15:13:28.985677+00:00",
       "sha256": "16b0a968ff935ff2675b1329eafc4a7cc11b8fa1f7ef2bed424e1064ca11fef3",
+      "ext": ".json",
+      "integrity": {
+        "ok": true,
+        "type": "dict"
+      }
+    },
+    {
+      "path": "review/round2/EXPANSION_PLAN_SANYA.md",
+      "bytes": 6315,
+      "mtime_utc": "2026-12-07T16:14:58.774015+00:00",
+      "sha256": "21884bad3a1447afac598045221f468bce460e9343b1f62d38a0de8012edee46",
+      "ext": ".md",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "review/round2/R2_AD_REVIEW_REPORT.md",
+      "bytes": 12155,
+      "mtime_utc": "2026-12-07T17:07:32.873795+00:00",
+      "sha256": "e07f4f2aeb7aaa5647272599369d40db234527ce57d770c2ffb6cc70746dddbe",
+      "ext": ".md",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "review/round2/R2_PERF_REPORT.md",
+      "bytes": 10152,
+      "mtime_utc": "2026-12-07T18:54:30.109266+00:00",
+      "sha256": "c9c7f06a4c4aeab32d55890de0abc2219b57987a66e459a4ce546acbd3aaa060",
+      "ext": ".md",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "review/round2/board_r2_all_weather_matrix.png",
+      "bytes": 3503664,
+      "mtime_utc": "2026-12-07T17:02:43.045984+00:00",
+      "sha256": "07f8ae6f52e12c2f2e4dd781d24294880ed2f375fd8094a4e37b41e8304db9d8",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 2782,
+        "height": 1252
+      }
+    },
+    {
+      "path": "review/round2/board_r2_before_after.png",
+      "bytes": 2842855,
+      "mtime_utc": "2026-12-07T17:02:54.703117+00:00",
+      "sha256": "b60eaac7768f693f5f5167bd429c7a59060f0eb79be6c7d6264f75da569f46f0",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1968,
+        "height": 1202
+      }
+    },
+    {
+      "path": "review/round2/board_r2_hero_views.png",
+      "bytes": 2628600,
+      "mtime_utc": "2026-12-07T17:02:49.254587+00:00",
+      "sha256": "b07b244b6a65f36bd1d57421ce1f240b16edf7d24a231ae662e5587f8f4a30da",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1968,
+        "height": 1202
+      }
+    },
+    {
+      "path": "review/round2/board_r2_night_and_rain.png",
+      "bytes": 2461657,
+      "mtime_utc": "2026-12-07T17:03:00.215652+00:00",
+      "sha256": "7d100f59bb9033e547f5843480e8bd2ca77212a255c2b54b8c278e5706be380f",
+      "ext": ".png",
+      "integrity": {
+        "ok": true,
+        "width": 1968,
+        "height": 1202
+      }
+    },
+    {
+      "path": "review/round2/slice02_generalization_check.json",
+      "bytes": 880,
+      "mtime_utc": "2026-12-07T16:14:02.268209+00:00",
+      "sha256": "6df7c03f5fdfe14bcea06b3a5e9ef4c43dcc3674ed772dd2eaf2ec4536e1bbc7",
       "ext": ".json",
       "integrity": {
         "ok": true,

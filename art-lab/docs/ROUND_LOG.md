@@ -59,3 +59,32 @@
   - **采纳主干**：**A1**（LOD0 建筑，需改中文招牌/花箱/贴图去重）、**B1**（3D 英雄椰树与路面 Decal，需清零低模方块灌木并加树池）、**C1**（物理吸收海岸，融入视高门控 C2 焦散）、**D1**（凤凰岛实测重建 0.58%W 轮廓精度）、**E1**（物理天空 + 3 级 CSM + RainShelter + 高度自适应水洼反射）；
   - **局部融合**：**A2**（转 KTX2 后作 `55–1100m` LOD1）、**D2**（仅作 `>1.1km` L2–3 天际线 Impostor）、**D3**（仅作 `dusk`/`night` LED UV 槽）、**E3**（仅移植 3 采样程序热带积云穹顶进 E1）、**B3 概念**（保留多树种树荫思路，重写写实植物几何）；
   - **淘汰**：**A3**、**B2**（近景 Overdraw 46.36ms）、**B3 现有几何**（光面卡通绿坨）、**C3**（卡通分带水）、**E2**（离散 HDRI 运行时管线）。
+
+---
+
+## Round 2 · 从美术实验走向真实城市（首个 400m × 300m 三亚湾实时垂直切片）
+
+- **状态**：**云端验收通过（Cloud Visual / Functional Gate H2: PASS · `4.05 / 5.0`），待本地 Apple M5 实机性能签字**
+- **分支**：`art-direction-lab`（`main` 及正式目录 `runtime/`、`city_forge/`、`assets/`、`data/` 保持零改动）
+- **实测云端渲染后端（诚实披露）**：`ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)`（不代表 Apple M5 实机帧率；本地复测脚本已预置于 `art-lab/tools/verify_r2_local_m5.mjs`）
+
+### 1. R2.1–R2.6 核心交付清单
+- **R2.1 城市骨架与数据管线**：`sanya_bay_guangming_slice_01`（47 核心建筑、668 外围建筑、18 条道路、10 条人行道、436 植被实例、281 城市家具、97 路面贴花、8 空间 Chunk、Copernicus DEM + 海岸 SDF），并新增异地泛化校验脚本 `art-lab/pipeline/validate_slice_generalization.py`（于不重叠街区 Slice 02 一键重建 `75` 建筑、`8` 道路、`4` Chunk，`generalization_pass: true`）。
+- **R2.2 资产整改与 WebP 瘦身**：
+  - 修复 R2.2 植被 GLB 树干/树叶材质合并缺陷（重建全部 10 个植被 GLB 保留分离语义材质）；
+  - 重制流线三厢轿车 `r2_sedan.glb`（7 组语义材质：车漆、深色车窗、轮胎、铝合金轮毂、格栅、夜间前大灯/尾灯）；
+  - 将 23 张运行期 PNG 纹理转为高质量 WebP（`7.58 MB → 1.45 MB`，省下 `6.13 MB`，首载总传输由 `24.44 MB` 降至 **`18.33 MB`**，`≤ 25 MB` 预算留有 `6.67 MB` 余量），原 PNG 完整保留。
+- **R2.3 & R2.4 统一实时城市引擎（`art-lab/realtime/city.html`）**：
+  - 完整建成 `terrain.ts`、`ocean.ts`、`buildings.ts`、`floraAndStreet.ts`、`chunkManager.ts`、`controls.ts`、`cityMain.ts`，与 `types.ts`、`materials.ts`、`atmosphere.ts` 组成完整可漫游城市世界；
+  - 支持步行（`1.7m` + 建筑 AABB 与海岸线滑动碰撞）、驾驶（`1.35m`）、自由飞行、航拍轨道、6 键机位书签、3 条连续漫游路径、24h 太阳轨迹与 5 态全天候实时切换（`noon` / `overcast` / `dusk` / `post_rain` / `night`）；
+  - 修复 CSM 链式着色器覆盖、Meshopt Int16 反量化、道路与 LOD1 屋顶 `+Y` 绕序、5 桶 O(1) PMREM 缓存、`overcast` CSM 着色器重编译与 `post_rain` 平面水洼 WebGL2 反馈环。
+- **R2.5 独立视觉闭环、遥测与录像**：
+  - 经 3 轮「渲染 → 视觉审片 → 整改 → 复测」迭代，独立 AD 子 Agent 复审确认 5/5 项 Iteration-2 P0 全部关闭，评分由 `3.27` 提升至 **`4.05 / 5.0`**（`art-lab/review/round2/R2_AD_REVIEW_REPORT.md`）；
+  - 20 视角实时遥测全部满足非硬件帧率预算：Draw Calls `101–176`（≤ 220/320）、Triangles `637k–1.17M`（≤ 1.50M）、VRAM `266.0 MB`（≤ 350 MB）、Transfer `18.33 MB`（≤ 25 MB）、`0` 错误 / `0` 失败请求（`art-lab/review/round2/R2_PERF_REPORT.md`）；
+  - 9/9 项功能/碰撞/地形连续性/24h 天气/Chunk LOD 与 60s 连续稳定性压测全通过（`geometries=[212,212]`, `textures=[58,58]`, `errors=0`）；
+  - 产出 4 张 Round 2 高清评审板（`art-lab/review/round2/board_r2_*.png`）与 3 段连续高清实机录像（`art-lab/out/round2/videos/{walk_street_to_beach,drive_boulevard,aerial_sunset}.mp4`）。
+- **R2.6 三亚全域扩张规划与评审门户升级**：
+  - 输出 `art-lab/review/round2/EXPANSION_PLAN_SANYA.md` 与 `slice02_generalization_check.json`；
+  - 升级 `art-lab/realtime/review.html` 增设「Round 2 · 统一城市切片」主推页签，直连 `city.html`、4 张评审板、3 段录像与全部 Round 2 报告；
+  - 所有工具脚本已去除本地 macOS 绝对路径，实现 Linux 云端与 macOS 双平台可移植。
+

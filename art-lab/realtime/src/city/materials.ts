@@ -113,6 +113,8 @@ export function enhanceCityMaterial(
     isPalmFrond?: boolean;
   }
 ): void {
+  if (mat.userData.__cityEnhanced) return;
+  mat.userData.__cityEnhanced = true;
   const prevOnBefore = mat.onBeforeCompile;
   const prevKey = mat.customProgramCacheKey ? mat.customProgramCacheKey() : "";
 
@@ -383,34 +385,36 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
   const tGrass = cc0("tropical_grass", [28, 28]);
   const tWood = cc0("boardwalk_wood", [1, 1]);
 
-  // Round 2 bespoke atlases & botanical textures
-  const tSignAlb = loadTex(loader, "/art-lab/round2/assets/textures/signage_atlas_albedo.png", textures, { srgb: true, clamp: true });
-  const tSignEm = loadTex(loader, "/art-lab/round2/assets/textures/signage_atlas_emissive.png", textures, { srgb: true, clamp: true });
-  const tShopAlb = loadTex(loader, "/art-lab/round2/assets/textures/storefront_atlas_albedo.png", textures, { srgb: true, clamp: true });
-  const tShopEm = loadTex(loader, "/art-lab/round2/assets/textures/storefront_atlas_emissive.png", textures, { srgb: true, clamp: true });
+  // Round 2 bespoke atlases & botanical textures (WebP-optimized for <=25 MB transfer budget)
+  const tSignAlb = loadTex(loader, "/art-lab/round2/assets/textures/signage_atlas_albedo.webp", textures, { srgb: true, clamp: true });
+  const tSignEm = loadTex(loader, "/art-lab/round2/assets/textures/signage_atlas_emissive.webp", textures, { srgb: true, clamp: true });
+  const tShopAlb = loadTex(loader, "/art-lab/round2/assets/textures/storefront_atlas_albedo.webp", textures, { srgb: true, clamp: true });
+  const tShopEm = loadTex(loader, "/art-lab/round2/assets/textures/storefront_atlas_emissive.webp", textures, { srgb: true, clamp: true });
   const tLod1Alb = loadTex(loader, "/art-lab/round2/assets/textures/lod1_facade_atlas_albedo.webp", textures, { srgb: true, clamp: true });
   const tLod1Em = loadTex(loader, "/art-lab/round2/assets/textures/lod1_facade_atlas_emissive.webp", textures, { srgb: true, clamp: true });
 
-  const tBarkAlb = loadTex(loader, "/art-lab/round2/assets/textures/banyan_bark_albedo.png", textures, { srgb: true, flipY: false });
-  const tBarkNrm = loadTex(loader, "/art-lab/round2/assets/textures/banyan_bark_normal.png", textures, { flipY: false });
-  const tBanyanLeaf = loadTex(loader, "/art-lab/round2/assets/textures/banyan_leaf_cluster_albedo.png", textures, { srgb: true, flipY: false, clamp: true });
-  const tBanyanNrm = loadTex(loader, "/art-lab/round2/assets/textures/banyan_leaf_cluster_normal.png", textures, { flipY: false, clamp: true });
-  const tTermLeaf = loadTex(loader, "/art-lab/round2/assets/textures/terminalia_leaf_cluster_albedo.png", textures, { srgb: true, flipY: false, clamp: true });
-  const tTermNrm = loadTex(loader, "/art-lab/round2/assets/textures/terminalia_leaf_cluster_normal.png", textures, { flipY: false, clamp: true });
-  const tShrubAlb = loadTex(loader, "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_albedo.png", textures, { srgb: true, flipY: false, clamp: true });
-  const tShrubNrm = loadTex(loader, "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.png", textures, { flipY: false, clamp: true });
+  const tBarkAlb = loadTex(loader, "/art-lab/round2/assets/textures/banyan_bark_albedo.webp", textures, { srgb: true, flipY: false });
+  const tBarkNrm = loadTex(loader, "/art-lab/round2/assets/textures/banyan_bark_normal.webp", textures, { flipY: false });
+  const tBanyanLeaf = loadTex(loader, "/art-lab/round2/assets/textures/banyan_leaf_cluster_albedo.webp", textures, { srgb: true, flipY: false, clamp: true });
+  const tBanyanNrm = loadTex(loader, "/art-lab/round2/assets/textures/banyan_leaf_cluster_normal.webp", textures, { flipY: false, clamp: true });
+  const tTermLeaf = loadTex(loader, "/art-lab/round2/assets/textures/terminalia_leaf_cluster_albedo.webp", textures, { srgb: true, flipY: false, clamp: true });
+  const tTermNrm = loadTex(loader, "/art-lab/round2/assets/textures/terminalia_leaf_cluster_normal.webp", textures, { flipY: false, clamp: true });
+  const tShrubAlb = loadTex(loader, "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_albedo.webp", textures, { srgb: true, flipY: false, clamp: true });
+  const tShrubNrm = loadTex(loader, "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.webp", textures, { flipY: false, clamp: true });
 
-  // Reuse B1 palm & road decal textures
-  const tPalmTrunkAlb = loadTex(loader, "/art-lab/experiments/B/assets/textures/palm_trunk_albedo.png", textures, { srgb: true, flipY: false });
-  const tPalmTrunkNrm = loadTex(loader, "/art-lab/experiments/B/assets/textures/palm_trunk_normal.png", textures, { flipY: false });
-  const tPalmFrondAlb = loadTex(loader, "/art-lab/experiments/B/assets/textures/palm_frond_albedo.png", textures, { srgb: true, flipY: false, clamp: true });
-  const tPalmFrondNrm = loadTex(loader, "/art-lab/experiments/B/assets/textures/palm_frond_normal.png", textures, { flipY: false, clamp: true });
-  const tSidewalkAlb = loadTex(loader, "/art-lab/experiments/B/assets/textures/sidewalk_paver_albedo.png", textures, { srgb: true });
-  const tSidewalkNrm = loadTex(loader, "/art-lab/experiments/B/assets/textures/sidewalk_paver_normal.png", textures, {});
-  const tDecalMark = loadTex(loader, "/art-lab/experiments/B/assets/textures/road_decal_markings.png", textures, { srgb: true, clamp: true });
-  const tDecalPatch = loadTex(loader, "/art-lab/experiments/B/assets/textures/road_decal_patch.png", textures, { srgb: true, clamp: true });
-  const tDecalManhole = loadTex(loader, "/art-lab/experiments/B/assets/textures/road_decal_manhole.png", textures, { srgb: true, clamp: true });
-  const tDecalSand = loadTex(loader, "/art-lab/experiments/B/assets/textures/road_decal_sand_drift.png", textures, { srgb: true, clamp: true });
+  // Reuse B1 palm & road decal textures (WebP copies under round2/assets/textures/shared_webp)
+  const tPalmTrunkAlb = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/palm_trunk_albedo.webp", textures, { srgb: true, flipY: false });
+  const tPalmTrunkNrm = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/palm_trunk_normal.webp", textures, { flipY: false });
+  const tPalmFrondAlb = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/palm_frond_albedo.webp", textures, { srgb: true, flipY: false, clamp: true });
+  const tPalmFrondNrm = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/palm_frond_normal.webp", textures, { flipY: false, clamp: true });
+  const tSidewalkAlb = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_albedo.webp", textures, { srgb: true });
+  const tSidewalkNrm = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_normal.webp", textures, {});
+  const tDecalMark = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/road_decal_markings.webp", textures, { srgb: true, clamp: true });
+  const tDecalPatch = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/road_decal_patch.webp", textures, { srgb: true, clamp: true });
+  const tDecalManhole = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/road_decal_manhole.webp", textures, { srgb: true, clamp: true });
+  const tDecalSand = loadTex(loader, "/art-lab/round2/assets/textures/shared_webp/road_decal_sand_drift.webp", textures, { srgb: true, clamp: true });
+
+  const nightUniform = { value: 0.0 };
 
   function reg(
     mat: THREE.MeshStandardMaterial,
@@ -424,6 +428,8 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       wind?: boolean;
       frond?: boolean;
       emissiveNight?: number;
+      nightStreetPool?: boolean;
+      stochasticWindows?: boolean;
     }
   ): THREE.MeshStandardMaterial {
     enhanceCityMaterial(mat, {
@@ -438,6 +444,48 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       palmWindTime: cfg.wind ? palmWindTime : undefined,
       isPalmFrond: cfg.frond,
     });
+    if (cfg.nightStreetPool || cfg.stochasticWindows) {
+      const prev = mat.onBeforeCompile;
+      const prevKey = mat.customProgramCacheKey ? mat.customProgramCacheKey() : "";
+      mat.onBeforeCompile = (shader, renderer) => {
+        if (prev) prev.call(mat, shader, renderer);
+        shader.uniforms.uCityNight = nightUniform;
+        shader.fragmentShader = shader.fragmentShader.replace(
+          "#include <common>",
+          `#include <common>
+          uniform float uCityNight;`
+        );
+        if (cfg.nightStreetPool) {
+          // Warm sodium/LED streetlamp light pools every ~24m along streets + subtle storefront spill at night!
+          shader.fragmentShader = shader.fragmentShader.replace(
+            "#include <emissivemap_fragment>",
+            `#include <emissivemap_fragment>
+            if (uCityNight > 0.02) {
+              vec2 cell = fract(vCityWorldPos.xz / 22.0) - 0.5;
+              float pool = exp(-dot(cell, cell) * 10.5);
+              float curbSpill = 0.22 + 0.78 * pool;
+              totalEmissiveRadiance += vec3(0.36, 0.24, 0.12) * curbSpill * uCityNight * 0.42;
+            }`
+          );
+        }
+        if (cfg.stochasticWindows) {
+          // Multi-Kelvin realistic apartment window lighting (~45% dark, ~30% warm 2700K, ~15% cream 4000K, ~10% cool 5500K)
+          shader.fragmentShader = shader.fragmentShader.replace(
+            "#include <emissivemap_fragment>",
+            `#include <emissivemap_fragment>
+            if (uCityNight > 0.02) {
+              vec3 wCell = floor(vec3(vCityWorldPos.x / 3.2, vCityWorldPos.y / 3.0, vCityWorldPos.z / 3.2));
+              float h = cityHash21(wCell.xy + wCell.z * 19.37);
+              float litMask = smoothstep(0.46, 0.54, h);
+              vec3 wCol = h > 0.88 ? vec3(0.75, 0.88, 1.0) : (h > 0.72 ? vec3(1.0, 0.88, 0.68) : vec3(1.0, 0.68, 0.34));
+              float curtainGrad = 0.65 + 0.35 * fract(vCityWorldPos.y / 3.0);
+              totalEmissiveRadiance = wCol * litMask * curtainGrad * uCityNight * 1.15;
+            }`
+          );
+        }
+      };
+      mat.customProgramCacheKey = () => `${prevKey}_${cfg.nightStreetPool ? "NPOOL" : "NWIN"}`;
+    }
     allLitMaterials.push(mat);
     if (cfg.wettable) {
       wettableMaterials.push({
@@ -455,23 +503,23 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
 
   const wallMats: Record<string, THREE.MeshStandardMaterial> = {
     cream_stucco: reg(
-      new THREE.MeshStandardMaterial({ ...tPlaster, color: new THREE.Color("#ede5d4"), roughness: 0.86 }),
+      new THREE.MeshStandardMaterial({ ...tPlaster, color: new THREE.Color("#f6efe0"), roughness: 0.85 }),
       { tag: "WALL_CREAM", wettable: true, porousDarken: 0.72, wetRgh: 0.25, weather: true }
     ),
     warm_coral_plaster: reg(
-      new THREE.MeshStandardMaterial({ ...tPlaster, color: new THREE.Color("#e8c8b0"), roughness: 0.84 }),
+      new THREE.MeshStandardMaterial({ ...tPlaster, color: new THREE.Color("#f0d3bc"), roughness: 0.83 }),
       { tag: "WALL_CORAL", wettable: true, porousDarken: 0.72, wetRgh: 0.25, weather: true }
     ),
     ochre_oldtown: reg(
-      new THREE.MeshStandardMaterial({ ...tTile, color: new THREE.Color("#e6d4b8"), roughness: 0.80 }),
+      new THREE.MeshStandardMaterial({ ...tTile, color: new THREE.Color("#efdec4"), roughness: 0.80 }),
       { tag: "WALL_OCHRE", wettable: true, porousDarken: 0.70, wetRgh: 0.22, weather: true }
     ),
     weathered_tile: reg(
-      new THREE.MeshStandardMaterial({ ...tTile, color: new THREE.Color("#d8d3ca"), roughness: 0.78 }),
+      new THREE.MeshStandardMaterial({ ...tTile, color: new THREE.Color("#e4dfd6"), roughness: 0.78 }),
       { tag: "WALL_TILE", wettable: true, porousDarken: 0.70, wetRgh: 0.20, weather: true }
     ),
     coastal_offwhite: reg(
-      new THREE.MeshStandardMaterial({ ...tConc, color: new THREE.Color("#f0efeb"), roughness: 0.76 }),
+      new THREE.MeshStandardMaterial({ ...tConc, color: new THREE.Color("#f6f4ef"), roughness: 0.76 }),
       { tag: "WALL_WHITE", wettable: true, porousDarken: 0.74, wetRgh: 0.22, weather: true }
     ),
   };
@@ -484,7 +532,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       polygonOffset: true,
       polygonOffsetFactor: 1,
     }),
-    { tag: "ROAD_WET", wettable: true, porousDarken: 0.54, puddle: true, wetRgh: 0.12, weather: true }
+    { tag: "ROAD_WET", wettable: true, porousDarken: 0.54, puddle: true, wetRgh: 0.12, weather: true, nightStreetPool: true }
   );
 
   const sidewalkMat = reg(
@@ -494,7 +542,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       color: new THREE.Color("#ebe5d8"),
       roughness: 0.82,
     }),
-    { tag: "SIDEWALK_WET", wettable: true, porousDarken: 0.66, puddle: true, wetRgh: 0.16, weather: true }
+    { tag: "SIDEWALK_WET", wettable: true, porousDarken: 0.66, puddle: true, wetRgh: 0.16, weather: true, nightStreetPool: true }
   );
 
   const boardwalkMat = reg(
@@ -521,7 +569,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       roughness: 0.35,
       metalness: 0.15,
     }),
-    { tag: "SIGN_LIT", emissiveNight: 2.2 }
+    { tag: "SIGN_LIT", emissiveNight: 2.0 }
   );
 
   const shopfrontMat = reg(
@@ -532,33 +580,35 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       emissiveIntensity: 0.0,
       roughness: 0.42,
     }),
-    { tag: "SHOP_LIT", emissiveNight: 1.8 }
+    { tag: "SHOP_LIT", emissiveNight: 1.4 }
   );
 
   const lod1Mat = reg(
     new THREE.MeshStandardMaterial({
       map: tLod1Alb,
       emissiveMap: tLod1Em,
+      color: new THREE.Color("#ded6c8"),
       emissive: new THREE.Color("#ffd89b"),
       emissiveIntensity: 0.0,
-      roughness: 0.78,
+      roughness: 0.80,
     }),
-    { tag: "LOD1_LIT", weather: true, emissiveNight: 1.6 }
+    { tag: "LOD1_LIT", weather: true, emissiveNight: 1.4 }
   );
 
   const bldGlassMat = reg(
     new THREE.MeshStandardMaterial({
-      color: new THREE.Color("#1f3547"),
-      roughness: 0.08,
-      metalness: 0.35,
+      color: new THREE.Color("#1d3648"),
+      roughness: 0.06,
+      metalness: 0.48,
+      envMapIntensity: 1.7,
       emissive: new THREE.Color("#ffcf87"),
       emissiveIntensity: 0.0,
     }),
-    { tag: "BLD_GLASS", emissiveNight: 0.25 }
+    { tag: "BLD_GLASS", stochasticWindows: true }
   );
 
   const barkMat = reg(
-    new THREE.MeshStandardMaterial({ map: tBarkAlb, normalMap: tBarkNrm, roughness: 0.88 }),
+    new THREE.MeshStandardMaterial({ map: tBarkAlb, normalMap: tBarkNrm, roughness: 0.90 }),
     { tag: "BARK_STD" }
   );
 
@@ -568,7 +618,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       normalMap: tBanyanNrm,
       alphaTest: 0.36,
       side: THREE.DoubleSide,
-      roughness: 0.52,
+      roughness: 0.66,
     }),
     { tag: "BANYAN_LEAF" }
   );
@@ -579,7 +629,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       normalMap: tTermNrm,
       alphaTest: 0.34,
       side: THREE.DoubleSide,
-      roughness: 0.50,
+      roughness: 0.64,
     }),
     { tag: "TERM_LEAF" }
   );
@@ -590,7 +640,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
       normalMap: tShrubNrm,
       alphaTest: 0.34,
       side: THREE.DoubleSide,
-      roughness: 0.54,
+      roughness: 0.64,
     }),
     { tag: "SHRUB_LEAF" }
   );
@@ -630,6 +680,7 @@ export function createMasterMaterialLibrary(palmWindTime: { value: number }): Ma
   const decalSandMat = makeDecalMat(tDecalSand, "DECAL_SAND");
 
   function setNightFactor(nf: number) {
+    nightUniform.value = nf;
     for (const item of emissiveMaterials) {
       item.material.emissiveIntensity = THREE.MathUtils.lerp(item.dayIntensity, item.nightIntensity, nf);
     }

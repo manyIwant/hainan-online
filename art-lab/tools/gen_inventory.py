@@ -10,8 +10,10 @@ Outputs:
 import hashlib
 import json
 import os
+import shutil
 import struct
 import subprocess
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,8 +23,9 @@ OUT_R1 = ART_LAB / "out" / "round1"
 EXPERIMENTS = ART_LAB / "experiments"
 OUT_R2 = ART_LAB / "out" / "round2"
 ROUND2 = ART_LAB / "round2"
+REVIEW_R2 = ART_LAB / "review" / "round2"
 
-FFPROBE_BIN = "/opt/homebrew/bin/ffprobe"
+FFPROBE_BIN = shutil.which("ffprobe") or "/opt/homebrew/bin/ffprobe"
 
 
 def sha256_file(path: Path) -> str:
@@ -287,11 +290,12 @@ def build_round1_inventory():
 
 
 def build_round2_inventory():
-    records = scan_roots_records([OUT_R2, ROUND2])
+    records = scan_roots_records([OUT_R2, ROUND2, REVIEW_R2])
     by_ext, total_bytes, failed = aggregate_records(records)
 
     out_r2_records = [r for r in records if r["path"].startswith("out/round2/")]
     r2_records = [r for r in records if r["path"].startswith("round2/")]
+    review_r2_records = [r for r in records if r["path"].startswith("review/round2/")]
 
     inventory = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -300,6 +304,7 @@ def build_round2_inventory():
         "total_mb": round(total_bytes / (1024 * 1024), 2),
         "out_round2_summary": summarize_counts(out_r2_records),
         "round2_assets_and_data_summary": summarize_counts(r2_records),
+        "review_round2_summary": summarize_counts(review_r2_records),
         "by_extension": by_ext,
         "integrity_failures_count": len(failed),
         "integrity_failures": failed,
@@ -315,8 +320,9 @@ def build_round2_inventory():
         "",
         f"- Generated (UTC): `{inventory['generated_at_utc']}`",
         f"- Total Files Scanned: `{inventory['total_files']}` (`{inventory['total_mb']:.2f} MB`)",
-        f"- `out/round2/` Summary (gitignored renders): PNG=`{inventory['out_round2_summary']['png']}`, MP4=`{inventory['out_round2_summary']['mp4']}`, JSON=`{inventory['out_round2_summary']['json']}`, Size=`{inventory['out_round2_summary']['bytes'] / (1024*1024):.2f} MB`",
+        f"- `out/round2/` Summary (gitignored renders/videos/metrics): PNG=`{inventory['out_round2_summary']['png']}`, MP4=`{inventory['out_round2_summary']['mp4']}`, JSON=`{inventory['out_round2_summary']['json']}`, Size=`{inventory['out_round2_summary']['bytes'] / (1024*1024):.2f} MB`",
         f"- `round2/` Summary (Git-tracked assets/data/blend): GLB=`{inventory['round2_assets_and_data_summary']['glb']}`, PNG=`{inventory['round2_assets_and_data_summary']['png']}`, WEBP=`{inventory['round2_assets_and_data_summary']['webp']}`, BLEND=`{inventory['round2_assets_and_data_summary']['blend']}`, JSON=`{inventory['round2_assets_and_data_summary']['json']}`, Size=`{inventory['round2_assets_and_data_summary']['bytes'] / (1024*1024):.2f} MB`",
+        f"- `review/round2/` Summary (Git-tracked boards & reports): PNG=`{inventory['review_round2_summary']['png']}`, MD=`{inventory['review_round2_summary']['md']}`, JSON=`{inventory['review_round2_summary']['json']}`, Size=`{inventory['review_round2_summary']['bytes'] / (1024*1024):.2f} MB`",
         f"- Integrity Failures: **`{len(failed)}`**",
         "",
     ]
@@ -338,7 +344,8 @@ def build_round2_inventory():
 
 
 def main():
-    f1 = build_round1_inventory()
+    round2_only = "--round2-only" in sys.argv
+    f1 = 0 if round2_only else build_round1_inventory()
     f2 = build_round2_inventory()
     if f1 or f2:
         raise SystemExit(1)
