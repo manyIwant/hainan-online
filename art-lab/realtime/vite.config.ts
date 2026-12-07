@@ -18,6 +18,8 @@ const MIME: Record<string, string> = {
   ".bin": "application/octet-stream",
   ".mp4": "video/mp4",
   ".webm": "video/webm",
+  ".md": "text/markdown; charset=utf-8",
+  ".html": "text/html; charset=utf-8",
 };
 
 function serveLabStatic() {
@@ -60,6 +62,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         lab: path.resolve(__dirname, "lab.html"),
+        review: path.resolve(__dirname, "review.html"),
       },
     },
   },

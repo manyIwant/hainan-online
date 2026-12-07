@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAINAN ONLINE · Round 1 Art Direction Review Portal</title>
+    <style>
+      :root {
+        --bg: #0c1015;
+        --panel: #131922;
+        --panel-2: #18202c;
+        --border: #253040;
+        --text: #e6edf5;
+        --muted: #8b9bb0;
+        --accent: #3b82f6;
+        --green: #3fb950;
+        --amber: #d29922;
+        --blue: #58a6ff;
+        --red: #f85149;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      a { color: var(--blue); text-decoration: none; }
+      button { font-family: inherit; cursor: pointer; }
+
+      .topbar {
+        position: sticky; top: 0; z-index: 40;
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        padding: 12px 24px; background: rgba(12, 16, 21, 0.92); backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+      }
+      .brand { display: flex; flex-direction: column; gap: 2px; }
+      .brand-title { font-size: 16px; font-weight: 700; letter-spacing: 0.03em; }
+      .brand-sub { font-size: 11.5px; color: var(--muted); }
+      .nav-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+      .tab-btn {
+        background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+        border-radius: 6px; padding: 7px 13px; font-size: 12.5px; font-weight: 600;
+        transition: all 0.12s ease;
+      }
+      .tab-btn:hover { color: var(--text); border-color: #3b4b63; }
+      .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+      main { max-width: 1720px; margin: 0 auto; padding: 20px 24px 48px; }
+      .section-head { display: flex; align-items: center; justify-content: space-between; margin: 6px 0 14px; flex-wrap: wrap; gap: 10px; }
+      .section-title { font-size: 17px; font-weight: 700; }
+      .section-sub { font-size: 12.5px; color: var(--muted); }
+
+      .pill {
+        display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700;
+        border: 1px solid transparent; letter-spacing: 0.02em;
+      }
+      .pill-adopt { background: rgba(63,185,80,0.16); border-color: var(--green); color: #7ee787; }
+      .pill-hybrid { background: rgba(88,166,255,0.16); border-color: var(--blue); color: #a5d6ff; }
+      .pill-partial { background: rgba(210,153,34,0.16); border-color: var(--amber); color: #f2cc60; }
+      .pill-reject { background: rgba(248,81,73,0.16); border-color: var(--red); color: #ffa198; }
+
+      .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 14px; }
+      .grid-2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(520px, 1fr)); gap: 16px; }
+      .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+      .card-thumb { position: relative; aspect-ratio: 16 / 9; background: #07090c; cursor: zoom-in; overflow: hidden; }
+      .card-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .card-thumb .overlay-tl { position: absolute; top: 8px; left: 8px; background: rgba(9,13,18,0.82); padding: 3px 7px; border-radius: 4px; font-size: 11px; font-weight: 600; border: 1px solid rgba(255,255,255,0.12); }
+      .card-thumb .overlay-tr { position: absolute; top: 8px; right: 8px; }
+      .card-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+      .card-title { font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .card-desc { font-size: 12px; color: var(--muted); line-height: 1.45; }
+      .card-actions { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+
+      .btn {
+        background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+        border-radius: 5px; padding: 5px 10px; font-size: 12px; font-weight: 600;
+      }
+      .btn:hover { border-color: #465874; background: #1f2938; }
+      .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .btn-primary:hover { background: #2563eb; }
+
+      .toolbar {
+        display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+        background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 16px;
+      }
+      select {
+        background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+        border-radius: 5px; padding: 6px 10px; font-size: 12.5px; font-family: inherit;
+      }
+
+      /* Split-Slider Wipe Compare */
+      .wipe-wrap {
+        position: relative; width: 100%; max-width: 1440px; margin: 0 auto;
+        aspect-ratio: 16 / 9; background: #07090c; border: 1px solid var(--border); border-radius: 8px;
+        overflow: hidden; user-select: none;
+      }
+      .wipe-wrap img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+      .wipe-top { position: absolute; inset: 0; overflow: hidden; }
+      .wipe-handle {
+        position: absolute; top: 0; bottom: 0; width: 2px; background: #fff;
+        box-shadow: 0 0 8px rgba(0,0,0,0.8); cursor: ew-resize; z-index: 5;
+      }
+      .wipe-knob {
+        position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+        width: 34px; height: 34px; border-radius: 50%; background: var(--accent); border: 2px solid #fff;
+        display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #fff;
+      }
+      .wipe-label {
+        position: absolute; bottom: 12px; padding: 4px 10px; border-radius: 4px;
+        font-size: 12px; font-weight: 700; background: rgba(9,13,18,0.85); border: 1px solid rgba(255,255,255,0.2); z-index: 6;
+      }
+      .wipe-label.left { left: 12px; }
+      .wipe-label.right { right: 12px; }
+
+      .variant-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+      .v-chip {
+        background: var(--panel); border: 1px solid var(--border); color: var(--text);
+        border-radius: 6px; padding: 6px 11px; font-size: 12px; font-weight: 600; display: flex; align-items: center; gap: 6px;
+      }
+      .v-chip.active { border-color: var(--accent); background: rgba(59,130,246,0.18); }
+
+      video { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; display: block; }
+
+      table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 12.5px; }
+      th, td { padding: 8px 10px; border-bottom: 1px solid #202a38; text-align: left; }
+      th { background: var(--panel-2); color: var(--muted); font-weight: 600; cursor: pointer; user-select: none; }
+      td.num { text-align: right; font-variant-numeric: tabular-nums; }
+      .ok { color: var(--green); font-weight: 700; }
+      .warn { color: var(--red); font-weight: 700; }
+
+      .md-doc {
+        background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+        padding: 24px 30px; line-height: 1.65; font-size: 14px; max-width: 1120px;
+      }
+      .md-doc h1, .md-doc h2, .md-doc h3 { border-bottom: 1px solid var(--border); padding-bottom: 6px; margin-top: 22px; }
+      .md-doc code { background: #1d2633; padding: 2px 5px; border-radius: 4px; font-size: 12.5px; }
+      .md-doc pre { background: #0d1117; padding: 12px; border-radius: 6px; overflow-x: auto; }
+      .md-doc blockquote { border-left: 3px solid var(--accent); margin: 12px 0; padding: 4px 14px; color: var(--muted); background: rgba(59,130,246,0.06); }
+      .md-doc table { margin: 14px 0; font-size: 12.5px; }
+
+      .live-frame { width: 100%; height: 76vh; border: 1px solid var(--border); border-radius: 8px; background: #000; }
+
+      /* HD Lightbox */
+      .lightbox {
+        position: fixed; inset: 0; z-index: 100; background: rgba(5, 8, 12, 0.94);
+        display: none; flex-direction: column;
+      }
+      .lightbox.open { display: flex; }
+      .lb-bar {
+        display: flex; align-items: center; justify-content: space-between; padding: 10px 18px;
+        background: rgba(16, 22, 30, 0.95); border-bottom: 1px solid var(--border); font-size: 13px;
+      }
+      .lb-stage {
+        flex: 1; overflow: auto; display: flex; align-items: center; justify-content: center; padding: 16px;
+      }
+      .lb-stage img { max-width: 100%; max-height: 100%; transform-origin: center center; transition: transform 0.1s ease; }
+      .lb-stage img.native { max-width: none; max-height: none; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">HAINAN ONLINE · ART DIRECTION LAB · ROUND 1 REVIEW PORTAL</div>
+        <div class="brand-sub" id="portal-meta">Loading Round 1 manifest...</div>
+      </div>
+      <nav class="nav-tabs" id="nav-tabs"></nav>
+    </header>
+
+    <main id="app-main"></main>
+
+    <div class="lightbox" id="lightbox">
+      <div class="lb-bar">
+        <div id="lb-title">Image</div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button class="btn" id="lb-fit">Fit</button>
+          <button class="btn" id="lb-100">100%</button>
+          <button class="btn" id="lb-zoom-in">+</button>
+          <button class="btn" id="lb-zoom-out">-</button>
+          <button class="btn btn-primary" id="lb-close">Close (Esc)</button>
+        </div>
+      </div>
+      <div class="lb-stage" id="lb-stage">
+        <img id="lb-img" alt="Preview" />
+      </div>
+    </div>
+
+    <script type="module" src="/src/review.ts"></script>
+  </body>
+</html>

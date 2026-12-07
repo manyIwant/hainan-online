@@ -41,3 +41,21 @@
 
 - 已通过 Wikimedia Commons API (`iiurlwidth=2000`, `>= 2.2s` 间隔) 下载 18/18 张参考图并完整登记于 `art-lab/refs/photos/PROVENANCE.json`（其中 3 张海口骑楼参考已明确标注「海口骑楼类型参考，非三亚实景」）。
 - 已知环境限制：系统未全局安装 `gltf-transform` CLI（`common.py` 中 `export_glb()` 已实现优雅降级并在缺失时输出提示）；宿主机器端口 `4173` 与 `4174` 已被外部进程占用，采集 V1 时通过 `--port 4185` 临时拉起并于结束后关闭。
+
+---
+
+## Round 1 · 五组实验（A–E × 15 方案）交付、独立评审与统一美术方向
+
+- **状态**：已完成（AD Gate H1 定稿，准备进入 Round 2 统一海岸垂直切片）
+- **分支**：`art-direction-lab`
+- **全量产物盘点（`art-lab/out/round1/INVENTORY.json`）**：
+  - `art-lab/out/round1/`：**135 PNG**（Blender Cycles + Three.js r170 + 照片匹配叠加）、**36 MP4**（A–D 各 20s `walk`/`drive` + E 各 10s 四气候 `walk`）、**83 JSON**（80 份实机 GPU 遥测 + 3 份 D 轮廓误差报告），总计 `0` 损坏文件；
+  - `art-lab/experiments/`：15 份完整 `README.md`（A1–E3）、29 个 meshopt GLB、36 张资产纹理/图集。
+- **正式评审板（`art-lab/review/round1/`）**：
+  - 9 张高分辨率评审板：`board_A_facades.png`、`board_B_corridor.png`、`board_C_coast.png`、`board_D_phoenix.png`、`board_D_photomatch.png`、`board_E_lighting.png`、`board_parity_cross_engine.png`、`board_master_15_overview.png`、`board_perf_cost_matrix.png`；
+  - 本地浏览器评审入口：`http://127.0.0.1:5190/review.html`（`art-lab/realtime/review.html` + `src/review.ts` + `art-lab/review/round1/manifest.json`），经 Playwright 核验 `0` console errors / `0` broken requests；
+  - 评审与方向文档：`art-lab/review/round1/AD_REVIEW_REPORT.md`、`art-lab/review/round1/UNIFIED_ART_DIRECTION.md`、`art-lab/HANDOVER.md`。
+- **AD (H1) 核心裁定**：
+  - **采纳主干**：**A1**（LOD0 建筑，需改中文招牌/花箱/贴图去重）、**B1**（3D 英雄椰树与路面 Decal，需清零低模方块灌木并加树池）、**C1**（物理吸收海岸，融入视高门控 C2 焦散）、**D1**（凤凰岛实测重建 0.58%W 轮廓精度）、**E1**（物理天空 + 3 级 CSM + RainShelter + 高度自适应水洼反射）；
+  - **局部融合**：**A2**（转 KTX2 后作 `55–1100m` LOD1）、**D2**（仅作 `>1.1km` L2–3 天际线 Impostor）、**D3**（仅作 `dusk`/`night` LED UV 槽）、**E3**（仅移植 3 采样程序热带积云穹顶进 E1）、**B3 概念**（保留多树种树荫思路，重写写实植物几何）；
+  - **淘汰**：**A3**、**B2**（近景 Overdraw 46.36ms）、**B3 现有几何**（光面卡通绿坨）、**C3**（卡通分带水）、**E2**（离散 HDRI 运行时管线）。
