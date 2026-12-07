@@ -664,60 +664,41 @@ def main():
                     })
 
     # 4) Qilou sidewalk planters, benches, trash bins & parked scooters along Guangming St & Shengli Rd
-    for b in core_buildings:
-        if not b["has_shopfront"]:
+    for r in roads:
+        if r["width_m"] < 9.0:
             continue
-        cx, cz = b["center_xz"]
-        # Find front sidewalk edge facing nearest road
-        best_pt = None
-        best_d = 1e9
-        best_dir = (0.0, 1.0)
-        for r in roads:
-            pts = r["points_xz"]
-            for i in range(len(pts) - 1):
-                ax, az = pts[i]
-                bx, bz = pts[i + 1]
-                dx, dz = bx - ax, bz - az
-                l2 = dx * dx + dz * dz
-                if l2 < 1e-6:
+        pts = r["points_xz"]
+        hw = r["width_m"] * 0.5
+        for i in range(len(pts) - 1):
+            ax, az = pts[i]
+            bx, bz = pts[i + 1]
+            seg = math.hypot(bx - ax, bz - az)
+            if seg < 6.0:
+                continue
+            dx, dz = (bx - ax) / seg, (bz - az) / seg
+            nx, nz = -dz, dx
+            n_sub = max(1, int(seg / 14.0))
+            for k in range(n_sub):
+                t = (k + 0.5) / n_sub
+                mx, mz = ax + (bx - ax) * t, az + (bz - az) * t
+                if not (SLICE_E_MIN <= mx <= SLICE_E_MAX and -SLICE_N_MAX <= mz <= -SLICE_N_MIN):
                     continue
-                t = max(0.0, min(1.0, ((cx - ax) * dx + (cz - az) * dz) / l2))
-                qx, qz = ax + t * dx, az + t * dz
-                d = math.hypot(cx - qx, cz - qz)
-                if d < best_d:
-                    best_d = d
-                    best_pt = (qx, qz)
-                    vx, vz = cx - qx, cz - qz
-                    vl = max(1e-6, math.hypot(vx, vz))
-                    best_dir = (vx / vl, vz / vl)
-        if best_pt and best_d < 36.0:
-            # Place planter / scooter / bench right along sidewalk edge
-            rx, rz = best_pt
-            px = rx + best_dir[0] * 6.8
-            pz = rz + best_dir[1] * 6.8
-            if min_road_asphalt_dist(px, pz) > 0.9 and not inside_any_building(px, pz, 0.4) and coast_sdf_fn(px, pz) > 16.0:
-                py = round(terrain_fn(px, pz), 3)
-                yaw = math.atan2(best_dir[0], best_dir[1])
-                flora_instances.append({
-                    "kind": "planter",
-                    "variant": 1,
-                    "pos": [round(px, 2), py, round(pz, 2)],
-                    "yaw": round(yaw, 3),
-                    "scale": 1.0,
-                    "tree_pit": False,
-                })
-                if rand() < 0.55:
-                    furniture_instances.append({
-                        "kind": "scooter",
-                        "pos": [round(px + best_dir[1] * 1.4, 2), py, round(pz - best_dir[0] * 1.4, 2)],
-                        "yaw": round(yaw + (rand() - 0.5) * 0.4, 3),
-                    })
-                if rand() < 0.35:
-                    furniture_instances.append({
-                        "kind": "trash_bin",
-                        "pos": [round(px - best_dir[1] * 1.3, 2), py, round(pz + best_dir[0] * 1.3, 2)],
-                        "yaw": round(yaw, 3),
-                    })
+                for side in (-1.0, 1.0):
+                    sx = mx + nx * side * (hw + 1.15)
+                    sz = mz + nz * side * (hw + 1.15)
+                    if coast_sdf_fn(sx, sz) < 16.0 or inside_any_building(sx, sz, 0.45):
+                        continue
+                    py = round(terrain_fn(sx, sz), 3)
+                    yaw = math.atan2(dx, dz) + (0.0 if side > 0 else math.pi)
+                    roll = rand()
+                    if roll < 0.42:
+                        flora_instances.append({"kind": "planter", "variant": 1, "pos": [round(sx, 2), py, round(sz, 2)], "yaw": round(yaw, 3), "scale": 1.0, "tree_pit": False})
+                    elif roll < 0.72:
+                        furniture_instances.append({"kind": "scooter", "pos": [round(sx, 2), py, round(sz, 2)], "yaw": round(yaw + 1.45 + (rand() - 0.5) * 0.4, 3)})
+                    elif roll < 0.88:
+                        furniture_instances.append({"kind": "trash_bin", "pos": [round(sx, 2), py, round(sz, 2)], "yaw": round(yaw, 3)})
+                    else:
+                        furniture_instances.append({"kind": "bench", "pos": [round(sx, 2), py, round(sz, 2)], "yaw": round(yaw, 3)})
 
     # 5) Coastal facilities along boardwalk & beach: bollards, benches, umbrellas, lifeguard post
     for idx, bp in enumerate(boardwalk_pts):

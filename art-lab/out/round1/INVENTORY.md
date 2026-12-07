@@ -1,6 +1,6 @@
 # Round 1 Artifact Inventory & Integrity Report
 
-- Generated (UTC): `2026-12-07T10:25:37.395438+00:00`
+- Generated (UTC): `2026-12-07T15:01:24.573381+00:00`
 - Total Files Scanned: `356` (`745.47 MB`)
 - `out/round1/` Summary: PNG=`135`, MP4=`36`, JSON=`83`, Size=`670.98 MB`
 - `experiments/` Summary: GLB=`29`, PNG=`36`, MD=`15`, JSON=`15`, Size=`74.49 MB`

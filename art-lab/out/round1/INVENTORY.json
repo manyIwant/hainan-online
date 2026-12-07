@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T10:25:37.395438+00:00",
+  "generated_at_utc": "2026-12-07T15:01:24.573381+00:00",
   "total_files": 356,
   "total_bytes": 781682829,
   "total_mb": 745.47,
@@ -8,6 +8,8 @@
     "mp4": 36,
     "json": 83,
     "glb": 0,
+    "webp": 0,
+    "blend": 0,
     "md": 0,
     "other": 0,
     "bytes": 703571766
@@ -17,8 +19,10 @@
     "mp4": 0,
     "json": 15,
     "glb": 29,
+    "webp": 0,
+    "blend": 1,
     "md": 15,
-    "other": 7,
+    "other": 6,
     "bytes": 78111063
   },
   "by_extension": {
@@ -68,6 +72,8 @@
         "mp4": 2,
         "json": 3,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 41624977
@@ -77,8 +83,10 @@
         "mp4": 0,
         "json": 2,
         "glb": 2,
+        "webp": 0,
+        "blend": 1,
         "md": 1,
-        "other": 1,
+        "other": 0,
         "bytes": 17921921
       },
       "readme_present": true
@@ -89,6 +97,8 @@
         "mp4": 2,
         "json": 3,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 41175992
@@ -98,6 +108,8 @@
         "mp4": 0,
         "json": 1,
         "glb": 1,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 41379575
@@ -110,6 +122,8 @@
         "mp4": 2,
         "json": 3,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 21213654
@@ -119,6 +133,8 @@
         "mp4": 0,
         "json": 1,
         "glb": 1,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 738445
@@ -131,6 +147,8 @@
         "mp4": 2,
         "json": 3,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 108296039
@@ -140,6 +158,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 10641
@@ -152,6 +172,8 @@
         "mp4": 2,
         "json": 3,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 92161709
@@ -161,6 +183,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 9979
@@ -173,6 +197,8 @@
         "mp4": 2,
         "json": 3,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 48117510
@@ -182,6 +208,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 9329
@@ -194,6 +222,8 @@
         "mp4": 2,
         "json": 4,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 66259394
@@ -203,6 +233,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 10047
@@ -215,6 +247,8 @@
         "mp4": 2,
         "json": 4,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 67345903
@@ -224,6 +258,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 9429
@@ -236,6 +272,8 @@
         "mp4": 2,
         "json": 4,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 55620528
@@ -245,6 +283,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 8283
@@ -257,6 +297,8 @@
         "mp4": 2,
         "json": 5,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 18744910
@@ -266,6 +308,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 10610
@@ -278,6 +322,8 @@
         "mp4": 2,
         "json": 5,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 18265220
@@ -287,6 +333,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 44754
@@ -299,6 +347,8 @@
         "mp4": 2,
         "json": 7,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 22249857
@@ -308,6 +358,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 8550
@@ -320,6 +372,8 @@
         "mp4": 4,
         "json": 12,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 42099043
@@ -329,6 +383,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 8457
@@ -341,6 +397,8 @@
         "mp4": 4,
         "json": 12,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 30503871
@@ -350,6 +408,8 @@
         "mp4": 0,
         "json": 1,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 2,
         "bytes": 2640064
@@ -362,6 +422,8 @@
         "mp4": 4,
         "json": 12,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 0,
         "other": 0,
         "bytes": 29893159
@@ -371,6 +433,8 @@
         "mp4": 0,
         "json": 0,
         "glb": 0,
+        "webp": 0,
+        "blend": 0,
         "md": 1,
         "other": 0,
         "bytes": 6796

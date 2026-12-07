@@ -1,0 +1,72 @@
+{
+  "round": "Round 2 (Unified Sanya Bay Coastal Vertical Slice 400m x 300m)",
+  "generated_at_utc": "2026-12-07T15:01:00Z",
+  "license_compliance": "All Round 2 procedural textures, 3D GLB kits, and Blender source files are 100% original procedural creations authored in-house for Hainan Online. External shared PBR textures are read-only Poly Haven CC0 1.0 assets from assets/textures/PROVENANCE.json. GIS and DEM source inputs originate from OpenStreetMap (ODbL-1.0), Overture Maps (CDLA-Permissive-2.0), and Copernicus DEM GLO-30 (ESA Free License). No third-party copyrighted textures, proprietary assets, or external closed-source code were copied.",
+  "external_readonly_references": [
+    {
+      "id": "osm_sanya_bay",
+      "type": "gis_vector_and_roads",
+      "source": "OpenStreetMap via data/processed/sanya_fused.json",
+      "license": "ODbL-1.0",
+      "usage": "Core 400m x 300m slice road graph, footways, coastline alignment, and building footprints/levels processed by art-lab/pipeline/city_pipeline.py into art-lab/round2/data/."
+    },
+    {
+      "id": "overture_sanya_bay",
+      "type": "gis_building_footprints",
+      "source": "Overture Maps via data/processed/sanya_fused.json",
+      "license": "CDLA-Permissive-2.0",
+      "usage": "Supplementary building footprints and height metadata for Sanya Bay slice and outer context."
+    },
+    {
+      "id": "copernicus_dem_glo30",
+      "type": "elevation_dem",
+      "source": "Copernicus DEM GLO-30 via data/processed/sanya_fused.json",
+      "license": "ESA Free License",
+      "usage": "Coastal elevation reference combined with coastline SDF in art-lab/round2/data/terrain_and_sdf.json."
+    },
+    {
+      "id": "polyhaven_shared_pbr",
+      "type": "pbr_textures",
+      "source": "Poly Haven CC0 1.0 via V1 assets/textures/PROVENANCE.json",
+      "license": "CC0 1.0 Universal",
+      "usage": "Read-only shared asphalt, coastal sand, tropical grass, concrete, plaster, and palm bark PBR sets referenced by art-lab/realtime/src/city/materials.ts."
+    }
+  ],
+  "inhouse_procedural_assets": {
+    "textures": {
+      "generator": "art-lab/tools/gen_r2_textures.mjs",
+      "method": "100% procedural HTML5 Canvas + macOS system CJK fonts",
+      "files": [
+        "art-lab/round2/assets/textures/signage_atlas_albedo.png",
+        "art-lab/round2/assets/textures/signage_atlas_emissive.png",
+        "art-lab/round2/assets/textures/storefront_atlas_albedo.png",
+        "art-lab/round2/assets/textures/storefront_atlas_emissive.png",
+        "art-lab/round2/assets/textures/lod1_facade_atlas_albedo.webp",
+        "art-lab/round2/assets/textures/lod1_facade_atlas_emissive.webp",
+        "art-lab/round2/assets/textures/banyan_leaf_cluster_albedo.png",
+        "art-lab/round2/assets/textures/banyan_leaf_cluster_normal.png",
+        "art-lab/round2/assets/textures/terminalia_leaf_cluster_albedo.png",
+        "art-lab/round2/assets/textures/terminalia_leaf_cluster_normal.png",
+        "art-lab/round2/assets/textures/shrub_fern_bougainvillea_albedo.png",
+        "art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.png",
+        "art-lab/round2/assets/textures/banyan_bark_albedo.png",
+        "art-lab/round2/assets/textures/banyan_bark_normal.png"
+      ]
+    },
+    "glb_models_meshopt": {
+      "generators": [
+        "art-lab/blender/r2_flora_kit.py",
+        "art-lab/blender/r2_urban_kit.py"
+      ],
+      "flora_dir": "art-lab/round2/assets/glb/flora/",
+      "flora_count": 10,
+      "urban_dir": "art-lab/round2/assets/glb/urban/",
+      "urban_count": 11
+    },
+    "blender_sources": [
+      "art-lab/round2/blender/r2_flora_kit.blend",
+      "art-lab/round2/blender/r2_urban_kit.blend",
+      "art-lab/round2/blender/sanya_r2_slice.blend"
+    ]
+  }
+}

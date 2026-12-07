@@ -12,6 +12,7 @@ data/cache/
 node_modules/
 **/node_modules/
 runtime/dist/
+art-lab/realtime/dist/
 .vite/
 __pycache__/
 *.pyc
