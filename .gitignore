@@ -25,6 +25,11 @@ art-lab/out/round1/**/*.mp4
 art-lab/out/round1/**/*.webm
 art-lab/out/round1/**/*.png
 
+# Art Direction Lab Round 2 heavy render outputs (tracked via INVENTORY.json; keep *.metrics.json)
+art-lab/out/round2/**/*.mp4
+art-lab/out/round2/**/*.webm
+art-lab/out/round2/**/*.png
+
 # Blender backups & temp files
 *.blend1
 *.blend2
