@@ -1,9 +1,9 @@
 # Round 1 Artifact Inventory & Integrity Report
 
-- Generated (UTC): `2026-12-07T10:18:12.466096+00:00`
-- Total Files Scanned: `341` (`686.72 MB`)
-- `out/round1/` Summary: PNG=`135`, MP4=`24`, JSON=`83`, Size=`612.25 MB`
-- `experiments/` Summary: GLB=`29`, PNG=`36`, MD=`12`, JSON=`15`, Size=`74.47 MB`
+- Generated (UTC): `2026-12-07T10:25:37.395438+00:00`
+- Total Files Scanned: `356` (`745.47 MB`)
+- `out/round1/` Summary: PNG=`135`, MP4=`36`, JSON=`83`, Size=`670.98 MB`
+- `experiments/` Summary: GLB=`29`, PNG=`36`, MD=`15`, JSON=`15`, Size=`74.49 MB`
 - Integrity Failures: **`0`**
 
 ## Per-Variant Summary
@@ -22,9 +22,9 @@
 | `D/D1` | 9 | 2 | 5 | 17.88 | YES | 0.01 |
 | `D/D2` | 9 | 2 | 5 | 17.42 | YES | 0.04 |
 | `D/D3` | 13 | 2 | 7 | 21.22 | YES | 0.01 |
-| `E/E1` | 20 | 0 | 12 | 21.27 | NO | 0.00 |
-| `E/E2` | 12 | 0 | 12 | 9.01 | NO | 2.51 |
-| `E/E3` | 12 | 0 | 12 | 8.74 | NO | 0.00 |
+| `E/E1` | 20 | 4 | 12 | 40.15 | YES | 0.01 |
+| `E/E2` | 12 | 4 | 12 | 29.09 | YES | 2.52 |
+| `E/E3` | 12 | 4 | 12 | 28.51 | YES | 0.01 |
 
 ## Full File Manifest (SHA-256)
 
@@ -224,6 +224,10 @@
 | `out/round1/E/E1/three_post_rain_drive.png` | 701565 | 2026-12-04T16:47:14.824001+00:00 | OK | `78be0e5d1ac3a73d` |
 | `out/round1/E/E1/three_post_rain_eye.metrics.json` | 810 | 2026-12-04T16:46:41.691256+00:00 | OK | `370fbea0ba438e4a` |
 | `out/round1/E/E1/three_post_rain_eye.png` | 741260 | 2026-12-04T16:46:37.042276+00:00 | OK | `a30557ddfc8e53f4` |
+| `out/round1/E/E1/walk_dusk.mp4` | 5410820 | 2026-12-07T10:20:37.717513+00:00 | OK | `5060cd6758f07821` |
+| `out/round1/E/E1/walk_noon.mp4` | 4814509 | 2026-12-07T10:20:22.514410+00:00 | OK | `e41af151abb488ee` |
+| `out/round1/E/E1/walk_overcast.mp4` | 4401974 | 2026-12-07T10:20:54.214176+00:00 | OK | `f64d840214f8f689` |
+| `out/round1/E/E1/walk_post_rain.mp4` | 5172882 | 2026-12-07T10:21:11.303913+00:00 | OK | `8be0edb0cf35a6a7` |
 | `out/round1/E/E2/three_dusk_aerial.metrics.json` | 810 | 2026-12-07T01:55:01.987921+00:00 | OK | `f0d71dc28b28c861` |
 | `out/round1/E/E2/three_dusk_aerial.png` | 595852 | 2026-12-07T01:55:01.986577+00:00 | OK | `f5591f47d27e68b4` |
 | `out/round1/E/E2/three_dusk_drive.metrics.json` | 801 | 2026-12-07T01:54:55.254299+00:00 | OK | `7415715e0ce1fc0b` |
@@ -248,6 +252,10 @@
 | `out/round1/E/E2/three_post_rain_drive.png` | 930283 | 2026-12-07T01:56:14.741127+00:00 | OK | `0a229d38d04886ef` |
 | `out/round1/E/E2/three_post_rain_eye.metrics.json` | 814 | 2026-12-07T01:56:07.479599+00:00 | OK | `aa975448a69ebabc` |
 | `out/round1/E/E2/three_post_rain_eye.png` | 914887 | 2026-12-07T01:56:07.478258+00:00 | OK | `7be1be6a8be615f5` |
+| `out/round1/E/E2/walk_dusk.mp4` | 5523676 | 2026-12-07T10:21:50.242326+00:00 | OK | `663ee4b145f27543` |
+| `out/round1/E/E2/walk_noon.mp4` | 5018383 | 2026-12-07T10:21:30.928318+00:00 | OK | `1034cac22d51f755` |
+| `out/round1/E/E2/walk_overcast.mp4` | 4913990 | 2026-12-07T10:22:12.872419+00:00 | OK | `c1e3b53eeb4edd24` |
+| `out/round1/E/E2/walk_post_rain.mp4` | 5597477 | 2026-12-07T10:22:36.849016+00:00 | OK | `3997cde9d1dad205` |
 | `out/round1/E/E3/three_dusk_aerial.metrics.json` | 806 | 2026-12-07T01:58:18.185113+00:00 | OK | `33a00aa1388dc058` |
 | `out/round1/E/E3/three_dusk_aerial.png` | 589277 | 2026-12-07T01:58:18.183917+00:00 | OK | `7453387d9693411b` |
 | `out/round1/E/E3/three_dusk_drive.metrics.json` | 806 | 2026-12-07T01:58:11.447448+00:00 | OK | `3c9d75ac3f9d0fd6` |
@@ -272,6 +280,10 @@
 | `out/round1/E/E3/three_post_rain_drive.png` | 925895 | 2026-12-07T02:13:01.575839+00:00 | OK | `a1ed3533c09c0cf7` |
 | `out/round1/E/E3/three_post_rain_eye.metrics.json` | 814 | 2026-12-07T02:12:47.297395+00:00 | OK | `3da2b7297546f525` |
 | `out/round1/E/E3/three_post_rain_eye.png` | 898849 | 2026-12-07T02:12:47.296949+00:00 | OK | `4f08e510883a2f4e` |
+| `out/round1/E/E3/walk_dusk.mp4` | 5580710 | 2026-12-07T10:23:23.879122+00:00 | OK | `18e50ac60ee73703` |
+| `out/round1/E/E3/walk_noon.mp4` | 4732197 | 2026-12-07T10:23:01.777644+00:00 | OK | `9aee05790fb86bb2` |
+| `out/round1/E/E3/walk_overcast.mp4` | 4874517 | 2026-12-07T10:23:45.353266+00:00 | OK | `0e017c36aaf9e769` |
+| `out/round1/E/E3/walk_post_rain.mp4` | 5536543 | 2026-12-07T10:24:05.222827+00:00 | OK | `0e4a9cdaf58c6cc9` |
 | `experiments/A/A1/README.md` | 12953 | 2026-12-07T00:26:25.332911+00:00 | OK | `2c9044033c867747` |
 | `experiments/A/A1/a1_instances.json` | 53481 | 2026-12-06T23:54:57.700942+00:00 | OK | `7778b193ce9c811f` |
 | `experiments/A/A1/a1_kits.glb` | 6580628 | 2026-12-06T23:54:57.691329+00:00 | OK | `1d0e31e458a547d2` |
@@ -368,6 +380,9 @@
 | `experiments/D/make_overlay.mjs` | 12735 | 2026-12-07T01:20:24.094409+00:00 | OK | `ce45bf3547cd1c87` |
 | `experiments/D/prepare_scene_data.py` | 29933 | 2026-12-07T01:25:42.809393+00:00 | OK | `19d31f8958bf1d0a` |
 | `experiments/D/scene_data.json` | 151866 | 2026-12-04T16:31:09.619262+00:00 | OK | `aab51b12ea540d94` |
+| `experiments/E/E1/README.md` | 8457 | 2026-12-07T10:25:11.527084+00:00 | OK | `b255d00f80a731a3` |
 | `experiments/E/E2/PROVENANCE.json` | 2284 | 2026-12-04T16:14:18.496466+00:00 | OK | `f0f0ac08809ca602` |
+| `experiments/E/E2/README.md` | 6845 | 2026-12-07T10:25:11.572491+00:00 | OK | `7b945c05167db6b4` |
 | `experiments/E/E2/hdri/overcast_puresky_1k.hdr` | 1195816 | 2026-12-04T16:14:13.885814+00:00 | OK | `2dbbbbb1323a8e89` |
 | `experiments/E/E2/hdri/post_rain_puresky_1k.hdr` | 1435119 | 2026-12-04T16:14:18.495571+00:00 | OK | `fd94c84997b8a3c3` |
+| `experiments/E/E3/README.md` | 6796 | 2026-12-07T10:25:11.614949+00:00 | OK | `eebfec61c54d2e42` |

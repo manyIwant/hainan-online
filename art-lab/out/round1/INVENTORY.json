@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-07T10:18:12.466096+00:00",
-  "total_files": 341,
-  "total_bytes": 720083053,
-  "total_mb": 686.72,
+  "generated_at_utc": "2026-12-07T10:25:37.395438+00:00",
+  "total_files": 356,
+  "total_bytes": 781682829,
+  "total_mb": 745.47,
   "out_round1_summary": {
     "png": 135,
-    "mp4": 24,
+    "mp4": 36,
     "json": 83,
     "glb": 0,
     "md": 0,
     "other": 0,
-    "bytes": 641994088
+    "bytes": 703571766
   },
   "experiments_summary": {
     "png": 36,
     "mp4": 0,
     "json": 15,
     "glb": 29,
-    "md": 12,
+    "md": 15,
     "other": 7,
-    "bytes": 78088965
+    "bytes": 78111063
   },
   "by_extension": {
     ".png": {
@@ -27,16 +27,16 @@
       "bytes": 217625997
     },
     ".mp4": {
-      "count": 24,
-      "bytes": 478928219
+      "count": 36,
+      "bytes": 540505897
     },
     ".json": {
       "count": 98,
       "bytes": 739699
     },
     ".md": {
-      "count": 12,
-      "bytes": 119493
+      "count": 15,
+      "bytes": 141591
     },
     ".glb": {
       "count": 29,
@@ -317,65 +317,65 @@
     "E/E1": {
       "out": {
         "png": 20,
-        "mp4": 0,
+        "mp4": 4,
         "json": 12,
         "glb": 0,
         "md": 0,
         "other": 0,
-        "bytes": 22298858
+        "bytes": 42099043
       },
       "experiments": {
         "png": 0,
         "mp4": 0,
         "json": 0,
         "glb": 0,
-        "md": 0,
+        "md": 1,
         "other": 0,
-        "bytes": 0
+        "bytes": 8457
       },
-      "readme_present": false
+      "readme_present": true
     },
     "E/E2": {
       "out": {
         "png": 12,
-        "mp4": 0,
+        "mp4": 4,
         "json": 12,
         "glb": 0,
         "md": 0,
         "other": 0,
-        "bytes": 9450345
+        "bytes": 30503871
       },
       "experiments": {
         "png": 0,
         "mp4": 0,
         "json": 1,
         "glb": 0,
-        "md": 0,
+        "md": 1,
         "other": 2,
-        "bytes": 2633219
+        "bytes": 2640064
       },
-      "readme_present": false
+      "readme_present": true
     },
     "E/E3": {
       "out": {
         "png": 12,
-        "mp4": 0,
+        "mp4": 4,
         "json": 12,
         "glb": 0,
         "md": 0,
         "other": 0,
-        "bytes": 9169192
+        "bytes": 29893159
       },
       "experiments": {
         "png": 0,
         "mp4": 0,
         "json": 0,
         "glb": 0,
-        "md": 0,
+        "md": 1,
         "other": 0,
-        "bytes": 0
+        "bytes": 6796
       },
-      "readme_present": false
+      "readme_present": true
     }
   },
   "files": [
@@ -2697,6 +2697,62 @@
       }
     },
     {
+      "path": "out/round1/E/E1/walk_dusk.mp4",
+      "bytes": 5410820,
+      "mtime_utc": "2026-12-07T10:20:37.717513+00:00",
+      "sha256": "5060cd6758f07821d3f0f64f1aa8cd731bff9dd096b372327c88c34e391aac90",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 9.98
+      }
+    },
+    {
+      "path": "out/round1/E/E1/walk_noon.mp4",
+      "bytes": 4814509,
+      "mtime_utc": "2026-12-07T10:20:22.514410+00:00",
+      "sha256": "e41af151abb488eeddfa286844bcc2306c7640c2d086905277564adf0b898c15",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 10.01
+      }
+    },
+    {
+      "path": "out/round1/E/E1/walk_overcast.mp4",
+      "bytes": 4401974,
+      "mtime_utc": "2026-12-07T10:20:54.214176+00:00",
+      "sha256": "f64d840214f8f689dbc76a33d6a6e507c63b992dccdd06923cf8cfd789bb29ec",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 10.0
+      }
+    },
+    {
+      "path": "out/round1/E/E1/walk_post_rain.mp4",
+      "bytes": 5172882,
+      "mtime_utc": "2026-12-07T10:21:11.303913+00:00",
+      "sha256": "8be0edb0cf35a6a7af07286eaddc37dde9a82295a720fe07fc9e9d02ab370655",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 10.0
+      }
+    },
+    {
       "path": "out/round1/E/E2/three_dusk_aerial.metrics.json",
       "bytes": 810,
       "mtime_utc": "2026-12-07T01:55:01.987921+00:00",
@@ -2973,6 +3029,62 @@
       }
     },
     {
+      "path": "out/round1/E/E2/walk_dusk.mp4",
+      "bytes": 5523676,
+      "mtime_utc": "2026-12-07T10:21:50.242326+00:00",
+      "sha256": "663ee4b145f27543ab80569d4a74b83854e4546d2febaa6ca6dc748ed0df8d8b",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 10.0
+      }
+    },
+    {
+      "path": "out/round1/E/E2/walk_noon.mp4",
+      "bytes": 5018383,
+      "mtime_utc": "2026-12-07T10:21:30.928318+00:00",
+      "sha256": "1034cac22d51f755b7fe50e9eb44c72b4af7d76cf108d03d9e805a3f3105e381",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 9.98
+      }
+    },
+    {
+      "path": "out/round1/E/E2/walk_overcast.mp4",
+      "bytes": 4913990,
+      "mtime_utc": "2026-12-07T10:22:12.872419+00:00",
+      "sha256": "c1e3b53eeb4edd24c0bbaa0cbeaa1d6ebbd44ae821ef39af071d878e1a90aa9a",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 9.98
+      }
+    },
+    {
+      "path": "out/round1/E/E2/walk_post_rain.mp4",
+      "bytes": 5597477,
+      "mtime_utc": "2026-12-07T10:22:36.849016+00:00",
+      "sha256": "3997cde9d1dad205fe1501a725374ceecf05e805a4ca69fd7f0ae191b25d6885",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 10.0
+      }
+    },
+    {
       "path": "out/round1/E/E3/three_dusk_aerial.metrics.json",
       "bytes": 806,
       "mtime_utc": "2026-12-07T01:58:18.185113+00:00",
@@ -3246,6 +3358,62 @@
         "ok": true,
         "width": 1600,
         "height": 900
+      }
+    },
+    {
+      "path": "out/round1/E/E3/walk_dusk.mp4",
+      "bytes": 5580710,
+      "mtime_utc": "2026-12-07T10:23:23.879122+00:00",
+      "sha256": "18e50ac60ee737031c4c67a0f3d99720de299472aa05b11bb9872716a1dfaa42",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 9.98
+      }
+    },
+    {
+      "path": "out/round1/E/E3/walk_noon.mp4",
+      "bytes": 4732197,
+      "mtime_utc": "2026-12-07T10:23:01.777644+00:00",
+      "sha256": "9aee05790fb86bb24a97722fff47ad2cbc02accbe7ce787238f527134b27b322",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 9.98
+      }
+    },
+    {
+      "path": "out/round1/E/E3/walk_overcast.mp4",
+      "bytes": 4874517,
+      "mtime_utc": "2026-12-07T10:23:45.353266+00:00",
+      "sha256": "0e017c36aaf9e7690795471968a196bfb61472ecb8ef61d95a7aaa9b94d55b38",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 10.0
+      }
+    },
+    {
+      "path": "out/round1/E/E3/walk_post_rain.mp4",
+      "bytes": 5536543,
+      "mtime_utc": "2026-12-07T10:24:05.222827+00:00",
+      "sha256": "0e4a9cdaf58c6cc92ff233e5a7fee3517c0de33db5e47ea71bde5dc02565458a",
+      "ext": ".mp4",
+      "integrity": {
+        "ok": true,
+        "codec": "h264",
+        "width": 1600,
+        "height": 900,
+        "duration_sec": 9.98
       }
     },
     {
@@ -4353,6 +4521,16 @@
       }
     },
     {
+      "path": "experiments/E/E1/README.md",
+      "bytes": 8457,
+      "mtime_utc": "2026-12-07T10:25:11.527084+00:00",
+      "sha256": "b255d00f80a731a3c66ca641ffc8c176c214906cf5a67dd55053e5920c67e6d9",
+      "ext": ".md",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
       "path": "experiments/E/E2/PROVENANCE.json",
       "bytes": 2284,
       "mtime_utc": "2026-12-04T16:14:18.496466+00:00",
@@ -4361,6 +4539,16 @@
       "integrity": {
         "ok": true,
         "type": "dict"
+      }
+    },
+    {
+      "path": "experiments/E/E2/README.md",
+      "bytes": 6845,
+      "mtime_utc": "2026-12-07T10:25:11.572491+00:00",
+      "sha256": "7b945c05167db6b4ff6d8e81a31ac3731dfea4e5141459c35be44ca733fdc171",
+      "ext": ".md",
+      "integrity": {
+        "ok": true
       }
     },
     {
@@ -4379,6 +4567,16 @@
       "mtime_utc": "2026-12-04T16:14:18.495571+00:00",
       "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
       "ext": ".hdr",
+      "integrity": {
+        "ok": true
+      }
+    },
+    {
+      "path": "experiments/E/E3/README.md",
+      "bytes": 6796,
+      "mtime_utc": "2026-12-07T10:25:11.614949+00:00",
+      "sha256": "eebfec61c54d2e421b537e31fadbfd9aab590882ac362fb5b1f77d9803f4ce6f",
+      "ext": ".md",
       "integrity": {
         "ok": true
       }
