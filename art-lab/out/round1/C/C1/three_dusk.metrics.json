@@ -1,0 +1,33 @@
+{
+  "exp": "C",
+  "variant": "C1",
+  "camera": "dusk",
+  "light": "dusk",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 4,
+  "sample_frames": 1015,
+  "fps": 254,
+  "frame_ms_mean": 3.937,
+  "frame_ms_p50": 3.5,
+  "frame_ms_p95": 8.5,
+  "uncapped_frame_ms_p50": 3.5,
+  "uncapped_frame_ms_p95": 8.5,
+  "gpu_ms_p50": 4.2,
+  "gpu_ms_p95": 10.271,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 18,
+  "triangles": 246950,
+  "geometries": 32,
+  "textures": 16,
+  "js_heap_mb": 26.32,
+  "captured_at": "2026-12-04T16:45:24.252Z",
+  "url": "http://127.0.0.1:5190/lab.html?exp=C&v=C1&cam=dusk&light=dusk&hud=0",
+  "console_errors": []
+}

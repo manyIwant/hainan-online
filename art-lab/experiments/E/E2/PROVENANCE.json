@@ -1,0 +1,71 @@
+{
+  "experiment": "E",
+  "variant": "E2",
+  "description": "Poly Haven CC0 1k HDRIs used for E2 (HDRI实拍天空) across 4 lighting conditions.",
+  "assets": [
+    {
+      "file": "assets/textures/hdri/tropical_sunny.hdr",
+      "condition": "noon",
+      "source": "Reused read-only from V1 repository (Poly Haven CC0)",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "bytes": 1453254
+    },
+    {
+      "file": "assets/textures/hdri/phoenix_sunset.hdr",
+      "condition": "dusk",
+      "source": "Reused read-only from V1 repository (Poly Haven CC0)",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "bytes": 1190247
+    },
+    {
+      "file": "art-lab/experiments/E/E2/hdri/overcast_puresky_1k.hdr",
+      "condition": "overcast",
+      "polyhaven_id": "overcast_soil_puresky",
+      "name": "Overcast Soil (Pure Sky)",
+      "authors": [
+        "Jarod Guest",
+        "Sergej Majboroda"
+      ],
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_url": "https://polyhaven.com/a/overcast_soil_puresky",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/overcast_soil_puresky_1k.hdr",
+      "md5": "7fbca6264f4618a787092b9e1679a578",
+      "bytes": 1195816,
+      "categories": [
+        "outdoor",
+        "skies",
+        "natural light",
+        "nature",
+        "low contrast",
+        "overcast",
+        "morning-afternoon",
+        "pure skies"
+      ]
+    },
+    {
+      "file": "art-lab/experiments/E/E2/hdri/post_rain_puresky_1k.hdr",
+      "condition": "post_rain",
+      "polyhaven_id": "kloofendal_48d_partly_cloudy_puresky",
+      "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+      "md5": "c69498687e876bf68d2a8b8a62234eb9",
+      "bytes": 1435119,
+      "categories": [
+        "outdoor",
+        "skies",
+        "nature",
+        "midday",
+        "partly cloudy",
+        "high contrast",
+        "natural light",
+        "pure skies"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "exp": "A",
+  "variant": "A1",
+  "camera": "drive",
+  "light": "noon",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 4,
+  "sample_frames": 673,
+  "fps": 168.2,
+  "frame_ms_mean": 5.945,
+  "frame_ms_p50": 4.5,
+  "frame_ms_p95": 15.9,
+  "uncapped_frame_ms_p50": 4.5,
+  "uncapped_frame_ms_p95": 15.9,
+  "gpu_ms_p50": 4.582,
+  "gpu_ms_p95": 17.113,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 66,
+  "triangles": 73492,
+  "geometries": 68,
+  "textures": 17,
+  "js_heap_mb": 45.2,
+  "captured_at": "2026-12-07T00:22:31.735Z",
+  "url": "http://127.0.0.1:5190/lab.html?exp=A&v=A1&cam=drive&light=noon&hud=0",
+  "console_errors": []
+}

@@ -1,0 +1,130 @@
+{
+  "experiment": "C",
+  "title": "Tropical Sea Water, Beach & Coastal Transition (C1 / C2 / C3)",
+  "generated_at_utc": "2026-12-04T16:33:00Z",
+  "compliance_summary": "All external PBR textures are CC0 1.0 Universal (Public Domain) read-only assets from V1 assets/textures/ (origin: Poly Haven). All coastline Bezier geometry, analytical bathymetry (0->8m over 150m), coastal SDF textures, tileable water normal maps, Gerstner waves, rocky headland boulders, coconut palms, and shaders are 100% original procedural implementations.",
+  "external_textures_referenced_readonly": [
+    {
+      "slot": "coastal_sand",
+      "polyhaven_id": "aerial_sand",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_sand",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        "assets/textures/coastal_sand/albedo.jpg",
+        "assets/textures/coastal_sand/normal.jpg",
+        "assets/textures/coastal_sand/roughness.jpg"
+      ],
+      "total_bytes": 1361563
+    },
+    {
+      "slot": "coastal_rock",
+      "polyhaven_id": "aerial_rocks_02",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_rocks_02",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        "assets/textures/coastal_rock/albedo.jpg",
+        "assets/textures/coastal_rock/normal.jpg",
+        "assets/textures/coastal_rock/roughness.jpg"
+      ],
+      "total_bytes": 2345600
+    },
+    {
+      "slot": "asphalt_road",
+      "polyhaven_id": "asphalt_02",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        "assets/textures/asphalt_road/albedo.jpg",
+        "assets/textures/asphalt_road/normal.jpg",
+        "assets/textures/asphalt_road/roughness.jpg"
+      ],
+      "total_bytes": 2515861
+    },
+    {
+      "slot": "weathered_concrete",
+      "polyhaven_id": "concrete_wall_004",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/concrete_wall_004",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        "assets/textures/weathered_concrete/albedo.jpg"
+      ],
+      "total_bytes": 531968
+    },
+    {
+      "slot": "tropical_grass",
+      "polyhaven_id": "aerial_grass_rock",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/aerial_grass_rock",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        "assets/textures/tropical_grass/albedo.jpg"
+      ],
+      "total_bytes": 666655
+    },
+    {
+      "slot": "palm_bark",
+      "polyhaven_id": "bark_brown_02",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/bark_brown_02",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        "assets/textures/palm_bark/albedo.jpg"
+      ],
+      "total_bytes": 659592
+    }
+  ],
+  "total_external_download_bytes": 8081239,
+  "total_external_download_mb": 7.71,
+  "procedural_in_memory_assets": [
+    {
+      "name": "Coastal SDF Float DataTexture (512x512 RGBA Float)",
+      "used_in": ["C1", "C2", "C3"],
+      "vram_estimate_mb": 4.0,
+      "download_mb": 0.0
+    },
+    {
+      "name": "Tileable Water Wave Normal Maps (512x512 RGBA8 + mipmaps)",
+      "used_in": ["C1 (2 maps)", "C2 (1 map)"],
+      "vram_estimate_mb": 2.67,
+      "download_mb": 0.0
+    },
+    {
+      "name": "Offscreen Screen-Space Refraction RT (1024x576 RGBA16F + Depth24)",
+      "used_in": ["C2"],
+      "vram_estimate_mb": 6.75,
+      "download_mb": 0.0
+    },
+    {
+      "name": "Planar Reflector RT (640x360 RGBA16F)",
+      "used_in": ["C2"],
+      "vram_estimate_mb": 1.84,
+      "download_mb": 0.0
+    }
+  ],
+  "visual_references_consulted": [
+    "art-lab/refs/photos/beaches_sanya_12.jpg",
+    "art-lab/refs/photos/sanya_bay_01.jpg",
+    "art-lab/refs/photos/sanya_bay_02.jpg",
+    "art-lab/refs/photos/dadonghai_15.jpg"
+  ],
+  "artistic_inferences_vs_measurements": {
+    "measured_or_specified": [
+      "300m+ smooth Bezier bay shoreline (no 30m DEM raster)",
+      "Analytical bathymetry: 0.0m -> 8.01m depth over 150m offshore",
+      "Wet sand swash zone width: ~4.2m nominal (within 2-6m requirement)",
+      "Lighting angles & colors: art-lab/cameras/lighting_standard.json (noon elev 70 deg az 120 deg; dusk elev 3 deg az 295 deg)",
+      "Real-time GPU metrics measured directly on Apple M5 Metal WebGL2 via capture.mjs"
+    ],
+    "artistic_inferences": [
+      "Rocky headland boulder placement and sea-stack composition (inspired by Dadonghai / Luhuitou coastal granite formations)",
+      "Sanya Bay promenade bollard spacing and coconut palm grove density (inspired by sanya_bay_02.jpg)",
+      "C1 Beer-Lambert absorption coefficients sigma=(0.58, 0.165, 0.082) m^-1 calibrated for clear tropical South China Sea water",
+      "C2 4-wave Gerstner steepness/wavelength distribution for gentle Sanya Bay coastal swell",
+      "C3 4-band quantized palette and Voronoi sparkle threshold tuned for stylized tropical readability"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "exp": "C",
+  "aspect": 1.7777777777777777,
+  "notes": "Sanya Bay West-facing smooth Bezier coastline (300m+ arc, 0->8m depth over 150m, rocky headland at north end). Azimuth 295 deg looks directly over open ocean for dusk sunset glint path.",
+  "cameras": {
+    "eye": {
+      "label": "Eye 2.0m Beach Waterline (az ~295 deg)",
+      "position": [10.5, 2.0, 32.0],
+      "target": [-40.0, -3.5, 8.4],
+      "fov_y_deg": 48.0,
+      "near": 0.15,
+      "far": 2600.0
+    },
+    "drive": {
+      "label": "Drive 1.3m above Coastal Road (world y=2.55m, road y=1.25m)",
+      "position": [27.5, 2.55, 108.0],
+      "target": [-24.0, 0.4, -18.0],
+      "fov_y_deg": 50.0,
+      "near": 0.2,
+      "far": 2600.0
+    },
+    "aerial": {
+      "label": "Aerial 190m Coastline, Headland, Depth Gradient & Sea-Sky Horizon",
+      "position": [-145.0, 190.0, 235.0],
+      "target": [-55.0, 6.0, -125.0],
+      "fov_y_deg": 48.0,
+      "near": 1.0,
+      "far": 3000.0
+    },
+    "dusk": {
+      "label": "Dusk 2.0m Sunset Glint Path (az 295 deg, elev 3 deg)",
+      "position": [9.8, 2.0, 30.0],
+      "target": [-52.0, -1.6, 1.2],
+      "fov_y_deg": 46.0,
+      "near": 0.15,
+      "far": 2600.0
+    }
+  },
+  "paths": {
+    "walk": {
+      "speed_mps": 1.4,
+      "eye_height_m": 1.95,
+      "points": [
+        [7.6, 1.95, 58.0],
+        [8.6, 1.95, 42.0],
+        [9.0, 1.95, 26.0],
+        [8.8, 1.95, 10.0],
+        [7.4, 1.95, -6.0]
+      ]
+    },
+    "drive": {
+      "speed_mps": 16.7,
+      "eye_height_m": 2.55,
+      "points": [
+        [15.0, 2.55, 180.0],
+        [25.2, 2.55, 125.0],
+        [30.5, 2.55, 65.0],
+        [32.2, 2.55, 0.0],
+        [29.2, 2.55, -65.0],
+        [20.5, 2.55, -125.0],
+        [7.5, 2.55, -180.0]
+      ]
+    },
+    "aerial": {
+      "speed_mps": 18.0,
+      "orbit": {
+        "center": [-15.0, 0.0, -15.0],
+        "radius": 230.0,
+        "height": 210.0,
+        "target_y": 0.0
+      }
+    }
+  }
+}

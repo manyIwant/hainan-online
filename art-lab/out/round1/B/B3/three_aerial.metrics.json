@@ -1,0 +1,33 @@
+{
+  "exp": "B",
+  "variant": "B3",
+  "camera": "aerial",
+  "light": "noon",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 4,
+  "sample_frames": 1436,
+  "fps": 306.4,
+  "frame_ms_mean": 3.264,
+  "frame_ms_p50": 2.9,
+  "frame_ms_p95": 6.4,
+  "uncapped_frame_ms_p50": 2.9,
+  "uncapped_frame_ms_p95": 6.4,
+  "gpu_ms_p50": 3.798,
+  "gpu_ms_p95": 9.722,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 44,
+  "triangles": 530000,
+  "geometries": 46,
+  "textures": 14,
+  "js_heap_mb": 14.5,
+  "captured_at": "2026-12-06T23:00:30.733Z",
+  "url": "http://127.0.0.1:5190/lab.html?exp=B&v=B3&cam=aerial&light=noon&hud=0",
+  "console_errors": []
+}

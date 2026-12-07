@@ -1,0 +1,33 @@
+{
+  "exp": "A",
+  "variant": "A1",
+  "camera": "aerial",
+  "light": "noon",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 4,
+  "sample_frames": 734,
+  "fps": 183.2,
+  "frame_ms_mean": 5.457,
+  "frame_ms_p50": 4.3,
+  "frame_ms_p95": 15.4,
+  "uncapped_frame_ms_p50": 4.3,
+  "uncapped_frame_ms_p95": 15.4,
+  "gpu_ms_p50": 3.464,
+  "gpu_ms_p95": 17.961,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 66,
+  "triangles": 73492,
+  "geometries": 68,
+  "textures": 17,
+  "js_heap_mb": 42.63,
+  "captured_at": "2026-12-07T00:22:41.234Z",
+  "url": "http://127.0.0.1:5190/lab.html?exp=A&v=A1&cam=aerial&light=noon&hud=0",
+  "console_errors": []
+}

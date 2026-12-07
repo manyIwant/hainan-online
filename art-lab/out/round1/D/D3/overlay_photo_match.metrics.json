@@ -1,0 +1,75 @@
+{
+  "variant": "D3",
+  "frame_width_px": 1600,
+  "frame_height_px": 900,
+  "mean_apex_error_px": 9.86,
+  "mean_apex_error_pct_width": 0.62,
+  "max_apex_error_px": 13.36,
+  "max_apex_error_pct_width": 0.84,
+  "mean_envelope_error_px": 11.17,
+  "mean_envelope_error_pct_width": 0.7,
+  "threshold_pct_width": 3,
+  "pass": true,
+  "towers": [
+    {
+      "tower": "T1_South(9414)",
+      "photo_apex": [
+        611.5,
+        344
+      ],
+      "render_apex": [
+        619.3,
+        342
+      ],
+      "dx_px": 7.8,
+      "dy_px": -2,
+      "dist_px": 8.1,
+      "dist_pct_width": 0.5
+    },
+    {
+      "tower": "T3_NW(9413)",
+      "photo_apex": [
+        706.3,
+        411
+      ],
+      "render_apex": [
+        693.5,
+        415
+      ],
+      "dx_px": -12.8,
+      "dy_px": 4,
+      "dist_px": 13.4,
+      "dist_pct_width": 0.84
+    },
+    {
+      "tower": "T4_Ctr(9417)",
+      "photo_apex": [
+        868.2,
+        414
+      ],
+      "render_apex": [
+        865.7,
+        421
+      ],
+      "dx_px": -2.5,
+      "dy_px": 7,
+      "dist_px": 7.4,
+      "dist_pct_width": 0.46
+    },
+    {
+      "tower": "T5_East(9415)",
+      "photo_apex": [
+        984.5,
+        423
+      ],
+      "render_apex": [
+        981,
+        433
+      ],
+      "dx_px": -3.5,
+      "dy_px": 10,
+      "dist_px": 10.6,
+      "dist_pct_width": 0.66
+    }
+  ]
+}

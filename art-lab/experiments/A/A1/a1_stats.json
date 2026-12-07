@@ -1,0 +1,66 @@
+{
+  "variant": "A1",
+  "shell_tris": {
+    "street": 336,
+    "qilou": 3144,
+    "selfbuilt": 2748,
+    "tower": 7968
+  },
+  "kit_instanced_tris": {
+    "qilou": 12600,
+    "selfbuilt": 10484,
+    "tower": 33656,
+    "street": 2544
+  },
+  "building_total_tris": {
+    "qilou": 15744,
+    "selfbuilt": 13232,
+    "tower": 41624,
+    "street": 2880
+  },
+  "scene_total_tris": 73480,
+  "kit_prototypes": 16,
+  "total_kit_instances": 323,
+  "proto_tris": {
+    "Kit_WindowRecessFrame": 72,
+    "Kit_QilouArchShutter": 312,
+    "Kit_BalconyRailing": 228,
+    "Kit_SecurityGrille": 276,
+    "Kit_ACUnitBracket": 220,
+    "Kit_ShopAwning": 120,
+    "Kit_ShopSignH": 84,
+    "Kit_ShopSignV": 132,
+    "Kit_QilouPillar": 60,
+    "Kit_UtilityBoxPipe": 120,
+    "Kit_PlanterBox": 96,
+    "Kit_ArcadeTableSet": 312,
+    "Kit_BalconyClothes": 64,
+    "Kit_SolarHeater": 216,
+    "Kit_WaterTank": 368,
+    "Kit_StreetBollard": 24
+  },
+  "exports": {
+    "a1_shells_glb": {
+      "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/A/A1/a1_shells.glb",
+      "raw_bytes": 11584716,
+      "final_bytes": 10883624,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_materials_clearcoat",
+        "KHR_materials_specular",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ]
+    },
+    "a1_kits_glb": {
+      "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/A/A1/a1_kits.glb",
+      "raw_bytes": 6667608,
+      "final_bytes": 6580628,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ]
+    }
+  }
+}

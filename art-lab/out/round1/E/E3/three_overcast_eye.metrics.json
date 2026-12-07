@@ -1,0 +1,33 @@
+{
+  "exp": "E",
+  "variant": "E3",
+  "camera": "eye",
+  "light": "overcast",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 3,
+  "sample_frames": 669,
+  "fps": 222.6,
+  "frame_ms_mean": 4.492,
+  "frame_ms_p50": 3.5,
+  "frame_ms_p95": 13.7,
+  "uncapped_frame_ms_p50": 3.5,
+  "uncapped_frame_ms_p95": 13.7,
+  "gpu_ms_p50": 3.353,
+  "gpu_ms_p95": 13.439,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 40,
+  "triangles": 50862,
+  "geometries": 47,
+  "textures": 19,
+  "js_heap_mb": 19.55,
+  "captured_at": "2026-12-07T01:58:25.737Z",
+  "url": "http://127.0.0.1:5190/lab.html?exp=E&v=E3&cam=eye&light=overcast&hud=0",
+  "console_errors": []
+}

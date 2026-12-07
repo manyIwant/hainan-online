@@ -1,0 +1,35 @@
+{
+  "variant": "A2",
+  "building_total_tris": {
+    "qilou": 200,
+    "selfbuilt": 156,
+    "tower": 236,
+    "street": 336,
+    "street_props": 468
+  },
+  "scene_total_tris": 1396,
+  "atlas_resolution": 2048,
+  "atlas_files_bytes": {
+    "qilou_albedo.png": 5783385,
+    "qilou_normal.png": 6077789,
+    "qilou_orm.png": 5093202,
+    "selfbuilt_albedo.png": 4786560,
+    "selfbuilt_normal.png": 2850613,
+    "selfbuilt_orm.png": 5679617,
+    "tower_albedo.png": 3437850,
+    "tower_normal.png": 3657484,
+    "tower_orm.png": 3939006
+  },
+  "atlas_total_mb": 39.392,
+  "exports": {
+    "a2_scene_glb": {
+      "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/A/A2/a2_scene.glb",
+      "raw_bytes": 111784,
+      "final_bytes": 61712,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    }
+  }
+}

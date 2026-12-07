@@ -1,0 +1,139 @@
+{
+  "exp": "B",
+  "aspect": 1.7777777777777777,
+  "road_reference": {
+    "name": "\u4e09\u4e9a\u6e7e\u8def (Sanya Bay Road)",
+    "source_id": "osm_r145743197",
+    "source_file": "data/processed/sanya_fused.json",
+    "azimuth_deg": 168.05,
+    "core_length_m": 250.0,
+    "total_corridor_m": 360.0
+  },
+  "cameras": {
+    "eye": {
+      "label": "B Eye 1.7m (Sea-Side Sidewalk & Coconut Grove)",
+      "position": [
+        -18.0145,
+        1.86,
+        -15.8126
+      ],
+      "target": [
+        -9.8034,
+        2.7,
+        26.6065
+      ],
+      "fov_y_deg": 45.0,
+      "near": 0.1,
+      "far": 2500.0
+    },
+    "drive": {
+      "label": "B Drive 1.3m (6-Lane Sanya Bay Road 60km/h)",
+      "position": [
+        -23.5825,
+        1.33,
+        -78.8253
+      ],
+      "target": [
+        0.4329,
+        2.3,
+        38.7501
+      ],
+      "fov_y_deg": 45.0,
+      "near": 0.1,
+      "far": 2500.0
+    },
+    "aerial": {
+      "label": "B Aerial 175m (Road + 20m Grove + Beach Overview)",
+      "position": [
+        -144.0322,
+        175.0,
+        -76.8423
+      ],
+      "target": [
+        -8.1268,
+        0.0,
+        9.8972
+      ],
+      "fov_y_deg": 45.0,
+      "near": 1.0,
+      "far": 3000.0
+    }
+  },
+  "paths": {
+    "walk": {
+      "speed_mps": 1.4,
+      "eye_height_m": 1.86,
+      "points": [
+        [
+          -17.1563,
+          1.86,
+          -12.7234
+        ],
+        [
+          -15.2814,
+          1.86,
+          -2.8987
+        ],
+        [
+          -13.064,
+          1.86,
+          6.8535
+        ],
+        [
+          -11.1891,
+          1.86,
+          16.6782
+        ],
+        [
+          -8.874,
+          1.86,
+          26.4098
+        ]
+      ]
+    },
+    "drive": {
+      "speed_mps": 16.7,
+      "eye_height_m": 1.33,
+      "points": [
+        [
+          -40.7683,
+          1.33,
+          -160.0266
+        ],
+        [
+          -23.1684,
+          1.33,
+          -76.8687
+        ],
+        [
+          -5.5684,
+          1.33,
+          6.2893
+        ],
+        [
+          12.0315,
+          1.33,
+          89.4472
+        ],
+        [
+          29.6314,
+          1.33,
+          172.6052
+        ]
+      ]
+    },
+    "aerial": {
+      "speed_mps": 18.0,
+      "orbit": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radius": 150.0,
+        "height": 175.0,
+        "target_y": 2.0
+      }
+    }
+  }
+}

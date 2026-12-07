@@ -1,0 +1,22 @@
+{
+  "variant": "A3",
+  "building_total_tris": {
+    "qilou": 13108,
+    "selfbuilt": 15200,
+    "tower": 17324,
+    "street": 924
+  },
+  "scene_total_tris": 46556,
+  "photo_textures": 0,
+  "exports": {
+    "a3_stylized_glb": {
+      "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/A/A3/a3_stylized.glb",
+      "raw_bytes": 4663068,
+      "final_bytes": 727264,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    }
+  }
+}

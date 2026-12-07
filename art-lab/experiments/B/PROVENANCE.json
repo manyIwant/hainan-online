@@ -1,0 +1,83 @@
+{
+  "experiment": "B (Coastal Road & Coconut Grove - Sanya Bay Road)",
+  "generated_at_utc": "2026-12-04T09:18:00Z",
+  "license_compliance": "All external textures are CC0 1.0 Universal (read-only referenced from V1 assets/textures); road geometry reference is OpenStreetMap ODbL-1.0 (read-only from V1 data/processed/sanya_fused.json); all foliage, bark, road decals, impostor atlases, splat maps, shadow cookies, and 3D tree GLB models are procedurally authored in-house for Experiment B (CC0 / project original). No proprietary assets or Nanning Online code were copied.",
+  "external_readonly_references": [
+    {
+      "id": "osm_r145743197",
+      "type": "road_alignment",
+      "source": "OpenStreetMap via V1 data/processed/sanya_fused.json",
+      "license": "ODbL-1.0",
+      "usage": "True straight-segment azimuth (168.05 deg) of 三亚湾路 (Sanya Bay Road) extended to a 250m core section (+55m transitions for 360m drive corridor); lane width (6-lane + 3m median + 4m sidewalks) modeled from standard municipal road spec & reference photos."
+    },
+    {
+      "id": "polyhaven_asphalt_02",
+      "type": "pbr_texture",
+      "file": "assets/textures/asphalt_road/{albedo,normal,roughness}.jpg",
+      "source": "Poly Haven (https://polyhaven.com/a/asphalt_02)",
+      "license": "CC0 1.0 Universal",
+      "usage": "Base asphalt road PBR albedo/normal/roughness in B1/B2."
+    },
+    {
+      "id": "polyhaven_aerial_sand",
+      "type": "pbr_texture",
+      "file": "assets/textures/coastal_sand/{albedo,normal,roughness}.jpg",
+      "source": "Poly Haven (https://polyhaven.com/a/aerial_sand)",
+      "license": "CC0 1.0 Universal",
+      "usage": "Beach sand & coastal transition PBR texture across B1/B2/B3 and B2 Splat R channel."
+    },
+    {
+      "id": "polyhaven_aerial_grass_rock",
+      "type": "pbr_texture",
+      "file": "assets/textures/tropical_grass/{albedo,normal,roughness}.jpg",
+      "source": "Poly Haven (https://polyhaven.com/a/aerial_grass_rock)",
+      "license": "CC0 1.0 Universal",
+      "usage": "Coastal lawn/understory grass in B1/B2/B3 and B2 Splat G channel."
+    },
+    {
+      "id": "polyhaven_concrete_wall_004",
+      "type": "pbr_texture",
+      "file": "assets/textures/weathered_concrete/{albedo,normal,roughness}.jpg",
+      "source": "Poly Haven (https://polyhaven.com/a/concrete_wall_004)",
+      "license": "CC0 1.0 Universal",
+      "usage": "Granite curb, bollards, and sidewalk stone base detail."
+    },
+    {
+      "id": "polyhaven_bark_brown_02",
+      "type": "pbr_texture",
+      "file": "assets/textures/palm_bark/{albedo,normal,roughness}.jpg",
+      "source": "Poly Haven (https://polyhaven.com/a/bark_brown_02)",
+      "license": "CC0 1.0 Universal",
+      "usage": "Banyan/Terminalia bark detail and palm bark micro-detail base."
+    },
+    {
+      "id": "ref_photos_sanya_bay",
+      "type": "visual_reference",
+      "files": [
+        "art-lab/refs/photos/coconut_dream_corridor.jpg",
+        "art-lab/refs/photos/sanya_bay_01.jpg",
+        "art-lab/refs/photos/sanya_bay_02.jpg"
+      ],
+      "source": "Wikimedia Commons (see art-lab/refs/photos/PROVENANCE.json)",
+      "license": "CC-BY / CC-BY-SA (visual reference only, not embedded as textures)",
+      "usage": "Reference for pinnate palm frond curvature, whitewashed lower trunks, granite tactile paving, coastal granite bollards, and beach sand tone."
+    }
+  ],
+  "inhouse_procedural_assets": [
+    "art-lab/experiments/B/assets/textures/palm_frond_{albedo,normal,roughness}.png",
+    "art-lab/experiments/B/assets/textures/palm_trunk_{albedo,normal,roughness}.png",
+    "art-lab/experiments/B/assets/textures/sidewalk_paver_{albedo,normal,roughness}.png",
+    "art-lab/experiments/B/assets/textures/road_decal_{markings,patch,manhole,sand_drift}.png",
+    "art-lab/experiments/B/assets/textures/b2_road_baked_{albedo,roughness}.png",
+    "art-lab/experiments/B/assets/textures/b2_litter_{albedo,normal}.png",
+    "art-lab/experiments/B/assets/textures/b2_roots_{albedo,normal}.png",
+    "art-lab/experiments/B/assets/textures/b2_splat_weights.png",
+    "art-lab/experiments/B/assets/textures/b2_impostor_{albedo,normal,top_albedo}.png",
+    "art-lab/experiments/B/assets/textures/b3_shadow_cookie.png",
+    "art-lab/experiments/B/assets/glb/palm_hero_0{1..8}.glb",
+    "art-lab/experiments/B/assets/glb/b3_palm_0{1..4}.glb",
+    "art-lab/experiments/B/assets/glb/b3_banyan_0{1..3}.glb",
+    "art-lab/experiments/B/assets/glb/b3_terminalia_0{1..3}.glb",
+    "art-lab/experiments/B/assets/glb/{coastal_bollard,street_lamp,understory_shrub}.glb"
+  ]
+}

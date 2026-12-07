@@ -1,0 +1,107 @@
+{
+  "experiment": "D",
+  "title": "Phoenix Island Landmark & Urban Skyline (凤凰岛地标与城市天际线)",
+  "generated_at": "2026-12-04",
+  "compliance_note": "Strictly independent HAINAN ONLINE implementation. Zero proprietary source code or assets copied from Nanning Online or third-party commercial projects. All external references use CC0 / ODbL / ESA Copernicus Free / CC-BY-SA licenses.",
+  "architectural_provenance": {
+    "phoenix_island_towers": {
+      "count": 5,
+      "osm_footprints": [
+        "osm_w212109414",
+        "osm_w212109416",
+        "osm_w212109413",
+        "osm_w212109417",
+        "osm_w212109415"
+      ],
+      "height_m": 99.8,
+      "height_status": "documented-secondary",
+      "height_note": "99.8m / 28-33F recorded in secondary public city/architecture articles (not primary MAD Architects construction blueprints); downgraded from V1 overclaim per art-lab/docs/REFERENCES.md.",
+      "silhouette_and_crown": "照片推断 (inferred and 1px-calibrated from CC0 reference photos phoenix_island_01.jpg, phoenix_island_02.jpg, phoenix_island_sanya.jpg: blunt superellipse ovoid dome, 28 continuous white cantilevered balcony ribbons, deeply recessed dark glazing, twin narrow-end curved vertical spines, open 5-ring crown pergola lattice).",
+      "relative_heights_and_order": "照片推断 + OSM 实测足迹 (5 towers at exact OSM centroids & PCA orientations; apparent height hierarchy in phoenix_island_01.jpg confirmed as 3D perspective depth from south-harbor viewpoint)."
+    },
+    "island_lowrise_and_landscape": {
+      "lowrise_buildings": "51 footprints from OSM/Overture in data/processed/sanya_fused.json; heights (7.8m-15.5m) & resort finishes inferred from reference photos (照片推断).",
+      "cruise_port_and_marina": "SW cruise terminal pavilion, concrete quay apron, perimeter seawall promenade, 4 resort pools, 3 yacht marina finger piers, and 320 tropical coconut palms modeled from reference photos and Sanya Bay aerial context (照片推断)."
+    }
+  },
+  "data_sources": [
+    {
+      "name": "sanya_fused.json (OSM + Overture Maps)",
+      "path": "data/processed/sanya_fused.json",
+      "license": "ODbL 1.0 (OpenStreetMap) / CDLA-Permissive-2.0 (Overture Maps)",
+      "usage": "Read-only extraction of Phoenix Island polygon (way/89355728), 5 hero tower footprints, 51 island low-rise footprints, Phoenix Bridge (osm_r145743176), Sanya Bay coastline (way/14126980), and 56 Sanya Bay coastal skyline buildings across 3 depth layers."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (sanya_dem_macro.npz)",
+      "path": "data/processed/sanya_dem_macro.npz",
+      "license": "ESA Copernicus Free License (DOI: 10.5270/ESA-c5d3d65)",
+      "usage": "Read-only extraction of smoothed Sanya Bay mainland terrain and Luhuitou mountain ridge backdrop."
+    }
+  ],
+  "reference_photos": [
+    {
+      "file": "art-lab/refs/photos/phoenix_island_01.jpg",
+      "usage": "Primary photo_match calibration plate (16:9 center crop 3435x1932 @ y=193..2125 -> 1600x900) and overlay_photo_match.png contour reference.",
+      "provenance_registry": "art-lab/refs/photos/PROVENANCE.json"
+    },
+    {
+      "file": "art-lab/refs/photos/phoenix_island_02.jpg",
+      "usage": "Close-up architectural reference for open crown lattice ribs, 28 balcony fascia depth, dark recessed glazing, and narrow-end curved edge spines.",
+      "provenance_registry": "art-lab/refs/photos/PROVENANCE.json"
+    },
+    {
+      "file": "art-lab/refs/photos/phoenix_island_03.jpg",
+      "usage": "Sanya Bay beach-to-island skyline proportion and horizon atmospheric depth reference.",
+      "provenance_registry": "art-lab/refs/photos/PROVENANCE.json"
+    },
+    {
+      "file": "art-lab/refs/photos/phoenix_island_sanya.jpg",
+      "usage": "North-side Sanya Bay perspective verification of 5-tower spatial ordering and southern hotel tower orientation.",
+      "provenance_registry": "art-lab/refs/photos/PROVENANCE.json"
+    },
+    {
+      "file": "art-lab/refs/photos/sanya_bay_phoenix_2013.jpg",
+      "usage": "Elevated Sanya Bay coastal turquoise water and distant Luhuitou ridge color reference.",
+      "provenance_registry": "art-lab/refs/photos/PROVENANCE.json"
+    }
+  ],
+  "textures_reused_readonly": [
+    {
+      "slot": "asphalt_road",
+      "path": "assets/textures/asphalt_road/albedo.jpg",
+      "source": "Poly Haven (asphalt_02)",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "slot": "weathered_concrete",
+      "path": "assets/textures/weathered_concrete/albedo.jpg",
+      "source": "Poly Haven (concrete_wall_004)",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "slot": "tropical_grass",
+      "path": "assets/textures/tropical_grass/albedo.jpg",
+      "source": "Poly Haven (sparse_grass)",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "slot": "coastal_rock",
+      "path": "assets/textures/coastal_rock/albedo.jpg",
+      "source": "Poly Haven (aerial_rocks_02)",
+      "license": "CC0 1.0 Universal"
+    },
+    {
+      "slot": "tropical_plaster",
+      "path": "assets/textures/tropical_plaster/albedo.jpg",
+      "source": "Poly Haven (plastered_wall)",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "generated_procedural_assets": [
+    "art-lab/experiments/D/assets/phoenix_towers_d1.glb (meshopt compressed, Blender 5.2.3 LTS)",
+    "art-lab/experiments/D/assets/phoenix_towers_d3.glb (meshopt compressed + UV LED strips, Blender 5.2.3 LTS)",
+    "art-lab/experiments/D/assets/phoenix_bridge.glb (meshopt compressed, Blender 5.2.3 LTS)",
+    "art-lab/experiments/D/assets/phoenix_island_env.glb (meshopt compressed, Blender 5.2.3 LTS)",
+    "art-lab/experiments/D/D2/skyline_impostor_atlas.png (1024x512 RGBA procedural baked coastal skyline atlas)"
+  ]
+}

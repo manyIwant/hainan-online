@@ -1,0 +1,119 @@
+{
+  "d2_impostor_atlas": {
+    "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/D2/skyline_impostor_atlas.png",
+    "bytes": 37270
+  },
+  "phoenix_towers_d1": {
+    "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_towers_d1.glb",
+    "raw_bytes": 1648136,
+    "raw_extensions": [
+      "KHR_materials_specular"
+    ],
+    "optimized": true,
+    "command": [
+      "/Users/a11/manyiwant/hainan-online/art-lab/realtime/node_modules/.bin/gltf-transform",
+      "optimize",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_towers_d1.raw.glb",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_towers_d1.glb",
+      "--compress",
+      "meshopt",
+      "--texture-compress",
+      "false",
+      "--palette",
+      "false",
+      "--join-named",
+      "false"
+    ],
+    "final_bytes": 313568,
+    "final_extensions": [
+      "EXT_meshopt_compression",
+      "KHR_materials_specular",
+      "KHR_mesh_quantization"
+    ],
+    "ratio": 0.1903
+  },
+  "phoenix_towers_d3": {
+    "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_towers_d3.glb",
+    "raw_bytes": 1651548,
+    "raw_extensions": [
+      "KHR_materials_specular"
+    ],
+    "optimized": true,
+    "command": [
+      "/Users/a11/manyiwant/hainan-online/art-lab/realtime/node_modules/.bin/gltf-transform",
+      "optimize",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_towers_d3.raw.glb",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_towers_d3.glb",
+      "--compress",
+      "meshopt",
+      "--texture-compress",
+      "false",
+      "--palette",
+      "false",
+      "--join-named",
+      "false"
+    ],
+    "final_bytes": 306300,
+    "final_extensions": [
+      "EXT_meshopt_compression",
+      "KHR_materials_specular",
+      "KHR_mesh_quantization"
+    ],
+    "ratio": 0.1855
+  },
+  "phoenix_bridge": {
+    "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_bridge.glb",
+    "raw_bytes": 315728,
+    "raw_extensions": [],
+    "optimized": true,
+    "command": [
+      "/Users/a11/manyiwant/hainan-online/art-lab/realtime/node_modules/.bin/gltf-transform",
+      "optimize",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_bridge.raw.glb",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_bridge.glb",
+      "--compress",
+      "meshopt",
+      "--texture-compress",
+      "false",
+      "--palette",
+      "false",
+      "--join-named",
+      "false"
+    ],
+    "final_bytes": 54416,
+    "final_extensions": [
+      "EXT_meshopt_compression",
+      "KHR_mesh_quantization"
+    ],
+    "ratio": 0.1724
+  },
+  "phoenix_island_env": {
+    "filepath": "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_island_env.glb",
+    "raw_bytes": 1288200,
+    "raw_extensions": [
+      "KHR_materials_specular"
+    ],
+    "optimized": true,
+    "command": [
+      "/Users/a11/manyiwant/hainan-online/art-lab/realtime/node_modules/.bin/gltf-transform",
+      "optimize",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_island_env.raw.glb",
+      "/Users/a11/manyiwant/hainan-online/art-lab/experiments/D/assets/phoenix_island_env.glb",
+      "--compress",
+      "meshopt",
+      "--texture-compress",
+      "false",
+      "--palette",
+      "false",
+      "--join-named",
+      "false"
+    ],
+    "final_bytes": 255172,
+    "final_extensions": [
+      "EXT_meshopt_compression",
+      "KHR_materials_specular",
+      "KHR_mesh_quantization"
+    ],
+    "ratio": 0.1981
+  }
+}

@@ -20,6 +20,11 @@ __pycache__/
 # Art Direction Lab local-only refs
 art-lab/refs/local-only/
 
+# Art Direction Lab Round 1 heavy render outputs (tracked via INVENTORY.json; keep *.metrics.json)
+art-lab/out/round1/**/*.mp4
+art-lab/out/round1/**/*.webm
+art-lab/out/round1/**/*.png
+
 # Blender backups & temp files
 *.blend1
 *.blend2

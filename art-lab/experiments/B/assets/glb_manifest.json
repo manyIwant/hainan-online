@@ -1,0 +1,72 @@
+{
+  "palm_hero_01.glb": {
+    "tris_approx": 1404,
+    "bytes": 14272,
+    "name": "tall_lean"
+  },
+  "palm_hero_02.glb": {
+    "tris_approx": 1432,
+    "bytes": 14464,
+    "name": "mid_upright"
+  },
+  "palm_hero_03.glb": {
+    "tris_approx": 1460,
+    "bytes": 14732,
+    "name": "aged_deadfrond"
+  },
+  "palm_hero_04.glb": {
+    "tris_approx": 1120,
+    "bytes": 12648,
+    "name": "young_compact"
+  },
+  "palm_hero_05.glb": {
+    "tris_approx": 2384,
+    "bytes": 21412,
+    "name": "twin_clump"
+  },
+  "palm_hero_06.glb": {
+    "tris_approx": 1204,
+    "bytes": 13804,
+    "name": "windswept_crown"
+  },
+  "palm_hero_07.glb": {
+    "tris_approx": 1632,
+    "bytes": 15016,
+    "name": "short_heavy_fruit"
+  },
+  "palm_hero_08.glb": {
+    "tris_approx": 1120,
+    "bytes": 12848,
+    "name": "slender_scurve"
+  },
+  "b3_palm_01.glb": {
+    "bytes": 19060
+  },
+  "b3_palm_02.glb": {
+    "bytes": 19644
+  },
+  "b3_palm_03.glb": {
+    "bytes": 18284
+  },
+  "b3_palm_04.glb": {
+    "bytes": 17604
+  },
+  "b3_banyan_01.glb": {
+    "bytes": 16392
+  },
+  "b3_banyan_02.glb": {
+    "bytes": 16308
+  },
+  "b3_banyan_03.glb": {
+    "bytes": 16448
+  },
+  "b3_terminalia_01.glb": {
+    "bytes": 26412
+  },
+  "b3_terminalia_02.glb": {
+    "bytes": 32204
+  },
+  "b3_terminalia_03.glb": {
+    "bytes": 26560
+  }
+}

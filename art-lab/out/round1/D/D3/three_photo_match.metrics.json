@@ -1,0 +1,33 @@
+{
+  "exp": "D",
+  "variant": "D3",
+  "camera": "photo_match",
+  "light": "noon",
+  "gpu_vendor": "Google Inc. (Apple)",
+  "gpu_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "resolution": [
+    1600,
+    900
+  ],
+  "dpr": 1,
+  "sample_sec": 5,
+  "sample_frames": 1630,
+  "fps": 316,
+  "frame_ms_mean": 3.164,
+  "frame_ms_p50": 3.2,
+  "frame_ms_p95": 8.4,
+  "uncapped_frame_ms_p50": 3.2,
+  "uncapped_frame_ms_p95": 8.4,
+  "gpu_ms_p50": 2.198,
+  "gpu_ms_p95": 11.46,
+  "gpu_timer_supported": true,
+  "vsync_capped": false,
+  "draw_calls": 48,
+  "triangles": 80370,
+  "geometries": 52,
+  "textures": 2,
+  "js_heap_mb": 13.64,
+  "captured_at": "2026-12-07T01:31:00.092Z",
+  "url": "http://127.0.0.1:5190/lab.html?exp=D&v=D3&cam=photo_match&light=noon&hud=0",
+  "console_errors": []
+}
