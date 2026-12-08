@@ -246,15 +246,39 @@ export function createNpcEcosystem(
     });
   }
 
+  function pickCitizenArchetype(c: CitizenRuntime): {
+    archetype: import("../assets/r35AssetLibrary").R35CharacterArchetype;
+    hairColor: string;
+  } {
+    const id = c.profile.id;
+    const occ = c.profile.occupation;
+    if (id === "npc_staff_qingbuliang" || id === "npc_staff_coconut") {
+      return { archetype: "r35_char_vendor", hairColor: id === "npc_staff_qingbuliang" ? "#5a5652" : "#1c1816" };
+    }
+    if (id === "npc_staff_yefeng") return { archetype: "r35_char_resident_f", hairColor: "#1d1715" };
+    if (id === "npc_staff_cafe") return { archetype: "r35_char_vendor", hairColor: "#261d18" };
+    if (id === "npc_staff_residence") return { archetype: "r35_char_elder", hairColor: "#6e6b66" };
+
+    const num = parseInt(id.replace(/\D/g, ""), 10) || 0;
+    if (/长者/.test(occ)) return { archetype: "r35_char_elder", hairColor: num % 2 === 0 ? "#7a7670" : "#4e4a46" };
+    if (/游客|摄影/.test(occ)) return { archetype: "r35_char_tourist", hairColor: num % 3 === 0 ? "#3c281c" : "#1d1815" };
+    if (/美食/.test(occ)) return { archetype: num % 2 === 0 ? "r35_char_courier" : "r35_char_vendor", hairColor: "#1c1815" };
+    if (num % 2 === 0) return { archetype: "r35_char_resident_f", hairColor: num % 4 === 0 ? "#342218" : "#1b1614" };
+    return { archetype: "r35_char_resident_m", hairColor: "#1c1816" };
+  }
+
   function ensureRig(c: CitizenRuntime): ArticulatedCharacterRig {
     if (c.rig) return c.rig;
+    const { archetype, hairColor } = pickCitizenArchetype(c);
     c.rig = createArticulatedCharacter(
       {
         shirtColor: c.profile.shirtColor,
         pantsColor: c.profile.pantsColor,
         skinTone: c.profile.skinTone,
+        hairColor,
         hasHat: c.profile.hasHat,
         umbrellaColor: c.profile.umbrellaColor,
+        archetype,
       },
       csmSetup
     );
@@ -400,7 +424,9 @@ export function createNpcEcosystem(
             const move = Math.min(d, spd * stepDt);
             c.pos.x += (dx / d) * move;
             c.pos.z += (dz / d) * move;
-            c.yaw = Math.atan2(dx, dz);
+            const targetYaw = Math.atan2(dx, dz);
+            const deltaYaw = Math.atan2(Math.sin(targetYaw - c.yaw), Math.cos(targetYaw - c.yaw));
+            c.yaw += deltaYaw * Math.min(1, stepDt * 7.5);
             moving = true;
           }
           const sdf = terrain.sampleCoastSdf(c.pos.x, c.pos.z);

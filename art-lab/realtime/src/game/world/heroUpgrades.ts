@@ -5,6 +5,8 @@ import type { CityAabb, CityManifest } from "../../city/types";
 import type { TerrainSystem } from "../../city/terrain";
 import type { MasterMaterialLibrary } from "../../city/materials";
 import type { BusStopDef, ExpansionDataset, ExpansionSectorData } from "../core/types";
+import { cloneR35Asset, getCachedR35Template, type R35AssetId } from "../assets/r35AssetLibrary";
+import { createContactShadowMesh } from "../rendering/substanceLighting";
 
 export interface HeroUpgradesSystem {
   group: THREE.Group;
@@ -280,67 +282,152 @@ export async function createHeroUpgradesSystem(
   poolInst.instanceMatrix.needsUpdate = true;
   group.add(poolInst);
 
-  // 7. Sittable Coastal & Street Benches (backed by real 3D wooden+iron bench meshes!) + Live 3D Traffic Signals + Heritage Plaques
+  // Helper: build an InstancedMesh group from a multi-mesh Blender R3.5 GLB template (zero draw-call explosion!)
+  function buildInstancedGlbGroup(
+    assetId: R35AssetId,
+    matrices: THREE.Matrix4[],
+    castShadow = true
+  ): THREE.Group {
+    const out = new THREE.Group();
+    if (matrices.length === 0) return out;
+    const tpl = getCachedR35Template(assetId, "lod0");
+    if (!tpl) return out;
+    tpl.updateMatrixWorld(true);
+    const invRoot = new THREE.Matrix4().copy(tpl.matrixWorld).invert();
+    const localMat = new THREE.Matrix4();
+    const finalMat = new THREE.Matrix4();
+    tpl.traverse((obj) => {
+      if (!(obj as THREE.Mesh).isMesh) return;
+      const m = obj as THREE.Mesh;
+      localMat.multiplyMatrices(invRoot, m.matrixWorld);
+      const inst = new THREE.InstancedMesh(m.geometry, m.material, matrices.length);
+      inst.castShadow = castShadow;
+      inst.receiveShadow = true;
+      for (let i = 0; i < matrices.length; i++) {
+        finalMat.multiplyMatrices(matrices[i], localMat);
+        inst.setMatrixAt(i, finalMat);
+      }
+      inst.instanceMatrix.needsUpdate = true;
+      out.add(inst);
+    });
+    return out;
+  }
+
+  // 7. Sittable Coastal & Street Benches (Sculpted Blender R3.5 cast-iron + teak benches!) + Live Hooded Traffic Signals + Hero Street Props
   const benchSeats = [
     { id: "bench_guangming_1", pos: [173.8, 2.08, -455.2] as [number, number, number], yaw: 0.0, label: "光明街榕树长椅" },
     { id: "bench_coast_1", pos: [-30.0, 1.25, -412.0] as [number, number, number], yaw: -1.35, label: "三亚湾观海木栈道长椅" },
     { id: "bench_coast_2", pos: [-22.0, 1.25, -390.0] as [number, number, number], yaw: -1.35, label: "椰梦长廊凤凰岛观景座" },
   ];
-  const benchSeatGeo = new THREE.BoxGeometry(1.72, 0.08, 0.50);
-  const benchBackGeo = new THREE.BoxGeometry(1.72, 0.42, 0.07);
-  const benchLegGeo = new THREE.BoxGeometry(0.10, 0.44, 0.44);
-  disposables.push(benchSeatGeo, benchBackGeo, benchLegGeo);
   for (const bs of benchSeats) {
-    const bg = new THREE.Group();
-    bg.position.set(bs.pos[0], bs.pos[1], bs.pos[2]);
-    bg.rotation.y = bs.yaw;
-    const seat = new THREE.Mesh(benchSeatGeo, woodMat);
-    seat.position.set(0, 0.44, 0);
-    const back = new THREE.Mesh(benchBackGeo, woodMat);
-    back.position.set(0, 0.72, -0.22);
-    back.rotation.x = -0.15;
-    const legL = new THREE.Mesh(benchLegGeo, poleMat);
-    legL.position.set(-0.68, 0.22, 0);
-    const legR = new THREE.Mesh(benchLegGeo, poleMat);
-    legR.position.set(0.68, 0.22, 0);
-    bg.add(seat, back, legL, legR);
-    group.add(bg);
+    const bench = cloneR35Asset("r35_street_bench", "lod0");
+    if (bench) {
+      bench.position.set(bs.pos[0], bs.pos[1], bs.pos[2]);
+      bench.rotation.y = bs.yaw + Math.PI;
+      bench.add(createContactShadowMesh(1.9, 0.85, 0.52, 0.02));
+      group.add(bench);
+    }
   }
 
-  // 7b. Visible 3D Traffic Signals synced live with LaneGraph intersection phases (sig_shengli & sig_sanyabay)
-  const sigPoleGeo = new THREE.CylinderGeometry(0.09, 0.11, 5.4, 8);
-  const sigArmGeo = new THREE.BoxGeometry(3.4, 0.12, 0.12);
-  const sigHeadGeo = new THREE.BoxGeometry(0.36, 1.02, 0.32);
-  const sigBulbGeo = new THREE.SphereGeometry(0.11, 8, 6);
-  disposables.push(sigPoleGeo, sigArmGeo, sigHeadGeo, sigBulbGeo);
+  // 7a. Sculpted Hainan Street Lamps, Sorting Bins & Bollards along Guangming St Qilou & Sanya Bay Promenade!
+  const heroLampSpots: Array<[number, number, number]> = [
+    [186.5, -455.5, 0], [164.0, -454.8, 0], [142.0, -448.2, 0], [116.0, -441.5, 0],
+    [82.0, -436.0, 0], [50.0, -435.0, 0], [22.0, -420.5, -0.3], [-16.0, -411.0, -1.35],
+    [-26.0, -396.0, -1.35], [-18.0, -372.0, -1.35],
+  ];
+  const lampMats: THREE.Matrix4[] = [];
+  for (const [lx, lz, lyaw] of heroLampSpots) {
+    const ly = Math.max(1.24, terrain.sampleGroundHeight(lx, lz));
+    dummy.position.set(lx, ly, lz);
+    dummy.rotation.set(0, lyaw, 0);
+    dummy.scale.set(1, 1, 1);
+    dummy.updateMatrix();
+    lampMats.push(dummy.matrix.clone());
+  }
+  group.add(buildInstancedGlbGroup("r35_street_lamp_hd", lampMats, true));
+
+  const binSpots: Array<[number, number, number]> = [
+    [176.5, -456.2, 0.1], [150.5, -441.5, 0.16], [46.5, -430.5, 0.22],
+    [14.5, -416.5, -0.25], [-24.0, -408.5, -1.3],
+  ];
+  const binMats: THREE.Matrix4[] = [];
+  for (const [bx, bz, byaw] of binSpots) {
+    const by = Math.max(1.24, terrain.sampleGroundHeight(bx, bz));
+    dummy.position.set(bx, by, bz);
+    dummy.rotation.set(0, byaw, 0);
+    dummy.scale.set(1, 1, 1);
+    dummy.updateMatrix();
+    binMats.push(dummy.matrix.clone());
+  }
+  group.add(buildInstancedGlbGroup("r35_street_bin_bollard", binMats, true));
+
+  // 7b. Visible 3D Hooded Blender Traffic Signals synced live with LaneGraph intersection phases (sig_shengli & sig_sanyabay)
   const signalHeads: Record<string, { red: THREE.MeshStandardMaterial; yellow: THREE.MeshStandardMaterial; green: THREE.MeshStandardMaterial }> = {};
   const sigDefs = [
     { id: "sig_shengli", pos: [125.0, 2.04, -455.2] as [number, number, number], yaw: 0 },
     { id: "sig_sanyabay", pos: [41.5, 2.04, -441.5] as [number, number, number], yaw: Math.PI },
   ];
   for (const sd of sigDefs) {
-    const sg = new THREE.Group();
-    sg.position.set(sd.pos[0], sd.pos[1], sd.pos[2]);
-    sg.rotation.y = sd.yaw;
-    const pole = new THREE.Mesh(sigPoleGeo, poleMat);
-    pole.position.set(0, 2.7, 0);
-    const arm = new THREE.Mesh(sigArmGeo, poleMat);
-    arm.position.set(1.6, 5.2, 0);
-    const head = new THREE.Mesh(sigHeadGeo, mkMat("#1a2026", 0.45, 0.5));
-    head.position.set(2.9, 4.95, 0);
+    const sig = cloneR35Asset("r35_traffic_signal_hd", "lod0");
     const redMat = mkMat("#5a1212", 0.25, 0.1, "#ff2a2a", 0.1);
     const yelMat = mkMat("#5a4410", 0.25, 0.1, "#ffbe22", 0.1);
-    const grnMat = mkMat("#104a24", 0.25, 0.1, "#22e66a", 2.2);
-    const bRed = new THREE.Mesh(sigBulbGeo, redMat);
-    bRed.position.set(2.9, 5.25, 0.16);
-    const bYel = new THREE.Mesh(sigBulbGeo, yelMat);
-    bYel.position.set(2.9, 4.95, 0.16);
-    const bGrn = new THREE.Mesh(sigBulbGeo, grnMat);
-    bGrn.position.set(2.9, 4.65, 0.16);
-    sg.add(pole, arm, head, bRed, bYel, bGrn);
-    group.add(sg);
+    const grnMat = mkMat("#104a24", 0.25, 0.1, "#22e66a", 2.4);
+    if (sig) {
+      sig.position.set(sd.pos[0], sd.pos[1], sd.pos[2]);
+      sig.rotation.y = sd.yaw;
+      sig.traverse((o) => {
+        if (!(o as THREE.Mesh).isMesh) return;
+        const m = o as THREE.Mesh;
+        const mn = (m.material as THREE.Material)?.name || m.name || "";
+        if (/Sig_Red|Lens_Red/i.test(mn)) m.material = redMat;
+        else if (/Sig_Yellow|Lens_Yellow/i.test(mn)) m.material = yelMat;
+        else if (/Sig_Green|Lens_Green/i.test(mn)) m.material = grnMat;
+      });
+      group.add(sig);
+    }
     signalHeads[sd.id] = { red: redMat, yellow: yelMat, green: grnMat };
   }
+
+  // 7c. Sculpted Multi-Species Tropical Hero Groves (Curved Lime-Washed Coconut Palms, Aerial-Root Banyans & Tiered Terminalias!)
+  const heroPalmAMats: THREE.Matrix4[] = [];
+  const heroPalmBMats: THREE.Matrix4[] = [];
+  const heroBanyanMats: THREE.Matrix4[] = [];
+  const heroTermMats: THREE.Matrix4[] = [];
+  const heroNatureSpecs: Array<{ kind: "pa" | "pb" | "ban" | "ter"; x: number; z: number; yaw: number; s: number }> = [
+    // Sanya Bay Coconut Dream Promenade (organic curved silhouettes framing Phoenix Island!)
+    { kind: "pa", x: -16.5, z: -421.0, yaw: 0.4, s: 1.08 },
+    { kind: "pb", x: -21.5, z: -404.0, yaw: 1.2, s: 1.02 },
+    { kind: "pa", x: -18.5, z: -386.0, yaw: 2.3, s: 1.14 },
+    { kind: "pb", x: -14.0, z: -366.0, yaw: -0.7, s: 0.96 },
+    { kind: "pa", x: 10.5, z: -424.0, yaw: 0.9, s: 1.05 },
+    { kind: "pb", x: 24.5, z: -414.0, yaw: 2.8, s: 1.00 },
+    { kind: "pa", x: -6.0, z: -426.0, yaw: -1.4, s: 1.12 },
+    // Guangming St Tropical Banyan & Tiered Terminalia shade pockets (human-scale street canopy, clear of bus lane!)
+    { kind: "ban", x: 185.0, z: -431.0, yaw: 0.5, s: 0.90 },
+    { kind: "ter", x: 136.0, z: -454.5, yaw: 1.8, s: 0.95 },
+    { kind: "ban", x: 96.0, z: -428.0, yaw: 2.4, s: 0.88 },
+    { kind: "ter", x: 68.0, z: -446.5, yaw: -0.6, s: 0.96 },
+    { kind: "pa", x: 46.0, z: -424.5, yaw: 1.1, s: 0.94 },
+    { kind: "ter", x: 196.0, z: -460.0, yaw: 0.3, s: 0.90 },
+  ];
+  for (const sp of heroNatureSpecs) {
+    const ty = Math.max(1.24, terrain.sampleGroundHeight(sp.x, sp.z));
+    dummy.position.set(sp.x, ty, sp.z);
+    dummy.rotation.set(0, sp.yaw, 0);
+    dummy.scale.setScalar(sp.s);
+    dummy.updateMatrix();
+    const m = dummy.matrix.clone();
+    if (sp.kind === "pa") heroPalmAMats.push(m);
+    else if (sp.kind === "pb") heroPalmBMats.push(m);
+    else if (sp.kind === "ban") heroBanyanMats.push(m);
+    else heroTermMats.push(m);
+  }
+  group.add(
+    buildInstancedGlbGroup("r35_coconut_palm_a", heroPalmAMats, true),
+    buildInstancedGlbGroup("r35_coconut_palm_b", heroPalmBMats, true),
+    buildInstancedGlbGroup("r35_banyan_tree", heroBanyanMats, true),
+    buildInstancedGlbGroup("r35_terminalia_tree", heroTermMats, true)
+  );
 
   const plaques = [
     {
@@ -403,11 +490,11 @@ export async function createHeroUpgradesSystem(
     group.add(top);
   }
 
-  // 8. R3.6 Controlled ~1.1km² Continuous Expansion Streamer
+  // 8. R3.6 Controlled ~1.1km² Continuous Expansion Streamer (upgraded to sculpted Blender multi-species trees + HD lamps!)
   let expansion: ExpansionDataset | null = null;
   const sectorGroups = new Map<string, { data: ExpansionSectorData; group: THREE.Group; active: boolean }>();
   const expansionRoot = new THREE.Group();
-  expansionRoot.name = "R3_ExpansionStreamer";
+  expansionRoot.name = "R35_ExpansionStreamer";
   group.add(expansionRoot);
 
   try {
@@ -442,7 +529,6 @@ export async function createHeroUpgradesSystem(
             ax + rx * hw, y0, az + rz * hw
           );
           for (let k = 0; k < 4; k++) expRoadNrm.push(0, 1, 0);
-          // Normalized U across road width [0, 1] so Round 2 asphalt+curb texture aligns cleanly!
           expRoadUv.push(0, dist * 0.08, 0, (dist + seg) * 0.08, 1, (dist + seg) * 0.08, 1, dist * 0.08);
           expRoadIdx.push(base, base + 2, base + 1, base, base + 3, base + 2);
           dist += seg;
@@ -460,49 +546,42 @@ export async function createHeroUpgradesSystem(
         expansionRoot.add(rm);
       }
 
-      // Build lightweight streamable foliage + lamp groups per expansion sector (organic tropical banyan canopies!)
-      const trunkGeo = new THREE.CylinderGeometry(0.18, 0.28, 4.8, 7);
-      trunkGeo.translate(0, 2.4, 0);
-      const canopyGeo = new THREE.IcosahedronGeometry(2.7, 1);
-      canopyGeo.scale(1.18, 0.68, 1.18);
-      canopyGeo.translate(0, 5.6, 0);
-      const expLampGeo = new THREE.CylinderGeometry(0.08, 0.10, 6.5, 6);
-      expLampGeo.translate(0, 3.25, 0);
-      disposables.push(trunkGeo, canopyGeo, expLampGeo);
-      const expCanopyMat = mkMat("#376b35", 0.86, 0.0);
-      const expTrunkMat = mkMat("#6b5947", 0.90, 0.0);
-
+      // Build streamable sculpted Blender multi-species tropical trees + swan-neck lamps per expansion sector!
       for (const sec of expansion.sectors) {
         const sg = new THREE.Group();
         sg.name = sec.sector_id;
         if (sec.trees.length > 0) {
-          const tInst = new THREE.InstancedMesh(trunkGeo, expTrunkMat, sec.trees.length);
-          const cInst = new THREE.InstancedMesh(canopyGeo, expCanopyMat, sec.trees.length);
+          const palmMats: THREE.Matrix4[] = [];
+          const banyanMats: THREE.Matrix4[] = [];
+          const termMats: THREE.Matrix4[] = [];
           sec.trees.forEach((tr, idx) => {
             const ty = Math.max(2.04, terrain.sampleGroundHeight(tr.pos[0], tr.pos[2]));
             dummy.position.set(tr.pos[0], ty, tr.pos[2]);
-            dummy.rotation.set(0, tr.yaw, 0);
-            dummy.scale.setScalar(0.85 + (idx % 4) * 0.12);
+            dummy.rotation.set(0, tr.yaw + (idx % 5) * 0.4, 0);
+            dummy.scale.setScalar(0.82 + (idx % 5) * 0.11);
             dummy.updateMatrix();
-            tInst.setMatrixAt(idx, dummy.matrix);
-            cInst.setMatrixAt(idx, dummy.matrix);
+            const matCopy = dummy.matrix.clone();
+            if (idx % 3 === 0) palmMats.push(matCopy);
+            else if (idx % 3 === 1) banyanMats.push(matCopy);
+            else termMats.push(matCopy);
           });
-          tInst.instanceMatrix.needsUpdate = true;
-          cInst.instanceMatrix.needsUpdate = true;
-          sg.add(tInst, cInst);
+          sg.add(
+            buildInstancedGlbGroup("r35_coconut_palm_a", palmMats, false),
+            buildInstancedGlbGroup("r35_banyan_tree", banyanMats, false),
+            buildInstancedGlbGroup("r35_terminalia_tree", termMats, false)
+          );
         }
         if (sec.lamps.length > 0) {
-          const lInst = new THREE.InstancedMesh(expLampGeo, poleMat, sec.lamps.length);
-          sec.lamps.forEach((lp, idx) => {
+          const secLampMats: THREE.Matrix4[] = [];
+          sec.lamps.forEach((lp) => {
             const ly = Math.max(2.04, terrain.sampleGroundHeight(lp.pos[0], lp.pos[2]));
             dummy.position.set(lp.pos[0], ly, lp.pos[2]);
             dummy.rotation.set(0, lp.yaw, 0);
             dummy.scale.set(1, 1, 1);
             dummy.updateMatrix();
-            lInst.setMatrixAt(idx, dummy.matrix);
+            secLampMats.push(dummy.matrix.clone());
           });
-          lInst.instanceMatrix.needsUpdate = true;
-          sg.add(lInst);
+          sg.add(buildInstancedGlbGroup("r35_street_lamp_hd", secLampMats, false));
         }
         sg.visible = false;
         expansionRoot.add(sg);

@@ -23,7 +23,7 @@ const MIME: Record<string, string> = {
 };
 
 function serveLabStatic() {
-  const prefixes = ["/art-lab/", "/assets/"];
+  const prefixes = ["/art-lab/", "/assets/", "/world-pack/", "/art-source/"];
   const attach = (server: any) => {
     server.middlewares.use((req: any, res: any, next: any) => {
       const urlPath = (req.url || "").split("?")[0];
@@ -64,6 +64,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         living: path.resolve(__dirname, "living.html"),
+        artlab2: path.resolve(__dirname, "artlab2.html"),
         review_r3: path.resolve(__dirname, "review_r3.html"),
         city: path.resolve(__dirname, "city.html"),
         lab: path.resolve(__dirname, "lab.html"),

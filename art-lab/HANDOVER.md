@@ -1,9 +1,9 @@
 # HAINAN ONLINE · Art Direction Lab 持久化项目交接文档（HANDOVER）
 
-> **当前阶段**：`Round 3（PROJECT LIVING ISLAND）全面建设完成 · 独立 7 角色 Playtest & AD 云端 Gate H3 PASS（4.15/5.0 · AD H3 3.95/5.0），待本地 Apple M5 实机性能签字`  
-> **Git 分支 / 远端**：`experiment/round3-living-island`（基于 `art-direction-lab` @ `d479d50`）→ `https://github.com/manyIwant/hainan-online.git`（`main` 保持未改动；正式目录 `runtime/`、`city_forge/`、`assets/`、`data/` 保持未改动；Round 2 `city.html` 保持完好）  
+> **当前阶段**：`Round 3.5（PROJECT SUBSTANCE — 高精度世界与艺术品质重建）云端建设完成 · 独立 100 分美术与 QA 审计 PASS（88.6/100 · 全 10 项 ≥ 81% · 0 项作弊），待本地 Apple M5 实机性能签字`  
+> **Git 分支 / 远端**：`experiment/round35-substance`（基于 `experiment/round3-living-island` @ `e3dbb66`）→ `https://github.com/manyIwant/hainan-online.git`（`main` 保持未改动；正式目录 `runtime/`、`city_forge/`、`assets/`、`data/` 保持零改动；Round 2 `city.html` 与 Round 3 全玩法保持完好）  
 > **最后更新**：2026-12-08  
-> **原则**：本文档为单一权威交接源。任何云端或本地新会话接管时，请直接读取本文档、[`ROUND_LOG.md`](docs/ROUND_LOG.md)、[`R3_AD_AND_PLAYTEST_REPORT.md`](review/round3/R3_AD_AND_PLAYTEST_REPORT.md)、[`R3_PERF_REPORT.md`](review/round3/R3_PERF_REPORT.md) 与 [`GDD_LIVING_ISLAND.md`](round3/docs/GDD_LIVING_ISLAND.md)。
+> **原则**：本文档为单一权威交接源。任何云端或本地新会话接管时，请直接读取本文档、[`ROUND_LOG.md`](docs/ROUND_LOG.md)、[`docs/round35/FINAL_REPORT.md`](../docs/round35/FINAL_REPORT.md)、[`docs/round35/VISUAL_REVIEW.md`](../docs/round35/VISUAL_REVIEW.md)、[`docs/round35/LOCAL_WORLD.md`](../docs/round35/LOCAL_WORLD.md) 与 [`docs/round35/PERFORMANCE_REPORT.md`](../docs/round35/PERFORMANCE_REPORT.md)。
 
 ---
 
@@ -13,13 +13,10 @@
 |---|---|---|
 | **Round 0**（基建、参考图、Parity、V1 基线） | **DONE** | `art-lab/review/round0/{parity_board,parity_std_board,v1_baseline_board}.png`，18 张 Wikimedia 参考照（`refs/photos/PROVENANCE.json`），统一校准 `THREE.AgXToneMapping @ exposure=0.90` |
 | **Round 1 · 实验 A–E（15 套方案）** | **DONE** | 135 PNG、36 MP4、83 JSON、15 份 `README.md`、29 个 GLB、36 张纹理/图集、9 张正式评审板、`AD_REVIEW_REPORT.md`、`UNIFIED_ART_DIRECTION.md` |
-| **Round 2 · 统一城市切片（`city.html`）** | **DONE（云端 PASS）** | `400m × 300m` 三亚湾真实 GIS 城市切片；独立 AD H2 `4.05/5.0`、9/9 稳定性通过、Transfer `18.33 MB`、4 张评审板 + 3 段 HD 录像；Round 3 期间零回归保持完好 |
-| **Round 3 · R3.0 标杆研究、GDD 与资产台账** | **DONE** | `art-lab/round3/docs/OPEN_WORLD_BENCHMARK_AND_TECH_DECISIONS.md`、`GDD_LIVING_ISLAND.md`、`art-lab/round3/ASSET_REGISTRY.json`、`PROVENANCE.json` |
-| **Round 3 · R3.1 真实城市建模 2.0 + 4 座 G4 室内 + 5 新 GLB** | **DONE** | `art-lab/blender/r3_living_kit.py` 导出 5 个原创 Meshopt 多材质 GLB（`r3_suv`/`r3_city_bus`/`r3_bicycle`/`r3_yacht`/`r3_coconut_stall`，共 `114.8 KB`）；4 座无缝零加载 G4 骑楼可进室内（椰风便利店、海风咖啡馆、阿婆清补凉、三亚湾海景公寓大堂），含可开合玻璃门、`StaticBoxBatcher` 合批减耗、质感地面、中文菜牌/灯箱与夜间亮窗；配套实景长椅、斑马线、3D 实时红绿灯与 4 座 8 路公交站牌 |
-| **Round 3 · R3.2–R3.5 活城生态、载具、三闭环、音频与 UI** | **DONE** | `art-lab/realtime/living.html` + `src/game/`（18 个模块）：可动角色骨架与 1P/3P/自由/摄影视角、`E` 统一交互、GIS 车道图与 2 处 3D 红绿灯、6 类载具/公交/游艇（含 LED 路牌 8 路滨海公交与凤凰岛观光游艇）、38 名全可对话持久化命名市民（小时日程、雨季进店收伞避雨、日落音乐聚集、S0–S3 分层 LOD）、3 条原创玩法闭环（A 探索摄影评分 / B 商铺住所存档续玩 / C 4 项原创职业委托 + 雨季配送加成）、12 POI 图鉴、5 类动态世界事件、100% 原创 Web Audio 空间声景（含室内低通隔音）与「椰岛通 · HAINAN OS」游戏内手机 |
-| **Round 3 · R3.6 `~1.11 km²` 连续城区流式扩展** | **DONE** | `art-lab/pipeline/expand_sanya_r3.py` → `art-lab/round3/data/sanya_expansion_chunks.json`（17 个流式分区、22 条真实 GIS 扩展道路、377 个 G1 碰撞体、101 棵扩展热带树、55 根路灯、总可探索范围 `1.11 km²`） |
-| **Round 3 · R3.7 10 项全自动 Playtest、3 轮视觉闭环、独立 Gate H3 与评审门户** | **DONE（云端 PASS）** | 经 Iter 1 → 2 → 3 整改闭环，独立 7 角色 Playtester & AD 子 Agent 复审 **Cloud Gate H3: PASS（总评 `4.15/5.0` · AD H3 `3.95/5.0`）**；10/10 自动化 Playtest 全通过（30 分钟模拟昼夜 Soak：`geoms 429→429` 零泄漏、`tex 75→75` 零泄漏、`heap 78.1→81.1 MB`、`0` 错误、`19.22 MB` 传输）；Draw Calls 全线低于预算（夜街 `510 ≤ 650`、扩展航拍 `617 ≤ 850`、VRAM `318.4 MB ≤ 350 MB`）；产出 4 张 Round 3 高清评审板（`review/round3/board_r3_*.png`）、连续实机录像（`out/round3/videos/r3_living_day_walkthrough.mp4`）与专属评审平台 `art-lab/realtime/review_r3.html` |
-| **本地 Apple M5 实机 Gate H2 / H3 最终性能签字** | **PENDING（待本地实机执行）** | 云端为 SwiftShader CPU WebGL2，诚实未伪造硬件帧率；待本地 Apple M5 实机执行 `node art-lab/tools/verify_r3_local_m5.mjs` 确认 `uncapped p95 ≤ 16.7ms` & `GPU p95 ≤ 12.0ms` |
+| **Round 2 · 统一城市切片（`city.html`）** | **DONE（云端 PASS）** | `400m × 300m` 三亚湾真实 GIS 城市切片；独立 AD H2 `4.05/5.0`、9/9 稳定性通过、Transfer `18.33 MB`、4 张评审板 + 3 段 HD 录像；Round 3 / 3.5 期间零回归保持完好 |
+| **Round 3 · R3.0–R3.7 活城开放世界（`living.html`）** | **DONE（云端 PASS）** | `~1.11 km²` 连续三亚湾开放世界、4 座无缝 G4 室内、38 命名市民、8 路公交与游艇、三闭环与空间音频；独立 Cloud Gate H3 `4.15/5.0` PASS |
+| **Round 3.5 · PROJECT SUBSTANCE 资产与艺术品质重建** | **DONE（独立 100 分审计 88.6/100 PASS）** | 5 个可编辑 Blender 4.0.2 主工程（`art-source/*/*.blend`）+ **38 套雕塑级原创资产**（7 人物 15 关节骨骼 / 7 工业曲面载具含纯 `bmesh` 焊接支柱与 18 座 8 路公交 / 6 南洋骑楼模块化套件 / 10 高精室内家具道具 / 8 热带多物种乔木与街道设施），LOD0+LOD1 Meshopt 双档压缩（`-71.3%`）；暖中性夜景与 2900K 路灯池 + 全城多房间窗格图集 + 户外湿路雨景反射 + 3 档画质分级；**Project Local World**（`v r35.1-f16b53de461b`，`149` 文件 / **`10.01 MB`**，27 张旧 JPG 转 1024px WebP 省 `11.75 MB`，Web Crypto `SHA-256` 运行时校验，真断网 `set_offline(True)` 离线重载 **`2.87s` / `0` 失败请求 / `0` 报错**，冷启由 `90.67s` 降至 **`4.98s`**）；**Art Lab 2.0** 12 实时实验室（`artlab2.html`）；12 张 4K (`3840×2160`) 正式评审板与连续实机录像；经 Iter 1 (`78.7`) → Iter 2 (`84.6`) → Iter 3 (**`88.6/100 PASS`**，最低分项 `8.1/10`，`0` 项作弊) 闭环通过 |
+| **本地 Apple M5 实机 Gate H2 / H3 / R3.5 最终性能签字** | **PENDING（待本地实机执行）** | 云端为 SwiftShader CPU WebGL2，诚实未伪造硬件帧率；待本地 Apple M5 实机执行 `node art-lab/tools/verify_r3_local_m5.mjs` 确认 `uncapped p95 ≤ 16.7ms` & `GPU p95 ≤ 12.0ms` |
 
 ---
 

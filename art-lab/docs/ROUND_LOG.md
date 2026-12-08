@@ -111,3 +111,16 @@
   - 经 Iter 1 → Iter 2 → Iter 3 闭环（`StaticBoxBatcher` 砍掉 26%–34% Draw Calls、消除全部室内 CSM 阴影条纹、雨季室内收伞、透明冰饮柜、夜间 G4 亮窗、3D 实时红绿灯、实景长椅、UI 输入隔离、零抖动手机刷新），独立 7 角色子 Agent 复审 **Cloud Gate H3: PASS（总评 `4.15/5.0`，AD H3 `3.95/5.0`）**；
   - 10/10 自动化 Playtest 全通过（30 分钟模拟昼夜 Soak：`geoms=429..429` 零泄漏、`tex=75..75` 零泄漏、`heap=78.10..81.11 MB`、`0` 错误、`19.22 MB` 首载）；Draw Calls 夜街 `510 ≤ 650`、扩展航拍 `617 ≤ 850`、VRAM `318.4 MB ≤ 350 MB`；
   - 产出 4 张高清评审板（`review/round3/board_r3_*.png`）、连续实机录像（`out/round3/videos/r3_living_day_walkthrough.mp4`）、`R3_AD_AND_PLAYTEST_REPORT.md`、`R3_PERF_REPORT.md`、Round 3 专属评审平台 `review_r3.html` 与本地 Apple M5 硬件签字脚本 `art-lab/tools/verify_r3_local_m5.mjs`（待本地 Apple M5 实机执行）。
+
+---
+
+## Round 3.5 · PROJECT SUBSTANCE（2026-12-08 · 云端建设完成，独立 100 分审计 PASS · `88.6 / 100`）
+
+- **分支**：`experiment/round35-substance`（基于 `experiment/round3-living-island` @ `e3dbb6636f9963b75a4b91a03c7ef987e493f539`；`main` 与受保护目录 `runtime/`、`city_forge/`、`assets/`、`data/` 保持零改动；完整保留 Round 3 全量玩法与 `1.11 km²` 连续城区）
+- **核心跨越**：彻底消除方块人物、盒状车辆、白模骑楼、占位室内家具与重蓝夜洗，落地专业 Blender 4.0.2 资产管线、**Project Local World** 真离线本地世界与 **Art Lab 2.0** 12 实时实验室。
+- **核心交付**：
+  1. **5 个可编辑 Blender 主工程 + 38 套雕塑级原创 Meshopt GLB（LOD0 + LOD1）**：7 人物（15 关节 + 平滑肘膝桥接）、7 载具（纯 `bmesh` 焊接 A/B/C 柱、梯形透明座舱、18 座 8 路公交、5 辐旋转/转向合金轮）、6 南洋骑楼模块化套件、10 室内高精家具道具、8 热带乔木（11 段羽状椰叶、暖棕曲根大叶榕）与街道设施；LOD0 压缩 `-71.3%`（`4.35 MB → 1.25 MB`）。
+  2. **昼/雨/昏/暖中性夜景与 3 档画质分级**：消除重蓝夜洗（2900K 暖色路灯池 + 全城 hero & LOD1 多房间窗帘窗格图集 + 夜间温暖透亮 24H 便利店与公寓橱窗 + 户外湿路平面雨景反射 + 接触阴影 AO）。
+  3. **Project Local World 真离线世界包（`v r35.1-f16b53de461b`）**：149 文件总计 **`10.01 MB`**（27 张只读旧 JPG 转 1024px WebP 节省 `11.75 MB`，`0.00 MB` 运行时 JPG 传输），附 Raw vs Meshopt vs Draco 实测基准、`Cache Storage + IndexedDB + Service Worker` 与 Web Crypto `SHA-256` 校验；真实 Playwright `context.set_offline(True)` 断网重载通过（**`2.87s` 离线冷启、`0` 失败请求、`0` 报错**），在线冷启由 Round 3 的 `90.67s` 降至 **`4.98s`（提速 18×）**。
+  4. **Art Lab 2.0 + 12 张 4K 评审板 + 独立 3 轮 100 分审计 PASS**：经独立子 Agent 3 轮严格审图与核验（Iter 1 `78.7/100` → Iter 2 `84.6/100` → Iter 3 **`88.6/100 PASS`**，全 10 项分项均 `≥ 81%`，`0` 项作弊），完整文档归档于 `docs/round35/`。物理 Apple M5 60 FPS 硬件签字保持诚实待测（PENDING）。
+
