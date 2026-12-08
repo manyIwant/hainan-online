@@ -1,14 +1,17 @@
 /**
- * HAINAN ONLINE · ROUND 3.5 — Sculpted Blender Character Rig & 15-Pivot Animation System
+ * HAINAN ONLINE · ROUND 4 — Real SkinnedMesh + AnimationMixer Character System
  *
- * Replaces Round 3's Box/Sphere/Capsule prototype avatars with 7 sculpted Blender 4.0.2
- * anatomical character GLBs (`r35_char_*`), preserving full 15-node hierarchical articulation
- * (Hips, Spine, Chest, Neck, Head, UpperArm/Forearm L+R, Thigh/Shin/Foot L+R),
- * wardrobe/skin/hair material variation, handheld camera & umbrella props, and grounded contact AO.
+ * Replaces Round 3.5's rigid-body Math.sin mannequin joints with genuine Blender 4.0.2
+ * SkinnedMesh + 21-bone Armature + 8 cross-faded glTF AnimationClips
+ * (Idle, Walk, Jog, Sit, Talk, Phone, Driving, Umbrella) and distance-friendly update throttling.
  */
 import * as THREE from "three";
 import type { PlayerActionState } from "../core/types";
-import { cloneR35Asset, type R35CharacterArchetype } from "../assets/r35AssetLibrary";
+import {
+  cloneR35Asset,
+  getCachedR35Animations,
+  type R35CharacterArchetype,
+} from "../assets/r35AssetLibrary";
 import { createContactShadowMesh } from "../rendering/substanceLighting";
 
 export interface CharacterPalette {
@@ -34,6 +37,9 @@ export interface ArticulatedCharacterRig {
   umbrella: THREE.Group;
   heldCamera: THREE.Group;
   archetype: R35CharacterArchetype;
+  isSkinnedMesh: boolean;
+  boneCount: number;
+  clipNames: string[];
   setVisible: (v: boolean) => void;
   updateAnimation: (
     dtSec: number,
@@ -43,7 +49,6 @@ export interface ArticulatedCharacterRig {
   ) => void;
 }
 
-// Lightweight shared prop geometries (rain umbrella + compact camera for Photo Mode)
 let propGeos: {
   umbPole: THREE.CylinderGeometry;
   umbCanopy: THREE.ConeGeometry;
@@ -76,7 +81,7 @@ function buildProps(palette: CharacterPalette, csmSetup?: (m: THREE.Material) =>
   const umbMat = mk(palette.umbrellaColor || "#2d8ca8", 0.42, 0.05);
 
   const umbrella = new THREE.Group();
-  umbrella.position.set(0.02, -0.24, 0.06);
+  umbrella.position.set(0.02, 0.06, 0.04);
   const pole = new THREE.Mesh(g.umbPole, metalMat);
   pole.position.y = 0.44;
   const canopy = new THREE.Mesh(g.umbCanopy, umbMat);
@@ -89,7 +94,7 @@ function buildProps(palette: CharacterPalette, csmSetup?: (m: THREE.Material) =>
   umbrella.visible = false;
 
   const heldCamera = new THREE.Group();
-  heldCamera.position.set(-0.04, -0.24, 0.09);
+  heldCamera.position.set(-0.04, 0.04, 0.09);
   const cBody = new THREE.Mesh(g.camBody, metalMat);
   const cLens = new THREE.Mesh(g.camLens, mk("#101418", 0.12, 0.85));
   cLens.position.z = 0.045;
@@ -112,215 +117,136 @@ export function createArticulatedCharacter(
 ): ArticulatedCharacterRig {
   const archetype = resolveArchetype(palette);
   const root = new THREE.Group();
-  root.name = `R35_Char_${archetype}`;
+  root.name = `R4_SkinnedChar_${archetype}`;
 
-  // Grounded soft contact AO shadow disc under feet (prevents floating look in noon & night!)
   const contactShadow = createContactShadowMesh(0.76, 0.76, 0.56, 0.025);
   root.add(contactShadow);
 
   const model = cloneR35Asset(archetype, "lod0");
+  const clips = getCachedR35Animations(archetype, "lod0");
   const { umbrella, heldCamera } = buildProps(palette, csmSetup);
 
   if (model) {
-    // Blender +Y forward -> glTF -Z forward; rotate Y by PI so sculpted face & toes point +Z forward!
-    model.rotation.y = Math.PI;
-
-    // Apply per-citizen wardrobe, skin, and hair variation cleanly without cloning geometries!
-    const shirtCol = new THREE.Color(palette.shirtColor);
-    const pantsCol = new THREE.Color(palette.pantsColor);
-    const skinCol = new THREE.Color(palette.skinTone);
-    const hairCol = palette.hairColor ? new THREE.Color(palette.hairColor) : null;
+    // Blender -Y forward -> glTF +Z forward! Face & toes already point +Z cleanly.
+    let isSkinnedMesh = false;
+    let boneCount = 0;
 
     model.traverse((obj) => {
-      if (!(obj as THREE.Mesh).isMesh) return;
-      const mesh = obj as THREE.Mesh;
-      mesh.castShadow = true;
-      mesh.receiveShadow = true;
-      if (mesh.material instanceof THREE.MeshStandardMaterial) {
-        const nm = mesh.material.name || "";
-        // Clone only semantic recolorable materials so player & 38 citizens look distinct!
-        if (/^(Shirt|Pants|Skin|Hair)$/i.test(nm)) {
-          const mat = mesh.material.clone();
-          if (/^Shirt$/i.test(nm) && !palette.isPlayer) {
-            mat.color.copy(shirtCol);
-          } else if (/^Pants$/i.test(nm) && !palette.isPlayer) {
-            mat.color.copy(pantsCol);
-          } else if (/^Skin$/i.test(nm)) {
-            mat.color.copy(skinCol);
-            mat.roughness = 0.62;
-          } else if (/^Hair$/i.test(nm) && hairCol) {
-            mat.color.copy(hairCol);
-          }
-          if (csmSetup) csmSetup(mat);
-          mesh.material = mat;
-        }
+      if ((obj as THREE.SkinnedMesh).isSkinnedMesh) {
+        isSkinnedMesh = true;
+        const sm = obj as THREE.SkinnedMesh;
+        sm.frustumCulled = false;
+        boneCount = Math.max(boneCount, sm.skeleton?.bones.length ?? 0);
+      }
+      if ((obj as THREE.Mesh).isMesh) {
+        obj.castShadow = true;
+        obj.receiveShadow = true;
       }
     });
 
     root.add(model);
 
-    // Retrieve all 15 sculpted hierarchical pivots from the Blender GLB!
-    const find = (name: string): THREE.Object3D => model.getObjectByName(name) || new THREE.Group();
-    const hips = find("Hips");
-    const spine = find("Spine");
-    const chest = find("Chest");
-    const neck = find("Neck");
-    const head = find("Head");
-    const upperArmL = find("UpperArm_L");
-    const forearmL = find("Forearm_L");
-    const upperArmR = find("UpperArm_R");
-    const forearmR = find("Forearm_R");
-    const thighL = find("Thigh_L");
-    const shinL = find("Shin_L");
-    const footL = find("Foot_L");
-    const thighR = find("Thigh_R");
-    const shinR = find("Shin_R");
-    const footR = find("Foot_R");
+    const findBone = (candidates: string[]): THREE.Object3D => {
+      for (const n of candidates) {
+        const hit = model.getObjectByName(n);
+        if (hit) return hit;
+      }
+      return new THREE.Group();
+    };
 
-    // Mount handheld props onto right forearm so they follow arm motion naturally!
-    forearmR.add(umbrella);
-    forearmR.add(heldCamera);
+    const hips = findBone(["Hips"]);
+    const torso = findBone(["Chest", "Spine"]);
+    const head = findBone(["Head"]);
+    const leftArm = findBone(["UpperArmL", "UpperArm.L", "UpperArm_L"]);
+    const rightArm = findBone(["UpperArmR", "UpperArm.R", "UpperArm_R"]);
+    const rightHand = findBone(["HandR", "Hand.R", "ForeArmR", "ForeArm.R", "Forearm_R"]);
+    const leftLeg = findBone(["UpLegL", "UpLeg.L", "Thigh_L"]);
+    const rightLeg = findBone(["UpLegR", "UpLeg.R", "Thigh_R"]);
 
-    const restHipY = hips.position.y || 0.94;
-    let phase = Math.random() * Math.PI * 2;
-    let interactTimer = 0;
+    rightHand.add(umbrella);
+    rightHand.add(heldCamera);
+
+    // Real THREE.AnimationMixer bound to the independent cloned Skeleton!
+    const mixer = new THREE.AnimationMixer(model);
+    const actions = new Map<string, THREE.AnimationAction>();
+    const clipNames: string[] = [];
+    for (const clip of clips) {
+      const base = clip.name.split(".")[0];
+      if (!actions.has(base)) {
+        const act = mixer.clipAction(clip);
+        act.enabled = true;
+        actions.set(base, act);
+        clipNames.push(base);
+      }
+    }
+
+    let currentClip = "";
+    const switchClip = (targetName: string, timeScale = 1.0) => {
+      const next = actions.get(targetName) || actions.get("Idle");
+      if (!next) return;
+      next.timeScale = timeScale;
+      if (currentClip === targetName) return;
+      const prev = actions.get(currentClip);
+      next.reset().play();
+      if (prev && prev !== next) {
+        prev.crossFadeTo(next, 0.22, false);
+      }
+      currentClip = targetName;
+    };
+
+    // Start immediately in Idle clip with randomized phase offset so crowds don't breathe in unison
+    if (actions.has("Idle")) {
+      switchClip("Idle", 1.0);
+      mixer.update(Math.random() * 1.8);
+    }
 
     return {
       root,
       hips,
-      torso: spine,
+      torso,
       head,
-      leftArm: upperArmL,
-      rightArm: upperArmR,
-      leftLeg: thighL,
-      rightLeg: thighR,
+      leftArm,
+      rightArm,
+      leftLeg,
+      rightLeg,
       umbrella,
       heldCamera,
       archetype,
+      isSkinnedMesh,
+      boneCount,
+      clipNames,
       setVisible(v: boolean) {
         root.visible = v;
       },
       updateAnimation(dtSec, state, speedNorm, holdingUmbrella) {
-        const k = Math.min(1, dtSec * 11.5);
-        const isMoving = state === "walk" || state === "jog";
-        const rate = state === "jog" ? 10.6 : 6.4;
-        phase += dtSec * (isMoving ? rate : 1.7);
-
-        let targetHipY = restHipY;
-        let targetSpineX = 0;
-        let targetSpineY = 0;
-        let targetChestX = 0;
-        let targetHeadY = 0;
-        let targetHeadX = 0;
-
-        let targetLArmX = 0;
-        let targetRArmX = 0;
-        let targetLForeX = 0.08;
-        let targetRForeX = 0.08;
-
-        let targetLLegX = 0;
-        let targetRLegX = 0;
-        let targetLShinX = 0;
-        let targetRShinX = 0;
-        let targetLFootX = 0;
-        let targetRFootX = 0;
-
-        // NOTE: Because inner model is rotated Y=PI, local +X points left and local -Z points forward;
-        // positive rotation.x swings limbs FORWARD cleanly in glTF-to-Three coordinates!
-        if (state === "sit" || state === "drive" || state === "bus_passenger" || state === "yacht_passenger") {
-          targetHipY = restHipY - 0.30;
-          targetLLegX = 1.42;
-          targetRLegX = 1.42;
-          targetLShinX = -1.36;
-          targetRShinX = -1.36;
-          if (state === "drive") {
-            targetLArmX = 0.88;
-            targetRArmX = 0.88;
-            targetLForeX = 0.45;
-            targetRForeX = 0.45;
-            targetSpineX = -0.10;
-          } else {
-            targetLArmX = 0.32;
-            targetRArmX = 0.32;
-            targetLForeX = 0.42;
-            targetRForeX = 0.42;
-          }
-        } else if (state === "photo") {
-          targetLArmX = 1.12;
-          targetRArmX = 1.24;
-          targetLForeX = 0.95;
-          targetRForeX = 1.05;
-          targetHeadX = 0.05;
-        } else if (state === "interact") {
-          interactTimer += dtSec * 7.5;
-          targetRArmX = 0.88 + Math.sin(interactTimer) * 0.22;
-          targetRForeX = 0.55;
-        } else if (isMoving) {
-          const amp = (state === "jog" ? 0.68 : 0.44) * Math.max(0.35, Math.min(1.15, speedNorm));
-          const s = Math.sin(phase);
-          const c = Math.cos(phase);
-
-          // Natural stride with real knee bend on swing leg & counter-twist on spine!
-          targetLLegX = s * amp;
-          targetRLegX = -s * amp;
-          targetLShinX = -Math.max(0, -c) * amp * 1.15 - 0.08;
-          targetRShinX = -Math.max(0, c) * amp * 1.15 - 0.08;
-          targetLFootX = Math.max(0, -s) * 0.22;
-          targetRFootX = Math.max(0, s) * 0.22;
-
-          targetLArmX = -s * amp * 0.78;
-          targetRArmX = s * amp * 0.78;
-          targetLForeX = (state === "jog" ? 0.95 : 0.28) + Math.max(0, -s) * 0.32;
-          targetRForeX = (state === "jog" ? 0.95 : 0.28) + Math.max(0, s) * 0.32;
-
-          targetHipY = restHipY + Math.abs(s) * (state === "jog" ? 0.048 : 0.022);
-          targetSpineX = state === "jog" ? -0.10 : -0.03;
-          targetSpineY = s * 0.09;
-        } else {
-          // Subtle living idle breathing + gentle head gaze curiosity
-          targetHipY = restHipY + Math.sin(phase) * 0.005;
-          targetChestX = Math.sin(phase) * 0.018;
-          targetHeadY = Math.sin(phase * 0.37) * 0.14;
-          targetLArmX = Math.sin(phase * 0.6) * 0.03;
-          targetRArmX = -Math.sin(phase * 0.6) * 0.03;
-          targetLForeX = 0.12;
-          targetRForeX = 0.12;
-        }
-
-        if (holdingUmbrella && state !== "drive" && state !== "photo") {
-          targetRArmX = 1.05;
-          targetRForeX = 0.52;
-        }
-
-        hips.position.y = THREE.MathUtils.lerp(hips.position.y, targetHipY, k);
-        spine.rotation.x = THREE.MathUtils.lerp(spine.rotation.x, targetSpineX, k);
-        spine.rotation.y = THREE.MathUtils.lerp(spine.rotation.y, targetSpineY, k);
-        chest.rotation.x = THREE.MathUtils.lerp(chest.rotation.x, targetChestX, k);
-        neck.rotation.y = THREE.MathUtils.lerp(neck.rotation.y, targetHeadY * 0.4, k);
-        head.rotation.y = THREE.MathUtils.lerp(head.rotation.y, targetHeadY * 0.6, k);
-        head.rotation.x = THREE.MathUtils.lerp(head.rotation.x, targetHeadX, k);
-
-        upperArmL.rotation.x = THREE.MathUtils.lerp(upperArmL.rotation.x, targetLArmX, k);
-        upperArmR.rotation.x = THREE.MathUtils.lerp(upperArmR.rotation.x, targetRArmX, k);
-        forearmL.rotation.x = THREE.MathUtils.lerp(forearmL.rotation.x, targetLForeX, k);
-        forearmR.rotation.x = THREE.MathUtils.lerp(forearmR.rotation.x, targetRForeX, k);
-
-        thighL.rotation.x = THREE.MathUtils.lerp(thighL.rotation.x, targetLLegX, k);
-        thighR.rotation.x = THREE.MathUtils.lerp(thighR.rotation.x, targetRLegX, k);
-        shinL.rotation.x = THREE.MathUtils.lerp(shinL.rotation.x, targetLShinX, k);
-        shinR.rotation.x = THREE.MathUtils.lerp(shinR.rotation.x, targetRShinX, k);
-        footL.rotation.x = THREE.MathUtils.lerp(footL.rotation.x, targetLFootX, k);
-        footR.rotation.x = THREE.MathUtils.lerp(footR.rotation.x, targetRFootX, k);
-
-        umbrella.visible = holdingUmbrella && state !== "drive" && state !== "photo";
+        umbrella.visible = holdingUmbrella;
         heldCamera.visible = state === "photo";
+
+        if (state === "sit") {
+          switchClip("Sit", 1.0);
+        } else if (state === "drive" || state === "bus_passenger") {
+          switchClip("Driving", 1.0);
+        } else if (state === "interact") {
+          switchClip("Talk", 1.0);
+        } else if (state === "photo") {
+          switchClip("Phone", 1.0);
+        } else if (holdingUmbrella && speedNorm > 0.12) {
+          switchClip("Umbrella", 0.85 + speedNorm * 0.45);
+        } else if (state === "jog" || speedNorm > 0.72) {
+          switchClip("Jog", 0.95 + speedNorm * 0.25);
+        } else if (state === "walk" || speedNorm > 0.08) {
+          switchClip("Walk", 0.85 + speedNorm * 0.55);
+        } else {
+          switchClip("Idle", 1.0);
+        }
+
+        mixer.update(Math.min(0.1, dtSec));
       },
     };
   }
 
-  // Defensive fallback only if preloader was bypassed in a unit test
+  // Emergency minimal fallback if GLB failed to preload
   const dummy = new THREE.Group();
-  root.add(dummy);
   return {
     root,
     hips: dummy,
@@ -333,7 +259,12 @@ export function createArticulatedCharacter(
     umbrella,
     heldCamera,
     archetype,
-    setVisible: (v) => { root.visible = v; },
-    updateAnimation: () => {},
+    isSkinnedMesh: false,
+    boneCount: 0,
+    clipNames: [],
+    setVisible(v: boolean) {
+      root.visible = v;
+    },
+    updateAnimation() {},
   };
 }

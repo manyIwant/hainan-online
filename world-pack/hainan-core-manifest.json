@@ -1,0 +1,507 @@
+{
+  "schema": "haiworld.local-world-pack/2.0",
+  "layer": "hainan-core",
+  "version": "4.0.0",
+  "generated_at_utc": "2026-12-08T15:35:25.342Z",
+  "file_count": 99,
+  "total_bytes": 12907345,
+  "total_mb": 12.31,
+  "pack_sha256": "8f748a2b47785dd45727e318ce153c7830d8a94a6b854700019bb075b40cb4fa",
+  "files": [
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_bus_driver.glb",
+      "bytes": 270528,
+      "sha256": "f09468fac764cccb3c68e623eb4900943d7f7ee80c8c6b63d487a8bb45fc0ad2"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_courier.glb",
+      "bytes": 277196,
+      "sha256": "8c69ecf6b6656e82f3459bacbf6e25925a144a411b424d079bcbc6e7a2a1df72"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_elder.glb",
+      "bytes": 274056,
+      "sha256": "478457ea50ce02929619b23a31b2142182d5e861777d1cb2fc1a28605690f1ed"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_hotel_staff.glb",
+      "bytes": 270252,
+      "sha256": "da447799e661869850629e1d21bd9c807196e90e960b63b2be2a21ce10d5cc70"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_player.glb",
+      "bytes": 273672,
+      "sha256": "596cd197dbff0f71da89bf2bdc617aa4e06a243c62dda5c3a7b30cba81f69c9f"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_resident_f.glb",
+      "bytes": 269944,
+      "sha256": "fdc996a3364e3cd19cc203a9ec4da0fe06ad0e3a8a87a6e4a12acf16543e5cbf"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_resident_m.glb",
+      "bytes": 271584,
+      "sha256": "38dbbba9bffacd67d8417d6e3e2d82b03bffbbe8ab22d65a45dfff1f0c0d1719"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_student.glb",
+      "bytes": 277364,
+      "sha256": "c3d95971a07674a245045585faf67a3e582822b9261f9f9380c179f29f982b68"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_tourist.glb",
+      "bytes": 285860,
+      "sha256": "09474ea777cc561121ee05989657d890436ee9d51e12c9ffa541b16d4a8e0884"
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_vendor.glb",
+      "bytes": 275196,
+      "sha256": "63745e20c897e1bfe7a096e4fca2a2d78f430b41dc46fd2e17bfccef1cbe0a99"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_bus_driver.glb",
+      "bytes": 270528,
+      "sha256": "f09468fac764cccb3c68e623eb4900943d7f7ee80c8c6b63d487a8bb45fc0ad2"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_courier.glb",
+      "bytes": 277196,
+      "sha256": "8c69ecf6b6656e82f3459bacbf6e25925a144a411b424d079bcbc6e7a2a1df72"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_elder.glb",
+      "bytes": 274056,
+      "sha256": "478457ea50ce02929619b23a31b2142182d5e861777d1cb2fc1a28605690f1ed"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_hotel_staff.glb",
+      "bytes": 270252,
+      "sha256": "da447799e661869850629e1d21bd9c807196e90e960b63b2be2a21ce10d5cc70"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_player.glb",
+      "bytes": 273672,
+      "sha256": "596cd197dbff0f71da89bf2bdc617aa4e06a243c62dda5c3a7b30cba81f69c9f"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_resident_f.glb",
+      "bytes": 269944,
+      "sha256": "fdc996a3364e3cd19cc203a9ec4da0fe06ad0e3a8a87a6e4a12acf16543e5cbf"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_resident_m.glb",
+      "bytes": 271584,
+      "sha256": "38dbbba9bffacd67d8417d6e3e2d82b03bffbbe8ab22d65a45dfff1f0c0d1719"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_student.glb",
+      "bytes": 277364,
+      "sha256": "c3d95971a07674a245045585faf67a3e582822b9261f9f9380c179f29f982b68"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_tourist.glb",
+      "bytes": 285860,
+      "sha256": "09474ea777cc561121ee05989657d890436ee9d51e12c9ffa541b16d4a8e0884"
+    },
+    {
+      "url": "/shared-assets/characters/lod1/r4_char_vendor.glb",
+      "bytes": 275196,
+      "sha256": "63745e20c897e1bfe7a096e4fca2a2d78f430b41dc46fd2e17bfccef1cbe0a99"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_bicycle.glb",
+      "bytes": 34308,
+      "sha256": "04d584cd845e92b22ff9bc9681ca9b4a54da2ff4d7e8e16dcf84cb86dd7387c0"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_city_bus.glb",
+      "bytes": 110492,
+      "sha256": "2d20753a0360eb91f9f304c4ebc9596b66c557de3de4e614f4b6b409fbb02848"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_ev_taxi.glb",
+      "bytes": 111972,
+      "sha256": "4cc85ebb5edd5b47e1869983b17e24189441630c2855e5018a53352bebe706ee"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_scooter.glb",
+      "bytes": 50920,
+      "sha256": "781f2684f995c95ada54d2454190c606ec3b4c76dcb0c6b7e93f83fe14c6ff3b"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_sedan.glb",
+      "bytes": 110828,
+      "sha256": "7e1534c74e9f9e4ffeab932dcea22a817df9c078ce480af1eeb05c1a1e95d3d7"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_suv.glb",
+      "bytes": 110524,
+      "sha256": "a866b429b0b3d87675296abfa3c6f33016bd38d378c961687904ee63d358deb9"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod0/r4_yacht.glb",
+      "bytes": 25080,
+      "sha256": "8135f32e95ccf0890b272ac6042828e301c4ab8d98424b5c1bb2c7530a0d75bd"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_bicycle.glb",
+      "bytes": 34060,
+      "sha256": "874dd9a2ffb45a696923c34f814357abbf2be91bd5518f20e7b323e20f795328"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_city_bus.glb",
+      "bytes": 110500,
+      "sha256": "0b6b0ba1473f8cd941c42e62ca714a705bbf1510f9a471cfeff7b79a4c5120e8"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_ev_taxi.glb",
+      "bytes": 107100,
+      "sha256": "194526b25202ac6e53ec7c8e458638424ba679c2d36f80e4402dcad10a4a2fa0"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_scooter.glb",
+      "bytes": 51692,
+      "sha256": "1e2ff3740363b1d11913a8c72347b72d39c80b1254f1873cd858e0678fc71615"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_sedan.glb",
+      "bytes": 105988,
+      "sha256": "4815db30692cd7b9438d204edd9561fa8860c6bb560a6b4d784d40963f61b60a"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_suv.glb",
+      "bytes": 105552,
+      "sha256": "ffa9768acbd424efbfce7f5d4a0f11906fb394427b1d806d7e6dde9fc3067f0d"
+    },
+    {
+      "url": "/shared-assets/vehicles/lod1/r4_yacht.glb",
+      "bytes": 24948,
+      "sha256": "25b76fc3189344cbac52245ef0e2657fbb649d5c5ba4e20c545ccf34402fe9f4"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_ac_cage.glb",
+      "bytes": 111024,
+      "sha256": "d4364ff553e07cdd6e12c1133b20780e9431bacb5b83a71530b217ddf614a8d3"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_antitheft_grille.glb",
+      "bytes": 78844,
+      "sha256": "216e529476a4a0864cae4039adb5c9b066d698e8158564c3c5364d50ea82b49c"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_balcony_recessed.glb",
+      "bytes": 297260,
+      "sha256": "7879ad0b6e2e2a18a0cbd6c38982c9d7ccb75df6aa9508b5383614aeec4ebc1a"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_rooftop_kit.glb",
+      "bytes": 145280,
+      "sha256": "da662a26a312cb83521806805dcfd46147a6df28220c47492be6605a7a321636"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_shopfront_bay.glb",
+      "bytes": 219328,
+      "sha256": "483b4189c81778602dd24e0ed4316d0c56ed93970f33660881d9238d209f1d5e"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_window_louver.glb",
+      "bytes": 248040,
+      "sha256": "9febdbd3c293eec9105451c9cdb2f6afdd45758a7683d2076454bbc55cf42e90"
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_hero_sanya_residential.glb",
+      "bytes": 431804,
+      "sha256": "bb42837bbe524a1ad3886dfb13c34363d4ff66a38d44186df6cc5d4d21330ab9"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_arch_ac_cage.glb",
+      "bytes": 110784,
+      "sha256": "e6aace9bcd0944da6b8dcfa6d08325b097ff14aae55f3bc01f5e8af306a58231"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_arch_antitheft_grille.glb",
+      "bytes": 78704,
+      "sha256": "c0bb48fe2679d84625ab6ec7de2c26258f58c49db4be07e221019ebec6323822"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_arch_balcony_recessed.glb",
+      "bytes": 296892,
+      "sha256": "fce1bc7d8085e53f1055f095ce76279c00bf19d45deb80d31dc6dcb81d434e4a"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_arch_rooftop_kit.glb",
+      "bytes": 145280,
+      "sha256": "da662a26a312cb83521806805dcfd46147a6df28220c47492be6605a7a321636"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_arch_shopfront_bay.glb",
+      "bytes": 218972,
+      "sha256": "f6c1281a6d69371919a4e50a44abb011b7daa478dc759e3ad83a90e93ce949fd"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_arch_window_louver.glb",
+      "bytes": 247796,
+      "sha256": "2978c98e115b14ca8a7f2deaf65efe8d1a5cd0673acfd4e948bf07096c88e64e"
+    },
+    {
+      "url": "/shared-assets/architecture/lod1/r4_hero_sanya_residential.glb",
+      "bytes": 430076,
+      "sha256": "c343a1aa6cb3601afad76e8c54d87987160d77cb30f771c2624a7f228a09f442"
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_banyan.glb",
+      "bytes": 218064,
+      "sha256": "69502f7f9842c4df5ef610ff16e5d5020ccac21d456826e1c2799d94abe07ac6"
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_bougainvillea.glb",
+      "bytes": 8596,
+      "sha256": "662a04565bc9f7e65e8820d050a5da9d62d093bdd7e29470a908652857031ad3"
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_coconut_palm.glb",
+      "bytes": 269864,
+      "sha256": "330c7b4804a744943772bdc54a9c9bfd511760778d9e7fc22fdd874457d4ceb3"
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_terminalia.glb",
+      "bytes": 218892,
+      "sha256": "61df436c157d8a1fddbe20394f31ee786a2ba7af2cbbc19c61fd3201caa21bb1"
+    },
+    {
+      "url": "/shared-assets/nature/lod1/r4_hero_banyan.glb",
+      "bytes": 216480,
+      "sha256": "6f4b38dd59517557d857dc0ece1edb4ed518ad52606c58d070404a557d8605e8"
+    },
+    {
+      "url": "/shared-assets/nature/lod1/r4_hero_bougainvillea.glb",
+      "bytes": 8596,
+      "sha256": "662a04565bc9f7e65e8820d050a5da9d62d093bdd7e29470a908652857031ad3"
+    },
+    {
+      "url": "/shared-assets/nature/lod1/r4_hero_coconut_palm.glb",
+      "bytes": 266148,
+      "sha256": "d4c05ef75f2dfdf055a17361322bf89b7d0a0dc4a697db43e587e87de82df5b1"
+    },
+    {
+      "url": "/shared-assets/nature/lod1/r4_hero_terminalia.glb",
+      "bytes": 217420,
+      "sha256": "1d2a464db4f8ba1a996e1d8068b351fed271608ac74c1bacfb54557274511089"
+    },
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/albedo.webp",
+      "bytes": 7242,
+      "sha256": "b7fb7a533cb84b15264a64597ec4319021d61b651cc5718d901281a7788fb8ae"
+    },
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/normal.webp",
+      "bytes": 26398,
+      "sha256": "3cc1e3b74deb0ed58d2f4bc701ac6017ceabc3ca5292640c440d9d292cea3d49"
+    },
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/roughness.webp",
+      "bytes": 47790,
+      "sha256": "236e60711c844cad787ebd856457e306ad8cd27665e8f8fee97efc763b49fafd"
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/albedo.webp",
+      "bytes": 51412,
+      "sha256": "6d4ddf3c2bef85ae061b59d21d80be7d83b1ffb1e0d19da9d18ea218369e67ff"
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/normal.webp",
+      "bytes": 100810,
+      "sha256": "89c53ac360001594d3556a03c5a54771b4c5d1b99c0e3acc56e52b8db53f0361"
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/roughness.webp",
+      "bytes": 11502,
+      "sha256": "5d60f2f0aabedf24e4bc90026ca35f4ef9888faa751014f861f60244caffa3a1"
+    },
+    {
+      "url": "/shared-assets/materials/building_plaster_salt/albedo.webp",
+      "bytes": 36478,
+      "sha256": "d1d719ad451efb032ae00d36edccb33bc7197d3bb876294f4705e0a356ede795"
+    },
+    {
+      "url": "/shared-assets/materials/building_plaster_salt/normal.webp",
+      "bytes": 22924,
+      "sha256": "ecae2360b9e84203eaefcd3b649c55972bbf0a9d4df57211be394af2b19081bc"
+    },
+    {
+      "url": "/shared-assets/materials/building_plaster_salt/roughness.webp",
+      "bytes": 2850,
+      "sha256": "0cc8a55c77c13250e7532e0450c54f125e0e1e50dc7f866201681bfdafece1ce"
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/albedo.webp",
+      "bytes": 6360,
+      "sha256": "8579dcd6396ca3aaa44cd97d470c1c25e0fd2a9a313265e99d8645f9e278cbf9"
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/normal.webp",
+      "bytes": 42896,
+      "sha256": "752d77ba61299bd6e84afdba8cb02a3b15e5545e958d0b0f09e8444cfa8afa24"
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/roughness.webp",
+      "bytes": 1476,
+      "sha256": "a4eb1dc5d141391ba6cad3d97374f0ea6f189bce0ca1f9cdfd4fa869952cd6bc"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_cotton/albedo.webp",
+      "bytes": 2670,
+      "sha256": "1bfa2ab5df94abf8031ef78cf574756e47e78a4e65f70ae12812e2b032730a2c"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_cotton/normal.webp",
+      "bytes": 5076,
+      "sha256": "96ad10830112f20b5ecfe8c68281d63585a89e387efaa011fa80534f68fd04e2"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_cotton/roughness.webp",
+      "bytes": 47112,
+      "sha256": "48a2ab41c8fea16cae47ae86513ac1cfaa442f3465a645a41214c7b513d40a94"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_denim/albedo.webp",
+      "bytes": 79244,
+      "sha256": "5924142efc346fdb2e253157d07a545cf800002456c8067134f5b0ddeb74ab52"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_denim/normal.webp",
+      "bytes": 27428,
+      "sha256": "6eab630cb8d065e758beccf30feba88c174707bab59ae395acf3c552c3d47639"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_denim/roughness.webp",
+      "bytes": 37580,
+      "sha256": "c4c09449575719e7073b6976ec317ec5dff8ed09416e23b40780130fa334e801"
+    },
+    {
+      "url": "/shared-assets/materials/interior_tile_clean/albedo.webp",
+      "bytes": 67074,
+      "sha256": "eb6a035daa3075c7ddcc0d0192bd19a5d08bdeeb98e44056e9061e60b2b42c7f"
+    },
+    {
+      "url": "/shared-assets/materials/interior_tile_clean/normal.webp",
+      "bytes": 67992,
+      "sha256": "37e03f3df7756131015d0290039f7a6bdecb57e98ceb3f0d9fd3b98722a533f1"
+    },
+    {
+      "url": "/shared-assets/materials/interior_tile_clean/roughness.webp",
+      "bytes": 16160,
+      "sha256": "cef588a7a8dd0e4a122b0fc697f74e5b858766bf77143b82003aa515722cac88"
+    },
+    {
+      "url": "/shared-assets/materials/interior_wood_warm/albedo.webp",
+      "bytes": 18552,
+      "sha256": "9e0bd475ea545999303d5cf11c2b2604c5242fe19b3fd6ff467de1cbf57738de"
+    },
+    {
+      "url": "/shared-assets/materials/interior_wood_warm/normal.webp",
+      "bytes": 5426,
+      "sha256": "d5c5755a32e456fad92f00842c85def025767a8059ed2aba19d355417813dc98"
+    },
+    {
+      "url": "/shared-assets/materials/interior_wood_warm/roughness.webp",
+      "bytes": 40448,
+      "sha256": "c9a756403edd63d3a2e10126394d1e7bee366edb67475fe3b99cd13add36ef3f"
+    },
+    {
+      "url": "/shared-assets/materials/nature_banyan_bark/albedo.webp",
+      "bytes": 89550,
+      "sha256": "13f14c03766a959c43efe6056005018313889ab6fbefbfb236f75770eb276d23"
+    },
+    {
+      "url": "/shared-assets/materials/nature_banyan_bark/normal.webp",
+      "bytes": 126090,
+      "sha256": "57a3cb0df9cbf0d004e3f3a681f9c5445d4d9ef69c6d14db91919ae4abd181d7"
+    },
+    {
+      "url": "/shared-assets/materials/nature_banyan_bark/roughness.webp",
+      "bytes": 13088,
+      "sha256": "a33082a527cc75c0b17e32c441f0e41de0d957a99112b598e60403644cb4fe09"
+    },
+    {
+      "url": "/shared-assets/materials/nature_palm_bark/albedo.webp",
+      "bytes": 95676,
+      "sha256": "3647b87eae09c12b4ae41053fd06c4419b0be9e4a10dcc5dd95c01301e555b6b"
+    },
+    {
+      "url": "/shared-assets/materials/nature_palm_bark/normal.webp",
+      "bytes": 26258,
+      "sha256": "30a25ff7ec76b399e76c516563cbf0fd4fd051e678b169ae473ed37f7ce1481d"
+    },
+    {
+      "url": "/shared-assets/materials/nature_palm_bark/roughness.webp",
+      "bytes": 52450,
+      "sha256": "7ddef9ae94bfb852277cfe9f036746fb8ad43cf7bc30da85a1a48217ed276a8f"
+    },
+    {
+      "url": "/shared-assets/materials/nature_sanya_sand/albedo.webp",
+      "bytes": 45872,
+      "sha256": "3316185df0012524bc899de5e0d9ddafac819b662017e2c01ab5539c9151af00"
+    },
+    {
+      "url": "/shared-assets/materials/nature_sanya_sand/normal.webp",
+      "bytes": 94048,
+      "sha256": "93c5f5c13e9286262b3fdfe2d57c91dc5257df71d9dd6d2a7f606eab050b1f4b"
+    },
+    {
+      "url": "/shared-assets/materials/nature_sanya_sand/roughness.webp",
+      "bytes": 48942,
+      "sha256": "5657fcf1ea1a8f913cc41ad9d22fd7d0c015f2f25e96ec4cb497d7c62c2fb0b5"
+    },
+    {
+      "url": "/shared-assets/materials/PROVENANCE.json",
+      "bytes": 23579,
+      "sha256": "9ee86bb9282f9bc8c1d38668f5660890cb5fc0e16701414af663dbf34dfbfc2c"
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/albedo.webp",
+      "bytes": 96672,
+      "sha256": "c4ffbaa6841389aa5f214adaf0c77e9fe81861ea29853ec9a02b90004fb1b4eb"
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/normal.webp",
+      "bytes": 99710,
+      "sha256": "2f052438a0c0072c3009221c490359f72542533b396e40d5e5e567d399117daa"
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/roughness.webp",
+      "bytes": 79810,
+      "sha256": "c195508255d284681f1a5ce907aacc24fd12a3efadcdfb43542c2397cbd4c3d3"
+    },
+    {
+      "url": "/shared-assets/materials/sidewalk_paver_sanya/albedo.webp",
+      "bytes": 32490,
+      "sha256": "7edb73b93e6aa3073a5c1a5921f38c9eba828dca3924f15aa1e651a0e756a224"
+    },
+    {
+      "url": "/shared-assets/materials/sidewalk_paver_sanya/normal.webp",
+      "bytes": 53540,
+      "sha256": "d7354debc4b8a282b0416442ea38c0aa576e335b1ae5d5a98b00eff9164fba2b"
+    },
+    {
+      "url": "/shared-assets/materials/sidewalk_paver_sanya/roughness.webp",
+      "bytes": 1112,
+      "sha256": "9d89ea9fbaac6de16564e8e654c8bfa78a32c6b78af75a5df52feb5d156d99ae"
+    },
+    {
+      "url": "/shared-assets/materials/urban_metal_shutter/albedo.webp",
+      "bytes": 55200,
+      "sha256": "510ba3d2c0fd22bc5da682f46a1f27052509c7d331bdee1342f61437be48181e"
+    },
+    {
+      "url": "/shared-assets/materials/urban_metal_shutter/normal.webp",
+      "bytes": 17394,
+      "sha256": "870dddd3a589037b86ac40693929591ce6dd9e8aca011d48e96e2129c016652f"
+    },
+    {
+      "url": "/shared-assets/materials/urban_metal_shutter/roughness.webp",
+      "bytes": 13552,
+      "sha256": "951d9ef78bb4678715a74ff9a69a6ddbbf2aaeea057052211f0aa479433720de"
+    }
+  ]
+}

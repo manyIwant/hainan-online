@@ -162,6 +162,7 @@ export interface SubstanceLightingController {
   multiRoomWindowTex: THREE.CanvasTexture;
   qualityTier: QualityTier;
   setQualityTier: (tier: QualityTier) => void;
+  onTierChange: (cb: (tier: QualityTier) => void) => void;
   applyNightAndSubstanceBalance: (nightFactor: number, weather: string) => void;
   getBudgetOverrides: () => { maxS0Npcs: number; activeStreetLights: number };
   dispose: () => void;
@@ -220,18 +221,27 @@ export function createSubstanceLightingController(
   const refinedNightFog = new THREE.Color("#161f2c");
   const refinedNightInscatter = new THREE.Color("#3e4d63");
 
+  // Round 4 AUTH-LIGHT-001 cure: eliminate diagonal CSM shadow-acne striping on Qilou/Sanya plaster walls!
+  for (const l of atmo.csm.lights) {
+    l.shadow.bias = -0.00045;
+    l.shadow.normalBias = 0.058;
+  }
+
   let qualityTier: QualityTier = "balanced";
+  const tierListeners: Array<(tier: QualityTier) => void> = [];
 
   function applyQualityTier(tier: QualityTier): void {
     qualityTier = tier;
     const maxDpr = tier === "cinematic" ? 2.0 : tier === "balanced" ? 1.5 : 1.0;
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, maxDpr));
-    renderer.shadowMap.enabled = true;
 
-    // Tune CSM light shadow casting on lowest tier if needed while keeping shadows clean on Balanced/Cinematic
+    // Round 4 AUTH-PERF-002 cure: genuine GPU/DrawCall scaling across all 3 tiers!
+    renderer.shadowMap.enabled = tier !== "performance";
     for (let i = 0; i < atmo.csm.lights.length; i++) {
-      atmo.csm.lights[i].castShadow = tier === "performance" ? i === 0 : true;
+      atmo.csm.lights[i].castShadow =
+        tier === "cinematic" ? true : tier === "balanced" ? i < 2 : false;
     }
+    for (const cb of tierListeners) cb(tier);
   }
 
   applyQualityTier("balanced");
@@ -243,12 +253,16 @@ export function createSubstanceLightingController(
       return qualityTier;
     },
     setQualityTier: applyQualityTier,
+    onTierChange(cb: (tier: QualityTier) => void) {
+      tierListeners.push(cb);
+      cb(qualityTier);
+    },
     getBudgetOverrides() {
       return qualityTier === "cinematic"
-        ? { maxS0Npcs: 22, activeStreetLights: 6 }
+        ? { maxS0Npcs: 24, activeStreetLights: 6 }
         : qualityTier === "balanced"
-          ? { maxS0Npcs: 18, activeStreetLights: 6 }
-          : { maxS0Npcs: 12, activeStreetLights: 3 };
+          ? { maxS0Npcs: 16, activeStreetLights: 5 }
+          : { maxS0Npcs: 8, activeStreetLights: 2 };
     },
     applyNightAndSubstanceBalance(nightFactor: number, _weather: string) {
       // 1. Neutralize Round 2's cobalt-blue night wash into warm-neutral tropical night atmosphere!

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "haiworld.city-manifest/1.0",
+  "cityId": "test-harbor-city",
+  "displayName": {
+    "zh": "联调测试港城（合成测试模块）",
+    "en": "Test Harbor City (Synthetic Integration Module)"
+  },
+  "moduleType": "synthetic_test_module",
+  "authors": [
+    {
+      "name": "Hainan Online Federation Test Harness",
+      "role": "Synthetic SDK Verification Fixture",
+      "namespace": "test_harbor",
+      "copyright": "MIT — Explicitly synthetic test fixture; NOT a real partner city."
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "synthetic_test_grid",
+      "name": "Synthetic 400m x 400m Coastal Test Grid (Lingshui Corridor Reference)",
+      "license": "CC0 1.0 Universal",
+      "authenticityGrade": "D",
+      "commercialPublishable": true
+    }
+  ],
+  "license": {
+    "codeLicense": "MIT",
+    "assetLicense": "CC0 1.0 Universal",
+    "attributionRequired": false,
+    "distributionNotes": "Synthetic integration module created strictly to verify HAIWORLD SDK multi-city loading, WGS84->ENU transforms, shared asset deduplication, and cross-city player state inheritance."
+  },
+  "protocolVersion": "1.0.0",
+  "boundsWgs84": {
+    "minLon": 109.98,
+    "minLat": 18.42,
+    "maxLon": 110.06,
+    "maxLat": 18.5
+  },
+  "geoOrigin": {
+    "id": "test_harbor_enu_v1",
+    "lat": 18.46,
+    "lon": 110.02,
+    "alt": 0,
+    "worldUp": "+Y",
+    "northAxis": "-Z",
+    "units": "meters"
+  },
+  "elevationDatum": "EGM96_MSL",
+  "worldPack": {
+    "packId": "test-harbor-world-pack",
+    "version": "1.0.0",
+    "manifestUrl": "examples/city-integration/test-harbor-city/world-pack-manifest.json",
+    "totalBytes": 16384,
+    "fileCount": 2,
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000001",
+    "optionalHdPackUrl": null
+  },
+  "indexes": {
+    "spatialIndexUrl": "examples/city-integration/test-harbor-city/spatial_index.json",
+    "buildingsIndexUrl": "examples/city-integration/test-harbor-city/spatial_index.json",
+    "roadsIndexUrl": "examples/city-integration/test-harbor-city/spatial_index.json",
+    "terrainMetaUrl": "examples/city-integration/test-harbor-city/spatial_index.json"
+  },
+  "connectionNodes": [
+    {
+      "nodeId": "test_harbor_g98_west",
+      "kind": "highway",
+      "label": "G98 环岛高速西行联调接口（→ 三亚海棠区）",
+      "geo": {
+        "lat": 18.458,
+        "lon": 110.015,
+        "alt": 4
+      },
+      "headingDeg": 255,
+      "targetCityHint": "sanya"
+    },
+    {
+      "nodeId": "test_harbor_hsr",
+      "kind": "high_speed_rail",
+      "label": "海南环岛高铁测试站台",
+      "geo": {
+        "lat": 18.462,
+        "lon": 110.022,
+        "alt": 6
+      },
+      "headingDeg": 240,
+      "targetCityHint": "sanya"
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": "harbor_plaza_default",
+      "label": "测试港城海滨广场",
+      "geo": {
+        "lat": 18.46,
+        "lon": 110.02,
+        "alt": 2
+      },
+      "yawRad": 0,
+      "default": true
+    }
+  ],
+  "sharedAssetDependencies": {
+    "hainanCoreVersion": "4.0.0",
+    "requiredAssets": [
+      "hainan-core:r4_char_player",
+      "hainan-core:r4_char_resident_m",
+      "hainan-core:r4_char_resident_f",
+      "hainan-core:r4_sedan",
+      "hainan-core:r4_city_bus",
+      "hainan-core:r4_hero_coconut_palm",
+      "hainan-core:building_ceramic_tile",
+      "hainan-core:building_stucco_warm"
+    ]
+  },
+  "exclusiveAssets": {
+    "namespace": "test_harbor",
+    "assetCount": 1,
+    "landmarks": [
+      "test_harbor:beacon_tower_synthetic"
+    ]
+  },
+  "supportedFeatures": [
+    "free_walk",
+    "shared_characters",
+    "shared_vehicles",
+    "federated_city_transition"
+  ],
+  "saveVersion": "hainan-core.player-state/2.0",
+  "networkCapabilities": {
+    "offlineLocalExploration": true,
+    "multiplayerReady": true,
+    "stateSyncProtocol": "haiworld.sync/1.0"
+  },
+  "minClientVersion": "4.0.0",
+  "manifestSha256": "061cb7d0aab6e2930e6fbc969d0a7161e7bb699fb37359de4396e1952286fa5a"
+}

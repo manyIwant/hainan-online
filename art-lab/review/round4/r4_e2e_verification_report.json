@@ -1,0 +1,247 @@
+{
+  "generated_at_utc": "2026-12-08T15:23:53Z",
+  "artlab3_verified_screenshots": [
+    "01_hero_char_player_front.png",
+    "02_hero_char_player_skeleton.png",
+    "03_hero_sedan_front34.png",
+    "04_hero_bus_front34.png",
+    "05_hero_sanya_residential.png",
+    "06_hero_coconut_palm.png",
+    "07_hero_banyan.png",
+    "08_studio05_materials.png",
+    "09_studio09_gis_full_sanya.png",
+    "10_studio12_federation_live.png"
+  ],
+  "live_sanya": {
+    "cold_boot_sec": 7.96,
+    "character_rig_info": {
+      "skinnedMeshCountInScene": 115,
+      "maxBonesPerSkeleton": 21,
+      "sampleSkinnedMeshes": [
+        "r4_char_player_Mesh",
+        "r4_char_player_Mesh_1",
+        "r4_char_player_Mesh_2",
+        "r4_char_player_Mesh_3",
+        "r4_char_player_Mesh_4",
+        "r4_char_player_Mesh_5",
+        "r4_char_resident_f_Mesh",
+        "r4_char_resident_f_Mesh_1",
+        "r4_char_resident_f_Mesh_2",
+        "r4_char_resident_f_Mesh_3",
+        "r4_char_resident_f_Mesh_4",
+        "r4_char_vendor_Mesh"
+      ]
+    },
+    "sanya_diagnostics": {
+      "activeCityId": "sanya",
+      "currentDistrict": "tianya",
+      "currentDistrictLabel": "天涯区 (Tianya)",
+      "playerWgs84": {
+        "lat": 18.24913,
+        "lon": 109.5022,
+        "alt": 2.08
+      },
+      "floatingOriginOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "floatingOriginRebases": 0,
+      "legacy715Upgraded": 715,
+      "fullSanyaTotalRealBuildings": 27970,
+      "fullSanyaTotalRealRoads": 10604,
+      "fullSanyaTileCount": 646,
+      "loadedLocalTiles": [],
+      "registeredFederationCities": [
+        {
+          "cityId": "sanya",
+          "moduleType": "official_city",
+          "displayName": "三亚在线 · Sanya Online"
+        },
+        {
+          "cityId": "test-harbor-city",
+          "moduleType": "synthetic_test_module",
+          "displayName": "联调测试港城（合成测试模块）"
+        }
+      ],
+      "sharedAssetDeduplication": {
+        "totalCityReferences": 30,
+        "uniqueSharedAssets": 22,
+        "deduplicatedCount": 8,
+        "sharedByCities": {
+          "hainan-core:r4_char_player": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:r4_char_resident_m": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:r4_char_resident_f": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:r4_char_student": [
+            "sanya"
+          ],
+          "hainan-core:r4_char_tourist": [
+            "sanya"
+          ],
+          "hainan-core:r4_char_vendor": [
+            "sanya"
+          ],
+          "hainan-core:r4_char_bus_driver": [
+            "sanya"
+          ],
+          "hainan-core:r4_char_courier": [
+            "sanya"
+          ],
+          "hainan-core:r4_char_hotel_staff": [
+            "sanya"
+          ],
+          "hainan-core:r4_char_elder": [
+            "sanya"
+          ],
+          "hainan-core:r4_sedan": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:r4_suv": [
+            "sanya"
+          ],
+          "hainan-core:r4_ev_taxi": [
+            "sanya"
+          ],
+          "hainan-core:r4_city_bus": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:r4_scooter": [
+            "sanya"
+          ],
+          "hainan-core:r4_bicycle": [
+            "sanya"
+          ],
+          "hainan-core:r4_yacht": [
+            "sanya"
+          ],
+          "hainan-core:r4_hero_coconut_palm": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:r4_hero_banyan": [
+            "sanya"
+          ],
+          "hainan-core:r4_hero_terminalia": [
+            "sanya"
+          ],
+          "hainan-core:building_ceramic_tile": [
+            "sanya",
+            "test-harbor-city"
+          ],
+          "hainan-core:building_stucco_warm": [
+            "sanya",
+            "test-harbor-city"
+          ]
+        }
+      },
+      "transitionHistory": [
+        {
+          "fromCityId": "sanya",
+          "toCityId": "sanya",
+          "viaConnectionNodeId": null,
+          "arrivalSpawnId": "sanya_bay_guangming_plaza",
+          "greatCircleDistanceKm": 0,
+          "preservedInventoryCount": 2,
+          "preservedMoneyCny": 260,
+          "preservedAppearanceId": "hainan-core:r4_char_player",
+          "localAssetsReady": true,
+          "transitionedAtIso": "2026-12-08T15:24:01.434Z"
+        }
+      ]
+    },
+    "quality_tiers": {
+      "cinematic": {
+        "draw_calls": 1867,
+        "triangles": 1537125,
+        "vram_est_mb": 447.99
+      },
+      "balanced": {
+        "draw_calls": 1867,
+        "triangles": 1537125,
+        "vram_est_mb": 447.99
+      },
+      "performance": {
+        "draw_calls": 1278,
+        "triangles": 1266827,
+        "vram_est_mb": 447.99
+      }
+    },
+    "federation_to_test_harbor": {
+      "fromCityId": "sanya",
+      "toCityId": "test-harbor-city",
+      "viaConnectionNodeId": null,
+      "arrivalSpawnId": "harbor_plaza_default",
+      "greatCircleDistanceKm": 59.466,
+      "preservedInventoryCount": 2,
+      "preservedMoneyCny": 260,
+      "preservedAppearanceId": "hainan-core:r4_char_player",
+      "localAssetsReady": true,
+      "transitionedAtIso": "2026-12-08T15:26:30.311Z"
+    },
+    "federation_back_to_sanya": {
+      "fromCityId": "test-harbor-city",
+      "toCityId": "sanya",
+      "viaConnectionNodeId": null,
+      "arrivalSpawnId": "sanya_bay_guangming_plaza",
+      "greatCircleDistanceKm": 59.477,
+      "preservedInventoryCount": 2,
+      "preservedMoneyCny": 260,
+      "preservedAppearanceId": "hainan-core:r4_char_player",
+      "localAssetsReady": true,
+      "transitionedAtIso": "2026-12-08T15:26:30.317Z"
+    },
+    "gameplay_regression": {
+      "bought": false,
+      "busOk": true,
+      "photoOk": true,
+      "savedOk": true,
+      "money": 260,
+      "activeVehicle": "bus"
+    },
+    "sw_and_storage_first_visit": {
+      "supported": true,
+      "activeState": "activated",
+      "controlledOnFirstLoad": true,
+      "cacheNames": [
+        "hainan-app-shell-v4",
+        "hainan-local-world-r35.1-f16b53de461b"
+      ],
+      "cacheCounts": {
+        "hainan-app-shell-v4": 86,
+        "hainan-local-world-r35.1-f16b53de461b": 151
+      },
+      "totalEntries": 237,
+      "storageEstimate": {
+        "quota": 10757142303,
+        "usage": 19724063,
+        "usageDetails": {
+          "caches": 19631941,
+          "indexedDB": 86016,
+          "serviceWorkerRegistrations": 6106
+        }
+      }
+    },
+    "console_errors": [],
+    "cold_boot_sec_latest": 7.53
+  },
+  "local_world_v2_zero_reload_offline": {
+    "passed": true,
+    "offline_boot_sec": 4.52,
+    "navigator_onLine": false,
+    "offline_skinned_meshes": 115,
+    "failed_requests_count": 0,
+    "failed_requests": [],
+    "console_errors": []
+  }
+}

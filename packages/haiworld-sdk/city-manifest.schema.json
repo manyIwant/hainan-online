@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hainan-online.dev/schemas/haiworld/city-manifest.v1.schema.json",
+  "title": "HAIWORLD City Module Manifest (v1.0)",
+  "description": "Machine-readable federation contract enabling independent city modules (Sanya Online, future Haikou/Danzhou/Wenchang or third-party author modules) to run standalone or federate into unified Hainan Online.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "cityId",
+    "displayName",
+    "moduleType",
+    "authors",
+    "dataSources",
+    "license",
+    "protocolVersion",
+    "boundsWgs84",
+    "geoOrigin",
+    "elevationDatum",
+    "worldPack",
+    "indexes",
+    "connectionNodes",
+    "spawnPoints",
+    "sharedAssetDependencies",
+    "exclusiveAssets",
+    "supportedFeatures",
+    "saveVersion",
+    "networkCapabilities",
+    "minClientVersion",
+    "manifestSha256"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "haiworld.city-manifest/1.0" },
+    "cityId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,31}$" },
+    "displayName": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "moduleType": {
+      "type": "string",
+      "enum": ["official_city", "partner_city", "synthetic_test_module"],
+      "description": "Must honestly declare synthetic_test_module for integration test fixtures; never misrepresent test modules as real partner cities."
+    },
+    "authors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "namespace": { "type": "string", "pattern": "^[a-z0-9_-]+$" },
+          "copyright": { "type": "string" }
+        }
+      }
+    },
+    "dataSources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "license", "authenticityGrade"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "date": { "type": "string" },
+          "license": { "type": "string" },
+          "authenticityGrade": { "type": "string", "enum": ["A", "B", "C", "D"] },
+          "commercialPublishable": { "type": "boolean" }
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": ["codeLicense", "assetLicense", "attributionRequired"],
+      "properties": {
+        "codeLicense": { "type": "string" },
+        "assetLicense": { "type": "string" },
+        "attributionRequired": { "type": "boolean" },
+        "distributionNotes": { "type": "string" }
+      }
+    },
+    "protocolVersion": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "boundsWgs84": {
+      "type": "object",
+      "required": ["minLon", "minLat", "maxLon", "maxLat"],
+      "properties": {
+        "minLon": { "type": "number", "minimum": -180, "maximum": 180 },
+        "minLat": { "type": "number", "minimum": -90, "maximum": 90 },
+        "maxLon": { "type": "number", "minimum": -180, "maximum": 180 },
+        "maxLat": { "type": "number", "minimum": -90, "maximum": 90 }
+      }
+    },
+    "geoOrigin": {
+      "type": "object",
+      "required": ["id", "lat", "lon", "alt", "worldUp", "northAxis", "units"],
+      "properties": {
+        "id": { "type": "string" },
+        "lat": { "type": "number" },
+        "lon": { "type": "number" },
+        "alt": { "type": "number" },
+        "worldUp": { "type": "string", "const": "+Y" },
+        "northAxis": { "type": "string", "const": "-Z" },
+        "units": { "type": "string", "const": "meters" }
+      }
+    },
+    "elevationDatum": { "type": "string", "minLength": 2 },
+    "worldPack": {
+      "type": "object",
+      "required": ["packId", "version", "manifestUrl", "totalBytes", "fileCount", "sha256"],
+      "properties": {
+        "packId": { "type": "string" },
+        "version": { "type": "string" },
+        "manifestUrl": { "type": "string" },
+        "totalBytes": { "type": "integer", "minimum": 0 },
+        "fileCount": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "optionalHdPackUrl": { "type": ["string", "null"] }
+      }
+    },
+    "indexes": {
+      "type": "object",
+      "required": ["spatialIndexUrl", "buildingsIndexUrl", "roadsIndexUrl", "terrainMetaUrl"],
+      "properties": {
+        "spatialIndexUrl": { "type": "string" },
+        "buildingsIndexUrl": { "type": "string" },
+        "roadsIndexUrl": { "type": "string" },
+        "terrainMetaUrl": { "type": "string" }
+      }
+    },
+    "connectionNodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["nodeId", "kind", "label", "geo", "headingDeg", "targetCityHint"],
+        "properties": {
+          "nodeId": { "type": "string" },
+          "kind": { "type": "string", "enum": ["highway", "high_speed_rail", "ferry_port", "airport", "coastal_road", "test_portal"] },
+          "label": { "type": "string" },
+          "geo": {
+            "type": "object",
+            "required": ["lat", "lon"],
+            "properties": {
+              "lat": { "type": "number" },
+              "lon": { "type": "number" },
+              "alt": { "type": "number" }
+            }
+          },
+          "headingDeg": { "type": "number" },
+          "targetCityHint": { "type": "string" }
+        }
+      }
+    },
+    "spawnPoints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "geo", "yawRad", "default"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "geo": {
+            "type": "object",
+            "required": ["lat", "lon", "alt"],
+            "properties": {
+              "lat": { "type": "number" },
+              "lon": { "type": "number" },
+              "alt": { "type": "number" }
+            }
+          },
+          "yawRad": { "type": "number" },
+          "default": { "type": "boolean" }
+        }
+      }
+    },
+    "sharedAssetDependencies": {
+      "type": "object",
+      "required": ["hainanCoreVersion", "requiredAssets"],
+      "properties": {
+        "hainanCoreVersion": { "type": "string" },
+        "requiredAssets": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "exclusiveAssets": {
+      "type": "object",
+      "required": ["namespace", "assetCount"],
+      "properties": {
+        "namespace": { "type": "string", "pattern": "^[a-z0-9_-]+$" },
+        "assetCount": { "type": "integer", "minimum": 0 },
+        "landmarks": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "supportedFeatures": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "saveVersion": { "type": "string" },
+    "networkCapabilities": {
+      "type": "object",
+      "required": ["offlineLocalExploration", "multiplayerReady", "stateSyncProtocol"],
+      "properties": {
+        "offlineLocalExploration": { "type": "boolean" },
+        "multiplayerReady": { "type": "boolean" },
+        "stateSyncProtocol": { "type": "string" }
+      }
+    },
+    "minClientVersion": { "type": "string" },
+    "manifestSha256": { "type": "string", "pattern": "^([a-f0-9]{64}|PENDING_HASH)$" }
+  }
+}

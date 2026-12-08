@@ -1,0 +1,221 @@
+{
+  "schema": "haiworld.local-world-pack/2.0",
+  "layer": "optional-hd-pack",
+  "optional": true,
+  "version": "4.0.0",
+  "file_count": 42,
+  "total_bytes": 13751226,
+  "total_mb": 13.11,
+  "files": [
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/albedo.png",
+      "bytes": 316044,
+      "sha256": "8b1f66bc86f3ba89fcef14df40a3675fc615846aab885a7b531d4327a4bccc49"
+    },
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/normal.png",
+      "bytes": 320381,
+      "sha256": "c3e2007424b9a9d03baa37f1341f3c07bc55bd2f9c3d0524d58b91b24b40659e"
+    },
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/roughness.png",
+      "bytes": 158131,
+      "sha256": "0eff7cbd404f9b266fade3e0d7ab03bb5bd6c26a667ca3d6f67262c90dc063cd"
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/albedo.png",
+      "bytes": 459864,
+      "sha256": "3002279ca1b927db7d242e91e1c106b32d696b990ddbd8767a6643ccf5ae4080"
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/normal.png",
+      "bytes": 505528,
+      "sha256": "dbcf63d84b577ffa45d2122b171deea025fba500c602367a96bc920d938fb63b"
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/roughness.png",
+      "bytes": 122736,
+      "sha256": "c76f2b69132121e4d9ef238188e23933ff38caecfec5b2bfaa35faec41a62f7e"
+    },
+    {
+      "url": "/shared-assets/materials/building_plaster_salt/albedo.png",
+      "bytes": 406582,
+      "sha256": "59b71b91e6451c4399f9d41edbcf5eb3df2836f910ac6e37c5d5d59fe4f28686"
+    },
+    {
+      "url": "/shared-assets/materials/building_plaster_salt/normal.png",
+      "bytes": 342272,
+      "sha256": "184ad732e2e3b13e35445577fe7b1ad78bad54b0c683a9a86f99a64332d77a76"
+    },
+    {
+      "url": "/shared-assets/materials/building_plaster_salt/roughness.png",
+      "bytes": 79568,
+      "sha256": "6b6028626d417bfae967c9880ca898cf50652dee9b6da3daf57958c06c41ee12"
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/albedo.png",
+      "bytes": 278302,
+      "sha256": "fc12d141a8f9056b8b258dc5500ea099cd5b613315d0e29b2e13104eb1c7b57a"
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/normal.png",
+      "bytes": 413124,
+      "sha256": "780ed37b2e10fecc8080cbf9ac96a2ae2054bbcb759d9e9ac894a7387e8adf7d"
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/roughness.png",
+      "bytes": 96787,
+      "sha256": "3d639cb394d57f62fc9452bdcb124af06f45e72b7ff76f17df36b400d6b90406"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_cotton/albedo.png",
+      "bytes": 312942,
+      "sha256": "c80a12d55d12e9bde8455ce8241e6d5faf1e686554e17eb3b220836621b3e634"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_cotton/normal.png",
+      "bytes": 331802,
+      "sha256": "af75d63e5d5caa5d6c557bae9849c7267186bc867b38d35ccad39e38486b846a"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_cotton/roughness.png",
+      "bytes": 161422,
+      "sha256": "a62e0af8026152b4bfeb04885517af076ab2eb313fcc8e4c2be690a27e46e22f"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_denim/albedo.png",
+      "bytes": 541027,
+      "sha256": "1556c47105b4809c712b7c3bf50c83086e2170a9b9071a687b92e253caa267dc"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_denim/normal.png",
+      "bytes": 363624,
+      "sha256": "ae41a95ebb2fa3704adf555b253fef79a9e6d9f177a04a1b98420e5f93b5fd9c"
+    },
+    {
+      "url": "/shared-assets/materials/char_fabric_denim/roughness.png",
+      "bytes": 153797,
+      "sha256": "8ed536cde99cf5c32023a67d2fe6cdaaf7d2a935a5e4e19212ec0909b458cc10"
+    },
+    {
+      "url": "/shared-assets/materials/interior_tile_clean/albedo.png",
+      "bytes": 500161,
+      "sha256": "9d2fff420c401b8b02e8e5aa674e8a3e1e57d4ea131f262bc4601b1ef5bdf49d"
+    },
+    {
+      "url": "/shared-assets/materials/interior_tile_clean/normal.png",
+      "bytes": 465486,
+      "sha256": "e26b47a1fa84a9e23c077e8ef9c1450148c5644efeb9e27344d993bd8ab65c78"
+    },
+    {
+      "url": "/shared-assets/materials/interior_tile_clean/roughness.png",
+      "bytes": 120551,
+      "sha256": "940fc768eec5f2609451677c7d2418dc3fad0a2f0dc8d543b8e430bee206f852"
+    },
+    {
+      "url": "/shared-assets/materials/interior_wood_warm/albedo.png",
+      "bytes": 324681,
+      "sha256": "6ab773d51e7714beadef4e4ae293e7bc0cc9e92cb71d50139fba797c83b8b912"
+    },
+    {
+      "url": "/shared-assets/materials/interior_wood_warm/normal.png",
+      "bytes": 248317,
+      "sha256": "75c887f847be6f1a68bbc05196095ed60086672a3dc6c46511b218d85c031210"
+    },
+    {
+      "url": "/shared-assets/materials/interior_wood_warm/roughness.png",
+      "bytes": 148927,
+      "sha256": "5dae86f7159e5a686bd80b302b71be3a8b1ae7694595b38cc15ae4714df4dbea"
+    },
+    {
+      "url": "/shared-assets/materials/nature_banyan_bark/albedo.png",
+      "bytes": 564049,
+      "sha256": "991da200405e1bb2a37094a4894ae2434eeed53e9108cd2a6b75cb8fbb733c09"
+    },
+    {
+      "url": "/shared-assets/materials/nature_banyan_bark/normal.png",
+      "bytes": 589489,
+      "sha256": "5902d9d29f42438adf8edc0266f49f7dcc57199203181c0c881a70c4c5c7a7cb"
+    },
+    {
+      "url": "/shared-assets/materials/nature_banyan_bark/roughness.png",
+      "bytes": 114452,
+      "sha256": "141525d8d636d1358e20327854494079cfad51b3aafd1b09a7bbed391a81e595"
+    },
+    {
+      "url": "/shared-assets/materials/nature_palm_bark/albedo.png",
+      "bytes": 587705,
+      "sha256": "e7ba8ddfd24dea730666cc831ecfa0876d31f601fcdf8bbacf5b5e90dcbda6ae"
+    },
+    {
+      "url": "/shared-assets/materials/nature_palm_bark/normal.png",
+      "bytes": 350047,
+      "sha256": "998eb36fb68019e1f40f7a40667445f6de05354c9668d90bf91af91cd5fcc6e6"
+    },
+    {
+      "url": "/shared-assets/materials/nature_palm_bark/roughness.png",
+      "bytes": 165096,
+      "sha256": "0a1037e2fcadc9853472b2eb49a28a5170fce54aa1caf87293afbbf2723d324f"
+    },
+    {
+      "url": "/shared-assets/materials/nature_sanya_sand/albedo.png",
+      "bytes": 387738,
+      "sha256": "0e4c2d3cf837f1ef1a2be7f07479ff9d246caf641d4053d684b5c40e7dc85f0e"
+    },
+    {
+      "url": "/shared-assets/materials/nature_sanya_sand/normal.png",
+      "bytes": 495708,
+      "sha256": "ae47411dd89cdbb4c38f56eeb80b44002edd412175d9f6c2b6cb36d3d0f0238d"
+    },
+    {
+      "url": "/shared-assets/materials/nature_sanya_sand/roughness.png",
+      "bytes": 161063,
+      "sha256": "59eac12e12511acf9e5c4b83a1051db775c400af56cad986b9690a73896c3810"
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/albedo.png",
+      "bytes": 589737,
+      "sha256": "31fbc98af10c48ae0c234ca684b7d9b32d1c6408e2e34768b49779b672ef781c"
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/normal.png",
+      "bytes": 543706,
+      "sha256": "8b379c3db4dd8c92cfe2d4940a768b24c4fd0f422fa003a1b4b16ae495559024"
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/roughness.png",
+      "bytes": 187563,
+      "sha256": "ed6a3bf7f668d4f96a5460a8452cc971c5e9f39777c3dc623358c6353d1c2858"
+    },
+    {
+      "url": "/shared-assets/materials/sidewalk_paver_sanya/albedo.png",
+      "bytes": 411091,
+      "sha256": "31c8f749558aa811975ce4ecad659823d231fb97c3324d03f9e3e3094ca7a5e2"
+    },
+    {
+      "url": "/shared-assets/materials/sidewalk_paver_sanya/normal.png",
+      "bytes": 428383,
+      "sha256": "83845102173d7bef9f631c5cc9d8e99c51a5d83caa19c874fabfe710f6ae53f2"
+    },
+    {
+      "url": "/shared-assets/materials/sidewalk_paver_sanya/roughness.png",
+      "bytes": 77313,
+      "sha256": "e364cf36b3353e131274521b44081228cc4fdc3cf40450915f9fb4f6fa5e33f0"
+    },
+    {
+      "url": "/shared-assets/materials/urban_metal_shutter/albedo.png",
+      "bytes": 447826,
+      "sha256": "7095d7afa7bbd944077305189a9b13300f9c8ad42bb42f763f9bb8855dc6224c"
+    },
+    {
+      "url": "/shared-assets/materials/urban_metal_shutter/normal.png",
+      "bytes": 358780,
+      "sha256": "37d55a587002f39c521cedc44e7259a11e737c85811a904e342d443a8bc7faec"
+    },
+    {
+      "url": "/shared-assets/materials/urban_metal_shutter/roughness.png",
+      "bytes": 119424,
+      "sha256": "d31185d507b3104ab01827e5674bcfbbeb8ec1b4dbd884fd42d8b5f3f8b291c1"
+    }
+  ]
+}

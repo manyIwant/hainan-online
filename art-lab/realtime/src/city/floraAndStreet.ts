@@ -568,17 +568,11 @@ export async function createFloraAndStreetSystem(
   for (let i = 1; i <= 3; i++) {
     protoPromises.push([
       `banyan_${i}`,
-      loadProtoParts(`/art-lab/round2/assets/glb/flora/r2_banyan_0${i}.glb`, (mName) => {
-        if (mName.includes("Bark") || mName.includes("Trunk")) return { mat: mats.barkMat };
-        return { mat: mats.banyanLeafMat, colorize: "foliage" };
-      }),
+      loadProtoParts(`/shared-assets/nature/lod0/r4_hero_banyan.glb`),
     ]);
     protoPromises.push([
       `terminalia_${i}`,
-      loadProtoParts(`/art-lab/round2/assets/glb/flora/r2_terminalia_0${i}.glb`, (mName) => {
-        if (mName.includes("Bark") || mName.includes("Trunk")) return { mat: mats.barkMat };
-        return { mat: mats.terminaliaLeafMat, colorize: "foliage" };
-      }),
+      loadProtoParts(`/shared-assets/nature/lod0/r4_hero_terminalia.glb`),
     ]);
   }
   protoPromises.push([
@@ -587,7 +581,7 @@ export async function createFloraAndStreetSystem(
   ]);
   protoPromises.push([
     "bougainvillea_1",
-    loadProtoParts("/art-lab/round2/assets/glb/flora/r2_shrub_bougainvillea.glb", () => ({ mat: mats.shrubMat }), false),
+    loadProtoParts("/shared-assets/nature/lod0/r4_hero_bougainvillea.glb", undefined, false),
   ]);
   protoPromises.push([
     "planter_1",

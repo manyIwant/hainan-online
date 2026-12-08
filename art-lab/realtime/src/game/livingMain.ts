@@ -14,6 +14,7 @@ import { WorldState } from "./core/worldState";
 import { SaveSystem } from "./save/saveSystem";
 import { createInteriorSystem } from "./interiors/interiorSystem";
 import { createHeroUpgradesSystem } from "./world/heroUpgrades";
+import { createFullSanyaWorldStreamer } from "./world/fullSanyaWorldStreamer";
 import { createCharacterController } from "./player/characterController";
 import { InteractionSystem } from "./player/interactionSystem";
 import { createLaneGraph } from "./traffic/laneGraph";
@@ -110,18 +111,32 @@ async function bootLivingIsland(): Promise<void> {
     ...manifest,
     furniture: manifest.furniture.filter((f) => f.kind !== "sedan" && f.kind !== "scooter"),
   };
-  const [oceanSys, floraSys, heroSys] = await Promise.all([
+  const [oceanSys, floraSys, heroSys, fullSanyaSys] = await Promise.all([
     createOceanAndLandmarkSystem(terrain, mats),
     createFloraAndStreetSystem(r35FloraManifest, terrain, mats, csmSetup),
     createHeroUpgradesSystem(manifest, terrain, mats, csmSetup),
+    createFullSanyaWorldStreamer(mats, csmSetup),
     chunkMgr.loadAll(),
   ]);
-  scene.add(oceanSys.group, floraSys.group, chunkMgr.group, heroSys.group);
+  scene.add(oceanSys.group, floraSys.group, chunkMgr.group, heroSys.group, fullSanyaSys.group);
 
   await floraSys.deployBuildingProps(chunkMgr.acUnits, chunkMgr.solarHeaters, chunkMgr.waterTanks);
 
   const interiorSys = createInteriorSystem(mats, csmSetup);
   scene.add(interiorSys.group);
+
+  // Round 4 AUTH-PERF-002 cure: connect quality tier changes to real frustum, prop/interior culling & outer tile radius!
+  substance.onTierChange((tier) => {
+    fullSanyaSys.setQualityTier(tier);
+    camera.far = tier === "cinematic" ? 85000 : tier === "balanced" ? 45000 : 850;
+    camera.updateProjectionMatrix();
+    floraSys.group.traverse((o) => {
+      if (o.name && /prop|ac|solar|tank|bin|bollard/i.test(o.name)) {
+        o.visible = tier !== "performance";
+      }
+    });
+    heroSys.group.visible = tier !== "performance";
+  });
 
   // Clear any Round 2 street tree/prop instances overlapping the 4 new G4 Qilou footprints & arcades (keeps Round 2 code untouched!)
   {
@@ -241,7 +256,7 @@ async function bootLivingIsland(): Promise<void> {
       state.resetNewGame();
       applyWeatherPreset("noon");
       setWorldHour(8.5);
-      player.setPose([180.0, 2.08, -456.8], Math.PI, -0.05);
+      player.setPose([170.0, 2.08, -451.0], 0.35, -0.04);
       bus.emit("toast:show", { text: "欢迎来到三亚湾！走进骑楼商铺或按 Tab 打开「椰岛通」开启旅程。", tone: "success" });
     },
     onContinueGame() {
@@ -777,27 +792,31 @@ async function bootLivingIsland(): Promise<void> {
 
     chunkMgr.update(camera);
     terrain.update(elapsedSec, camera.position.y, atmo.sunDir, atmo.csm.lights[0]?.intensity ?? 3.8);
+    fullSanyaSys.update(player.position);
     oceanSys.update(elapsedSec, camera, atmo);
     atmo.update(dtSec, elapsedSec, hiddenForPlanar);
 
     perf.beginGpuFrame();
     renderer.render(scene, camera);
     perf.endGpuFrame();
-    perf.recordFrame(dtMs, { exp: "R3", variant: "living_island", camera: player.cameraMode, light: state.weather });
+    perf.recordFrame(dtMs, { exp: "R4", variant: "project_sanya", camera: player.cameraMode, light: state.weather });
     frameCount++;
 
-    // Update HUD every 3 frames
-    if (frameCount % 3 === 0) {
+    // Round 4 AUTH-UX-002 cure: draw minimap & HUD immediately on Frame 1 (no blank spawn minimap!)
+    if (frameCount <= 2 || frameCount % 3 === 0) {
       camera.getWorldDirection(lookDir);
       const best = interactions.findBest(player.position, lookDir);
+      const diag = fullSanyaSys.getDiagnostics();
       const district = state.activeInteriorId
         ? interiorSys.getById(state.activeInteriorId)?.def.name ?? "室内"
-        : player.position.x > 330
-          ? "解放路老城扩张区"
-          : player.position.x < 10
-            ? "三亚湾海岸·椰梦长廊"
-            : "光明街·三亚湾核心";
-      const snap = perf.snapshot({ exp: "R3", variant: "living_island", camera: player.cameraMode, light: state.weather });
+        : Math.abs(player.position.x) > 850 || Math.abs(player.position.z + 400) > 850
+          ? String(diag.currentDistrictLabel || "三亚全域")
+          : player.position.x > 330
+            ? "天涯/吉阳 · 解放路老城扩张区"
+            : player.position.x < 10
+              ? "天涯区 · 三亚湾椰梦长廊"
+              : "天涯区 · 光明街三亚湾核心";
+      const snap = perf.snapshot({ exp: "R4", variant: "project_sanya", camera: player.cameraMode, light: state.weather });
       const expStats = heroSys.getExpansionStats();
       ui.updateHud({
         playerPos: [player.position.x, player.position.y, player.position.z],
@@ -858,10 +877,43 @@ async function bootLivingIsland(): Promise<void> {
     return Number((bytes / (1024 * 1024)).toFixed(2));
   }
 
-  // 11. Expose Clean Automation & Playtest Verification Handle on window.__GAME__
+  // 11. Expose Clean Automation, Full-Sanya & HAIWORLD Federation Verification Handle on window.__GAME__
   const gameApi = {
     ready: true,
-    version: "R35_Project_Substance",
+    version: "R4_Project_Sanya",
+    getSanyaDiagnostics() {
+      return fullSanyaSys.getDiagnostics();
+    },
+    teleportToDistrict(district: "jiyang" | "tianya" | "haitang" | "yazhou") {
+      const pos = fullSanyaSys.getDistrictAnchorWorld(district);
+      player.setPose(pos, 0.35, -0.05);
+      fullSanyaSys.update(player.position);
+      return { district, pos, diagnostics: fullSanyaSys.getDiagnostics() };
+    },
+    switchCityModule(cityId: string) {
+      const receipt = fullSanyaSys.switchCityModule(cityId);
+      const lp = fullSanyaSys.playerStateV2.worldLocalPos;
+      player.setPose([lp.x, Math.max(2.08, lp.y), lp.z], fullSanyaSys.playerStateV2.yawRad, -0.05);
+      return receipt;
+    },
+    getCharacterRigInfo() {
+      let skinnedCount = 0;
+      let maxBones = 0;
+      const skinnedNames: string[] = [];
+      scene.traverse((o) => {
+        if ((o as THREE.SkinnedMesh).isSkinnedMesh) {
+          skinnedCount++;
+          const sm = o as THREE.SkinnedMesh;
+          maxBones = Math.max(maxBones, sm.skeleton?.bones.length ?? 0);
+          if (skinnedNames.length < 12) skinnedNames.push(sm.name || sm.parent?.name || "SkinnedMesh");
+        }
+      });
+      return {
+        skinnedMeshCountInScene: skinnedCount,
+        maxBonesPerSkeleton: maxBones,
+        sampleSkinnedMeshes: skinnedNames,
+      };
+    },
     setQualityTier(tier: QualityTier) {
       substance.setQualityTier(tier);
       return substance.qualityTier;
@@ -894,7 +946,7 @@ async function bootLivingIsland(): Promise<void> {
       state.resetNewGame();
       applyWeatherPreset("noon");
       setWorldHour(8.5);
-      player.setPose([180.0, 2.08, -456.8], Math.PI, -0.05);
+      player.setPose([170.0, 2.08, -451.0], 0.35, -0.04);
     },
     continueGame() {
       const saved = saveSys.load();

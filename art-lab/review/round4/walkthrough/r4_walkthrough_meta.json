@@ -1,0 +1,40 @@
+{
+  "generated_at_utc": "2026-12-08T15:57:10Z",
+  "output_mp4": "art-lab/review/round4/walkthrough/r4_sanya_walkthrough.mp4",
+  "frames": 20,
+  "fps": 2.5,
+  "duration_sec": 8.0,
+  "resolution": "1280x720",
+  "size_kb": 1333.7,
+  "capture_elapsed_sec": 409.72,
+  "segments": [
+    {
+      "name": "guangming_street_core",
+      "frames": [
+        0,
+        5
+      ]
+    },
+    {
+      "name": "sanya_bay_core_aerial",
+      "frames": [
+        6,
+        9
+      ]
+    },
+    {
+      "name": "full_sanya_districts_streaming",
+      "frames": [
+        10,
+        15
+      ]
+    },
+    {
+      "name": "federation_switch_and_golden_return",
+      "frames": [
+        16,
+        19
+      ]
+    }
+  ]
+}

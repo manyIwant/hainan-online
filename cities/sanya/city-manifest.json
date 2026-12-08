@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "haiworld.city-manifest/1.0",
+  "cityId": "sanya",
+  "displayName": {
+    "zh": "三亚在线 · Sanya Online",
+    "en": "Sanya Online (Full Municipality)"
+  },
+  "moduleType": "official_city",
+  "authors": [
+    {
+      "name": "Hainan Online Core Production Team",
+      "role": "Official Founding City Module Maintainer",
+      "namespace": "sanya",
+      "copyright": "Hainan Online Project — Original code & procedural kits MIT; external GIS ODbL-1.0 / ESA Open Data; PBR CC0 1.0."
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "osm_hainan_2026_12",
+      "name": "OpenStreetMap Hainan Full Extract (download.openstreetmap.fr, 27,970 buildings, 10,604 roads, 4 official district polygons)",
+      "url": "https://download.openstreetmap.fr/extracts/asia/china/hainan-latest.osm.pbf",
+      "date": "2026-12-01",
+      "license": "ODbL-1.0",
+      "authenticityGrade": "A",
+      "commercialPublishable": true
+    },
+    {
+      "id": "aws_terrarium_copernicus_dem",
+      "name": "AWS Mapzen/Copernicus Terrarium Global DEM z10 + Copernicus GLO-30 Core",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/",
+      "date": "2026-12-08",
+      "license": "ESA Copernicus Free License / AWS Open Data",
+      "authenticityGrade": "A",
+      "commercialPublishable": true
+    },
+    {
+      "id": "overture_sanya_bay_core",
+      "name": "Overture Maps Sanya Bay Core Supplementary Footprints",
+      "license": "CDLA-Permissive-2.0",
+      "authenticityGrade": "A",
+      "commercialPublishable": true
+    },
+    {
+      "id": "polyhaven_cc0_pbr",
+      "name": "Poly Haven Shared PBR Texture Library (14 material sets)",
+      "url": "https://polyhaven.com/textures",
+      "date": "2026-12-08",
+      "license": "CC0 1.0 Universal",
+      "authenticityGrade": "C",
+      "commercialPublishable": true
+    },
+    {
+      "id": "sanya_gameplay_interiors",
+      "name": "Original Sanya Walk-in Interiors, NPCs, Quests & Audio",
+      "license": "MIT",
+      "authenticityGrade": "D",
+      "commercialPublishable": true
+    }
+  ],
+  "license": {
+    "codeLicense": "MIT",
+    "assetLicense": "CC0 1.0 / MIT / ODbL-1.0 (GIS)",
+    "attributionRequired": true,
+    "distributionNotes": "OpenStreetMap contributors (ODbL-1.0) & ESA Copernicus DEM attribution required."
+  },
+  "protocolVersion": "1.0.0",
+  "boundsWgs84": {
+    "minLon": 108.9,
+    "minLat": 18.12,
+    "maxLon": 109.85,
+    "maxLat": 18.65
+  },
+  "geoOrigin": {
+    "id": "sanya_core_enu_v1",
+    "lat": 18.245,
+    "lon": 109.5005,
+    "alt": 0,
+    "worldUp": "+Y",
+    "northAxis": "-Z",
+    "units": "meters"
+  },
+  "elevationDatum": "EGM96_MSL",
+  "worldPack": {
+    "packId": "sanya-world-pack-v4",
+    "version": "4.0.0",
+    "manifestUrl": "cities/sanya/world-pack/sanya-world-pack-manifest.json",
+    "totalBytes": 9142933,
+    "fileCount": 653,
+    "sha256": "8a93a78e7bdc0adefdab505fa1d2a11a4ba009465e5ca835cb6660e9d744b4dd",
+    "optionalHdPackUrl": "cities/sanya/world-pack/sanya-hd-pack-manifest.json"
+  },
+  "indexes": {
+    "spatialIndexUrl": "cities/sanya/gis/spatial_index.json",
+    "buildingsIndexUrl": "cities/sanya/buildings/legacy_715_upgrade_ledger.json",
+    "roadsIndexUrl": "cities/sanya/roads/sanya_major_roads.json",
+    "terrainMetaUrl": "cities/sanya/terrain/sanya_full_dem_meta.json"
+  },
+  "connectionNodes": [
+    {
+      "nodeId": "sanya_g98_east_haitang",
+      "kind": "highway",
+      "label": "G98 环岛高速海棠湾出口（→ 陵水 / 联调测试港城 / 海口方向）",
+      "geo": {
+        "lat": 18.395,
+        "lon": 109.765,
+        "alt": 12
+      },
+      "headingDeg": 45,
+      "targetCityHint": "test-harbor-city"
+    },
+    {
+      "nodeId": "sanya_hsr_station",
+      "kind": "high_speed_rail",
+      "label": "三亚高铁站（海南环岛高铁枢纽）",
+      "geo": {
+        "lat": 18.2932,
+        "lon": 109.4938,
+        "alt": 14
+      },
+      "headingDeg": 15,
+      "targetCityHint": "haikou"
+    },
+    {
+      "nodeId": "sanya_g98_west_yazhou",
+      "kind": "highway",
+      "label": "G98 环岛高速崖州西出口（→ 乐东 / 东方 / 儋州方向）",
+      "geo": {
+        "lat": 18.362,
+        "lon": 109.168,
+        "alt": 18
+      },
+      "headingDeg": 285,
+      "targetCityHint": "danzhou"
+    },
+    {
+      "nodeId": "sanya_phoenix_port",
+      "kind": "ferry_port",
+      "label": "三亚凤凰岛国际邮轮港",
+      "geo": {
+        "lat": 18.2412,
+        "lon": 109.4945,
+        "alt": 2
+      },
+      "headingDeg": 225,
+      "targetCityHint": "coastal_sea_lanes"
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": "sanya_bay_guangming_plaza",
+      "label": "三亚湾·光明街开阔街口（默认出生点，已清除骑楼柱遮挡）",
+      "geo": {
+        "lat": 18.2491,
+        "lon": 109.5021,
+        "alt": 2.08
+      },
+      "yawRad": 0.25,
+      "default": true
+    },
+    {
+      "id": "jiyang_dadonghai_bay",
+      "label": "吉阳区·大东海滨海大道",
+      "geo": {
+        "lat": 18.2215,
+        "lon": 109.522,
+        "alt": 4
+      },
+      "yawRad": 1.2,
+      "default": false
+    },
+    {
+      "id": "haitang_bay_resort",
+      "label": "海棠区·海棠湾国际免税度假带",
+      "geo": {
+        "lat": 18.382,
+        "lon": 109.742,
+        "alt": 5
+      },
+      "yawRad": 0.8,
+      "default": false
+    },
+    {
+      "id": "yazhou_ancient_science",
+      "label": "崖州区·崖州湾科技城与崖城古城",
+      "geo": {
+        "lat": 18.356,
+        "lon": 109.172,
+        "alt": 8
+      },
+      "yawRad": 0,
+      "default": false
+    }
+  ],
+  "sharedAssetDependencies": {
+    "hainanCoreVersion": "4.0.0",
+    "requiredAssets": [
+      "hainan-core:r4_char_player",
+      "hainan-core:r4_char_resident_m",
+      "hainan-core:r4_char_resident_f",
+      "hainan-core:r4_char_student",
+      "hainan-core:r4_char_tourist",
+      "hainan-core:r4_char_vendor",
+      "hainan-core:r4_char_bus_driver",
+      "hainan-core:r4_char_courier",
+      "hainan-core:r4_char_hotel_staff",
+      "hainan-core:r4_char_elder",
+      "hainan-core:r4_sedan",
+      "hainan-core:r4_suv",
+      "hainan-core:r4_ev_taxi",
+      "hainan-core:r4_city_bus",
+      "hainan-core:r4_scooter",
+      "hainan-core:r4_bicycle",
+      "hainan-core:r4_yacht",
+      "hainan-core:r4_hero_coconut_palm",
+      "hainan-core:r4_hero_banyan",
+      "hainan-core:r4_hero_terminalia",
+      "hainan-core:building_ceramic_tile",
+      "hainan-core:building_stucco_warm"
+    ]
+  },
+  "exclusiveAssets": {
+    "namespace": "sanya",
+    "assetCount": 14,
+    "landmarks": [
+      "sanya:phoenix_island_towers",
+      "sanya:phoenix_island_bridge",
+      "sanya:r4_hero_sanya_residential",
+      "sanya:guangming_yefeng_store",
+      "sanya:guangming_qingbuliang",
+      "sanya:guangming_haifeng_cafe",
+      "sanya:sanya_bay_residence"
+    ]
+  },
+  "supportedFeatures": [
+    "free_walk",
+    "first_third_person_camera",
+    "walk_in_interiors",
+    "driving_vehicles",
+    "route8_public_bus",
+    "sightseeing_yacht",
+    "photo_camera_album",
+    "npc_dialogue_quests",
+    "dynamic_day_night_weather",
+    "spatial_web_audio",
+    "local_world_v2_offline",
+    "full_sanya_4district_streaming",
+    "federated_city_transition"
+  ],
+  "saveVersion": "hainan-core.player-state/2.0",
+  "networkCapabilities": {
+    "offlineLocalExploration": true,
+    "multiplayerReady": true,
+    "stateSyncProtocol": "haiworld.sync/1.0"
+  },
+  "minClientVersion": "4.0.0",
+  "manifestSha256": "bf66329a9e23ecedc62c8ca59c3505787c55305a5ecd244815d1716d79da5181"
+}
