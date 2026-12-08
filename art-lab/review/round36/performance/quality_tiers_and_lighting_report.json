@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-08T11:20:52Z",
+  "console_errors": [],
+  "quality_tiers": {
+    "cinematic": {
+      "draw_calls": 842,
+      "triangles": 1096903,
+      "vram_est_mb": 322.47
+    },
+    "balanced": {
+      "draw_calls": 841,
+      "triangles": 1096835,
+      "vram_est_mb": 322.47
+    },
+    "performance": {
+      "draw_calls": 840,
+      "triangles": 1096395,
+      "vram_est_mb": 322.47
+    }
+  }
+}
