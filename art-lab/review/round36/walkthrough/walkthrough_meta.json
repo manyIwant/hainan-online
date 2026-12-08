@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-12-08T11:51:43Z",
+  "video_path": "art-lab/review/round36/walkthrough/r36_uncut_walkthrough.mp4",
+  "duration_sec": 300.0,
+  "unique_webgl_frames_captured": 60,
+  "cadence_sec_per_frame": 5.0,
+  "container_fps": 15.0,
+  "resolution": "960x540",
+  "size_mb": 6.2,
+  "draw_calls_min_sampled": 971,
+  "draw_calls_max_sampled": 1470,
+  "console_errors": [],
+  "honesty_note": "Recorded on cloud VM SwiftShader CPU; 60 genuine uninterrupted sequential WebGL2 frames sampled every 5.0s along one continuous 5m00s path covering core hero storefronts, 2 walk-in interiors, coast promenade, non-showcase legacy core, Jiefang Rd expansion, far-east fringe, broken banyan defect, dusk, night, and post-rain."
+}

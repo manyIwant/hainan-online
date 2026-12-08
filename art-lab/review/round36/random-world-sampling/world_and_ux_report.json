@@ -1,0 +1,547 @@
+{
+  "generated_at_utc": "2026-12-08T11:20:52Z",
+  "total_samples": 24,
+  "non_showcase_samples": 16,
+  "non_showcase_pct": 66.7,
+  "tier_breakdown": {
+    "T1_R35_HERO": 4,
+    "T2_COAST_UPGRADED": 3,
+    "T3_LEGACY_R2_BOX": 13,
+    "T4_SPARSE_EDGE": 4
+  },
+  "draw_calls_min": 43,
+  "draw_calls_median": 399,
+  "draw_calls_max": 1513,
+  "triangles_min": 152585,
+  "triangles_max": 1639584,
+  "samples": [
+    {
+      "id": "S01",
+      "name": "Guangming St Hero Qilou (Yefeng)",
+      "in_showcase_corridor": true,
+      "zone": "core_showcase",
+      "pos": [
+        166.0,
+        2.08,
+        -448.0
+      ],
+      "look": [
+        162.0,
+        4.5,
+        -459.0
+      ],
+      "dist_to_nearest_r35_hero_m": 13.6,
+      "tier": "T1_R35_HERO",
+      "draw_calls": 403,
+      "triangles": 916491,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s01.png"
+    },
+    {
+      "id": "S02",
+      "name": "Guangming St Residence & Bus Lane",
+      "in_showcase_corridor": true,
+      "zone": "core_showcase",
+      "pos": [
+        186.0,
+        2.08,
+        -448.0
+      ],
+      "look": [
+        180.0,
+        4.5,
+        -462.0
+      ],
+      "dist_to_nearest_r35_hero_m": 17.1,
+      "tier": "T1_R35_HERO",
+      "draw_calls": 539,
+      "triangles": 958205,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s02.png"
+    },
+    {
+      "id": "S03",
+      "name": "Guangming St South (Qingbuliang)",
+      "in_showcase_corridor": true,
+      "zone": "core_showcase",
+      "pos": [
+        162.0,
+        2.08,
+        -438.0
+      ],
+      "look": [
+        162.0,
+        4.2,
+        -425.0
+      ],
+      "dist_to_nearest_r35_hero_m": 14.0,
+      "tier": "T1_R35_HERO",
+      "draw_calls": 506,
+      "triangles": 1245093,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s03.png"
+    },
+    {
+      "id": "S04",
+      "name": "Coastal Gateway (Haifeng Cafe)",
+      "in_showcase_corridor": true,
+      "zone": "core_showcase",
+      "pos": [
+        56.0,
+        2.08,
+        -435.0
+      ],
+      "look": [
+        56.0,
+        4.2,
+        -446.0
+      ],
+      "dist_to_nearest_r35_hero_m": 10.0,
+      "tier": "T1_R35_HERO",
+      "draw_calls": 399,
+      "triangles": 818201,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s04.png"
+    },
+    {
+      "id": "S05",
+      "name": "Sanya Bay Palm Promenade",
+      "in_showcase_corridor": true,
+      "zone": "coast_promenade",
+      "pos": [
+        -12.0,
+        2.08,
+        -415.0
+      ],
+      "look": [
+        -30.0,
+        3.8,
+        -390.0
+      ],
+      "dist_to_nearest_r35_hero_m": 74.3,
+      "tier": "T2_COAST_UPGRADED",
+      "draw_calls": 438,
+      "triangles": 807465,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s05.png"
+    },
+    {
+      "id": "S06",
+      "name": "Sightseeing Yacht Pier & Beach",
+      "in_showcase_corridor": true,
+      "zone": "coast_promenade",
+      "pos": [
+        -28.0,
+        2.08,
+        -392.0
+      ],
+      "look": [
+        -85.0,
+        4.5,
+        -355.0
+      ],
+      "dist_to_nearest_r35_hero_m": 99.3,
+      "tier": "T2_COAST_UPGRADED",
+      "draw_calls": 143,
+      "triangles": 690444,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s06.png"
+    },
+    {
+      "id": "S07",
+      "name": "Guangming x Shengli Intersection",
+      "in_showcase_corridor": true,
+      "zone": "core_commercial",
+      "pos": [
+        248.0,
+        2.08,
+        -446.0
+      ],
+      "look": [
+        220.0,
+        5.5,
+        -465.0
+      ],
+      "dist_to_nearest_r35_hero_m": 70.3,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 1318,
+      "triangles": 1247130,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s07.png"
+    },
+    {
+      "id": "S08",
+      "name": "Sanya Bay Rd Mid-Corridor",
+      "in_showcase_corridor": true,
+      "zone": "core_coast_road",
+      "pos": [
+        15.0,
+        2.08,
+        -330.0
+      ],
+      "look": [
+        45.0,
+        6.0,
+        -350.0
+      ],
+      "dist_to_nearest_r35_hero_m": 122.1,
+      "tier": "T2_COAST_UPGRADED",
+      "draw_calls": 1190,
+      "triangles": 1481371,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s08.png"
+    },
+    {
+      "id": "S09",
+      "name": "North Core Backstreet Alley",
+      "in_showcase_corridor": false,
+      "zone": "non_showcase_core",
+      "pos": [
+        120.0,
+        2.08,
+        -485.0
+      ],
+      "look": [
+        145.0,
+        5.5,
+        -492.0
+      ],
+      "dist_to_nearest_r35_hero_m": 48.4,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 641,
+      "triangles": 1017453,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s09.png"
+    },
+    {
+      "id": "S10",
+      "name": "Core Mid-Rise Residential Grid",
+      "in_showcase_corridor": false,
+      "zone": "non_showcase_core",
+      "pos": [
+        210.0,
+        2.08,
+        -355.0
+      ],
+      "look": [
+        185.0,
+        7.0,
+        -340.0
+      ],
+      "dist_to_nearest_r35_hero_m": 84.1,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 308,
+      "triangles": 1221822,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s10.png"
+    },
+    {
+      "id": "S11",
+      "name": "Core South-East High-Rise Block",
+      "in_showcase_corridor": false,
+      "zone": "highrise_zone",
+      "pos": [
+        285.0,
+        2.08,
+        -265.0
+      ],
+      "look": [
+        255.0,
+        12.0,
+        -290.0
+      ],
+      "dist_to_nearest_r35_hero_m": 201.0,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 1418,
+      "triangles": 1545752,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s11.png"
+    },
+    {
+      "id": "S12",
+      "name": "Core North-East Shengli North",
+      "in_showcase_corridor": false,
+      "zone": "non_showcase_core",
+      "pos": [
+        275.0,
+        2.08,
+        -490.0
+      ],
+      "look": [
+        310.0,
+        8.0,
+        -475.0
+      ],
+      "dist_to_nearest_r35_hero_m": 98.5,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 135,
+      "triangles": 653957,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s12.png"
+    },
+    {
+      "id": "S13",
+      "name": "Far-North Sanya Bay Beach Edge",
+      "in_showcase_corridor": false,
+      "zone": "edge_coast",
+      "pos": [
+        -40.0,
+        2.08,
+        -560.0
+      ],
+      "look": [
+        25.0,
+        6.0,
+        -540.0
+      ],
+      "dist_to_nearest_r35_hero_m": 149.8,
+      "tier": "T4_SPARSE_EDGE",
+      "draw_calls": 1237,
+      "triangles": 1490596,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s13.png"
+    },
+    {
+      "id": "S14",
+      "name": "North Expansion Residential",
+      "in_showcase_corridor": false,
+      "zone": "outer_expansion",
+      "pos": [
+        150.0,
+        2.08,
+        -605.0
+      ],
+      "look": [
+        190.0,
+        7.5,
+        -585.0
+      ],
+      "dist_to_nearest_r35_hero_m": 144.2,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 161,
+      "triangles": 887171,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s14.png"
+    },
+    {
+      "id": "S15",
+      "name": "North-East Jiefang Upper Sector",
+      "in_showcase_corridor": false,
+      "zone": "outer_expansion",
+      "pos": [
+        410.0,
+        2.08,
+        -585.0
+      ],
+      "look": [
+        455.0,
+        9.0,
+        -560.0
+      ],
+      "dist_to_nearest_r35_hero_m": 259.9,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 43,
+      "triangles": 152585,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s15.png"
+    },
+    {
+      "id": "S16",
+      "name": "Jiefang Rd Central Commercial",
+      "in_showcase_corridor": false,
+      "zone": "outer_commercial",
+      "pos": [
+        395.0,
+        2.08,
+        -455.0
+      ],
+      "look": [
+        445.0,
+        8.0,
+        -470.0
+      ],
+      "dist_to_nearest_r35_hero_m": 215.2,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 97,
+      "triangles": 197003,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s16.png"
+    },
+    {
+      "id": "S17",
+      "name": "Jiefang Rd Mid-South Arterial",
+      "in_showcase_corridor": false,
+      "zone": "outer_expansion",
+      "pos": [
+        440.0,
+        2.08,
+        -295.0
+      ],
+      "look": [
+        490.0,
+        9.5,
+        -310.0
+      ],
+      "dist_to_nearest_r35_hero_m": 306.5,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 57,
+      "triangles": 200397,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s17.png"
+    },
+    {
+      "id": "S18",
+      "name": "Eastern High-Density Block",
+      "in_showcase_corridor": false,
+      "zone": "outer_highrise",
+      "pos": [
+        565.0,
+        2.08,
+        -460.0
+      ],
+      "look": [
+        615.0,
+        11.0,
+        -440.0
+      ],
+      "dist_to_nearest_r35_hero_m": 385.0,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 57,
+      "triangles": 173721,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s18.png"
+    },
+    {
+      "id": "S19",
+      "name": "Far-East Urban Fringe Edge",
+      "in_showcase_corridor": false,
+      "zone": "city_edge",
+      "pos": [
+        695.0,
+        2.08,
+        -420.0
+      ],
+      "look": [
+        645.0,
+        8.0,
+        -410.0
+      ],
+      "dist_to_nearest_r35_hero_m": 516.9,
+      "tier": "T4_SPARSE_EDGE",
+      "draw_calls": 1513,
+      "triangles": 1639584,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s19.png"
+    },
+    {
+      "id": "S20",
+      "name": "South-Central Coastal Road",
+      "in_showcase_corridor": false,
+      "zone": "outer_coast",
+      "pos": [
+        110.0,
+        2.08,
+        -120.0
+      ],
+      "look": [
+        165.0,
+        7.0,
+        -155.0
+      ],
+      "dist_to_nearest_r35_hero_m": 308.4,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 242,
+      "triangles": 960068,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s20.png"
+    },
+    {
+      "id": "S21",
+      "name": "South-East Residential District",
+      "in_showcase_corridor": false,
+      "zone": "outer_residential",
+      "pos": [
+        345.0,
+        2.08,
+        -95.0
+      ],
+      "look": [
+        395.0,
+        8.5,
+        -125.0
+      ],
+      "dist_to_nearest_r35_hero_m": 376.5,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 45,
+      "triangles": 184701,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s21.png"
+    },
+    {
+      "id": "S22",
+      "name": "Deep South Expansion Quarter",
+      "in_showcase_corridor": false,
+      "zone": "outer_residential",
+      "pos": [
+        240.0,
+        2.08,
+        75.0
+      ],
+      "look": [
+        285.0,
+        8.0,
+        40.0
+      ],
+      "dist_to_nearest_r35_hero_m": 505.1,
+      "tier": "T3_LEGACY_R2_BOX",
+      "draw_calls": 110,
+      "triangles": 793822,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s22.png"
+    },
+    {
+      "id": "S23",
+      "name": "South-East Corner Fringe",
+      "in_showcase_corridor": false,
+      "zone": "city_edge",
+      "pos": [
+        560.0,
+        2.08,
+        60.0
+      ],
+      "look": [
+        510.0,
+        9.0,
+        20.0
+      ],
+      "dist_to_nearest_r35_hero_m": 626.6,
+      "tier": "T4_SPARSE_EDGE",
+      "draw_calls": 1486,
+      "triangles": 1275472,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s23.png"
+    },
+    {
+      "id": "S24",
+      "name": "Far-South Waterfront Edge",
+      "in_showcase_corridor": false,
+      "zone": "city_edge",
+      "pos": [
+        45.0,
+        2.08,
+        145.0
+      ],
+      "look": [
+        110.0,
+        6.0,
+        115.0
+      ],
+      "dist_to_nearest_r35_hero_m": 580.9,
+      "tier": "T4_SPARSE_EDGE",
+      "draw_calls": 152,
+      "triangles": 586552,
+      "vram_est_mb": 322.47,
+      "screenshot": "art-lab/review/round36/random-world-sampling/sample_s24.png"
+    }
+  ]
+}

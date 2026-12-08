@@ -1,0 +1,231 @@
+{
+  "generated_at_utc": "2026-12-08T10:49:34Z",
+  "manifest_declared_mb": 10.01,
+  "manifest_declared_files": 149,
+  "true_cold_first_load_from_har": {
+    "boot_sec": 5.87,
+    "total_http_requests": 12,
+    "unique_urls": 12,
+    "duplicate_request_count": 0,
+    "total_bytes_including_duplicates": 940299,
+    "total_mb_including_duplicates": 0.9,
+    "unique_payload_bytes": 940299,
+    "unique_payload_mb": 0.9,
+    "duplicate_overhead_mb": 0.0,
+    "breakdown_by_category_kb": {
+      "html": 16.0,
+      "js_app": 792.6,
+      "meshopt_draco_decoder": 70.6,
+      "service_worker": 3.1,
+      "world_pack_manifest": 36.0
+    },
+    "counts_by_category": {
+      "html": 1,
+      "js_app": 8,
+      "meshopt_draco_decoder": 1,
+      "service_worker": 1,
+      "world_pack_manifest": 1
+    },
+    "console_errors": []
+  },
+  "browser_memory_and_storage": {
+    "storageEstimate": {
+      "quota": 10759673969,
+      "usage": 22255729,
+      "usageDetails": {
+        "caches": 22166549,
+        "indexedDB": 86016,
+        "serviceWorkerRegistrations": 3164
+      }
+    },
+    "jsHeap": {
+      "usedJSHeapMB": 77.63,
+      "totalJSHeapMB": 159.26
+    },
+    "webglVramMB": null,
+    "geometries": null,
+    "textures": null,
+    "cacheCounts": {
+      "hainan-app-shell-v35": 165,
+      "hainan-local-world-r35.1-f16b53de461b": 151
+    }
+  },
+  "caches_after_warm_reload": {
+    "hainan-app-shell-v35": 174,
+    "hainan-local-world-r35.1-f16b53de461b": 151
+  },
+  "online_exploration_extra_requests": {
+    "count": 0,
+    "urls": []
+  },
+  "stage_results": {
+    "1_cold_download_success": true,
+    "2_local_cache_hit_on_reload": {
+      "passed": true,
+      "warm_boot_sec": 3.09,
+      "from_cache": 149,
+      "total_files": 149
+    },
+    "3A_zero_reload_immediate_offline_new_tab": {
+      "passed": false,
+      "failed_requests_count": 9,
+      "failed_urls_sample": [
+        "http://127.0.0.1:5214/assets/living-d2gxaAI3.js",
+        "http://127.0.0.1:5214/assets/modulepreload-polyfill-B5Qt9EMX.js",
+        "http://127.0.0.1:5214/assets/three.module-DNlEx_ns.js",
+        "http://127.0.0.1:5214/assets/perf-BOuk0dvW.js",
+        "http://127.0.0.1:5214/assets/CSM-B2rp0nBf.js",
+        "http://127.0.0.1:5214/assets/standardLight-DTYd7Ex5.js",
+        "http://127.0.0.1:5214/assets/meshopt_decoder.module-Dw-dY_M1.js",
+        "http://127.0.0.1:5214/assets/chunkManager-C3lNrDDJ.js",
+        "http://127.0.0.1:5214/assets/substanceLighting-BjBcIivl.js"
+      ],
+      "error": "Page.wait_for_function: Timeout 30000ms exceeded."
+    },
+    "3B_post_reload_offline_new_tab_open": {
+      "passed": true,
+      "offline_boot_sec": 2.75,
+      "navigator_onLine": false,
+      "failed_requests": [],
+      "console_errors": []
+    },
+    "4_offline_full_gameplay_verified": {
+      "passed": true,
+      "inside": "yefeng_convenience",
+      "busOk": true,
+      "busState": "bus",
+      "saved": {
+        "version": 1,
+        "savedAtIso": "2026-12-08T10:48:12.469Z",
+        "dayNumber": 1,
+        "hour": 9.517,
+        "weather": "noon",
+        "playerPos": [
+          410,
+          2.08,
+          -460
+        ],
+        "playerYaw": 0,
+        "activeInteriorId": null,
+        "money": 260,
+        "energy": 92,
+        "mood": 100,
+        "xp": 120,
+        "inventory": [
+          {
+            "id": "camera_body",
+            "name": "便携微单相机",
+            "count": 1,
+            "category": "supply"
+          },
+          {
+            "id": "island_card",
+            "name": "三亚公交一卡通",
+            "count": 1,
+            "category": "supply"
+          }
+        ],
+        "discoveredPois": [
+          "poi_residence",
+          "poi_guangming_banyan",
+          "poi_yefeng_store",
+          "poi_jiefang_expansion"
+        ],
+        "codexEntries": [
+          "poi_residence",
+          "poi_guangming_banyan",
+          "poi_yefeng_store",
+          "poi_jiefang_expansion"
+        ],
+        "photos": [],
+        "quests": [
+          {
+            "id": "quest_photo_phoenix",
+            "status": "active",
+            "stepsDone": [
+              false,
+              false
+            ]
+          },
+          {
+            "id": "quest_delivery_qingbuliang",
+            "status": "active",
+            "stepsDone": [
+              false,
+              false
+            ]
+          },
+          {
+            "id": "quest_tour_guide",
+            "status": "available",
+            "stepsDone": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "quest_ecology_survey",
+            "status": "active",
+            "stepsDone": [
+              false,
+              true
+            ]
+          }
+        ],
+        "npcMetCount": {},
+        "restCount": 0,
+        "playTimeSec": 1,
+        "travelLog": [
+          {
+            "day": 1,
+            "hour": 9.52,
+            "text": "发现三亚地标「解放路骑楼老城（~1.1km² 扩张区）」并收录至城市图鉴。"
+          },
+          {
+            "day": 1,
+            "hour": 9.5,
+            "text": "委托推进「热带滨海植物群落田野记录」：已完成「乘坐 8 路滨海公交或三亚湾观光游艇观察城市海岸带」"
+          },
+          {
+            "day": 1,
+            "hour": 9.5,
+            "text": "发现三亚地标「椰风便利店（G4可进室内）」并收录至城市图鉴。"
+          },
+          {
+            "day": 1,
+            "hour": 9.5,
+            "text": "已恢复第 1 天 09:30 的存档进度。"
+          },
+          {
+            "day": 1,
+            "hour": 9.5,
+            "text": "发现三亚地标「光明街大叶榕与骑楼长廊」并收录至城市图鉴。"
+          },
+          {
+            "day": 1,
+            "hour": 9.5,
+            "text": "发现三亚地标「三亚湾海景公寓（住所）」并收录至城市图鉴。"
+          },
+          {
+            "day": 1,
+            "hour": 8.5,
+            "text": "清晨抵达三亚湾海景公寓，开启「活着的海南」自由探索之旅。"
+          }
+        ],
+        "settings": {
+          "quality": "standard",
+          "trafficDensity": 0.85,
+          "npcDensity": 0.85,
+          "audioVolume": 0.55,
+          "audioMuted": false,
+          "timeScale": 1,
+          "showHud": false
+        }
+      }
+    },
+    "5_online_recovery_success": true
+  },
+  "remote_backend_status": "NONE_DEPLOYED — 100% client-side static Vite app + localStorage/IndexedDB/CacheStorage; zero WorkBuddy or remote API server connected.",
+  "har_file": "art-lab/review/round36/local-world/cold_load.har"
+}
