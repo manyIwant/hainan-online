@@ -6,12 +6,21 @@ import type { TerrainSystem } from "../../city/terrain";
 import type { BusLiveStatus, BusStopDef, VehicleKind } from "../core/types";
 import type { LaneGraph, LaneSpline } from "./laneGraph";
 import type { GameEventBus } from "../core/eventBus";
+import { createContactShadowMesh } from "../rendering/substanceLighting";
+
+interface VehicleWheelRig {
+  frontWheels: THREE.Object3D[];
+  rearWheels: THREE.Object3D[];
+  radius: number;
+  spinAngle: number;
+}
 
 export interface DrivableVehicle {
   id: string;
   kind: Exclude<VehicleKind, "bus" | "yacht">;
   label: string;
   mesh: THREE.Group;
+  wheels: VehicleWheelRig;
   pos: THREE.Vector3;
   yaw: number;
   speed: number;
@@ -24,8 +33,9 @@ export interface DrivableVehicle {
 }
 
 interface AiCar {
-  kind: "sedan" | "suv" | "scooter";
+  kind: "sedan" | "suv" | "ev_taxi" | "scooter";
   mesh: THREE.Group;
+  wheels: VehicleWheelRig;
   lane: LaneSpline;
   s: number;
   speed: number;
@@ -64,6 +74,29 @@ export interface VehicleAndTrafficSystem {
   dispose: () => void;
 }
 
+function extractWheelRig(root: THREE.Group, radius: number): VehicleWheelRig {
+  const frontWheels: THREE.Object3D[] = [];
+  const rearWheels: THREE.Object3D[] = [];
+  root.traverse((o) => {
+    if (o.name === "Wheel_FL" || o.name === "Wheel_FR") frontWheels.push(o);
+    else if (o.name === "Wheel_RL" || o.name === "Wheel_RR") rearWheels.push(o);
+  });
+  return { frontWheels, rearWheels, radius, spinAngle: 0 };
+}
+
+function spinWheels(rig: VehicleWheelRig, speedMps: number, dtSec: number, steerRad = 0): void {
+  if (rig.frontWheels.length === 0 && rig.rearWheels.length === 0) return;
+  rig.spinAngle += (speedMps * dtSec) / Math.max(0.18, rig.radius);
+  for (const w of rig.frontWheels) {
+    w.rotation.order = "YXZ";
+    w.rotation.y = steerRad;
+    w.rotation.x = -rig.spinAngle;
+  }
+  for (const w of rig.rearWheels) {
+    w.rotation.x = -rig.spinAngle;
+  }
+}
+
 export async function createVehicleAndTrafficSystem(
   laneGraph: LaneGraph,
   busStops: BusStopDef[],
@@ -72,7 +105,7 @@ export async function createVehicleAndTrafficSystem(
   csmSetup: (m: THREE.Material) => void
 ): Promise<VehicleAndTrafficSystem> {
   const group = new THREE.Group();
-  group.name = "R3_VehiclesAndTraffic";
+  group.name = "R35_VehiclesAndTraffic";
   const loader = new GLTFLoader();
   loader.setMeshoptDecoder(MeshoptDecoder);
 
@@ -87,32 +120,38 @@ export async function createVehicleAndTrafficSystem(
       const m = o as THREE.Mesh;
       m.castShadow = true;
       m.receiveShadow = true;
-      const orig = Array.isArray(m.material) ? m.material[0] : m.material;
-      if (orig instanceof THREE.MeshStandardMaterial) {
+      const processMat = (orig: THREE.Material): THREE.Material => {
+        if (!(orig instanceof THREE.MeshStandardMaterial)) return orig;
         const cloned = orig.clone();
         const nm = cloned.name || m.name || "";
-        if (paintHex && /SedanPaint|SuvPaint|ScooterPaint|BikeFrame/i.test(nm)) {
+        if (paintHex && /Body_Paint|SedanPaint|SuvPaint|ScooterPaint|BikeFrame/i.test(nm)) {
           cloned.color.set(paintHex);
+          cloned.roughness = 0.22;
+          cloned.metalness = 0.42;
         }
         if (/Headlight/i.test(nm)) {
           cloned.emissive.set("#fff0cc");
-          cloned.emissiveIntensity = 0.0;
-          nightEmissiveMats.push({ mat: cloned, intensity: 2.2 });
+          cloned.emissiveIntensity = 0.12;
+          nightEmissiveMats.push({ mat: cloned, intensity: 2.6 });
         } else if (/Taillight/i.test(nm)) {
           cloned.emissive.set("#ff2418");
-          cloned.emissiveIntensity = 0.0;
-          nightEmissiveMats.push({ mat: cloned, intensity: 1.8 });
-        } else if (/LedBoard/i.test(nm)) {
-          cloned.emissive.set("#ffaa22");
-          cloned.emissiveIntensity = 1.4;
-        } else if (/Windshield/i.test(nm)) {
-          cloned.color.set("#0d1a24");
-          cloned.roughness = 0.08;
-          cloned.metalness = 0.55;
+          cloned.emissiveIntensity = 0.12;
+          nightEmissiveMats.push({ mat: cloned, intensity: 2.2 });
+        } else if (/Taxi_RoofSign|Taxi_Sign|LedBoard/i.test(nm)) {
+          cloned.emissive.set("#ffd45a");
+          cloned.emissiveIntensity = 1.25;
+        } else if (/Glass_Cabin|Windshield/i.test(nm)) {
+          cloned.color.set("#162834");
+          cloned.roughness = 0.06;
+          cloned.metalness = 0.35;
+          cloned.transparent = true;
+          cloned.opacity = 0.48;
+          cloned.depthWrite = false;
         }
         csmSetup(cloned);
-        m.material = cloned;
-      }
+        return cloned;
+      };
+      m.material = Array.isArray(m.material) ? m.material.map(processMat) : processMat(m.material);
     });
     // Blender +Y forward -> glTF -Z forward; rotate Y by PI so vehicle nose points along +Z local forward!
     inner.rotation.y = Math.PI;
@@ -120,34 +159,48 @@ export async function createVehicleAndTrafficSystem(
     return root;
   }
 
-  const [sedanBase, suvBase, scooterBase, bikeBase, busBase, yachtBase] = await Promise.all([
-    loadVehicleTemplate("/art-lab/round2/assets/glb/urban/r2_sedan.glb"),
-    loadVehicleTemplate("/art-lab/round3/assets/glb/r3_suv.glb"),
-    loadVehicleTemplate("/art-lab/round2/assets/glb/urban/r2_scooter.glb"),
-    loadVehicleTemplate("/art-lab/round3/assets/glb/r3_bicycle.glb"),
-    loadVehicleTemplate("/art-lab/round3/assets/glb/r3_city_bus.glb"),
-    loadVehicleTemplate("/art-lab/round3/assets/glb/r3_yacht.glb"),
+  const [sedanBase, suvBase, taxiBase, scooterBase, bikeBase, busBase, yachtBase] = await Promise.all([
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_sedan.glb"),
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_suv.glb"),
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_ev_taxi.glb"),
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_scooter.glb"),
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_bicycle.glb"),
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_city_bus.glb"),
+    loadVehicleTemplate("/world-pack/runtime-assets/glb/lod0/r35_yacht.glb"),
   ]);
 
-  const cloneWithPaint = (base: THREE.Group, paintHex: string): THREE.Group => {
+  const cloneWithPaint = (
+    base: THREE.Group,
+    paintHex?: string,
+    shadowSize?: [number, number]
+  ): THREE.Group => {
     const g = base.clone(true);
-    g.traverse((o) => {
-      if ((o as THREE.Mesh).isMesh) {
-        const mesh = o as THREE.Mesh;
-        if (mesh.material instanceof THREE.MeshStandardMaterial) {
-          const nm = mesh.material.name || "";
-          if (/SedanPaint|SuvPaint|ScooterPaint|BikeFrame/i.test(nm)) {
-            const c = mesh.material.clone();
-            c.color.set(paintHex);
-            mesh.material = c;
-          }
+    if (paintHex) {
+      g.traverse((o) => {
+        if ((o as THREE.Mesh).isMesh) {
+          const mesh = o as THREE.Mesh;
+          const recolor = (mat: THREE.Material): THREE.Material => {
+            if (mat instanceof THREE.MeshStandardMaterial) {
+              const nm = mat.name || "";
+              if (/Body_Paint|SedanPaint|SuvPaint|ScooterPaint|BikeFrame/i.test(nm)) {
+                const c = mat.clone();
+                c.color.set(paintHex);
+                return c;
+              }
+            }
+            return mat;
+          };
+          mesh.material = Array.isArray(mesh.material) ? mesh.material.map(recolor) : recolor(mesh.material);
         }
-      }
-    });
+      });
+    }
+    if (shadowSize) {
+      g.add(createContactShadowMesh(shadowSize[0], shadowSize[1], 0.66, 0.03));
+    }
     return g;
   };
 
-  // 1. Four Player-Drivable Vehicles placed cleanly at iconic locations!
+  // 1. Four Player-Drivable Sculpted Blender Vehicles placed cleanly at iconic locations!
   const playerVehicles: DrivableVehicle[] = [];
   const pSpecs: Array<{
     id: string;
@@ -155,6 +208,8 @@ export async function createVehicleAndTrafficSystem(
     label: string;
     base: THREE.Group;
     paint: string;
+    shadow: [number, number];
+    wheelRadius: number;
     pos: [number, number, number];
     yaw: number;
     maxSpeed: number;
@@ -167,7 +222,9 @@ export async function createVehicleAndTrafficSystem(
       label: "珍珠白滨海轿车",
       base: sedanBase,
       paint: "#edf0f4",
-      pos: [188.5, 2.11, -451.5],
+      shadow: [2.25, 4.95],
+      wheelRadius: 0.34,
+      pos: [188.5, 2.08, -449.8],
       yaw: -Math.PI * 0.45,
       maxSpeed: 16.5,
       accel: 8.5,
@@ -179,7 +236,9 @@ export async function createVehicleAndTrafficSystem(
       label: "海蓝城市 SUV",
       base: suvBase,
       paint: "#2d5f7e",
-      pos: [143.0, 2.11, -444.5],
+      shadow: [2.35, 5.05],
+      wheelRadius: 0.38,
+      pos: [143.0, 2.08, -444.5],
       yaw: -Math.PI * 0.45,
       maxSpeed: 15.0,
       accel: 7.4,
@@ -191,7 +250,9 @@ export async function createVehicleAndTrafficSystem(
       label: "三亚街区电动踏板车",
       base: scooterBase,
       paint: "#22a085",
-      pos: [154.5, 2.11, -455.2],
+      shadow: [1.05, 2.15],
+      wheelRadius: 0.24,
+      pos: [154.5, 2.08, -455.2],
       yaw: -Math.PI * 0.45,
       maxSpeed: 11.2,
       accel: 7.8,
@@ -203,7 +264,9 @@ export async function createVehicleAndTrafficSystem(
       label: "椰梦长廊观海自行车",
       base: bikeBase,
       paint: "#e87838",
-      pos: [18.0, 2.08, -422.0],
+      shadow: [0.85, 1.95],
+      wheelRadius: 0.33,
+      pos: [18.0, 2.06, -422.0],
       yaw: -0.25,
       maxSpeed: 7.2,
       accel: 4.8,
@@ -212,7 +275,7 @@ export async function createVehicleAndTrafficSystem(
   ];
 
   for (const sp of pSpecs) {
-    const mesh = cloneWithPaint(sp.base, sp.paint);
+    const mesh = cloneWithPaint(sp.base, sp.paint, sp.shadow);
     mesh.position.set(sp.pos[0], sp.pos[1], sp.pos[2]);
     mesh.rotation.y = sp.yaw;
     group.add(mesh);
@@ -221,6 +284,7 @@ export async function createVehicleAndTrafficSystem(
       kind: sp.kind,
       label: sp.label,
       mesh,
+      wheels: extractWheelRig(mesh, sp.wheelRadius),
       pos: new THREE.Vector3(...sp.pos),
       yaw: sp.yaw,
       speed: 0,
@@ -233,15 +297,19 @@ export async function createVehicleAndTrafficSystem(
     });
   }
 
-  // 2. Autonomous Traffic AI (18 mixed sedans, SUVs, scooters across all GIS lanes!)
+  // 2. Autonomous Traffic AI (18 mixed sedans, SUVs, Sanya EV Taxis, & scooters across all GIS lanes!)
   const aiCars: AiCar[] = [];
   const fleetColors = ["#e8ebf0", "#3a4654", "#8f2c2a", "#3d6b85", "#c8b99c", "#2d6e58", "#d67a2e"];
   const totalAi = 18;
   for (let i = 0; i < totalAi; i++) {
     const lane = laneGraph.lanes[i % laneGraph.lanes.length];
-    const kind: AiCar["kind"] = i % 5 === 0 ? "scooter" : i % 3 === 0 ? "suv" : "sedan";
-    const base = kind === "suv" ? suvBase : kind === "scooter" ? scooterBase : sedanBase;
-    const mesh = cloneWithPaint(base, fleetColors[i % fleetColors.length]);
+    const kind: AiCar["kind"] =
+      i % 5 === 0 ? "scooter" : i % 4 === 1 ? "ev_taxi" : i % 3 === 0 ? "suv" : "sedan";
+    const base =
+      kind === "suv" ? suvBase : kind === "ev_taxi" ? taxiBase : kind === "scooter" ? scooterBase : sedanBase;
+    const shadow: [number, number] = kind === "scooter" ? [1.0, 2.0] : kind === "suv" ? [2.35, 5.0] : [2.2, 4.85];
+    const wheelR = kind === "scooter" ? 0.24 : kind === "suv" ? 0.38 : 0.34;
+    const mesh = cloneWithPaint(base, kind === "ev_taxi" ? undefined : fleetColors[i % fleetColors.length], shadow);
     const s = ((i * 53 + 17) % Math.max(20, Math.floor(lane.totalLen)));
     const sp = laneGraph.sampleSpline(lane, s);
     mesh.position.copy(sp.pos);
@@ -250,6 +318,7 @@ export async function createVehicleAndTrafficSystem(
     aiCars.push({
       kind,
       mesh,
+      wheels: extractWheelRig(mesh, wheelR),
       lane,
       s,
       speed: lane.speedLimitMps * (0.72 + (i % 4) * 0.08),
@@ -259,8 +328,9 @@ export async function createVehicleAndTrafficSystem(
     });
   }
 
-  // 3. Autonomous & Rideable Route 8 Coastal Bus (with glowing LED Chinese route signboards!)
-  const busMesh = busBase.clone(true);
+  // 3. Autonomous & Rideable Route 8 Coastal Bus (sculpted Blender bus w/ 18-seat walk-through cabin + LED boards!)
+  const busMesh = cloneWithPaint(busBase, undefined, [3.15, 11.4]);
+  const busWheels = extractWheelRig(busMesh, 0.50);
   {
     const bc = document.createElement("canvas");
     bc.width = 512;
@@ -529,13 +599,15 @@ export async function createVehicleAndTrafficSystem(
           v.pos.y = Math.max(2.10, terrain.sampleGroundHeight(nx, nz) + 0.08);
         }
 
-        // Subtle physical suspension pitch (accel/brake) & roll (cornering)
+        // Subtle physical suspension pitch (accel/brake) & roll (cornering) + live spinning/steering wheels!
         const targetPitch = -throttle * 0.028 * (v.kind === "bicycle" ? 0.3 : 1.0);
         const targetRoll = -steer * speedFactor * (v.kind === "scooter" || v.kind === "bicycle" ? 0.16 : 0.032);
+        v.steerAngle = THREE.MathUtils.lerp(v.steerAngle, steer * 0.38, Math.min(1, dtSec * 10));
         v.pitchTilt = THREE.MathUtils.lerp(v.pitchTilt, targetPitch, Math.min(1, dtSec * 8));
         v.rollTilt = THREE.MathUtils.lerp(v.rollTilt, targetRoll, Math.min(1, dtSec * 8));
         v.mesh.position.copy(v.pos);
         v.mesh.rotation.set(v.pitchTilt, v.yaw, v.rollTilt);
+        spinWheels(v.wheels, v.speed, dtSec, v.steerAngle);
       }
 
       // 4. Autonomous Traffic AI (density varies by hour: calm night 45%, peak daytime 100%, rain slows 22%)
@@ -582,13 +654,14 @@ export async function createVehicleAndTrafficSystem(
         }
         const nextSp = laneGraph.sampleSpline(car.lane, car.s);
         car.pos.copy(nextSp.pos);
-        car.pos.y = Math.max(2.11, terrain.sampleGroundHeight(car.pos.x, car.pos.z) + 0.08);
+        car.pos.y = Math.max(2.08, terrain.sampleGroundHeight(car.pos.x, car.pos.z) + 0.04);
         car.yaw = nextSp.yaw;
         car.mesh.position.copy(car.pos);
         car.mesh.rotation.y = car.yaw;
+        spinWheels(car.wheels, car.speed, dtSec, 0);
       }
 
-      // 5. Autonomous Route 8 Coastal Bus (real stops + dwell + arrival events)
+      // 5. Autonomous Route 8 Coastal Bus (real stops + dwell + arrival events + spinning wheels)
       if (busDwell > 0) {
         busDwell = Math.max(0, busDwell - dtSec);
         busSpeed = THREE.MathUtils.lerp(busSpeed, 0, Math.min(1, dtSec * 5));
@@ -618,10 +691,11 @@ export async function createVehicleAndTrafficSystem(
       }
       const bSample = laneGraph.sampleSpline(laneGraph.busLoop, busS);
       busPos.copy(bSample.pos);
-      busPos.y = Math.max(2.11, terrain.sampleGroundHeight(busPos.x, busPos.z) + 0.08);
+      busPos.y = Math.max(2.08, terrain.sampleGroundHeight(busPos.x, busPos.z) + 0.04);
       busYaw = bSample.yaw;
       busMesh.position.copy(busPos);
       busMesh.rotation.y = busYaw;
+      spinWheels(busWheels, busSpeed, dtSec, 0);
 
       // 6. Sightseeing Coastal Yacht (gentle bob at pier, or smooth scenic bay cruise!)
       const bob = Math.sin(performance.now() * 0.002) * 0.08;

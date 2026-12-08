@@ -1,0 +1,938 @@
+{
+  "schema": "hainan.local_world_pack.v1",
+  "pack_version": "r35.1-f16b53de461b",
+  "generated_at_utc": "2026-12-08T07:15:06Z",
+  "total_files": 149,
+  "total_bytes": 10492853,
+  "total_mb": 10.01,
+  "texture_webp_migration": {
+    "legacy_jpg_mb": 17.15,
+    "packed_webp_mb": 5.41,
+    "saved_mb": 11.75,
+    "map": {
+      "/assets/textures/asphalt_road/albedo.jpg": "/world-pack/runtime-assets/textures/asphalt_road/albedo.webp",
+      "/assets/textures/asphalt_road/normal.jpg": "/world-pack/runtime-assets/textures/asphalt_road/normal.webp",
+      "/assets/textures/asphalt_road/roughness.jpg": "/world-pack/runtime-assets/textures/asphalt_road/roughness.webp",
+      "/assets/textures/boardwalk_wood/albedo.jpg": "/world-pack/runtime-assets/textures/boardwalk_wood/albedo.webp",
+      "/assets/textures/boardwalk_wood/normal.jpg": "/world-pack/runtime-assets/textures/boardwalk_wood/normal.webp",
+      "/assets/textures/boardwalk_wood/roughness.jpg": "/world-pack/runtime-assets/textures/boardwalk_wood/roughness.webp",
+      "/assets/textures/coastal_rock/albedo.jpg": "/world-pack/runtime-assets/textures/coastal_rock/albedo.webp",
+      "/assets/textures/coastal_rock/normal.jpg": "/world-pack/runtime-assets/textures/coastal_rock/normal.webp",
+      "/assets/textures/coastal_rock/roughness.jpg": "/world-pack/runtime-assets/textures/coastal_rock/roughness.webp",
+      "/assets/textures/coastal_sand/albedo.jpg": "/world-pack/runtime-assets/textures/coastal_sand/albedo.webp",
+      "/assets/textures/coastal_sand/normal.jpg": "/world-pack/runtime-assets/textures/coastal_sand/normal.webp",
+      "/assets/textures/coastal_sand/roughness.jpg": "/world-pack/runtime-assets/textures/coastal_sand/roughness.webp",
+      "/assets/textures/oldtown_tile/albedo.jpg": "/world-pack/runtime-assets/textures/oldtown_tile/albedo.webp",
+      "/assets/textures/oldtown_tile/normal.jpg": "/world-pack/runtime-assets/textures/oldtown_tile/normal.webp",
+      "/assets/textures/oldtown_tile/roughness.jpg": "/world-pack/runtime-assets/textures/oldtown_tile/roughness.webp",
+      "/assets/textures/palm_bark/albedo.jpg": "/world-pack/runtime-assets/textures/palm_bark/albedo.webp",
+      "/assets/textures/palm_bark/normal.jpg": "/world-pack/runtime-assets/textures/palm_bark/normal.webp",
+      "/assets/textures/palm_bark/roughness.jpg": "/world-pack/runtime-assets/textures/palm_bark/roughness.webp",
+      "/assets/textures/tropical_grass/albedo.jpg": "/world-pack/runtime-assets/textures/tropical_grass/albedo.webp",
+      "/assets/textures/tropical_grass/normal.jpg": "/world-pack/runtime-assets/textures/tropical_grass/normal.webp",
+      "/assets/textures/tropical_grass/roughness.jpg": "/world-pack/runtime-assets/textures/tropical_grass/roughness.webp",
+      "/assets/textures/tropical_plaster/albedo.jpg": "/world-pack/runtime-assets/textures/tropical_plaster/albedo.webp",
+      "/assets/textures/tropical_plaster/normal.jpg": "/world-pack/runtime-assets/textures/tropical_plaster/normal.webp",
+      "/assets/textures/tropical_plaster/roughness.jpg": "/world-pack/runtime-assets/textures/tropical_plaster/roughness.webp",
+      "/assets/textures/weathered_concrete/albedo.jpg": "/world-pack/runtime-assets/textures/weathered_concrete/albedo.webp",
+      "/assets/textures/weathered_concrete/normal.jpg": "/world-pack/runtime-assets/textures/weathered_concrete/normal.webp",
+      "/assets/textures/weathered_concrete/roughness.jpg": "/world-pack/runtime-assets/textures/weathered_concrete/roughness.webp"
+    }
+  },
+  "files": [
+    {
+      "url": "/art-lab/round2/data/city_manifest.json",
+      "group": "gis_data",
+      "bytes": 82938,
+      "sha256": "5c2b820f5b296302badbc483d3af4d7f6990d9a17f10deb7b758ebe43e5b2acc"
+    },
+    {
+      "url": "/art-lab/round2/data/terrain_and_sdf.json",
+      "group": "gis_data",
+      "bytes": 198075,
+      "sha256": "16b0a968ff935ff2675b1329eafc4a7cc11b8fa1f7ef2bed424e1064ca11fef3"
+    },
+    {
+      "url": "/art-lab/round3/data/sanya_expansion_chunks.json",
+      "group": "gis_data",
+      "bytes": 113510,
+      "sha256": "b01f8c2595f6eca6f34babc10d6b55d099bf5a4c7713ed193f83f3f106cad170"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_0_0.json",
+      "group": "gis_chunks",
+      "bytes": 1675,
+      "sha256": "2e520471afbdf8e80987a57e7303dfbbc57be7d13b97f05a99d420b93d23502a"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_0_1.json",
+      "group": "gis_chunks",
+      "bytes": 4743,
+      "sha256": "65e023f05f360b02a852cefb54c93e1b2fd72a18203517aa3c8346f3d654da05"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_1_0.json",
+      "group": "gis_chunks",
+      "bytes": 10570,
+      "sha256": "ebd88e5a6956f8720c56579b17ea62d1b37de3247c38bef8332e59803078e5da"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_1_1.json",
+      "group": "gis_chunks",
+      "bytes": 7921,
+      "sha256": "6bddaded49bd028ebcac785dbd9ab10b1e5f84f8a2a830e19ae1db7747b016cd"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_0_0.json",
+      "group": "gis_chunks",
+      "bytes": 16377,
+      "sha256": "6013337bf8cae0d39808f2a23e9d321e2138577970a4c5b208b1548cbe0497e3"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_0_1.json",
+      "group": "gis_chunks",
+      "bytes": 6336,
+      "sha256": "6c0fd7a5da9a7e528164cba4214a1f42de3478a42ad11fcacfff9218cb66710a"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_1_0.json",
+      "group": "gis_chunks",
+      "bytes": 242482,
+      "sha256": "6d87b3ada026b65fbfdcda35c39154b4f0f191b970e0b9abad7492f546ccd1d1"
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_1_1.json",
+      "group": "gis_chunks",
+      "bytes": 88004,
+      "sha256": "46b7d2363ec855c8625faadb1d4d493d79347c02017c48cf7a9fffb23674c1d4"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_courier.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 91008,
+      "sha256": "0d7a3f51b5f5579a047ee61efa4d23c57e936ef61002e1db4247b92846f41c78"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_courier.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 77276,
+      "sha256": "668f8c85fed6d2c58245704c2a59cd32a40cf354e9bea9549ce3c47c278d3330"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_elder.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 76044,
+      "sha256": "1564045fc57a62a750af3e0e5bb4146c88df4f3724693a0af8afdc0ed4117194"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_elder.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 63232,
+      "sha256": "af66f01af60b012391fb30fe7e20ece9fe8252210b2005f4a5a0596b56af41a3"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_player.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 83364,
+      "sha256": "79ddb725c188ad4884c4fb605607ff5c59a5fb2b78eef866f1ed7504e23c7e71"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_player.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 70160,
+      "sha256": "852d4e0f136adcbe5d65bac3f21a8ad8fdb848c6ae28883f7d70cb38532241a6"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_resident_f.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 76192,
+      "sha256": "b3eec429ded57b88f9a79cef295fb1a49dd61473391559166b5d06f941bf3220"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_resident_f.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 62452,
+      "sha256": "721fc56f518c66b164609fed37db67588f52e0254bc747cf872a41f059c08790"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_resident_m.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 84008,
+      "sha256": "3256fc578f8483521852929e25f6e187a58c4e6189de6597e031b572dd231707"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_resident_m.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 70988,
+      "sha256": "33d5c238fa768c3f38161c3c3218f08dc1bc48a6361d1af59e195eef328cf280"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_tourist.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 92240,
+      "sha256": "615525ad0de670425f326e6d202e32ea57c9b700da6e5a230d19afb8d1dc3d2e"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_tourist.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 76324,
+      "sha256": "f76104835af3cb297706cb572ed1f6e062066c1f015c7a2c042195630d2829d5"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_vendor.glb",
+      "group": "r35_characters_lod0",
+      "bytes": 85480,
+      "sha256": "119d33f3626f05eba9c10845e4300e00d5644a148a3c3454562b46c9c0001393"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_vendor.glb",
+      "group": "r35_characters_lod1",
+      "bytes": 71716,
+      "sha256": "ce34d1de803b7525ab0d18520f6821f5218acd45b6d3afad540f248d66ca7642"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_bicycle.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 24324,
+      "sha256": "7f5a9e309f721c69ff5395f369018e37a18f202213f432386c3d7712534afc93"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_bicycle.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 22160,
+      "sha256": "a91bfe80169760e7a3bef334047911549e67645f7ea352c0fb309c85fe088a9f"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_city_bus.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 91960,
+      "sha256": "f95a8086cc2a0cfa1cbc5445cb180fb9179ddeb018a96add2c1d25a5f854a995"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_city_bus.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 60876,
+      "sha256": "77f996cd9674ccb84fc21129292e6e84d6f305f783e0b2d4e6d826b996c587e5"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_ev_taxi.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 52196,
+      "sha256": "91ded166e66f06ab1e2f4c9155bd0420a2b3318908cee2b6ed27f0fcb68f704c"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_ev_taxi.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 39128,
+      "sha256": "6af50a044b78ca9315d28588c4ca9860c767afc545f2edbee0cb9d72f111baae"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_scooter.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 28736,
+      "sha256": "004b50cf50f93675b66182113e8d2c71bb0f09bbe947865999133abb93e1a04a"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_scooter.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 24404,
+      "sha256": "09b8a818af30cd2a255f4920c5729c84f7711f37950184090a7ba30b500bd6cc"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_sedan.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 48320,
+      "sha256": "2ebc2a8a33403aff78cfb0ba3c6a803ea01f13acf1ec37ac242bb25f977d4ae0"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_sedan.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 35772,
+      "sha256": "2135cd74be25864f8b85730fcf8bd40efb508f8fd1c13b965749c2d340e9e363"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_suv.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 49448,
+      "sha256": "07b0a1fb541a6c4de7533fd3a7ce89c4237fc89d1370773a8ebb7b353f7f134d"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_suv.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 36244,
+      "sha256": "4554aae3056839221ac1a5b2bedb7481b597d794394d76c7bc3676a0236736e0"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_yacht.glb",
+      "group": "r35_vehicles_lod0",
+      "bytes": 21872,
+      "sha256": "0228c11ad47a5a6247ac3a37905e1e3bd2bc67885ee4044ba1c179828176baae"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_yacht.glb",
+      "group": "r35_vehicles_lod1",
+      "bytes": 17860,
+      "sha256": "1d887fb9d21c3da8cf7459e9a9c10725bf1ccc1669bc6f0f5c2a1e5292eb7956"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_ac_unit_hd.glb",
+      "group": "r35_architecture_lod0",
+      "bytes": 14480,
+      "sha256": "bc2811b1433df290ddc07f5448ebd75432f6247369fb2e9a8422edacea877d4e"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_balcony_unit.glb",
+      "group": "r35_architecture_lod0",
+      "bytes": 15760,
+      "sha256": "58317a56f99f579d42122a6c49cc68e3eb2d1e29e09e6c12de0218e6ef0caf45"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_qilou_arch_bay.glb",
+      "group": "r35_architecture_lod0",
+      "bytes": 18332,
+      "sha256": "6d7394a2a78d539489400c264e891b47d47d7cec3678934522b1bab65a8236ab"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_rooftop_kit.glb",
+      "group": "r35_architecture_lod0",
+      "bytes": 8628,
+      "sha256": "5416f8dc6f95554e353a558cac695b3a0ee6132e0b4dd53f6145c375266a4635"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_shop_awning.glb",
+      "group": "r35_architecture_lod0",
+      "bytes": 10520,
+      "sha256": "3ce122acc9fecc82bf847f59d97568ddae60c16670f1c0cc43aea685e96ed925"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_window_louver.glb",
+      "group": "r35_architecture_lod0",
+      "bytes": 23164,
+      "sha256": "40eff5dbaf054dd9d847962b495079f726a34b18d4ef944f6f3dd5b77597fcb7"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_cafe_table_set.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 18176,
+      "sha256": "eda0691dcdeb6b472986c04fa466b03567e976e71aa5c19a1401cfc16e41f756"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_dining_table_set.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 20720,
+      "sha256": "ff35217bbda0ecb63532415d8023e2253031ccd526ec2b04ff5d663fee513145"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_drink_cooler.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 23864,
+      "sha256": "825712205767f87df6a9a4a94a0af5954e1638d4823318bd1c3990e9db0a12dc"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_espresso_station.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 17072,
+      "sha256": "4d1db7900ca198dd30df543caf5376b8d685792cfeb6451c56ee5ef79fa510d7"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_hainan_lantern.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 8240,
+      "sha256": "fa7111df5f7137b44afeff82b50a1ed61d5cdc70d334a12f17449fc47a49bd75"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_lobby_sofa_set.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 16436,
+      "sha256": "827bd148db3dd2142fb3455069122d9948c67b33c03dd47cde6471a03c9a0651"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_pendant_lamp.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 6896,
+      "sha256": "fc0e067c7191656a6b149c0171a5c89a3e7d39a8e77bdb1f824419bb65b902a7"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_pos_counter.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 20584,
+      "sha256": "52fa0dc4a56f30c56db371758fa8f5cb1ff5c7acc553ef7e2ed3fa5794fa1f8e"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_potted_monstera.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 15112,
+      "sha256": "b6a42f475c6a87888a9cacfdf74d49a46ae982c77ec55baf4de2da7c3e66e099"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_store_gondola.glb",
+      "group": "r35_interiors_lod0",
+      "bytes": 59396,
+      "sha256": "e8a0b41d1a42c0bfd6e361fb40bc21351f9dad2835c097ea82a47b2730a702e6"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_banyan_tree.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 14480,
+      "sha256": "52fe8cd54d44492c88470e29d0599395b84639604bd2d94c3e151bdc352ed1ef"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_banyan_tree.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 13076,
+      "sha256": "ce0da775e51d6f99014dc3b17067f289214ca2eb6dad711e507889d6bb21a5d9"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_coconut_palm_a.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 20832,
+      "sha256": "1a6cae91c0a7e3733d5e9d455c190d4c342f7d5fb71d73115443e32e82f8d622"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_coconut_palm_a.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 17456,
+      "sha256": "02c7454367e002d85973af51d820bacfff6f949ff141831666d2a3239413c435"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_coconut_palm_b.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 20484,
+      "sha256": "376a6fb310e4d6643e858086cbfc2aa838691552186b125fe16faa27a6943dac"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_coconut_palm_b.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 17436,
+      "sha256": "a51a43f966e8e348ec6f4a55245bb24948f1cfc2287265a526bca13cf9c91c2a"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_street_bench.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 9408,
+      "sha256": "6f75a18291b8b3b6e062c58dab8dbd3ff3708aa2f67a83cffdbb74d39eb03f0b"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_street_bench.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 8864,
+      "sha256": "4dfe4d220d992a032179e44aa0779962d6e1630128699bd81725b631d43ba056"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_street_bin_bollard.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 4672,
+      "sha256": "c8e2dc453d71c2f76bb2dad7aff28385738f35a2d0a7387b4f4c012c4a51b0e3"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_street_bin_bollard.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 4496,
+      "sha256": "5e01e1db9ab6c509c25c60751beb02b2551780c5816b54469fa7d370e496382d"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_street_lamp_hd.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 5848,
+      "sha256": "e85d94bdc894b1ccb80c1decfb2fcdc374ebf8e0357b18eecb502664578a62ca"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_street_lamp_hd.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 5308,
+      "sha256": "ae9913e6cc562db1a29d0c61ba0fe9ad7b4b560c8d5505a5ab52f367e8a292b0"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_terminalia_tree.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 14092,
+      "sha256": "17d13d0eeadd1cefa0b6287a3a86b1f86052590d6e1d177b39cd6ad7e3e21f02"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_terminalia_tree.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 12868,
+      "sha256": "9ab81167fde975d9802847b88d10959a09be0bd7f7a704cbd93cd3a7b4d6f883"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_traffic_signal_hd.glb",
+      "group": "r35_vegetation_lod0",
+      "bytes": 16768,
+      "sha256": "03c3c45792fc57e729192e2b942a97a536bc951744d5f3a3d22389dfdf5001c1"
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_traffic_signal_hd.glb",
+      "group": "r35_vegetation_lod1",
+      "bytes": 16548,
+      "sha256": "a17cec116053ec65f03b43651cd43ea239f563a75c1954bb859cc5dd4c69169c"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_banyan_01.glb",
+      "group": "legacy_glb",
+      "bytes": 20464,
+      "sha256": "4e5afcdd15ae4de45ba69ca728a35fbdf9c0f92f0cffa16844c28d67be48455f"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_banyan_02.glb",
+      "group": "legacy_glb",
+      "bytes": 18324,
+      "sha256": "13021ba48314b38dd7240e70772dc612d73a2d3ef120eb5113db1445d234371f"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_banyan_03.glb",
+      "group": "legacy_glb",
+      "bytes": 20424,
+      "sha256": "f87c410d71ea8a224e7c2d2a6ac8ebe4f1337765126786273e8215451fb6518f"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_planter_qilou.glb",
+      "group": "legacy_glb",
+      "bytes": 6016,
+      "sha256": "c6761991877af92dcfc8ac616b2b3454d1a808148fe0b9d702cf74cc22a2db5d"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_shrub_bougainvillea.glb",
+      "group": "legacy_glb",
+      "bytes": 3472,
+      "sha256": "f9c2200b9593dba081a651ba1d71dad435e3109a1fc2a092a4c5aba715b16872"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_shrub_fern.glb",
+      "group": "legacy_glb",
+      "bytes": 3240,
+      "sha256": "584c996115d248640ed6a1c3b676f50e53877e580e99725079004969e4101a40"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_terminalia_01.glb",
+      "group": "legacy_glb",
+      "bytes": 16860,
+      "sha256": "9f2bfc11c61f8d12a3556b2e57e01111220478c5530de0300dcddf6318b2c19c"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_terminalia_02.glb",
+      "group": "legacy_glb",
+      "bytes": 16824,
+      "sha256": "ca0cc99ca7fda5dff00c32415240fe8c48d97fe63333925a6fed3ea109fa22e0"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_terminalia_03.glb",
+      "group": "legacy_glb",
+      "bytes": 16780,
+      "sha256": "76dc17d87ec75311e948fe42fe9d0126728e59218cb928f394f2daed222680d0"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_tree_pit.glb",
+      "group": "legacy_glb",
+      "bytes": 5656,
+      "sha256": "9ad771f6aee705949a21371219dcc00e1ea846edbf91de6bed0674c14ce3f224"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_ac_unit.glb",
+      "group": "legacy_glb",
+      "bytes": 4860,
+      "sha256": "b1152d2dda846bfe76e2132804ad9b66df58aca0dc16d6117e8085f9f1f29fa4"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_beach_umbrella.glb",
+      "group": "legacy_glb",
+      "bytes": 5040,
+      "sha256": "ee80e5266522e4a0a466a16d198cb5a8491d7163ad24a609929a2f6b7a11c7dd"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_bench.glb",
+      "group": "legacy_glb",
+      "bytes": 4540,
+      "sha256": "2b2fe3283f3099a453b15bc9be08650230deef46191abf47d824e2599b0e07bc"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_bus_shelter.glb",
+      "group": "legacy_glb",
+      "bytes": 6876,
+      "sha256": "e9a4d7641bdb963fac6d63c784bcfcf89710919e212d7bc92039a57b6b73219b"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_lifeguard_post.glb",
+      "group": "legacy_glb",
+      "bytes": 5336,
+      "sha256": "b76f0ed5c3c437db60d1b1add6f7e7dbfef5e20c12526c6d73e887dd65e5037e"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_scooter.glb",
+      "group": "legacy_glb",
+      "bytes": 8224,
+      "sha256": "32b71581e510b74bfb39b934cb694f84965fa993740e0facb18c0a989e27c40a"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_sedan.glb",
+      "group": "legacy_glb",
+      "bytes": 21104,
+      "sha256": "c407c510b64069b32e7b8a6c808afd53f391a2abcdc06ad9013653db61f18ceb"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_solar_heater.glb",
+      "group": "legacy_glb",
+      "bytes": 5504,
+      "sha256": "29cb53ad8978334d4ba4a49119c9d798b40d32dcd112005d6ffbccede8c22e78"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_traffic_light.glb",
+      "group": "legacy_glb",
+      "bytes": 6664,
+      "sha256": "94f06630273620873006e58decda99329eb6436e4cd07cbbee374fd2c1710f8f"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_trash_bin.glb",
+      "group": "legacy_glb",
+      "bytes": 5060,
+      "sha256": "5b9f157e52bcbac4e99215665ca8c60bd18c8dadfbcd67d26fa99641a940ab52"
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_water_tank.glb",
+      "group": "legacy_glb",
+      "bytes": 3964,
+      "sha256": "1225e96e77da8c36d7d6b66d15eb2ea26afe62f995c7a7cba9e6882cf6f37256"
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_bicycle.glb",
+      "group": "legacy_glb",
+      "bytes": 11496,
+      "sha256": "dcdd83d712a360c4a6a1e15cf6a5bc7b533c25df45acb9111520016aea97a252"
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_city_bus.glb",
+      "group": "legacy_glb",
+      "bytes": 19900,
+      "sha256": "780077fc1cda895329fcc8152c87292772604a378181217ff0fc79e3cc5a48ec"
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_coconut_stall.glb",
+      "group": "legacy_glb",
+      "bytes": 51412,
+      "sha256": "db6b7769ccedfeba747cf9f8d47ac3ae1f0460bd981830de57bc1a3a3ec064de"
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_suv.glb",
+      "group": "legacy_glb",
+      "bytes": 21648,
+      "sha256": "6f5d5e9dd10733b6c030d28451fdb3b364cc1ce591d948be79a88f1b202e3903"
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_yacht.glb",
+      "group": "legacy_glb",
+      "bytes": 13180,
+      "sha256": "8ee28c3ce6dc048d01108b77ecdaebb551150711a8f7051b4c4911af83c3f09f"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 409874,
+      "sha256": "27cd6ee7f7ee7123a87737d1154dc2e87a57d06b21a904d99f8a527b8130aefe"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 493830,
+      "sha256": "0050d81b43fe966b38c5077f89b1231592492edc53434a2baaeb200f6a7e340b"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 314404,
+      "sha256": "6aad3aa2d9374a958786bb0dfc829c0d7770d90913251cac472ef39744e500fd"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 80458,
+      "sha256": "8cc9a55ed59ebf505359e255a78801bcdbdb5bc11b5b6652d1e5a457e88b18ca"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 120046,
+      "sha256": "7f61ea3c418d94ced6d72d29bd527c6c81f0a1a2d68499436787032b7a883541"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 12936,
+      "sha256": "3581ff200917c25dfbfcb314b4d8235c71d21b2b5c09ee020ecd8066ef520f59"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_rock/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 325470,
+      "sha256": "5c8a3f3bb084aa8ae37c39948770ca0fcf2ff4d3c707bd35c5fe7db221dedd68"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_rock/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 464474,
+      "sha256": "fbadaf820d8283305d03f25332bce5c2e8d595791c2a54b6ddf9fa40ce80fa29"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_rock/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 157242,
+      "sha256": "1d2dfd1d56adce2e273dd37b84cf0cb552fd034eb75bb10e304d403485b84d22"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 162390,
+      "sha256": "89e30f3a912ec724bd6786fd1d7124a54b09c6db0d91e70a6fee380e9daa68fd"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 261824,
+      "sha256": "08cd99b605be3b2b0e6088732645b68f3f8785503d9dc9d287d234a53fb3161b"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 50258,
+      "sha256": "b4a16f4b5b85b4d578338ee832c121861a142215a4a02c6a1bb193d271babb42"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 136656,
+      "sha256": "f326261de5a327aa31d08c88c451ea43bc38de2088d05a4e6150f23ba886fb75"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 16040,
+      "sha256": "2543d507f086e72c10ea8953dce8dfa0529c7dee4e2c32d36d049388d4cef878"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 92504,
+      "sha256": "c8156441a810a3ec882169ab05efba8ea60294021f01f3c8069e965610e3fd2d"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/palm_bark/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 293414,
+      "sha256": "2c6bf08a56adbd196afc30c50c10a585b0f256708cf8ebebdf8409ee60becf09"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/palm_bark/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 421462,
+      "sha256": "fcbd334a142ef7eaeff3e05891f4c38b505fa3c12677c65cfeb05be3256e9b7d"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/palm_bark/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 124242,
+      "sha256": "cc638d8fe2ff6f6a6ee53354c366b6b7a66514b35813c7f1ea6c316ca9ee216f"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 235016,
+      "sha256": "76f050e9b6ca618e6dc0f58a18492dd1219a93cf9e5581f2a3b0981a429c7391"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 372022,
+      "sha256": "4ac09218ad264470d33c65ab1d1d452d49574ab5b635c850a48f7f37cfd42dab"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 142356,
+      "sha256": "b635f1775bc4e6fb01a8a698feba5ce72f17fb16b9193d559a7a4a4066fdd749"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 101826,
+      "sha256": "748758f99faadc2275990ce62c294cc3919fde243d8457408686274347d7ca91"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 421206,
+      "sha256": "1425e04d0ee8208cc62194fe0534e95809d4dc0c5d40fc5584b714c8fffca126"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 18628,
+      "sha256": "7df3306c47781299f6e263b1860ae3063f67ad1291b1779f0e016a89962c2e7b"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/albedo.webp",
+      "group": "pbr_webp",
+      "bytes": 73192,
+      "sha256": "a3c591cad3e4dd9aa0155b3059c3b744a75105af5b7bb56e531c3c5b874e0c6a"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/normal.webp",
+      "group": "pbr_webp",
+      "bytes": 364470,
+      "sha256": "95c66c7709e770a2e08755c47afc160cdc0967772ac9ee855485b15e4d0f4ffe"
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/roughness.webp",
+      "group": "pbr_webp",
+      "bytes": 2562,
+      "sha256": "e457e8370558466b9b9673a97ad6b1172c478d0eae30ab2cd5d62346e9977c36"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_bark_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 11786,
+      "sha256": "01cc22f9cf3dcfe113b834ac94d294984c9f0c6c819bb7cce51d342bb6351891"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_bark_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 22838,
+      "sha256": "5ae95af7e88bf784e636f154d1cb6f7ef4b2eddd8732c2009a5f97e49a0da3d4"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_leaf_cluster_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 92958,
+      "sha256": "78b2d89f4cdcd2c02325d842f91be3a5b039537b42ad1f29b134d7caa747ecc3"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_leaf_cluster_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 24300,
+      "sha256": "ac34b009181878e5fb1ead2fa15b477f09144d4ea0a2370bb6965713afdb847a"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/lod1_facade_atlas_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 62122,
+      "sha256": "06b3db0644d8d8b8051c4a523f126e13a1fa4f518134aeea8ec713259e8dbc66"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/lod1_facade_atlas_emissive.webp",
+      "group": "atlas_webp",
+      "bytes": 11502,
+      "sha256": "b7d81c0f2b6b39a37660d428c1d09f257c89aa5ab4bc566f4b515869253f53c8"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_frond_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 128220,
+      "sha256": "f1fd2b2ecacd7fc956a5377c75b33aaebd023f6972fc511226fe588c6af560d6"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_frond_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 113038,
+      "sha256": "f20be858515a73f706d5a769fe9be50ec09eca3303555c18dca66f2860a18a1d"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_trunk_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 25136,
+      "sha256": "03e9665ebd9e069968e3157351ea0765ebecb55cd54423bb41de0c4a6c94cb36"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_trunk_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 59056,
+      "sha256": "1b1ee2c63755bd4037ac9f4f01987f3fe84ddadddc84365d59e2c1d1deb4e96f"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_manhole.webp",
+      "group": "atlas_webp",
+      "bytes": 13206,
+      "sha256": "12e1851c42098d15a50e912df526c67b4fb7f56dafc11442b6613da65528e9ac"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_markings.webp",
+      "group": "atlas_webp",
+      "bytes": 78446,
+      "sha256": "7ec8cc0a81410c51dfb218d5d12419d26224f5906cde06db3f29121bff83bdb6"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_patch.webp",
+      "group": "atlas_webp",
+      "bytes": 16682,
+      "sha256": "9dd92fe71e59cd044431a383efa3d0df8243813c0efab6186e7b091d908f47db"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_sand_drift.webp",
+      "group": "atlas_webp",
+      "bytes": 17882,
+      "sha256": "7ab993013df7bd9a734f7a3a007b4286bdf100c243b64b0b7c918692e0906429"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 11144,
+      "sha256": "54a4b99a2425d4e38c724c253d1d284bf4212e17f866b05542a69c2a5d0417d7"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 11650,
+      "sha256": "88db3d718a750407687f2e1a7fd41d0e852da9e5c2d20b3a756e2dcba8f323b5"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/skyline_impostor_atlas.webp",
+      "group": "atlas_webp",
+      "bytes": 79896,
+      "sha256": "68d0eeb364f38adb6cdc54c98b29e103827222a7bfeb226a6e2f67f6c85a444d"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 82452,
+      "sha256": "af672b3372bd3b472a401e79418309762667e1cee03f325fddbf2d0c8e470783"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 24844,
+      "sha256": "0d1a56f5ae489d0acef3353be0e9ac734087e30e80a16eda7bdda08297853cef"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/signage_atlas_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 274416,
+      "sha256": "fc9f8995361344f5ff1cfacde440ca440cbe7ad92d2cd16494e328c97f519386"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/signage_atlas_emissive.webp",
+      "group": "atlas_webp",
+      "bytes": 176100,
+      "sha256": "7115b7f8536c27de0fe17f1a8ec3697a5cf01ceb573e40acb2187fc561e6cdec"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/storefront_atlas_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 101020,
+      "sha256": "dcd054df92d8a67cf83c2963876fa45e510a15ea11148d524aa2507a2f8cffc7"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/storefront_atlas_emissive.webp",
+      "group": "atlas_webp",
+      "bytes": 6204,
+      "sha256": "a31affed8ffd901497ccc9ea42b0a2085695c7b0d78b4a5be536574e71ba43e7"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/terminalia_leaf_cluster_albedo.webp",
+      "group": "atlas_webp",
+      "bytes": 117996,
+      "sha256": "3fbefdaf2ab4450dfa84bfcdbca5ca3cc2e89df0296470cddacaa139dc2b8428"
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/terminalia_leaf_cluster_normal.webp",
+      "group": "atlas_webp",
+      "bytes": 31858,
+      "sha256": "26deda7b290176f8e71c1ad8c838894f7077a3a3a4696d0e27f2fb78e70190e9"
+    }
+  ]
+}

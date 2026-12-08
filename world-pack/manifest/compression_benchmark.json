@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-12-08T07:15:00Z",
+  "comparisons": [
+    {
+      "asset": "r35_char_player",
+      "raw_bytes": 234368,
+      "meshopt_bytes": 83364,
+      "meshopt_savings_pct": 64.4,
+      "draco_bytes": 80748,
+      "draco_savings_pct": 65.5,
+      "draco_note": "ok",
+      "selected_runtime": "meshopt (faster WASM decode, GPU-friendly vertex cache & overdraw opt, zero normal seam drift)"
+    },
+    {
+      "asset": "r35_city_bus",
+      "raw_bytes": 411164,
+      "meshopt_bytes": 91960,
+      "meshopt_savings_pct": 77.6,
+      "draco_bytes": 71244,
+      "draco_savings_pct": 82.7,
+      "draco_note": "ok",
+      "selected_runtime": "meshopt (faster WASM decode, GPU-friendly vertex cache & overdraw opt, zero normal seam drift)"
+    },
+    {
+      "asset": "r35_store_gondola",
+      "raw_bytes": 264680,
+      "meshopt_bytes": 59396,
+      "meshopt_savings_pct": 77.6,
+      "draco_bytes": 126784,
+      "draco_savings_pct": 52.1,
+      "draco_note": "ok",
+      "selected_runtime": "meshopt (faster WASM decode, GPU-friendly vertex cache & overdraw opt, zero normal seam drift)"
+    }
+  ]
+}

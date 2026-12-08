@@ -1,0 +1,182 @@
+{
+  "version": "R35_Project_Substance",
+  "generated_at_utc": "2026-12-08T07:34:18Z",
+  "network_first_load": {
+    "boot_sec": 4.98,
+    "transfer_mb": 0.89,
+    "pack_cached_mb": 10.01,
+    "legacy_jpg_mb": 0.0,
+    "console_errors": []
+  },
+  "local_world_status": {
+    "packVersion": "r35.1-f16b53de461b",
+    "totalFiles": 149,
+    "cachedFiles": 149,
+    "totalMb": 10.01,
+    "swRegistered": true,
+    "sha256RuntimeVerified": true
+  },
+  "offline_disconnect_test": {
+    "passed": true,
+    "offline_boot_sec": 2.87,
+    "navigator_onLine_during_test": false,
+    "entered_interior_offline": "yefeng_convenience",
+    "failed_requests": [],
+    "console_errors": [],
+    "reconnected_cleanly": true,
+    "proof_shot": "art-lab/review/round35/shots/r35_offline_proof.png"
+  },
+  "scenarios_summary": {
+    "pass_count": 14,
+    "total_scenarios": 14,
+    "all_passed": true
+  },
+  "same_camera_telemetry": [
+    {
+      "shot": "r35_01_hero_qilou_3p.png",
+      "weather": "noon",
+      "hour": 10.5,
+      "draw_calls": 527,
+      "triangles": 951771,
+      "vram_est_mb": 322.47
+    },
+    {
+      "shot": "r35_02_interior_yefeng.png",
+      "weather": "noon",
+      "hour": 10.5,
+      "draw_calls": 262,
+      "triangles": 835000,
+      "vram_est_mb": 321.0
+    },
+    {
+      "shot": "r35_03_interior_cafe_rain.png",
+      "weather": "post_rain",
+      "hour": 15.0,
+      "draw_calls": 324,
+      "triangles": 868000,
+      "vram_est_mb": 321.0
+    },
+    {
+      "shot": "r35_04_interior_qingbuliang.png",
+      "weather": "dusk",
+      "hour": 18.0,
+      "draw_calls": 423,
+      "triangles": 1219000,
+      "vram_est_mb": 321.0
+    },
+    {
+      "shot": "r35_05_route8_bus_and_traffic.png",
+      "weather": "noon",
+      "hour": 11.2,
+      "draw_calls": 1457,
+      "triangles": 1278033,
+      "vram_est_mb": 322.47
+    },
+    {
+      "shot": "r35_06_coast_coconut_yacht_dusk.png",
+      "weather": "dusk",
+      "hour": 18.25,
+      "draw_calls": 166,
+      "triangles": 710000,
+      "vram_est_mb": 321.0
+    },
+    {
+      "shot": "r35_07_night_qilou_lamps.png",
+      "weather": "night",
+      "hour": 21.0,
+      "draw_calls": 1257,
+      "triangles": 1223000,
+      "vram_est_mb": 321.0
+    },
+    {
+      "shot": "r35_08_expansion_aerial.png",
+      "weather": "noon",
+      "hour": 11.5,
+      "draw_calls": 1631,
+      "triangles": 1466000,
+      "vram_est_mb": 321.0
+    },
+    {
+      "shot": "r35_10_interior_residence.png",
+      "weather": "noon",
+      "hour": 10.5,
+      "draw_calls": 183,
+      "triangles": 712000,
+      "vram_est_mb": 321.0
+    }
+  ],
+  "artlab2_results": [
+    {
+      "lab": "01_Character",
+      "asset": "r35_char_player",
+      "lod": "lod0",
+      "calls": 45,
+      "tris": 11070,
+      "file": "artlab2_01_character.png"
+    },
+    {
+      "lab": "02_Vehicle",
+      "asset": "r35_city_bus",
+      "lod": "lod0",
+      "calls": 26,
+      "tris": 13938,
+      "file": "artlab2_02_bus.png"
+    },
+    {
+      "lab": "02_Vehicle",
+      "asset": "r35_sedan",
+      "lod": "lod0",
+      "calls": 25,
+      "tris": 7450,
+      "file": "artlab2_02_sedan.png"
+    },
+    {
+      "lab": "03_Architecture",
+      "asset": "r35_qilou_arch_bay",
+      "lod": "lod0",
+      "calls": 6,
+      "tris": 2418,
+      "file": "artlab2_03_arch.png"
+    },
+    {
+      "lab": "04_Interior",
+      "asset": "r35_espresso_station",
+      "lod": "lod0",
+      "calls": 9,
+      "tris": 1766,
+      "file": "artlab2_04_interior.png"
+    },
+    {
+      "lab": "05_Nature",
+      "asset": "r35_coconut_palm_a",
+      "lod": "lod0",
+      "calls": 7,
+      "tris": 2130,
+      "file": "artlab2_05_nature.png"
+    },
+    {
+      "lab": "08_DayNight",
+      "asset": "r35_qilou_arch_bay",
+      "lod": "lod0",
+      "calls": 40,
+      "tris": 11470,
+      "file": "artlab2_08_daynight.png"
+    },
+    {
+      "lab": "09_StreetSlice",
+      "asset": "r35_street_slice_composite",
+      "lod": "lod0",
+      "calls": 140,
+      "tris": 42730,
+      "file": "artlab2_09_street_slice.png"
+    }
+  ],
+  "artlab2_errors": [],
+  "walkthrough_video": {
+    "path": "art-lab/review/round35/walkthrough/r35_substance_walkthrough.mp4",
+    "bytes": 2167038,
+    "frames": 18,
+    "resolution": "1280x720"
+  },
+  "iteration": 3
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hainan Online · Art Lab 2.0 (Round 3.5 Project Substance)</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #0d151d; color: #e8f1f6; font-family: "Noto Sans SC", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif; }
+      #layout { display: grid; grid-template-columns: 270px 1fr 290px; width: 100%; height: 100%; }
+      #sidebar, #inspector { background: rgba(14, 23, 32, 0.96); border-right: 1px solid rgba(130, 175, 200, 0.16); padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+      #inspector { border-right: none; border-left: 1px solid rgba(130, 175, 200, 0.16); }
+      #viewport { position: relative; width: 100%; height: 100%; overflow: hidden; background: #14212e; }
+      h1 { font-size: 16px; letter-spacing: 0.5px; color: #ffdf9a; }
+      .sub { font-size: 11px; color: #8fb4c9; margin-top: 2px; }
+      .sec-lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: #7ca7bf; font-weight: 700; margin-top: 6px; }
+      .lab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+      .lab-btn, .ctrl-btn, .asset-btn {
+        background: rgba(28, 46, 62, 0.78); color: #dcebf4; border: 1px solid rgba(130, 180, 205, 0.24);
+        border-radius: 7px; padding: 7px 8px; font-size: 11.5px; cursor: pointer; text-align: left; transition: all 0.15s;
+      }
+      .lab-btn:hover, .ctrl-btn:hover, .asset-btn:hover { background: rgba(45, 76, 102, 0.92); border-color: #63c5e6; }
+      .lab-btn.active, .ctrl-btn.active, .asset-btn.active { background: #1c6b86; border-color: #8ee6ff; color: #ffffff; font-weight: 700; }
+      .asset-list { display: flex; flex-direction: column; gap: 5px; max-height: 290px; overflow-y: auto; }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 5px; }
+      .ctrl-btn { text-align: center; flex: 1 1 auto; }
+      .metric-card { background: rgba(20, 34, 46, 0.88); border: 1px solid rgba(120, 165, 190, 0.18); border-radius: 8px; padding: 10px; font-size: 12px; display: flex; flex-direction: column; gap: 5px; }
+      .kv { display: flex; justify-content: space-between; gap: 8px; font-size: 11.5px; }
+      .kv .k { color: #8cb2c7; }
+      .kv .v { color: #eef7fc; font-weight: 600; text-align: right; }
+      #vp-badge { position: absolute; top: 12px; left: 14px; background: rgba(12, 22, 31, 0.76); backdrop-filter: blur(8px); border: 1px solid rgba(135, 195, 225, 0.28); border-radius: 8px; padding: 7px 12px; font-size: 12px; pointer-events: none; }
+      #vp-badge b { color: #ffe09a; }
+      #vp-footer { position: absolute; bottom: 12px; left: 14px; right: 14px; display: flex; justify-content: space-between; pointer-events: none; font-size: 11px; color: rgba(220, 236, 245, 0.82); }
+      .pill { background: rgba(12, 22, 31, 0.74); border: 1px solid rgba(125, 175, 200, 0.25); padding: 4px 10px; border-radius: 999px; }
+      .nav-links { display: flex; gap: 6px; margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(120, 165, 190, 0.16); }
+      .nav-links a { flex: 1; text-align: center; text-decoration: none; font-size: 11.5px; color: #9fe2f7; background: rgba(22, 48, 66, 0.8); padding: 7px; border-radius: 7px; border: 1px solid rgba(110, 185, 215, 0.28); }
+      .nav-links a:hover { background: #1d647d; color: #fff; }
+      input[type="range"] { width: 100%; accent-color: #4dc8e8; }
+      .table-mini { width: 100%; border-collapse: collapse; font-size: 10.5px; }
+      .table-mini th, .table-mini td { border-bottom: 1px solid rgba(120, 165, 190, 0.16); padding: 4px 3px; text-align: left; }
+      .table-mini th { color: #8cb2c7; }
+    </style>
+  </head>
+  <body>
+    <div id="layout">
+      <aside id="sidebar">
+        <div>
+          <h1>ART LAB 2.0</h1>
+          <div class="sub">Hainan Online · Round 3.5 Project Substance</div>
+        </div>
+        <div class="sec-lbl">12 专项实时审查实验室</div>
+        <div class="lab-grid" id="lab-buttons"></div>
+        <div class="sec-lbl">当前实验室运行时资产（真实 GLB）</div>
+        <div class="asset-list" id="asset-buttons"></div>
+        <div class="nav-links">
+          <a href="/living.html?autostart=1">进入三亚开放世界</a>
+          <a href="/review_r3.html">R3 评审台</a>
+        </div>
+      </aside>
+
+      <main id="viewport">
+        <div id="vp-badge"><b id="badge-title">01/Character</b> · <span id="badge-sub">正在加载运行时 Meshopt GLB...</span></div>
+        <div id="vp-footer">
+          <div class="pill">鼠标左键旋转 · 滚轮缩放 · 右键平移 · 加载自 /world-pack/runtime-assets/glb/</div>
+          <div class="pill" id="vp-perf">FPS -- · DrawCalls -- · Tris --</div>
+        </div>
+      </main>
+
+      <aside id="inspector">
+        <div class="sec-lbl">机位预设</div>
+        <div class="btn-row" id="cam-presets">
+          <button class="ctrl-btn active" data-cam="hero">3/4 视角</button>
+          <button class="ctrl-btn" data-cam="front">正面</button>
+          <button class="ctrl-btn" data-cam="side">侧面</button>
+          <button class="ctrl-btn" data-cam="rear">背面</button>
+          <button class="ctrl-btn" data-cam="close">特写</button>
+        </div>
+
+        <div class="sec-lbl">光照环境（北纬 18° 真实光源）</div>
+        <div class="btn-row" id="light-presets">
+          <button class="ctrl-btn active" data-light="noon">正午</button>
+          <button class="ctrl-btn" data-light="overcast">多云</button>
+          <button class="ctrl-btn" data-light="dusk">黄昏</button>
+          <button class="ctrl-btn" data-light="night">夜景</button>
+          <button class="ctrl-btn" data-light="studio">中性棚光</button>
+        </div>
+
+        <div class="sec-lbl">LOD / 线框 / 通道审查</div>
+        <div class="btn-row">
+          <button class="ctrl-btn active" id="btn-lod0">LOD0 精细</button>
+          <button class="ctrl-btn" id="btn-lod1">LOD1 轻量化</button>
+          <button class="ctrl-btn" id="btn-wire">线框 Wireframe</button>
+        </div>
+        <div class="btn-row" id="channel-presets">
+          <button class="ctrl-btn active" data-ch="pbr">完整 PBR</button>
+          <button class="ctrl-btn" data-ch="normal">法线</button>
+          <button class="ctrl-btn" data-ch="clay">灰模几何</button>
+        </div>
+
+        <div class="sec-lbl" id="anim-sec-label">动作 / 动态演示</div>
+        <div class="btn-row" id="anim-presets">
+          <button class="ctrl-btn active" data-anim="idle">待机</button>
+          <button class="ctrl-btn" data-anim="walk">步行</button>
+          <button class="ctrl-btn" data-anim="jog">慢跑</button>
+          <button class="ctrl-btn" data-anim="sit">就坐</button>
+        </div>
+        <div style="margin-top:4px;">
+          <div class="kv"><span class="k">昼夜时间 / 旋转</span><span class="v" id="hour-val">11:30</span></div>
+          <input type="range" id="hour-slider" min="0" max="24" step="0.25" value="11.5" />
+        </div>
+
+        <div class="sec-lbl">实时资产几何与内存体检</div>
+        <div class="metric-card" id="asset-metrics">
+          <div class="kv"><span class="k">资产 ID</span><span class="v" id="m-id">--</span></div>
+          <div class="kv"><span class="k">LOD 层级</span><span class="v" id="m-lod">LOD0</span></div>
+          <div class="kv"><span class="k">运行时体积</span><span class="v" id="m-bytes">-- KB</span></div>
+          <div class="kv"><span class="k">压缩节省率</span><span class="v" id="m-save">-- %</span></div>
+          <div class="kv"><span class="k">三角形数</span><span class="v" id="m-tris">--</span></div>
+          <div class="kv"><span class="k">节点 / 材质</span><span class="v" id="m-nodes">--</span></div>
+          <div class="kv"><span class="k">尺寸 (W×H×D)</span><span class="v" id="m-size">-- m</span></div>
+          <div class="kv"><span class="k">可编辑源文件</span><span class="v" id="m-src">art-source/*.blend</span></div>
+        </div>
+
+        <div class="sec-lbl">Project Local World & 压缩基准</div>
+        <div class="metric-card" id="localworld-metrics">
+          <div class="kv"><span class="k">资源包版本</span><span class="v" id="lw-ver">加载中...</span></div>
+          <div class="kv"><span class="k">总文件 / 体积</span><span class="v" id="lw-size">--</span></div>
+          <div class="kv"><span class="k">JPG→WebP 节省</span><span class="v" id="lw-webp">--</span></div>
+          <div id="bench-table"></div>
+        </div>
+      </aside>
+    </div>
+    <script type="module" src="/src/artlab2.ts"></script>
+  </body>
+</html>

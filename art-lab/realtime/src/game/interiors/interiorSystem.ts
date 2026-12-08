@@ -3,6 +3,8 @@ import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js
 import type { CityAabb } from "../../city/types";
 import type { MasterMaterialLibrary as MatLib } from "../../city/materials";
 import type { InteriorDef } from "../core/types";
+import { cloneR35Asset, type R35AssetId } from "../assets/r35AssetLibrary";
+import { createContactShadowMesh, createMultiRoomWindowTexture } from "../rendering/substanceLighting";
 
 export interface InteriorRuntime {
   def: InteriorDef;
@@ -397,19 +399,25 @@ export function createInteriorSystem(
   const warmWood = makeMat("#8a5c34", 0.62, 0.05);
   const lightWood = makeMat("#c69b6d", 0.58, 0.05);
   const marbleTop = makeMat("#ece8e0", 0.25, 0.08);
-  const glassDoorMat = makeMat("#9cd0e6", 0.08, 0.15, { transparent: true, opacity: 0.34 });
+  const glassDoorMat = makeMat("#a8d6e8", 0.08, 0.14, { transparent: true, opacity: 0.24, emissive: "#ffe4b5", emissiveIntensity: 0.0 });
   const glassWindowMat = makeMat("#203a4c", 0.08, 0.45);
-  const glassWindowLitMat = makeMat("#324c5c", 0.12, 0.28, { emissive: "#ffd28a", emissiveIntensity: 0.0 });
+  const multiRoomWinTex = createMultiRoomWindowTexture();
+  disposables.push(multiRoomWinTex);
+  const glassWindowLitMat = new THREE.MeshStandardMaterial({
+    map: multiRoomWinTex,
+    emissiveMap: multiRoomWinTex,
+    color: new THREE.Color("#b4c0ca"),
+    emissive: new THREE.Color("#ffe3b8"),
+    emissiveIntensity: 0.0,
+    roughness: 0.14,
+    metalness: 0.25,
+  });
+  csmSetup(glassWindowLitMat);
+  disposables.push(glassWindowLitMat);
   const metalGrilleMat = makeMat("#566068", 0.45, 0.75);
   const ceilingLightMat = makeMat("#fff6e3", 0.2, 0.0, { emissive: "#ffe4b5", emissiveIntensity: 1.5 });
-  const coolerBackMat = makeMat("#e8f8ff", 0.3, 0.0, { emissive: "#cceeff", emissiveIntensity: 0.55 });
-  const coolerGlowMat = makeMat("#bcecff", 0.08, 0.15, { transparent: true, opacity: 0.22 });
-  const lanternMat = makeMat("#f55638", 0.35, 0.0, { emissive: "#ff6e3a", emissiveIntensity: 1.6 });
   const coastalArtMat = makeMat("#ffffff", 0.35, 0.05, { map: coastalArtTex });
   const plinthMat = makeMat("#9c9589", 0.72, 0.0);
-  const tankSteelMat = makeMat("#bfc6cc", 0.22, 0.85);
-  const solarMat = makeMat("#16283d", 0.15, 0.4);
-  const brassCapMat = makeMat("#d6a84f", 0.3, 0.6);
 
   const defs = makeInteriorDefs();
 
@@ -550,76 +558,102 @@ export function createInteriorSystem(
     // Clean matte interior ceiling soffit panel
     addBox(detail, 0, H - 0.12, 0, W - 0.34, 0.04, D - 0.34, innerWallMat, false, false);
 
-    // 3. True 3D Recessed Hainan Qilou Colonnade (4 piers + Nanyang arches + arcade soffit lights!)
+    // Helper to mount preloaded sculpted Blender R3.5 GLB assets cleanly!
+    const mountGlb = (
+      parent: THREE.Object3D,
+      id: R35AssetId,
+      x: number,
+      y: number,
+      z: number,
+      yaw = 0,
+      sx = 1,
+      sy = 1,
+      sz = 1,
+      shadowFootprint?: [number, number]
+    ): THREE.Group | null => {
+      const m = cloneR35Asset(id, "lod0");
+      if (!m) return null;
+      m.position.set(x, y, z);
+      m.rotation.y = yaw;
+      m.scale.set(sx, sy, sz);
+      parent.add(m);
+      if (shadowFootprint) {
+        const ao = createContactShadowMesh(shadowFootprint[0], shadowFootprint[1], 0.44, 0.018);
+        ao.position.set(x, y + 0.085, z);
+        ao.rotation.y = yaw;
+        parent.add(ao);
+      }
+      return m;
+    };
+
+    // 3. True 3D Recessed Hainan Nanyang Qilou Colonnade (3 semicircular fluted Blender arch bays + scalloped awnings!)
     const pierZ = D * 0.5 + arcadeD;
-    const nPiers = 4;
-    for (let pi = 0; pi < nPiers; pi++) {
-      const px = -W * 0.46 + (pi / (nPiers - 1)) * (W * 0.92);
-      // Granite plinth + stucco column + capital molding
-      addBox(root, px, 0.35, pierZ, 0.54, 0.70, 0.54, plinthMat);
-      addBox(root, px, H * 0.5 + 0.2, pierZ, 0.44, H - 0.5, 0.44, exteriorMat);
-      addBox(root, px, H - 0.16, pierZ, 0.56, 0.24, 0.56, corniceTrim);
+    const baySpan = W / 3;
+    for (let bi = -1; bi <= 1; bi++) {
+      const bx = bi * baySpan;
+      const arch = mountGlb(root, "r35_qilou_arch_bay", bx, 0, pierZ, Math.PI, baySpan / 3.6, H / 3.6, 1.0);
+      if (!arch) {
+        addBox(root, bx - baySpan * 0.48, 0.35, pierZ, 0.54, 0.70, 0.54, plinthMat);
+        addBox(root, bx - baySpan * 0.48, H * 0.5 + 0.2, pierZ, 0.44, H - 0.5, 0.44, exteriorMat);
+      }
     }
+    // Scalloped Hainan storefront fabric awnings above left & right display windows!
+    mountGlb(root, "r35_shop_awning", -W * 0.29, 2.72, D * 0.5 + 0.12, Math.PI, (sideSegW * 0.94) / 3.2, 1.0, 1.0);
+    mountGlb(root, "r35_shop_awning", W * 0.29, 2.72, D * 0.5 + 0.12, Math.PI, (sideSegW * 0.94) / 3.2, 1.0, 1.0);
     // Qilou arcade front fascia beam & decorative cornice
-    addBox(root, 0, H + 0.15, pierZ, W + 0.3, 0.55, 0.42, corniceTrim);
+    addBox(root, 0, H + 0.15, pierZ, W + 0.34, 0.52, 0.46, corniceTrim);
     // Warm recessed under-arcade downlights (makes Qilou inviting at night & rain!)
     for (const lx of [-3.2, 0, 3.2]) {
       addBox(root, lx, H - 0.14, D * 0.5 + arcadeD * 0.5, 0.65, 0.06, 0.28, ceilingLightMat, false, false);
     }
 
-    // 4. Upper Nanyang Qilou Stories (2–3 floors above the arcade with recessed windows, balconies, AC units & parapet!)
+    // 4. Upper Nanyang Qilou Stories (louvered shutters, sculpted balconies w/ bougainvillea, HD AC units & rooftop solar kit!)
     const upperFloors = def.id === "residence_lobby" ? 3 : 2;
     const upperH = upperFloors * 3.1;
     const upperDepth = D + arcadeD;
     const upperZ = arcadeD * 0.5;
     addBox(root, 0, H + upperH * 0.5 + 0.1, upperZ, W, upperH, upperDepth, exteriorMat);
-    // Horizontal Qilou stringcourse cornice bands wrapping all 4 sides (eliminates blank boxy silhouette!)
     for (let fl = 0; fl <= upperFloors; fl++) {
       const bandY = H + 0.18 + fl * 3.1;
       addBox(root, 0, bandY, upperZ, W + 0.28, 0.18, upperDepth + 0.28, corniceTrim, false);
     }
-    // Roof parapet + rooftop stainless water tank & solar collector (Hainan vernacular!)
     const roofY = H + upperH + 0.1;
     addBox(root, 0, roofY + 0.45, upperZ - upperDepth * 0.48, W, 0.9, 0.26, exteriorMat);
     addBox(root, 0, roofY + 0.45, upperZ + upperDepth * 0.48, W, 0.9, 0.26, exteriorMat);
     addBox(root, -W * 0.48, roofY + 0.45, upperZ, 0.26, 0.9, upperDepth, exteriorMat);
     addBox(root, W * 0.48, roofY + 0.45, upperZ, 0.26, 0.9, upperDepth, exteriorMat);
-    // Rooftop stainless steel water tank + dark solar panel
-    const tankGeo = new THREE.CylinderGeometry(0.58, 0.58, 1.35, 14);
-    disposables.push(tankGeo);
-    const tankMesh = new THREE.Mesh(tankGeo, tankSteelMat);
-    tankMesh.position.set(-2.6, roofY + 0.85, upperZ - 1.5);
-    root.add(tankMesh);
-    addBox(root, 2.2, roofY + 0.55, upperZ - 1.2, 2.4, 0.12, 1.6, solarMat);
+    // Sculpted Blender rooftop solar water heater + stainless water tank + AC cluster!
+    mountGlb(root, "r35_rooftop_kit", -1.4, roofY + 0.05, upperZ - 1.2, Math.PI, 1.0, 1.0, 1.0);
 
-    // Upper-story front & side windows (alternating warm night-lit residential windows!), grilles & AC units
+    // Upper-story front & side Nanyang louvered windows, sculpted balconies, multi-room night glass & HD AC units
     for (let fl = 0; fl < upperFloors; fl++) {
       const fy = H + 1.65 + fl * 3.1;
       for (let wi = -1; wi <= 1; wi++) {
-        const wx = wi * 3.1;
+        const wx = wi * 3.2;
         const winMat = (fl + wi + 3) % 2 === 0 ? glassWindowLitMat : glassWindowMat;
-        addBox(root, wx, fy, pierZ + 0.08, 1.65, 1.55, 0.14, winMat, false, false);
-        addBox(root, wx, fy - 0.82, pierZ + 0.28, 1.95, 0.14, 0.55, corniceTrim, false);
-        // Security grille / louver bars
-        addBox(root, wx, fy - 0.42, pierZ + 0.52, 1.90, 0.72, 0.06, metalGrilleMat, false);
-        // Wall-mounted AC outdoor box beside right window
+        // Frame night/day glass strictly INSIDE the sculpted louvered shutter aperture (zero dark bar peeking above!)
+        addBox(root, wx, fy - 0.36, pierZ + 0.08, 1.04, 0.92, 0.06, winMat, false, false);
+        mountGlb(root, "r35_window_louver", wx, fy - 0.95, pierZ + 0.11, Math.PI, 1.0, 1.0, 1.0);
+        // Place sculpted balconies on upper floors (fl >= 1) so the ground-floor Chinese signboard is 100% unobstructed!
+        if (fl >= 1 && (wi === 0 || (def.id === "residence_lobby" && wi === -1))) {
+          mountGlb(root, "r35_balcony_unit", wx, fy - 1.04, pierZ + 0.10, Math.PI, 0.96, 1.0, 1.0);
+        }
         if (wi === 1) {
-          addBox(root, wx + 1.45, fy - 0.35, pierZ + 0.24, 0.72, 0.52, 0.32, stuccoWhite);
+          mountGlb(root, "r35_ac_unit_hd", wx + 1.48, fy - 0.62, pierZ + 0.18, Math.PI, 1.0, 1.0, 1.0);
         }
       }
-      // Side-wall Qilou windows & sunshade ledges on both +X and -X walls (warmly lit at night too!)
+      // Side-wall Qilou windows & louvered frames on both +X and -X walls
       for (const side of [-1, 1]) {
         const sx = side * (W * 0.5 + 0.06);
         for (let zi = 0; zi < 2; zi++) {
           const wz = zi === 0 ? -2.2 : 1.4;
           const sWinMat = (fl + zi + (side > 0 ? 1 : 0)) % 2 === 0 ? glassWindowLitMat : glassWindowMat;
-          addBox(root, sx, fy, upperZ + wz, 0.12, 1.45, 1.50, sWinMat, false, false);
-          addBox(root, sx + side * 0.14, fy + 0.78, upperZ + wz, 0.34, 0.10, 1.78, corniceTrim, false);
-          addBox(root, sx + side * 0.08, fy - 0.78, upperZ + wz, 0.22, 0.10, 1.68, corniceTrim, false);
+          addBox(root, sx, fy - 0.36, upperZ + wz, 0.06, 0.92, 1.04, sWinMat, false, false);
+          mountGlb(root, "r35_window_louver", sx + side * 0.05, fy - 0.95, upperZ + wz, side > 0 ? -Math.PI * 0.5 : Math.PI * 0.5, 0.96, 0.96, 0.96);
         }
       }
     }
-    // Ground-floor side-wall decorative plaster panels & rain downspouts
+    // Ground-floor side-wall windows & rain downspouts
     for (const side of [-1, 1]) {
       const sx = side * (W * 0.5 + 0.06);
       addBox(root, sx, 1.95, -0.8, 0.10, 1.35, 2.2, glassWindowLitMat, false, false);
@@ -627,7 +661,7 @@ export function createInteriorSystem(
       addBox(root, sx + side * 0.04, H * 0.5 + upperH * 0.45, -D * 0.46, 0.10, H + upperH * 0.9, 0.10, metalGrilleMat, false);
     }
 
-    // 5. High-Legibility Chinese Signboard mounted on Qilou front fascia (glows cleanly at dusk/night!)
+    // 5. High-Legibility Chinese Signboard mounted cleanly forward & above Qilou arch cornice (zero z-clipping!)
     const signTex = makeChineseSignTexture(
       def.name,
       def.subtitle,
@@ -645,38 +679,32 @@ export function createInteriorSystem(
       metalness: 0.12,
     });
     disposables.push(signEmissiveMat);
-    addBox(root, 0, H + 0.22, pierZ + 0.26, 6.2, 1.32, 0.16, signEmissiveMat, false, false);
+    addBox(root, 0, H + 0.52, pierZ + 0.46, 5.8, 1.24, 0.16, signEmissiveMat, false, false);
 
-    // 6. Portal-Culled Interior Furnishing Group (already mounted above for StaticBoxBatcher!)
-    // Ceiling fluorescent/pendant lights
+    // 6. Portal-Culled High-Craft Interior Furnishing Group (100% Sculpted Blender R3.5 Hero Props!)
     for (const lx of [-2.8, 2.8]) {
       addBox(detail, lx, H - 0.16, -0.5, 1.4, 0.05, 0.35, ceilingLightMat, false, false);
     }
-    // Interior wood skirting / wainscot trim around lower back & side walls
     const wainscotMat = def.id === "yefeng_convenience" ? makeMat("#cfe3da", 0.65) : warmWood;
     addBox(detail, 0, 0.46, -D * 0.5 + 0.18, W - 0.36, 0.88, 0.05, wainscotMat, false, false);
     addBox(detail, -W * 0.5 + 0.18, 0.46, 0, 0.05, 0.88, D - 0.36, wainscotMat, false, false);
     addBox(detail, W * 0.5 - 0.18, 0.46, 0, 0.05, 0.88, D - 0.36, wainscotMat, false, false);
 
-    // Soft local interior point light (disabled when player > 45m away for GPU efficiency!)
+    // Warm primary interior PointLight + subtle warm indirect bounce fill so interiors feel cozy & grounded!
     const interiorLight = new THREE.PointLight(
-      def.id === "yefeng_convenience" ? "#fff6ea" : "#ffdfb0",
-      1.75,
-      15,
-      1.4
+      def.id === "yefeng_convenience" ? "#fff4e4" : "#ffdba8",
+      2.2,
+      16,
+      1.35
     );
     interiorLight.position.set(0, H - 0.65, -0.4);
     detail.add(interiorLight);
 
-    const lanternCylGeo = new THREE.CylinderGeometry(0.18, 0.18, 0.42, 12);
-    const cordGeo = new THREE.CylinderGeometry(0.015, 0.015, 0.72, 6);
-    disposables.push(lanternCylGeo, cordGeo);
+    const floorY = 0.08;
 
     if (def.id === "yefeng_convenience") {
-      // Checkout counter (right back) + transparent-glass beverage coolers + 2 colorful product aisles + crisp header sign
-      addBox(detail, 3.2, 0.52, -2.0, 2.6, 1.04, 0.85, lightWood, false);
-      addBox(detail, 3.2, 1.08, -2.0, 2.7, 0.08, 0.92, marbleTop, false);
-      addBox(detail, 2.6, 1.32, -2.0, 0.45, 0.38, 0.22, darkFrame, false); // POS register
+      // Sculpted fluted POS counter + 3 glass-door drink coolers stocked with bottles + 2 stocked snack gondolas + monstera!
+      mountGlb(detail, "r35_pos_counter", 3.15, floorY, -1.95, Math.PI, 1.0, 1.0, 1.0, [2.6, 1.1]);
       const convMenuTex = makeMenuBoardTexture(
         "椰风 24H · 海南鲜饮特惠",
         ["冰镇青椰水 ............ ¥12", "热椰丝包 + 豆浆 ........ ¥16", "三亚贵妃芒干 ............ ¥24", "北纬18°防晒喷雾 ........ ¥38"],
@@ -688,39 +716,22 @@ export function createInteriorSystem(
       disposables.push(convMenuTex);
       const convMenuMat = makeMat("#ffffff", 0.35, 0.05, { map: convMenuTex, emissive: "#b8ffe5", emissiveIntensity: 0.18 });
       addBox(detail, 3.2, 2.28, -D * 0.5 + 0.22, 3.1, 1.55, 0.08, convMenuMat, false);
-      // 3 Drink Coolers along back wall: cool backlit rear + colorful stocked bottle rows + transparent chilled glass front!
-      const coolerMats = ["#2ec486", "#f59331", "#34a4e0", "#e65b5b"].map((c) => makeMat(c, 0.28, 0.08));
+
+      // 3 Sculpted glass-door drink coolers with colorful rows of cold drinks!
       for (let ci = 0; ci < 3; ci++) {
-        const cx = -3.4 + ci * 2.1;
-        addBox(detail, cx, 1.12, -D * 0.5 + 0.48, 1.85, 2.15, 0.54, darkFrame, false);
-        // Backlit interior rear wall
-        addBox(detail, cx, 1.15, -D * 0.5 + 0.64, 1.62, 1.86, 0.06, coolerBackMat, false);
-        // Vibrant stocked rows of cold drinks clearly visible through transparent glass!
-        for (let row = 0; row < 4; row++) {
-          addBox(detail, cx, 0.48 + row * 0.44, -D * 0.5 + 0.78, 1.52, 0.05, 0.24, darkFrame, false);
-          addBox(detail, cx, 0.62 + row * 0.44, -D * 0.5 + 0.78, 1.46, 0.22, 0.18, coolerMats[(ci + row) % coolerMats.length], false);
-        }
-        // Transparent glass door in front of drinks
-        addBox(detail, cx, 1.15, -D * 0.5 + 0.90, 1.66, 1.88, 0.04, coolerGlowMat, false);
+        mountGlb(detail, "r35_drink_cooler", -3.4 + ci * 2.05, floorY, -D * 0.5 + 0.55, Math.PI, 1.0, 1.0, 1.0, [1.8, 0.9]);
       }
-      // 2 Double-sided snack gondolas (shifted slightly left so main doorway sightline opens cleanly to counter & coolers!)
-      const shelfMats = ["#e85d4a", "#f2c14e", "#49a078", "#5089c6"].map((c) => makeMat(c, 0.48));
-      for (const gx of [-3.0, -0.6]) {
-        addBox(detail, gx, 0.84, 0.5, 0.72, 1.56, 3.0, stuccoWhite, false);
-        for (let r = 0; r < 3; r++) {
-          addBox(detail, gx, 0.42 + r * 0.44, 0.5, 0.80, 0.24, 2.75, shelfMats[(r + (gx > -1 ? 1 : 0)) % 4], false);
-        }
+      // 2 Sculpted double-sided stocked snack gondolas
+      for (const gx of [-3.1, -0.7]) {
+        mountGlb(detail, "r35_store_gondola", gx, floorY, 0.55, Math.PI * 0.5, 1.0, 1.0, 1.0, [1.1, 2.7]);
       }
-      // Window snack bar & stool
-      addBox(detail, -3.8, 0.78, 3.1, 2.2, 0.08, 0.52, lightWood, false);
-      addBox(detail, -3.9, 0.26, 2.5, 0.42, 0.52, 0.42, warmWood, false);
+      // Window cafe table + potted monstera near entrance
+      mountGlb(detail, "r35_cafe_table_set", -3.8, floorY, 2.6, 0.3, 0.88, 0.88, 0.88, [1.6, 1.6]);
+      mountGlb(detail, "r35_potted_monstera", 4.4, floorY, 2.6, 0.4, 0.95, 0.95, 0.95, [0.8, 0.8]);
     } else if (def.id === "haifeng_cafe") {
-      // Marble espresso bar + coffee machine + pastry showcase + chalkboard Chinese menu + coastal art + 3 seaside tables
-      addBox(detail, 3.2, 0.54, -2.0, 3.4, 1.08, 0.95, warmWood);
-      addBox(detail, 3.2, 1.11, -2.0, 3.55, 0.08, 1.04, marbleTop);
-      addBox(detail, 3.7, 1.38, -2.0, 0.78, 0.48, 0.50, makeMat("#c8cfd4", 0.2, 0.85)); // espresso machine
-      addBox(detail, 2.1, 1.36, -1.9, 1.10, 0.45, 0.62, glassDoorMat, false); // pastry case
-      // Crisp chalkboard menu behind espresso bar!
+      // Sculpted fluted espresso bar + commercial dual-group espresso machine & pastry vitrine + 3 bentwood cafe sets + rattan pendants + monsteras!
+      mountGlb(detail, "r35_pos_counter", 3.15, floorY, -2.0, Math.PI, 1.18, 1.0, 1.05, [3.1, 1.2]);
+      mountGlb(detail, "r35_espresso_station", 3.2, floorY + 1.04, -2.0, Math.PI, 1.0, 1.0, 1.0);
       const cafeMenuTex = makeMenuBoardTexture(
         "海风咖啡馆 · HAIFENG CAFE",
         ["兴隆庄园手冲咖啡 ........ ¥28", "三亚厚椰乳生椰拿铁 ...... ¥26", "斑斓椰香千层蛋糕 ........ ¥30", "雨季靠窗观海 · 免费续水"],
@@ -732,33 +743,22 @@ export function createInteriorSystem(
       disposables.push(cafeMenuTex);
       const cafeMenuMat = makeMat("#ffffff", 0.55, 0.05, { map: cafeMenuTex, emissive: "#ffe8bc", emissiveIntensity: 0.14 });
       addBox(detail, 3.1, 2.18, -D * 0.5 + 0.24, 3.6, 1.72, 0.10, cafeMenuMat, false);
-      // Framed Sanya sunset coastal painting on back-left wall (clearly visible from doorway!)
       addBox(detail, -2.0, 2.05, -D * 0.5 + 0.22, 2.6, 1.48, 0.08, darkFrame, false);
       addBox(detail, -2.0, 2.05, -D * 0.5 + 0.27, 2.42, 1.32, 0.04, coastalArtMat, false);
-      // 3 Lounge tables & sittable chairs + cylindrical warm pendant lamps with cords
-      const tables: Array<[number, number]> = [[-3.3, 1.8], [-3.3, -0.8], [0.0, -1.6]];
-      for (const [tx, tz] of tables) {
-        addBox(detail, tx, 0.72, tz, 1.05, 0.07, 1.05, lightWood);
-        addBox(detail, tx, 0.36, tz, 0.14, 0.72, 0.14, darkFrame);
-        addBox(detail, tx, 0.46, tz + 0.76, 0.48, 0.08, 0.48, warmWood);
-        addBox(detail, tx, 0.23, tz + 0.76, 0.42, 0.46, 0.42, darkFrame);
-        addBox(detail, tx, 0.74, tz + 0.96, 0.48, 0.52, 0.07, warmWood);
-        const cord = new THREE.Mesh(cordGeo, darkFrame);
-        cord.position.set(tx, 3.12, tz);
-        detail.add(cord);
-        const lamp = new THREE.Mesh(lanternCylGeo, makeMat("#ffdfb0", 0.3, 0.0, { emissive: "#ffc878", emissiveIntensity: 1.5 }));
-        lamp.scale.set(0.75, 0.65, 0.75);
-        lamp.position.set(tx, 2.68, tz);
-        detail.add(lamp);
+
+      // 3 Sculpted bentwood cafe table & chair sets with coffee cups + woven rattan pendant lamps overhead!
+      const tables: Array<[number, number, number]> = [[-3.3, 1.8, 0.15], [-3.3, -0.9, -0.2], [0.1, -1.5, 0.4]];
+      for (const [tx, tz, tyaw] of tables) {
+        mountGlb(detail, "r35_cafe_table_set", tx, floorY, tz, tyaw, 1.0, 1.0, 1.0, [1.85, 1.85]);
+        mountGlb(detail, "r35_pendant_lamp", tx, H - 1.15, tz, 0, 1.0, 1.0, 1.0);
       }
-      // Framed Sanya Bay coastal art on left wall too
+      mountGlb(detail, "r35_potted_monstera", -4.5, floorY, -3.1, 0.6, 1.05, 1.05, 1.05, [0.9, 0.9]);
+      mountGlb(detail, "r35_potted_monstera", 4.4, floorY, 2.5, -0.4, 0.95, 0.95, 0.95, [0.85, 0.85]);
       addBox(detail, -W * 0.5 + 0.22, 1.95, -0.5, 0.06, 1.25, 2.15, darkFrame, false);
       addBox(detail, -W * 0.5 + 0.26, 1.95, -0.5, 0.04, 1.12, 2.0, coastalArtMat, false);
     } else if (def.id === "qingbuliang_eatery") {
-      // Hainan terrazzo eatery: tiled serving bar, traditional red-gold menu plaque, ribbed Hainan lanterns, topping bowls
-      addBox(detail, 3.2, 0.52, -2.2, 3.6, 1.04, 0.92, makeMat("#c83d2e", 0.52));
-      addBox(detail, 3.2, 1.08, -2.2, 3.7, 0.08, 1.02, marbleTop);
-      // Crisp red-gold Chinese heritage menu plaque on back wall!
+      // Sculpted serving counter + traditional red-gold menu plaque + ribbed Hainan silk lanterns + 3 marble Qingbuliang dining table sets!
+      mountGlb(detail, "r35_pos_counter", 3.1, floorY, -2.2, Math.PI, 1.25, 1.0, 1.05, [3.3, 1.2]);
       const qblMenuTex = makeMenuBoardTexture(
         "阿婆清补凉 · 三亚老字号",
         ["招牌鲜椰奶清补凉 ........ ¥18", "正宗文昌鸡油饭 .......... ¥36", "三亚海鲜抱罗粉 .......... ¥24", "鲜榨老椰奶 · 现熬红豆绿豆"],
@@ -770,37 +770,20 @@ export function createInteriorSystem(
       disposables.push(qblMenuTex);
       const qblMenuMat = makeMat("#ffffff", 0.4, 0.08, { map: qblMenuTex, emissive: "#ffd580", emissiveIntensity: 0.16 });
       addBox(detail, 0.4, 2.18, -D * 0.5 + 0.23, 3.8, 1.72, 0.09, qblMenuMat, false);
-      // Fresh tropical topping bowls on counter
-      for (let bi = 0; bi < 5; bi++) {
-        addBox(detail, 1.8 + bi * 0.65, 1.20, -2.1, 0.42, 0.18, 0.42, makeMat(["#f2d16b", "#e85d4a", "#5cb85c", "#fff6e5", "#d97b38"][bi], 0.35), false);
+
+      // 3 Sculpted ribbed red-gold Hainan lanterns lifted high & forward so the menu plaque behind them is 100% unobstructed!
+      for (const lx of [-2.8, 0, 2.8]) {
+        mountGlb(detail, "r35_hainan_lantern", lx, H - 0.84, 1.35, 0, 0.94, 0.94, 0.94);
       }
-      // Cylindrical glowing Hainan paper lanterns with hanging cords & brass caps!
-      for (const lx of [-2.4, 0, 2.4]) {
-        const cord = new THREE.Mesh(cordGeo, darkFrame);
-        cord.position.set(lx, 3.16, 0.2);
-        detail.add(cord);
-        const lan = new THREE.Mesh(lanternCylGeo, lanternMat);
-        lan.position.set(lx, 2.74, 0.2);
-        detail.add(lan);
-        addBox(detail, lx, 2.97, 0.2, 0.24, 0.05, 0.24, makeMat("#d6a84f", 0.3, 0.6), false);
-        addBox(detail, lx, 2.51, 0.2, 0.24, 0.05, 0.24, makeMat("#d6a84f", 0.3, 0.6), false);
+      // 3 Sculpted marble Qingbuliang dining sets (marble tables, wooden stools, topped coconut bowls & spoons!)
+      const dTables: Array<[number, number, number]> = [[-3.1, 1.2, 0], [-3.1, -1.6, 0.1], [0.4, 0.8, -0.1]];
+      for (const [tx, tz, tyaw] of dTables) {
+        mountGlb(detail, "r35_dining_table_set", tx, floorY, tz, tyaw, 1.0, 1.0, 1.0, [2.0, 1.7]);
       }
-      // Dining tables, stools & tabletop spice/chopstick caddies
-      const dTables: Array<[number, number]> = [[-3.1, 1.2], [-3.1, -1.6], [0.4, 0.8]];
-      for (const [tx, tz] of dTables) {
-        addBox(detail, tx, 0.74, tz, 1.25, 0.08, 0.90, marbleTop);
-        addBox(detail, tx, 0.37, tz, 0.16, 0.74, 0.16, darkFrame);
-        addBox(detail, tx + 0.36, 0.86, tz - 0.22, 0.16, 0.18, 0.16, makeMat("#c83d2e", 0.4), false);
-        for (const sx of [-0.45, 0.45]) {
-          addBox(detail, tx + sx, 0.46, tz + 0.68, 0.36, 0.07, 0.36, warmWood);
-          addBox(detail, tx + sx, 0.23, tz + 0.68, 0.26, 0.46, 0.26, darkFrame);
-        }
-      }
+      mountGlb(detail, "r35_potted_monstera", -4.4, floorY, 2.8, 0.2, 1.0, 1.0, 1.0, [0.9, 0.9]);
     } else {
-      // Residence Lobby: concierge desk, brass lamp, reception wall sign, comfortable sofas, framed Sanya artwork, elevator doors
-      addBox(detail, 3.4, 0.56, -2.1, 3.2, 1.12, 0.90, warmWood);
-      addBox(detail, 3.4, 1.15, -2.1, 3.35, 0.08, 1.0, marbleTop);
-      addBox(detail, 4.4, 1.48, -2.1, 0.28, 0.56, 0.28, makeMat("#e8be6b", 0.22, 0.7, { emissive: "#ffd580", emissiveIntensity: 1.2 }), false);
+      // Residence Lobby: sculpted concierge desk + tufted linen lounge sofa set + cozy reading nook + woven pendants + lush monsteras!
+      mountGlb(detail, "r35_pos_counter", 3.3, floorY, -2.1, Math.PI, 1.15, 1.04, 1.0, [3.0, 1.15]);
       const resMenuTex = makeMenuBoardTexture(
         "三亚湾海景公寓 · 业主前台",
         ["24H 管家服务 · 旅居登记", "休息恢复精力 · 次日晨光", "本地云端存档 · 随时续玩", "光明街 180 号 · 步行 3 分钟至海滩"],
@@ -812,21 +795,24 @@ export function createInteriorSystem(
       disposables.push(resMenuTex);
       const resMenuMat = makeMat("#ffffff", 0.35, 0.1, { map: resMenuTex, emissive: "#ffdf9e", emissiveIntensity: 0.12 });
       addBox(detail, 3.4, 2.25, -D * 0.5 + 0.22, 3.4, 1.55, 0.08, resMenuMat, false);
-      // Lounge sofas & coffee table
-      addBox(detail, -3.6, 0.42, 0.5, 1.05, 0.54, 3.4, makeMat("#3e5d70", 0.78));
-      addBox(detail, -4.05, 0.76, 0.5, 0.24, 0.72, 3.4, makeMat("#355061", 0.78));
-      addBox(detail, -1.8, 0.42, 0.5, 0.90, 0.08, 1.9, lightWood);
-      // Framed coastal artwork above lounge sofa
+
+      // Sculpted tufted lobby sofa & walnut coffee table set + resident coastal reading table nook!
+      mountGlb(detail, "r35_lobby_sofa_set", -2.9, floorY, 0.5, Math.PI * 0.5, 1.08, 1.08, 1.08, [3.2, 2.4]);
+      mountGlb(detail, "r35_cafe_table_set", 1.8, floorY, 1.4, -0.35, 0.96, 0.96, 0.96, [1.8, 1.8]);
+      mountGlb(detail, "r35_pendant_lamp", -2.6, H - 1.15, 0.5, 0, 1.15, 1.15, 1.15);
+      mountGlb(detail, "r35_pendant_lamp", 1.8, H - 1.15, 1.4, 0, 1.0, 1.0, 1.0);
+      mountGlb(detail, "r35_pendant_lamp", 3.2, H - 1.15, -2.0, 0, 1.0, 1.0, 1.0);
       addBox(detail, -W * 0.5 + 0.22, 2.1, 0.5, 0.06, 1.35, 2.35, darkFrame, false);
       addBox(detail, -W * 0.5 + 0.26, 2.1, 0.5, 0.04, 1.22, 2.2, coastalArtMat, false);
-      // Brushed steel elevator doors on back wall
+      addBox(detail, W * 0.5 - 0.22, 2.05, 0.6, 0.06, 1.25, 2.1, darkFrame, false);
+      addBox(detail, W * 0.5 - 0.26, 2.05, 0.6, 0.04, 1.12, 1.96, coastalArtMat, false);
       addBox(detail, -1.2, 1.35, -D * 0.5 + 0.22, 2.2, 2.55, 0.10, makeMat("#aeb6bc", 0.28, 0.82), false);
-      // Potted lobby palm
-      addBox(detail, -4.4, 0.35, 3.0, 0.70, 0.70, 0.70, marbleTop, false);
-      addBox(detail, -4.4, 1.35, 3.0, 0.95, 1.4, 0.95, makeMat("#2e6b3e", 0.75), false);
+      mountGlb(detail, "r35_potted_monstera", -4.4, floorY, 3.0, 0.3, 1.25, 1.25, 1.25, [1.0, 1.0]);
+      mountGlb(detail, "r35_potted_monstera", 4.5, floorY, 2.8, -0.3, 1.05, 1.05, 1.05, [0.9, 0.9]);
+      mountGlb(detail, "r35_potted_monstera", 0.5, floorY, -3.2, -0.5, 1.05, 1.05, 1.05, [0.9, 0.9]);
     }
 
-    // Flush merged static exterior & interior geometry batches (slashes ~400 draw calls to ~55!)
+    // Flush merged static exterior & interior geometry batches (slashes draw calls!)
     flushBatches();
 
     // 7. Compute world-space collision AABBs (3 outer walls + split front wall leaving 2.6m doorway walkable!)
@@ -917,16 +903,17 @@ export function createInteriorSystem(
     isOpenAtHour,
     update(dtSec: number, playerPos: THREE.Vector3, nightFactor: number, hour: number) {
       glassWindowLitMat.emissiveIntensity = nightFactor * 1.45;
+      glassDoorMat.emissiveIntensity = nightFactor * 0.24;
       for (const it of interiors) {
         const dx = playerPos.x - it.def.center[0];
         const dz = playerPos.z - it.def.center[2];
         const distSq = dx * dx + dz * dz;
 
-        // Portal/distance culling: hide detailed interior furnishings beyond 42m!
-        const near = distSq < 42 * 42;
+        // Portal/distance culling: keep nearby storefront interiors visible up to 46m (glowing shops on Guangming St without inflating distant draw calls!)
+        const near = distSq < 46 * 46;
         it.interiorDetailGroup.visible = near;
 
-        // Auto-open glass door smoothly when player walks within 2.4m of an open venue!
+        // Auto-open glass door smoothly when player walks within 2.6m of an open venue!
         const doorDx = playerPos.x - it.def.doorPos[0];
         const doorDz = playerPos.z - it.def.doorPos[2];
         const nearDoor = doorDx * doorDx + doorDz * doorDz < 2.6 * 2.6;
@@ -944,7 +931,7 @@ export function createInteriorSystem(
         // Evening/night luminous Chinese signboards & warm interior point lights
         it.signEmissiveMat.emissiveIntensity = venueOpen ? 0.35 + nightFactor * 1.45 : 0.08;
         it.interiorLight.visible = near && venueOpen;
-        it.interiorLight.intensity = 1.2 + nightFactor * 1.6;
+        it.interiorLight.intensity = 2.0 + nightFactor * 3.6;
       }
     },
     dispose() {

@@ -27,6 +27,9 @@ export interface GameUiCallbacks {
   onSettingsChanged: () => void;
   onBoardBus: () => void;
   onExitVehicle: () => void;
+  onSetQualityTier?: (tier: "cinematic" | "balanced" | "performance") => void;
+  getQualityTier?: () => "cinematic" | "balanced" | "performance";
+  getLocalWorldSummary?: () => string;
 }
 
 export interface GameUiController {
@@ -482,8 +485,21 @@ export function createGameUi(
         };
       });
     } else {
+      const curTier = cb.getQualityTier ? cb.getQualityTier() : "balanced";
+      const lwInfo = cb.getLocalWorldSummary ? cb.getLocalWorldSummary() : "本地世界资源包已就绪";
       phoneBody.innerHTML = `
-        <div class="ph-sec-title">系统设置与存档</div>
+        <div class="ph-sec-title">系统设置 · 画质分级与本地世界</div>
+        <div class="ph-card" style="margin-bottom:8px;">
+          <div style="font-size:12px;color:#8de3c4;font-weight:700;">Project Local World 离线资源状态</div>
+          <div style="font-size:11px;color:#cfe2ed;margin-top:3px;">${lwInfo}</div>
+        </div>
+        <div class="ph-row"><span>画面品质分级</span>
+          <select id="set-quality">
+            <option value="cinematic" ${curTier === "cinematic" ? "selected" : ""}>电影级 (Cinematic)</option>
+            <option value="balanced" ${curTier === "balanced" ? "selected" : ""}>均衡默认 (Balanced)</option>
+            <option value="performance" ${curTier === "performance" ? "selected" : ""}>流畅性能 (Performance)</option>
+          </select>
+        </div>
         <div class="ph-row"><span>环境时间流速</span>
           <select id="set-timescale">
             <option value="0" ${state.settings.timeScale === 0 ? "selected" : ""}>暂停时钟</option>
@@ -504,9 +520,15 @@ export function createGameUi(
         <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;">
           <button class="act-btn primary small" id="set-save">立即保存进度</button>
           <button class="act-btn small" id="set-cam">切换 1P/3P/自由视角 (V)</button>
+          <a class="act-btn small" href="/artlab2.html" target="_blank" style="text-decoration:none;display:inline-flex;align-items:center;">Art Lab 2.0 资产审查</a>
           <button class="act-btn small" id="set-menu">返回主菜单</button>
         </div>
       `;
+      phoneBody.querySelector<HTMLSelectElement>("#set-quality")!.onchange = (e) => {
+        const t = (e.target as HTMLSelectElement).value as "cinematic" | "balanced" | "performance";
+        cb.onSetQualityTier?.(t);
+        bus.emit("toast:show", { text: `画质已切换为：${t === "cinematic" ? "电影级" : t === "performance" ? "流畅性能" : "均衡默认"}`, tone: "info" });
+      };
       phoneBody.querySelector<HTMLSelectElement>("#set-timescale")!.onchange = (e) => {
         state.settings.timeScale = Number((e.target as HTMLSelectElement).value);
         cb.onSettingsChanged();

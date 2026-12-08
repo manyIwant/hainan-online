@@ -22,8 +22,25 @@ import { createNpcEcosystem } from "./npc/npcSystem";
 import { createGameplaySystem } from "./gameplay/gameplaySystems";
 import { createSpatialAudioSystem } from "./audio/audioSystem";
 import { createGameUi } from "./ui/gameUi";
+import {
+  ensureLocalWorldPackReady,
+  installThreeWebpUrlModifier,
+  type LocalWorldStatus,
+} from "./localWorld/localWorldCache";
+import {
+  preloadAllR35ArchAndInteriors,
+  preloadAllR35Characters,
+  preloadAllR35NatureAndStreet,
+} from "./assets/r35AssetLibrary";
+import {
+  createSubstanceLightingController,
+  type QualityTier,
+} from "./rendering/substanceLighting";
 
 async function bootLivingIsland(): Promise<void> {
+  // 0. Project Local World: transparent WebP texture redirection + persistent Cache Storage / IndexedDB sync!
+  installThreeWebpUrlModifier(THREE.DefaultLoadingManager);
+
   const appEl = document.getElementById("app")!;
   const loadingEl = document.getElementById("loading")!;
   const loadingMsg = document.getElementById("loading-msg")!;
@@ -31,10 +48,15 @@ async function bootLivingIsland(): Promise<void> {
     loadingMsg.textContent = msg;
   };
 
+  setStatus("正在校验 Project Local World 本地世界资源包...");
+  const localWorldRes = await ensureLocalWorldPackReady((_st, msg) => setStatus(msg));
+  const localWorldStatus: LocalWorldStatus = localWorldRes.status;
+
   const urlParams = new URLSearchParams(window.location.search);
   const cleanUiParam = urlParams.get("clean") === "1";
   const autostartParam = urlParams.get("autostart") === "1" || cleanUiParam;
   const initWeather = (urlParams.get("weather") as WeatherPreset | null) || "noon";
+  const initQuality = (urlParams.get("quality") as QualityTier | null) || "balanced";
 
   // 1. Renderer & Scene (inheriting Round 0/1/2 AgX @ 0.90 calibration!)
   const renderer = createLabRenderer(appEl);
@@ -52,8 +74,8 @@ async function bootLivingIsland(): Promise<void> {
     mats.wetnessUniforms.uViewportSize.value.set(w, h);
   });
 
-  // 2. Load Round 2 GIS Foundation (read-only reuse!)
-  setStatus("正在加载三亚湾 GIS 城市与地形数据...");
+  // 2. Load Round 2 GIS Foundation (read-only reuse, cached locally via Project Local World!)
+  setStatus("正在加载三亚湾 GIS 城市数据与 Round 3.5 高精度 Blender 资产...");
   const [manifest, terrData] = await Promise.all([
     fetch("/art-lab/round2/data/city_manifest.json").then((r) => r.json()) as Promise<CityManifest>,
     fetch("/art-lab/round2/data/terrain_and_sdf.json").then((r) => r.json()) as Promise<TerrainAndSdfData>,
@@ -64,15 +86,33 @@ async function bootLivingIsland(): Promise<void> {
   const atmo = createAtmosphereSystem(scene, camera, renderer, mats);
   const csmSetup = (m: THREE.Material) => atmo.setupMaterial(m);
 
-  // 3. Build Physical World Layer (Round 2 Core + Round 3 Modeling 2.0 + 4 Walk-In G4 Interiors + ~1.1km² Expansion!)
-  setStatus("正在构建三亚湾地形、海洋、建筑与 4 座可进室内...");
+  // Round 3.5 Substance Lighting, Multi-Room Night Windows & 3 Quality Tiers!
+  const substance = createSubstanceLightingController(scene, renderer, atmo, mats);
+  substance.setQualityTier(initQuality);
+  scene.add(substance.group);
+
+  // Preload all 38 sculpted Blender R3.5 Meshopt GLBs in parallel before building world/interiors/NPCs!
+  setStatus("正在加载 38 套高精度雕塑角色、车辆、骑楼、室内与热带植被...");
+  await Promise.all([
+    preloadAllR35Characters(csmSetup),
+    preloadAllR35ArchAndInteriors(csmSetup),
+    preloadAllR35NatureAndStreet(csmSetup),
+  ]);
+
+  // 3. Build Physical World Layer (Round 2 Core + Round 3.5 Sculpted Architecture, Interiors, Nature & ~1.1km² Expansion!)
+  setStatus("正在构建三亚湾地形、海洋、骑楼街区与 4 座高精度可进室内...");
   const terrain = createTerrainSystem(terrData, mats, csmSetup);
   scene.add(terrain.group);
 
   const chunkMgr = createCityChunkManager(manifest, mats, csmSetup);
+  // Filter out legacy boxy Round 2 parked sedans/scooters so only sculpted Blender R3.5 vehicles appear on streets!
+  const r35FloraManifest: CityManifest = {
+    ...manifest,
+    furniture: manifest.furniture.filter((f) => f.kind !== "sedan" && f.kind !== "scooter"),
+  };
   const [oceanSys, floraSys, heroSys] = await Promise.all([
     createOceanAndLandmarkSystem(terrain, mats),
-    createFloraAndStreetSystem(manifest, terrain, mats, csmSetup),
+    createFloraAndStreetSystem(r35FloraManifest, terrain, mats, csmSetup),
     createHeroUpgradesSystem(manifest, terrain, mats, csmSetup),
     chunkMgr.loadAll(),
   ]);
@@ -140,7 +180,7 @@ async function bootLivingIsland(): Promise<void> {
   window.addEventListener("keydown", unlockOnce);
 
   // 5. Player Character Controller & Unified Interaction System
-  setStatus("正在初始化角色系统、自主车流、8 路公交与市民生态...");
+  setStatus("正在初始化高精度角色系统、自主车流、8 路公交与市民生态...");
   const getAllAabbs = (): CityAabb[] => [
     ...manifest.collision_aabbs,
     ...interiorSys.allWallAabbs,
@@ -159,7 +199,7 @@ async function bootLivingIsland(): Promise<void> {
 
   const interactions = new InteractionSystem();
 
-  // 6. Living City Layer: GIS Lane Graph, 6-Type Vehicle & Traffic System, 38 Stratified Citizens
+  // 6. Living City Layer: GIS Lane Graph, 7-Type Sculpted Vehicle & Traffic System, 38 Stratified Citizens
   const laneGraph = createLaneGraph(manifest, heroSys.busStops);
   const vehicles = await createVehicleAndTrafficSystem(laneGraph, heroSys.busStops, terrain, bus, csmSetup);
   scene.add(vehicles.group);
@@ -167,12 +207,13 @@ async function bootLivingIsland(): Promise<void> {
   const npcs = createNpcEcosystem(terrain, state, bus, csmSetup);
   scene.add(npcs.group);
 
-  // Helper to sync Atmosphere with WorldState
+  // Helper to sync Atmosphere + Round 3.5 Substance Night Neutralizer with WorldState
   function applyWeatherPreset(w: WeatherPreset) {
     state.weather = w;
     state.isRaining = w === "post_rain";
     atmo.applyWeather(w);
     state.hour = atmo.currentHour;
+    substance.applyNightAndSubstanceBalance(atmo.nightFactor, state.weather);
     bus.emit("weather:changed", { weather: w, isRaining: state.isRaining });
   }
 
@@ -182,6 +223,7 @@ async function bootLivingIsland(): Promise<void> {
       overcast: state.weather === "overcast",
       rain: state.isRaining,
     });
+    substance.applyNightAndSubstanceBalance(atmo.nightFactor, state.weather);
   }
 
   // 7. Wire UI Controller
@@ -293,6 +335,17 @@ async function bootLivingIsland(): Promise<void> {
     },
     onExitVehicle() {
       exitAnyVehicle();
+    },
+    onSetQualityTier(tier) {
+      substance.setQualityTier(tier);
+    },
+    getQualityTier() {
+      return substance.qualityTier;
+    },
+    getLocalWorldSummary() {
+      const onlineNow = navigator.onLine;
+      const modeTxt = !onlineNow ? "离线本地运行中 (0 网络依赖)" : "在线已同步本地包";
+      return `${modeTxt} · v${localWorldStatus.packVersion} · 已缓存 ${localWorldStatus.cachedFiles}/${localWorldStatus.totalFiles} 文件 (${(localWorldStatus.cachedBytes / (1024 * 1024)).toFixed(1)} MB)`;
     },
   });
 
@@ -632,8 +685,9 @@ async function bootLivingIsland(): Promise<void> {
 
   function stepSimulation(dtSec: number) {
     state.tickClock(dtSec);
-    // Keep sun position synced continuously as game clock advances!
+    // Keep sun position & R3.5 night lighting balance synced continuously as game clock advances!
     atmo.setHour(state.hour, { overcast: state.weather === "overcast", rain: state.isRaining });
+    substance.applyNightAndSubstanceBalance(atmo.nightFactor, state.weather);
 
     const inInterior = interiorSys.getInteriorAtPos(player.position.x, player.position.z);
     const curInteriorId = inInterior ? inInterior.def.id : null;
@@ -807,7 +861,17 @@ async function bootLivingIsland(): Promise<void> {
   // 11. Expose Clean Automation & Playtest Verification Handle on window.__GAME__
   const gameApi = {
     ready: true,
-    version: "R3_Living_Island",
+    version: "R35_Project_Substance",
+    setQualityTier(tier: QualityTier) {
+      substance.setQualityTier(tier);
+      return substance.qualityTier;
+    },
+    getQualityTier() {
+      return substance.qualityTier;
+    },
+    getLocalWorldStatus() {
+      return { ...localWorldStatus, onlineNow: navigator.onLine };
+    },
     setPaused(p: boolean) {
       paused = p;
       if (paused && rafId) {
