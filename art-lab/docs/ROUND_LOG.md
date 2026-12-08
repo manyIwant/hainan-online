@@ -88,3 +88,26 @@
   - 升级 `art-lab/realtime/review.html` 增设「Round 2 · 统一城市切片」主推页签，直连 `city.html`、4 张评审板、3 段录像与全部 Round 2 报告；
   - 所有工具脚本已去除本地 macOS 绝对路径，实现 Linux 云端与 macOS 双平台可移植。
 
+---
+
+## Round 3 · PROJECT LIVING ISLAND（2026-12-08 · 云端建设完成，独立 7 角色 Cloud Gate H3: PASS · `4.15/5.0`）
+
+- **分支**：`experiment/round3-living-island`（基于 Round 2 交付检查点 `d479d50e1245340aabdf2599e47589f2ebcdf0ca` 独立开发；`main` 与正式目录零改动；Round 2 `city.html` 零回归）
+- **核心跨越**：从 Round 2 静态可漫游 `400m×300m` 三亚湾切片升级为 **`~1.11 km²`** 活城开放世界游戏（`art-lab/realtime/living.html`）。
+
+### 1. R3.0–R3.7 核心交付清单
+- **R3.0 标杆研究、GDD 与资产台账**：产出 `OPEN_WORLD_BENCHMARK_AND_TECH_DECISIONS.md`、`GDD_LIVING_ISLAND.md`、`ASSET_REGISTRY.json` 与 `PROVENANCE.json`（全部外部依赖与资产均完成 MIT/CC0/ODbL/CDLA 许可证核验）。
+- **R3.1 真实城市建模 2.0 + 4 座无缝 G4 室内 + 5 新 Meshopt GLB**：
+  - `art-lab/blender/r3_living_kit.py` 生成 5 个原创多材质 GLB（`r3_suv`、`r3_city_bus`、`r3_bicycle`、`r3_yacht`、`r3_coconut_stall`，总计 `114.8 KB`）；
+  - 4 座零加载可进 G4 骑楼室内（椰风便利店、海风咖啡馆、阿婆清补凉老店、三亚湾海景公寓大堂），具真 3D 骑楼连廊、可开合玻璃滑门、`StaticBoxBatcher` 合批减耗、4 种差异化地面材质、中文菜牌/灯箱、透明冰饮柜与夜间亮窗；
+  - 配套实景长椅、斑马线、3D 实时红绿灯（光明街×胜利路、光明街×三亚湾路）、4 座 8 路公交站牌、鲜椰摊/周末市集、游艇木栈道码头与日落音乐小舞台。
+- **R3.2–R3.5 角色、交通、市民生态、三闭环、空间音频与游戏 UI**：
+  - 可动骨架 + 8 态混合动画 + 1P/3P/自由/摄影视角 + 统一 `E` 交互；
+  - GIS 车道图 + 18 辆自主车流 + 6 类可驾驶/搭乘载具（轿车、SUV、电动踏板车、自行车、带 LED 路牌「8路 凤凰岛⇄三亚湾⇄解放路」自主公交、凤凰岛观光游艇）+ AABB 安全下车；
+  - 38 名全可对话命名海南市民（小时日程、雨季进店收伞避雨、日落音乐聚集、S0–S3 分层模拟 LOD）；
+  - 3 条闭环（A 探索+摄影模式评分 / B 商铺消费+住所休息存档续玩 / C 4 项原创职业委托+雨季配送加成）、12 POI 图鉴、5 类动态世界事件、100% 原创 Web Audio 空间声景（含室内低通隔音）与「椰岛通 · HAINAN OS」游戏内手机。
+- **R3.6 `~1.11 km²` 连续城区流式扩展**：`expand_sanya_r3.py` 生成 `sanya_expansion_chunks.json`（17 分区、22 条 GIS 扩展道路、377 G1 碰撞体、101 棵扩展热带树、55 根路灯），420m 半径动态流式显隐。
+- **R3.7 自动化 Playtest、3 轮整改闭环、独立 Gate H3 与评审平台**：
+  - 经 Iter 1 → Iter 2 → Iter 3 闭环（`StaticBoxBatcher` 砍掉 26%–34% Draw Calls、消除全部室内 CSM 阴影条纹、雨季室内收伞、透明冰饮柜、夜间 G4 亮窗、3D 实时红绿灯、实景长椅、UI 输入隔离、零抖动手机刷新），独立 7 角色子 Agent 复审 **Cloud Gate H3: PASS（总评 `4.15/5.0`，AD H3 `3.95/5.0`）**；
+  - 10/10 自动化 Playtest 全通过（30 分钟模拟昼夜 Soak：`geoms=429..429` 零泄漏、`tex=75..75` 零泄漏、`heap=78.10..81.11 MB`、`0` 错误、`19.22 MB` 首载）；Draw Calls 夜街 `510 ≤ 650`、扩展航拍 `617 ≤ 850`、VRAM `318.4 MB ≤ 350 MB`；
+  - 产出 4 张高清评审板（`review/round3/board_r3_*.png`）、连续实机录像（`out/round3/videos/r3_living_day_walkthrough.mp4`）、`R3_AD_AND_PLAYTEST_REPORT.md`、`R3_PERF_REPORT.md`、Round 3 专属评审平台 `review_r3.html` 与本地 Apple M5 硬件签字脚本 `art-lab/tools/verify_r3_local_m5.mjs`（待本地 Apple M5 实机执行）。

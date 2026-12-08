@@ -63,6 +63,8 @@ export default defineConfig({
     outDir: "dist",
     rollupOptions: {
       input: {
+        living: path.resolve(__dirname, "living.html"),
+        review_r3: path.resolve(__dirname, "review_r3.html"),
         city: path.resolve(__dirname, "city.html"),
         lab: path.resolve(__dirname, "lab.html"),
         review: path.resolve(__dirname, "review.html"),

@@ -1,0 +1,48 @@
+{
+  "round": "Round 3 — PROJECT LIVING ISLAND (Sanya Bay ~1.11 km² Open World)",
+  "branch": "experiment/round3-living-island",
+  "generated_at_utc": "2026-12-08T03:16:00Z",
+  "license_compliance": "100% of Round 3 gameplay systems, 3D GLB kits, procedural CanvasTextures, procedural Web Audio synthesis, UI/HUD, and expansion pipeline scripts are original in-house creations authored for Hainan Online. Round 2 and Round 1 assets are reused read-only. External GIS/DEM inputs originate exclusively from OpenStreetMap (ODbL-1.0), Overture Maps (CDLA-Permissive-2.0), and Copernicus DEM GLO-30 (ESA Free License). Third-party runtime packages are MIT/Apache-2.0 licensed (Three.js MIT, three-mesh-bvh MIT, Vite MIT, meshoptimizer MIT). Zero proprietary code, copyrighted textures, or third-party game IP were copied.",
+  "inherited_readonly_foundations": [
+    {
+      "id": "round2_sanya_slice",
+      "source": "art-lab/round2/data/ & art-lab/round2/assets/ & art-lab/realtime/src/city/",
+      "commit_baseline": "d479d50e1245340aabdf2599e47589f2ebcdf0ca",
+      "usage": "Core 400m x 300m Sanya Bay terrain, coastline SDF, master PBR materials, ocean + Phoenix Island landmark, atmosphere/CSM/PMREM, and core GIS road/building/flora foundation."
+    },
+    {
+      "id": "osm_overture_sanya_expansion",
+      "source": "data/processed/sanya_fused.json (read-only)",
+      "license": "ODbL-1.0 + CDLA-Permissive-2.0 + ESA Free License",
+      "usage": "Processed by art-lab/pipeline/expand_sanya_r3.py into art-lab/round3/data/sanya_expansion_chunks.json (17 streamable urban sectors, 22 expansion GIS roads, 377 G1 AABBs, 101 street trees, 55 lamps, ~1.11 km² explorable envelope)."
+    }
+  ],
+  "inhouse_round3_assets": {
+    "glb_models_meshopt": {
+      "generator": "art-lab/blender/r3_living_kit.py",
+      "blender_version": "4.0.2",
+      "optimizer": "gltf-transform optimize --compress meshopt --join false --palette false",
+      "dir": "art-lab/round3/assets/glb/",
+      "files": [
+        "art-lab/round3/assets/glb/r3_suv.glb",
+        "art-lab/round3/assets/glb/r3_city_bus.glb",
+        "art-lab/round3/assets/glb/r3_bicycle.glb",
+        "art-lab/round3/assets/glb/r3_yacht.glb",
+        "art-lab/round3/assets/glb/r3_coconut_stall.glb"
+      ]
+    },
+    "procedural_textures_and_signage": {
+      "method": "100% runtime HTML5 Canvas2D procedural generation (Qilou weathered stucco, ceramic/oak/terrazzo/marble interior floors, Chinese shop signboards & interior menus, framed Sanya coastal sunset art, Route 8 LED bus destination boards, heritage plaques, radial streetlamp pools)",
+      "modules": [
+        "art-lab/realtime/src/game/interiors/interiorSystem.ts",
+        "art-lab/realtime/src/game/world/heroUpgrades.ts",
+        "art-lab/realtime/src/game/traffic/vehicleSystem.ts"
+      ]
+    },
+    "procedural_spatial_audio": {
+      "method": "100% original Web Audio API procedural synthesis (SDF-attenuated ocean surf, palm wind, rain, traffic hum, asphalt/sand/wood/interior footsteps, vehicle engine synth, sunset acoustic guitar, indoor low-pass acoustic isolation)",
+      "module": "art-lab/realtime/src/game/audio/audioSystem.ts"
+    },
+    "asset_registry": "art-lab/round3/ASSET_REGISTRY.json"
+  }
+}

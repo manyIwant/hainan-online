@@ -1,0 +1,373 @@
+{
+  "round": "Round 3 — PROJECT LIVING ISLAND",
+  "generated_at_utc": "2026-12-08T03:40:43Z",
+  "total_files": 52,
+  "total_bytes": 27582421,
+  "failures": [],
+  "files": [
+    {
+      "path": "art-lab/round3/ASSET_REGISTRY.json",
+      "bytes": 11443,
+      "sha256": "c79089364a5026a9ad96b5ab33c784740a3571a11613f9e86c61e31245cc3e64",
+      "ext": ".json",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/PROVENANCE.json",
+      "bytes": 3246,
+      "sha256": "0a8b2a8d49b13895c36fa5afa09137705d07050fa0c72c20af6cffb0d6f1c3b1",
+      "ext": ".json",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/assets/glb/r3_bicycle.glb",
+      "bytes": 11496,
+      "sha256": "dcdd83d712a360c4a6a1e15cf6a5bc7b533c25df45acb9111520016aea97a252",
+      "ext": ".glb",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/assets/glb/r3_city_bus.glb",
+      "bytes": 19900,
+      "sha256": "780077fc1cda895329fcc8152c87292772604a378181217ff0fc79e3cc5a48ec",
+      "ext": ".glb",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/assets/glb/r3_coconut_stall.glb",
+      "bytes": 51412,
+      "sha256": "db6b7769ccedfeba747cf9f8d47ac3ae1f0460bd981830de57bc1a3a3ec064de",
+      "ext": ".glb",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/assets/glb/r3_suv.glb",
+      "bytes": 21648,
+      "sha256": "6f5d5e9dd10733b6c030d28451fdb3b364cc1ce591d948be79a88f1b202e3903",
+      "ext": ".glb",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/assets/glb/r3_yacht.glb",
+      "bytes": 13180,
+      "sha256": "8ee28c3ce6dc048d01108b77ecdaebb551150711a8f7051b4c4911af83c3f09f",
+      "ext": ".glb",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/data/sanya_expansion_chunks.json",
+      "bytes": 113510,
+      "sha256": "b01f8c2595f6eca6f34babc10d6b55d099bf5a4c7713ed193f83f3f106cad170",
+      "ext": ".json",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/docs/GDD_LIVING_ISLAND.md",
+      "bytes": 6959,
+      "sha256": "6250ab196c65201eb6328166e55c9fcce690d3dc6d44fc92cec85a6dac353788",
+      "ext": ".md",
+      "ok": true
+    },
+    {
+      "path": "art-lab/round3/docs/OPEN_WORLD_BENCHMARK_AND_TECH_DECISIONS.md",
+      "bytes": 9286,
+      "sha256": "f462a5ef280f4b7e0130958c4eac00bd0301c5d02bde16b9ecdb8e25c0457921",
+      "ext": ".md",
+      "ok": true
+    },
+    {
+      "path": "art-lab/review/round3/R3_AD_AND_PLAYTEST_REPORT.md",
+      "bytes": 9381,
+      "sha256": "37502311e654c3e9c44fd954218f2d73c8b6688be2d3140d29967d417d2b3cc6",
+      "ext": ".md",
+      "ok": true
+    },
+    {
+      "path": "art-lab/review/round3/R3_PERF_REPORT.md",
+      "bytes": 7259,
+      "sha256": "8015791b39738f41fdb00b0123d5efa5b8247d0e6fe203ae0a58da0c53ed5a7a",
+      "ext": ".md",
+      "ok": true
+    },
+    {
+      "path": "art-lab/review/round3/board_r3_before_after_r2_vs_r3.png",
+      "bytes": 3711669,
+      "sha256": "a90fe6d186093edb2c459160fe35ab1d2e06d7bc40e7a6193f91752428dd8557",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/review/round3/board_r3_gameplay_and_expansion.png",
+      "bytes": 3415441,
+      "sha256": "83dd5c6ed10aac1ae0cc52745ac2350a456bd44ca54ab479e5e0615609d5f1cf",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/review/round3/board_r3_interiors.png",
+      "bytes": 755021,
+      "sha256": "c4b8e83876ad16e2c4d2504cfe09a4e0f661a6d54896855619e458065a46d329",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/review/round3/board_r3_living_hero.png",
+      "bytes": 3034356,
+      "sha256": "bd00871d3a07203aaabe078518ff92cc5170a4b1d4644c3dbfa11ba4761015d1",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/r3_playtest_report.json",
+      "bytes": 5632,
+      "sha256": "8ba24e6a650d21898965daae5f5c566802e33f19a2abad11b2ba1b97d36578a3",
+      "ext": ".json",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/r3_shots_summary.json",
+      "bytes": 4353,
+      "sha256": "d7afde08a72cf27a547b44715f6ebb2326919752ecbe3271df03d968392bb0ad",
+      "ext": ".json",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_01_hero_qilou_3p.png",
+      "bytes": 1669395,
+      "sha256": "7d0bcfd1b7903a5643e237962f540962c68bdaaccc10144112b0f8dfa21f4e96",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_02_interior_yefeng.png",
+      "bytes": 465853,
+      "sha256": "353b51bba087a71dd8c770b85415c7ad9ef057541cec8271c960ccd642364a8d",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_03_interior_cafe_rain.png",
+      "bytes": 384779,
+      "sha256": "cac2b8f7d688fa5ca6fcd00045348df52ce7bd510a657500d5d1c15d574f7c31",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_04_interior_qingbuliang.png",
+      "bytes": 539031,
+      "sha256": "52323237ce820af9514aeadc38601aacb818be5802dc4d01b5ddbef1a857d8b3",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_05_route8_bus_and_traffic.png",
+      "bytes": 2046287,
+      "sha256": "1309b09f1f6dfaefbf3f7fb104141532bd64c06d2dae18b098f9b61acb3d2098",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_06_coast_coconut_yacht_dusk.png",
+      "bytes": 2446835,
+      "sha256": "cfadf3cec8195048a2de55aca84b45506883952ebbe6744fbb084d8e1da89eb3",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_07_night_qilou_lamps.png",
+      "bytes": 1506083,
+      "sha256": "41a2c4626739115ff9621290077dcd147232dabd3619367ec8a604c80b992963",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_08_expansion_aerial.png",
+      "bytes": 2200288,
+      "sha256": "845d16b2c4fb2a884d89d89eb8d454a60b2eacb0ae671e08860cf5cfe467833c",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_09_ui_phone_and_hud.png",
+      "bytes": 1127961,
+      "sha256": "3b157565d38469911ec07e59991aedce8e43a3c40e4a94b5fba34b0ec116bc20",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/shots/r3_10_interior_residence.png",
+      "bytes": 283930,
+      "sha256": "2303dd014a9d86e4680ae29638460b8f3f60fec9f67f93aa5b15ae816e95f721",
+      "ext": ".png",
+      "ok": true
+    },
+    {
+      "path": "art-lab/out/round3/videos/r3_living_day_walkthrough.mp4",
+      "bytes": 3343415,
+      "sha256": "d4f0b710548d9743abe702cf64d6cd66631fcc30a7a264d7c961d9b48375643e",
+      "ext": ".mp4",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/living.html",
+      "bytes": 15760,
+      "sha256": "f28907bc30f3bc9027069d029c2b304dc3bbc6a24736b5c0202ef17fda16c580",
+      "ext": ".html",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/review_r3.html",
+      "bytes": 15408,
+      "sha256": "6a98f047d7312b82700fb441cb0d6b59b4da4fcfc5b4ae1c12d8c99a1ae79189",
+      "ext": ".html",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/audio/audioSystem.ts",
+      "bytes": 11391,
+      "sha256": "34ac2534b5eec8fe773ccd40fe4d02881d95e94bacd001d7fefe382604e10a91",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/core/eventBus.ts",
+      "bytes": 1947,
+      "sha256": "1b11477459465dae389cbf461ed1771304d3689418f7cc3442fde2107e4532cf",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/core/types.ts",
+      "bytes": 6564,
+      "sha256": "641547d326c511239941290b1af6ef864a88c5d4f8e39eda32c6809e4b45fb05",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/core/worldState.ts",
+      "bytes": 7539,
+      "sha256": "5b16216ba8bf33f91e56753bd921ac4a16bd9d9b6108a582c79070afbf680f90",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/gameplay/gameplaySystems.ts",
+      "bytes": 21795,
+      "sha256": "96611087b9faa7216e26f04986c7719b88786713a91ace805e4151154cc4b501",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/interiors/interiorSystem.ts",
+      "bytes": 42657,
+      "sha256": "ce3269ff53be6d15a80af60ff79c0dbd78fb003502616280bf76ac842788e48a",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/livingMain.ts",
+      "bytes": 37464,
+      "sha256": "6226c7c9c7606e34e3e4ccbb5768b582122318536ef61cc17e5dfbbbebbc5b67",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/npc/npcSystem.ts",
+      "bytes": 16939,
+      "sha256": "49e94c58d88e2f9ebcf2f7b7acc0ae0029b9036d1c058fff81dab248abcc2e27",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/player/characterController.ts",
+      "bytes": 16957,
+      "sha256": "ff0aca61dab8655f1ec164002815cc8cdd9105e596bb3480ad26582c55978ce7",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/player/characterRig.ts",
+      "bytes": 8716,
+      "sha256": "8b6a6391bce83b6737c84169d31fde18fa83ddfcc3f03da9d4170d144222d318",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/player/interactionSystem.ts",
+      "bytes": 1750,
+      "sha256": "7e035a0bd50b5cdd50c21405186463a0115f3e6f542d8d9e333a9f4bfff29e6d",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/save/saveSystem.ts",
+      "bytes": 2058,
+      "sha256": "5ce625572bdb6921881bbd39ee806f4fcd21593f8ae04810983f2a0ff9da018c",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/traffic/laneGraph.ts",
+      "bytes": 7616,
+      "sha256": "a8b70e18e8bd1cc101f53e5db4e11bccf0f614c6f2638739025faab325155cb1",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/traffic/vehicleSystem.ts",
+      "bytes": 23437,
+      "sha256": "a8844e0b0e338e3485bb6fe22e99d62f38a747d3e7ddff7702fa54f6dfc1a13c",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/ui/gameUi.ts",
+      "bytes": 30909,
+      "sha256": "d0bb7d4cb54e24e4bed226f6a31ef8dd8e280d438df067b6499d71f7dfd2aeda",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/realtime/src/game/world/heroUpgrades.ts",
+      "bytes": 23868,
+      "sha256": "19edc4504fa6709878689b95b1c903f00fc18d8f53b3ea9db464b8cb5d761559",
+      "ext": ".ts",
+      "ok": true
+    },
+    {
+      "path": "art-lab/blender/r3_living_kit.py",
+      "bytes": 14872,
+      "sha256": "bd133887cfce83dcd4e3740f93d3f5c5a8c30e2874c344a70b7729f6851fb1ed",
+      "ext": ".py",
+      "ok": true
+    },
+    {
+      "path": "art-lab/pipeline/expand_sanya_r3.py",
+      "bytes": 9254,
+      "sha256": "ff6c47f4b98031897057b1d3b293297a2bb0a4de55daed6550e0d5b96278c33b",
+      "ext": ".py",
+      "ok": true
+    },
+    {
+      "path": "art-lab/tools/verify_r3.py",
+      "bytes": 29218,
+      "sha256": "c5040adebfb6d63cfc1f0a16b60bd0d21ff28284cc40484c45768290e7f64c33",
+      "ext": ".py",
+      "ok": true
+    },
+    {
+      "path": "art-lab/tools/build_round3_boards.py",
+      "bytes": 8858,
+      "sha256": "2be819a0a42a4ae79c1380b82713cc70131177851f70308059532c3d596dbc8f",
+      "ext": ".py",
+      "ok": true
+    },
+    {
+      "path": "art-lab/tools/verify_r3_local_m5.mjs",
+      "bytes": 8395,
+      "sha256": "b9800c656f1549e0a7c27d9b869f73f98ef3baf9d2e29708b0d896ced82837ed",
+      "ext": ".mjs",
+      "ok": true
+    }
+  ]
+}

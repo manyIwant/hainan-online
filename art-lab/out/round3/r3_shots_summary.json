@@ -1,0 +1,210 @@
+{
+  "network": {
+    "boot_sec": 90.67,
+    "console_errors": [],
+    "failed_requests": [],
+    "transfer_mb": 19.22,
+    "asset_breakdown_mb": {
+      ".glb": 1.043,
+      ".html": 0.015,
+      ".jpg": 12.994,
+      ".js": 1.36,
+      ".json": 0.886,
+      ".mjs": 0.004,
+      ".ts": 1.267,
+      ".webp": 1.521,
+      "other": 0.131
+    }
+  },
+  "shots": [
+    {
+      "shot": "r3_01_hero_qilou_3p.png",
+      "weather": "noon",
+      "hour": 10.5,
+      "draw_calls": 222,
+      "triangles": 848825,
+      "vram_est_mb": 318.4,
+      "geometries": 360,
+      "textures": 66,
+      "npcLod": {
+        "S0": 15,
+        "S1": 4,
+        "S2": 12,
+        "S3": 7
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 7,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_02_interior_yefeng.png",
+      "weather": "noon",
+      "hour": 10.5,
+      "draw_calls": 149,
+      "triangles": 819707,
+      "vram_est_mb": 318.4,
+      "geometries": 360,
+      "textures": 66,
+      "npcLod": {
+        "S0": 15,
+        "S1": 6,
+        "S2": 10,
+        "S3": 7
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 7,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_03_interior_cafe_rain.png",
+      "weather": "post_rain",
+      "hour": 15.0,
+      "draw_calls": 181,
+      "triangles": 857755,
+      "vram_est_mb": 318.4,
+      "geometries": 383,
+      "textures": 71,
+      "npcLod": {
+        "S0": 11,
+        "S1": 12,
+        "S2": 7,
+        "S3": 8
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 7,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_04_interior_qingbuliang.png",
+      "weather": "dusk",
+      "hour": 18.0,
+      "draw_calls": 253,
+      "triangles": 1186589,
+      "vram_est_mb": 318.4,
+      "geometries": 388,
+      "textures": 72,
+      "npcLod": {
+        "S0": 15,
+        "S1": 6,
+        "S2": 10,
+        "S3": 7
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 8,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_05_route8_bus_and_traffic.png",
+      "weather": "noon",
+      "hour": 11.2,
+      "draw_calls": 401,
+      "triangles": 903131,
+      "vram_est_mb": 318.4,
+      "geometries": 404,
+      "textures": 76,
+      "npcLod": {
+        "S0": 16,
+        "S1": 5,
+        "S2": 10,
+        "S3": 7
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 8,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_06_coast_coconut_yacht_dusk.png",
+      "weather": "dusk",
+      "hour": 18.25,
+      "draw_calls": 150,
+      "triangles": 711546,
+      "vram_est_mb": 318.4,
+      "geometries": 436,
+      "textures": 77,
+      "npcLod": {
+        "S0": 16,
+        "S1": 4,
+        "S2": 11,
+        "S3": 7
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 8,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_07_night_qilou_lamps.png",
+      "weather": "night",
+      "hour": 21.0,
+      "draw_calls": 510,
+      "triangles": 931478,
+      "vram_est_mb": 318.4,
+      "geometries": 443,
+      "textures": 81,
+      "npcLod": {
+        "S0": 16,
+        "S1": 4,
+        "S2": 11,
+        "S3": 7
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 8,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_08_expansion_aerial.png",
+      "weather": "noon",
+      "hour": 11.5,
+      "draw_calls": 617,
+      "triangles": 1095877,
+      "vram_est_mb": 318.4,
+      "geometries": 450,
+      "textures": 82,
+      "npcLod": {
+        "S0": 6,
+        "S1": 3,
+        "S2": 11,
+        "S3": 18
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 9,
+        "explorableKm2": 1.11
+      }
+    },
+    {
+      "shot": "r3_10_interior_residence.png",
+      "weather": "noon",
+      "hour": 10.5,
+      "draw_calls": 131,
+      "triangles": 731251,
+      "vram_est_mb": 318.4,
+      "geometries": 452,
+      "textures": 83,
+      "npcLod": {
+        "S0": 16,
+        "S1": 2,
+        "S2": 14,
+        "S3": 6
+      },
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 7,
+        "explorableKm2": 1.11
+      }
+    }
+  ]
+}

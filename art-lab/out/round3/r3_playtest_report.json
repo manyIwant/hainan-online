@@ -1,0 +1,266 @@
+{
+  "tests": {
+    "zero_errors_and_budget": true,
+    "camera_modes_and_collision": true,
+    "four_walkin_interiors_and_acoustics": true,
+    "loop_b_shop_save_reload": true,
+    "loop_c_delivery_and_rain_reflex": true,
+    "loop_a_explore_and_photography": true,
+    "six_vehicles_bus_and_yacht": true,
+    "expansion_1km2_streaming": true,
+    "npc_s0_s3_stratified_lod": true,
+    "playtest_30min_simulated_stable": true
+  },
+  "details": {
+    "camera_collision": {
+      "modes": [
+        "third_person",
+        "first_person",
+        "free",
+        "third_person"
+      ],
+      "hit": true,
+      "finalPos": [
+        162,
+        2.1,
+        -465.17
+      ]
+    },
+    "interiors": {
+      "visited": [
+        {
+          "expected": "yefeng_convenience",
+          "actual": "yefeng_convenience",
+          "muffle": 1
+        },
+        {
+          "expected": "residence_lobby",
+          "actual": "residence_lobby",
+          "muffle": 1
+        },
+        {
+          "expected": "qingbuliang_eatery",
+          "actual": "qingbuliang_eatery",
+          "muffle": 1
+        },
+        {
+          "expected": "haifeng_cafe",
+          "actual": "haifeng_cafe",
+          "muffle": 1
+        }
+      ],
+      "muffleMax": 1
+    },
+    "loop_b_save_reload": {
+      "before": {
+        "m0": 260,
+        "bought": true,
+        "m1": 244,
+        "inv1": 3,
+        "savedDay": 2,
+        "savedMoney": 244
+      },
+      "after_reload": {
+        "ok": true,
+        "day": 2,
+        "money": 244,
+        "inv": 3,
+        "pos": [
+          180,
+          2.08,
+          -463.5
+        ]
+      }
+    },
+    "loop_c": {
+      "moneyBefore": 244,
+      "moneyAfter": 361,
+      "deliv": {
+        "id": "quest_delivery_qingbuliang",
+        "status": "completed",
+        "doneSteps": 2,
+        "totalSteps": 2
+      },
+      "npcSheltering": 27,
+      "activeEvents": [
+        "ev_shop_hours",
+        "ev_tropical_rain",
+        "ev_bus_arrival"
+      ]
+    },
+    "loop_a": {
+      "photoTitle": "三亚湾望凤凰岛",
+      "photoScore": 96,
+      "hasThumb": true,
+      "photoCount": 1,
+      "poisDiscovered": 4,
+      "photoQuest": {
+        "id": "quest_photo_phoenix",
+        "status": "completed",
+        "doneSteps": 2,
+        "totalSteps": 2
+      },
+      "activeEvents": [
+        "ev_shop_hours",
+        "ev_weekend_market",
+        "ev_sunset_music",
+        "ev_bus_arrival"
+      ]
+    },
+    "vehicles_transit": {
+      "tried": [
+        {
+          "vid": "veh_player_sedan",
+          "ok": true,
+          "active": "sedan"
+        },
+        {
+          "vid": "veh_player_suv",
+          "ok": true,
+          "active": "suv"
+        },
+        {
+          "vid": "veh_player_scooter",
+          "ok": true,
+          "active": "scooter"
+        },
+        {
+          "vid": "veh_player_bicycle",
+          "ok": true,
+          "active": "bicycle"
+        }
+      ],
+      "busMoved": 47.8,
+      "yachtMoved": 50.5,
+      "traffic": {
+        "activeAiVehicles": 15,
+        "busSpeedKmh": 29,
+        "signalPhases": {
+          "sig_shengli": "NS_GREEN",
+          "sig_sanyabay": "EW_GREEN"
+        }
+      }
+    },
+    "expansion": {
+      "expansion": {
+        "totalSectors": 17,
+        "activeSectors": 9,
+        "explorableKm2": 1.11
+      },
+      "jiefangDiscovered": true,
+      "npcLod": {
+        "S0": 6,
+        "S1": 0,
+        "S2": 3,
+        "S3": 29
+      }
+    },
+    "npc_lod": {
+      "S0": 16,
+      "S1": 2,
+      "S2": 14,
+      "S3": 6
+    },
+    "soak_30min": {
+      "simulated_minutes": 30,
+      "samples": [
+        {
+          "sim_min": 5,
+          "weather": "noon",
+          "calls": 214,
+          "tris": 848385,
+          "geoms": 429,
+          "tex": 75,
+          "vram_mb": 318.4,
+          "heap_mb": 78.1
+        },
+        {
+          "sim_min": 10,
+          "weather": "noon",
+          "calls": 218,
+          "tris": 850673,
+          "geoms": 429,
+          "tex": 75,
+          "vram_mb": 318.4,
+          "heap_mb": 78.36
+        },
+        {
+          "sim_min": 15,
+          "weather": "post_rain",
+          "calls": 263,
+          "tris": 767131,
+          "geoms": 429,
+          "tex": 75,
+          "vram_mb": 318.4,
+          "heap_mb": 78.48
+        },
+        {
+          "sim_min": 20,
+          "weather": "dusk",
+          "calls": 139,
+          "tris": 638630,
+          "geoms": 429,
+          "tex": 75,
+          "vram_mb": 318.4,
+          "heap_mb": 80.53
+        },
+        {
+          "sim_min": 25,
+          "weather": "night",
+          "calls": 325,
+          "tris": 879393,
+          "geoms": 429,
+          "tex": 75,
+          "vram_mb": 318.4,
+          "heap_mb": 80.89
+        },
+        {
+          "sim_min": 30,
+          "weather": "noon",
+          "calls": 56,
+          "tris": 438943,
+          "geoms": 429,
+          "tex": 75,
+          "vram_mb": 318.4,
+          "heap_mb": 81.11
+        }
+      ],
+      "calls_min_max": [
+        56,
+        325
+      ],
+      "tris_min_max": [
+        438943,
+        879393
+      ],
+      "geoms_min_max": [
+        429,
+        429
+      ],
+      "texs_min_max": [
+        75,
+        75
+      ],
+      "vram_mb": 318.4,
+      "console_errors": 0
+    }
+  },
+  "network": {
+    "boot_sec": 79.35,
+    "console_errors": [],
+    "failed_requests": [],
+    "transfer_mb": 19.22,
+    "asset_breakdown_mb": {
+      ".glb": 1.043,
+      ".html": 0.015,
+      ".jpg": 12.994,
+      ".js": 1.36,
+      ".json": 0.886,
+      ".mjs": 0.004,
+      ".ts": 1.267,
+      ".webp": 1.521,
+      "other": 0.131
+    }
+  },
+  "all_passed": true
+}

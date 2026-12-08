@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAINAN ONLINE · Round 3 Project Living Island Review Portal</title>
+    <style>
+      :root {
+        --bg: #0b1117;
+        --panel: #121b25;
+        --panel-2: #172330;
+        --border: #25384b;
+        --text: #eaf2f8;
+        --muted: #8ea5ba;
+        --accent: #22b8cf;
+        --green: #38d9a9;
+        --amber: #f59f00;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0; padding: 0; background: var(--bg); color: var(--text);
+        font-family: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      a { color: #66d9e8; text-decoration: none; }
+      .topbar {
+        position: sticky; top: 0; z-index: 40;
+        display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+        padding: 14px 24px; background: rgba(11, 17, 23, 0.94); backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+      }
+      .brand-title { font-size: 17px; font-weight: 800; letter-spacing: 0.03em; }
+      .brand-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+      .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 6px;
+        background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+        border-radius: 6px; padding: 7px 13px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+      }
+      .btn:hover { border-color: var(--accent); }
+      .btn-primary { background: linear-gradient(135deg, #1098ad, #0ca678); border-color: transparent; color: #fff; }
+      main { max-width: 1680px; margin: 0 auto; padding: 22px 24px 56px; }
+      .banner {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 24px;
+      }
+      .kpi {
+        background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+      }
+      .kpi-label { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+      .kpi-val { font-size: 22px; font-weight: 800; margin-top: 4px; }
+      .kpi-sub { font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+      .ok { color: var(--green); }
+      .warn { color: var(--amber); }
+      h2 { font-size: 17px; margin: 26px 0 12px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+      .boards { display: grid; grid-template-columns: repeat(auto-fit, minmax(560px, 1fr)); gap: 16px; }
+      .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+      .card img { width: 100%; display: block; cursor: zoom-in; background: #070b0f; }
+      .card-body { padding: 12px 15px; }
+      .card-title { font-size: 14px; font-weight: 700; }
+      .card-desc { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+      .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 16px; }
+      table { width: 100%; border-collapse: collapse; font-size: 12.5px; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+      th, td { text-align: left; padding: 8px 11px; border-bottom: 1px solid rgba(37,56,75,0.65); }
+      th { background: var(--panel-2); color: #b7cde0; font-weight: 700; }
+      .pill { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; }
+      .pill-pass { background: rgba(56,217,169,0.16); color: #63e6be; border: 1px solid rgba(56,217,169,0.5); }
+      .pill-warn { background: rgba(245,159,0,0.16); color: #ffd43b; border: 1px solid rgba(245,159,0,0.5); }
+      video { width: 100%; border-radius: 8px; background: #000; border: 1px solid var(--border); }
+      .doc-links { display: flex; flex-wrap: wrap; gap: 10px; }
+      .lightbox {
+        position: fixed; inset: 0; z-index: 100; background: rgba(5,8,12,0.94);
+        display: none; flex-direction: column;
+      }
+      .lightbox.open { display: flex; }
+      .lb-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px 18px; background: #101822; border-bottom: 1px solid var(--border); }
+      .lb-stage { flex: 1; overflow: auto; display: flex; align-items: center; justify-content: center; padding: 16px; }
+      .lb-stage img { max-width: 100%; max-height: 100%; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <div class="brand-title">HAINAN ONLINE · ROUND 3 — PROJECT LIVING ISLAND REVIEW PORTAL</div>
+        <div class="brand-sub">Branch: experiment/round3-living-island · ~1.11 km² Sanya Bay Open World · Independent 7-Persona Gate H3 Audit</div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="/living.html">启动 Round 3 活城开放世界 ↗</a>
+        <a class="btn" href="/city.html">Round 2 城市切片 ↗</a>
+        <a class="btn" href="/review.html">Round 1 & 2 总评审门户 ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="banner">
+        <div class="kpi">
+          <div class="kpi-label">Cloud Gate H3 Verdict</div>
+          <div class="kpi-val ok">PASS · 4.15 / 5.0</div>
+          <div class="kpi-sub">独立 7 角色 Playtester & AD 复审（AD H3: 3.95 / 5.0）</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Automated Playtest & 30m Soak</div>
+          <div class="kpi-val ok" id="kpi-playtest">10 / 10 PASS</div>
+          <div class="kpi-sub" id="kpi-soak">Geoms 429→429 (0 leak) · Tex 75→75 · 0 Errors</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">World Scale & Living Density</div>
+          <div class="kpi-val">1.11 km² · 38 NPC</div>
+          <div class="kpi-sub">4 座零加载 G4 室内 · 6 类载具/8路公交/游艇 · 17 分区</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Draw Calls & VRAM (Iter 3)</div>
+          <div class="kpi-val ok" id="kpi-perf">131–617 · 318 MB</div>
+          <div class="kpi-sub">街景 ≤650 · 航拍 ≤850 · 首载 19.22 MB ≤ 25 MB</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Apple M5 Metal Sign-Off</div>
+          <div class="kpi-val warn">PENDING M5</div>
+          <div class="kpi-sub">云端为 SwiftShader；本地运行 verify_r3_local_m5.mjs</div>
+        </div>
+      </section>
+
+      <h2>1 · Round 3 高清评审板（点击任意图放大审阅）</h2>
+      <section class="boards">
+        <article class="card">
+          <img src="/art-lab/review/round3/board_r3_living_hero.png" alt="Round 3 Living Hero Views" data-zoom />
+          <div class="card-body">
+            <div class="card-title">Board 1 · 活城英雄视角（骑楼 3P / 8路公交 / 日落游艇 / 夜间亮窗与路灯池）</div>
+            <div class="card-desc">展示真 3D 骑楼连廊、LED 路牌 8 路滨海公交、三亚湾落日椰林与凤凰岛游艇码头、夜间住宅亮窗与 7.2m 离散暖光路灯池。</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/art-lab/review/round3/board_r3_interiors.png" alt="Round 3 All 4 Walk-In G4 Interiors" data-zoom />
+          <div class="card-body">
+            <div class="card-title">Board 2 · 全部 4 座无缝可进 G4 室内（零加载 / 室内隔音 / 零阴影条纹）</div>
+            <div class="card-desc">椰风便利店（透明冰饮柜）、海风咖啡馆（雨季进店收伞避雨）、阿婆清补凉老店（水磨石+红灯笼）、三亚湾海景公寓大堂（休息存档点）。</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/art-lab/review/round3/board_r3_before_after_r2_vs_r3.png" alt="Round 2 vs Round 3 Comparison" data-zoom />
+          <div class="card-body">
+            <div class="card-title">Board 3 · Round 2 vs Round 3 直接对照（静态单切片 → 1.11 km² 活城开放世界）</div>
+            <div class="card-desc">光明街实景对比与核心切片（0.12 km²）→ 17 分区连续流式扩张（1.11 km²）航拍对照。</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/art-lab/review/round3/board_r3_gameplay_and_expansion.png" alt="Round 3 Gameplay Loops and Expansion" data-zoom />
+          <div class="card-body">
+            <div class="card-title">Board 4 · 游戏 UI、「椰岛通」手机、三闭环玩法与 1.11 km² 城区流式加载</div>
+            <div class="card-desc">克制默认 HUD + 圆形小地图 + 7 页签「椰岛通」手机、摄影模式评分、公共交通与多分区动态流式加载。</div>
+          </div>
+        </article>
+      </section>
+
+      <h2>2 · 连续实机演示录像与工程文档</h2>
+      <section class="grid-2">
+        <div class="card">
+          <div class="card-body">
+            <div class="card-title" style="margin-bottom:8px;">Round 3 完整昼夜与玩法漫游录像（H.264 1280×720 24fps）</div>
+            <video controls preload="metadata" src="/art-lab/out/round3/videos/r3_living_day_walkthrough.mp4"></video>
+            <div class="card-desc">涵盖光明街骑楼、走进商铺、8 路公交、雨季避雨、日落海岸、夜间亮灯与 1.11 km² 扩展航拍。</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="card-title" style="margin-bottom:10px;">Round 3 权威文档、独立评审报告与可追溯清单</div>
+            <div class="doc-links" style="margin-bottom:14px;">
+              <a class="btn" href="/art-lab/review/round3/R3_AD_AND_PLAYTEST_REPORT.md" target="_blank">R3_AD_AND_PLAYTEST_REPORT.md</a>
+              <a class="btn" href="/art-lab/review/round3/R3_PERF_REPORT.md" target="_blank">R3_PERF_REPORT.md</a>
+              <a class="btn" href="/art-lab/round3/docs/GDD_LIVING_ISLAND.md" target="_blank">GDD_LIVING_ISLAND.md</a>
+              <a class="btn" href="/art-lab/round3/docs/OPEN_WORLD_BENCHMARK_AND_TECH_DECISIONS.md" target="_blank">标杆研究与技术决策</a>
+              <a class="btn" href="/art-lab/round3/ASSET_REGISTRY.json" target="_blank">ASSET_REGISTRY.json</a>
+              <a class="btn" href="/art-lab/round3/PROVENANCE.json" target="_blank">PROVENANCE.json</a>
+              <a class="btn" href="/art-lab/out/round3/r3_playtest_report.json" target="_blank">r3_playtest_report.json</a>
+            </div>
+            <div class="card-desc">
+              <b>本地 Apple M5 真机签字命令：</b><br/>
+              <code style="color:#63e6be;">node art-lab/tools/verify_r3_local_m5.mjs --url http://127.0.0.1:5190 --sample-sec 5 --soak-sec 60</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <h2>3 · 10 项全自动 Playtest 与分视角实时遥测</h2>
+      <section class="grid-2">
+        <div>
+          <table id="tbl-playtest">
+            <thead><tr><th>自动化测试项（verify_r3.py）</th><th>结果</th></tr></thead>
+            <tbody><tr><td colspan="2">加载中...</td></tr></tbody>
+          </table>
+        </div>
+        <div>
+          <table id="tbl-shots">
+            <thead><tr><th>视角截图</th><th>Draw Calls</th><th>Triangles</th><th>VRAM</th><th>Sectors</th></tr></thead>
+            <tbody><tr><td colspan="5">加载中...</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <h2>4 · Round 3 资产分级台账（ASSET_REGISTRY.json）</h2>
+      <table id="tbl-assets">
+        <thead><tr><th>ID / 名称</th><th>层级</th><th>类别</th><th>路径 / 说明</th><th>许可</th></tr></thead>
+        <tbody><tr><td colspan="5">加载中...</td></tr></tbody>
+      </table>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+      <div class="lb-bar">
+        <div id="lb-title">Preview</div>
+        <button class="btn" id="lb-close">关闭 (Esc)</button>
+      </div>
+      <div class="lb-stage"><img id="lb-img" alt="Zoomed Board" /></div>
+    </div>
+
+    <script>
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lb-img");
+      const lbTitle = document.getElementById("lb-title");
+      document.querySelectorAll("[data-zoom]").forEach((el) => {
+        el.addEventListener("click", () => {
+          lbImg.src = el.src;
+          lbTitle.textContent = el.alt;
+          lb.classList.add("open");
+        });
+      });
+      document.getElementById("lb-close").onclick = () => lb.classList.remove("open");
+      window.addEventListener("keydown", (e) => { if (e.key === "Escape") lb.classList.remove("open"); });
+
+      fetch("/art-lab/out/round3/r3_playtest_report.json")
+        .then((r) => r.json())
+        .then((d) => {
+          const tbody = document.querySelector("#tbl-playtest tbody");
+          tbody.innerHTML = Object.entries(d.tests || {})
+            .map(([k, v]) => `<tr><td><code>${k}</code></td><td><span class="pill ${v ? "pill-pass" : "pill-warn"}">${v ? "PASS" : "FAIL"}</span></td></tr>`)
+            .join("");
+          const passed = Object.values(d.tests || {}).filter(Boolean).length;
+          const total = Object.keys(d.tests || {}).length;
+          document.getElementById("kpi-playtest").textContent = `${passed} / ${total} ${d.all_passed ? "PASS" : "CHECK"}`;
+          const soak = d.details?.soak_30min;
+          if (soak) {
+            document.getElementById("kpi-soak").textContent =
+              `Geoms ${soak.geoms_min_max[0]}→${soak.geoms_min_max[1]} · Tex ${soak.texs_min_max[0]}→${soak.texs_min_max[1]} · ${soak.console_errors} Errors`;
+          }
+        }).catch(() => {});
+
+      fetch("/art-lab/out/round3/r3_shots_summary.json")
+        .then((r) => r.json())
+        .then((d) => {
+          const tbody = document.querySelector("#tbl-shots tbody");
+          const rows = d.shots || [];
+          tbody.innerHTML = rows
+            .map((s) => `<tr><td><code>${s.shot}</code></td><td>${s.draw_calls}</td><td>${Math.round(s.triangles / 1000)}k</td><td>${s.vram_est_mb} MB</td><td>${s.expansion?.activeSectors ?? "-"}/${s.expansion?.totalSectors ?? "-"}</td></tr>`)
+            .join("");
+          if (rows.length) {
+            const minC = Math.min(...rows.map((x) => x.draw_calls));
+            const maxC = Math.max(...rows.map((x) => x.draw_calls));
+            document.getElementById("kpi-perf").textContent = `${minC}–${maxC} · ${rows[0].vram_est_mb} MB`;
+          }
+        }).catch(() => {});
+
+      fetch("/art-lab/round3/ASSET_REGISTRY.json")
+        .then((r) => r.json())
+        .then((d) => {
+          const tbody = document.querySelector("#tbl-assets tbody");
+          const items = d.assets || d.entries || [];
+          tbody.innerHTML = items.slice(0, 20)
+            .map((a) => `<tr><td><b>${a.id || a.name}</b></td><td><span class="pill pill-pass">${a.fidelity_tier || a.tier || "G3"}</span></td><td>${a.category || a.type || "-"}</td><td><code>${a.path || a.source || "-"}</code></td><td>${a.license || "In-house Original"}</td></tr>`)
+            .join("");
+        }).catch(() => {});
+    </script>
+  </body>
+</html>
