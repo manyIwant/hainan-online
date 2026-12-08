@@ -1,0 +1,443 @@
+{
+  "library": "Hainan Online Shared PBR Material Library (Round 4)",
+  "generated_at_utc": "2026-12-08T14:37:35Z",
+  "license_summary": "All source PBR textures downloaded from Poly Haven under CC0 1.0 Universal (Public Domain Dedication) \u2014 safe for open & commercial distribution.",
+  "materials": [
+    {
+      "id": "building_stucco_warm",
+      "polyhaven_id": "white_stucco",
+      "source_page": "https://polyhaven.com/a/white_stucco",
+      "license": "CC0 1.0 Universal",
+      "usage": "Sanya coastal plaster / modern stucco exterior",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_stucco_warm/albedo.webp",
+          "source_png": "shared-assets/materials/building_stucco_warm/albedo.png",
+          "webp_bytes": 6360,
+          "webp_sha256": "8579dcd6396ca3aaa44cd97d470c1c25e0fd2a9a313265e99d8645f9e278cbf9"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_stucco_warm/normal.webp",
+          "source_png": "shared-assets/materials/building_stucco_warm/normal.png",
+          "webp_bytes": 42896,
+          "webp_sha256": "752d77ba61299bd6e84afdba8cb02a3b15e5545e958d0b0f09e8444cfa8afa24"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_stucco_warm/roughness.webp",
+          "source_png": "shared-assets/materials/building_stucco_warm/roughness.png",
+          "webp_bytes": 1476,
+          "webp_sha256": "a4eb1dc5d141391ba6cad3d97374f0ea6f189bce0ca1f9cdfd4fa869952cd6bc"
+        }
+      }
+    },
+    {
+      "id": "building_plaster_salt",
+      "polyhaven_id": "blue_plaster_weathered",
+      "source_page": "https://polyhaven.com/a/blue_plaster_weathered",
+      "license": "CC0 1.0 Universal",
+      "usage": "Tropical salt-weathered painted plaster",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_plaster_salt/albedo.webp",
+          "source_png": "shared-assets/materials/building_plaster_salt/albedo.png",
+          "webp_bytes": 36478,
+          "webp_sha256": "d1d719ad451efb032ae00d36edccb33bc7197d3bb876294f4705e0a356ede795"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_plaster_salt/normal.webp",
+          "source_png": "shared-assets/materials/building_plaster_salt/normal.png",
+          "webp_bytes": 22924,
+          "webp_sha256": "ecae2360b9e84203eaefcd3b649c55972bbf0a9d4df57211be394af2b19081bc"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_plaster_salt/roughness.webp",
+          "source_png": "shared-assets/materials/building_plaster_salt/roughness.png",
+          "webp_bytes": 2850,
+          "webp_sha256": "0cc8a55c77c13250e7532e0450c54f125e0e1e50dc7f866201681bfdafece1ce"
+        }
+      }
+    },
+    {
+      "id": "building_concrete_raw",
+      "polyhaven_id": "brushed_concrete_04",
+      "source_page": "https://polyhaven.com/a/brushed_concrete_04",
+      "license": "CC0 1.0 Universal",
+      "usage": "Structural reinforced concrete & slabs",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_04/brushed_concrete_04_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_concrete_raw/albedo.webp",
+          "source_png": "shared-assets/materials/building_concrete_raw/albedo.png",
+          "webp_bytes": 51412,
+          "webp_sha256": "6d4ddf3c2bef85ae061b59d21d80be7d83b1ffb1e0d19da9d18ea218369e67ff"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_04/brushed_concrete_04_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_concrete_raw/normal.webp",
+          "source_png": "shared-assets/materials/building_concrete_raw/normal.png",
+          "webp_bytes": 100810,
+          "webp_sha256": "89c53ac360001594d3556a03c5a54771b4c5d1b99c0e3acc56e52b8db53f0361"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_04/brushed_concrete_04_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_concrete_raw/roughness.webp",
+          "source_png": "shared-assets/materials/building_concrete_raw/roughness.png",
+          "webp_bytes": 11502,
+          "webp_sha256": "5d60f2f0aabedf24e4bc90026ca35f4ef9888faa751014f861f60244caffa3a1"
+        }
+      }
+    },
+    {
+      "id": "building_ceramic_tile",
+      "polyhaven_id": "anti_skid_tiles",
+      "source_page": "https://polyhaven.com/a/anti_skid_tiles",
+      "license": "CC0 1.0 Universal",
+      "usage": "1990s-2020s Sanya exterior ceramic wall/floor tile",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/anti_skid_tiles/anti_skid_tiles_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_ceramic_tile/albedo.webp",
+          "source_png": "shared-assets/materials/building_ceramic_tile/albedo.png",
+          "webp_bytes": 7242,
+          "webp_sha256": "b7fb7a533cb84b15264a64597ec4319021d61b651cc5718d901281a7788fb8ae"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/anti_skid_tiles/anti_skid_tiles_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_ceramic_tile/normal.webp",
+          "source_png": "shared-assets/materials/building_ceramic_tile/normal.png",
+          "webp_bytes": 26398,
+          "webp_sha256": "3cc1e3b74deb0ed58d2f4bc701ac6017ceabc3ca5292640c440d9d292cea3d49"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/anti_skid_tiles/anti_skid_tiles_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/building_ceramic_tile/roughness.webp",
+          "source_png": "shared-assets/materials/building_ceramic_tile/roughness.png",
+          "webp_bytes": 47790,
+          "webp_sha256": "236e60711c844cad787ebd856457e306ad8cd27665e8f8fee97efc763b49fafd"
+        }
+      }
+    },
+    {
+      "id": "interior_tile_clean",
+      "polyhaven_id": "blue_floor_tiles_01",
+      "source_page": "https://polyhaven.com/a/blue_floor_tiles_01",
+      "license": "CC0 1.0 Universal",
+      "usage": "Interior shop / eatery / lobby floor tile",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_floor_tiles_01/blue_floor_tiles_01_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/interior_tile_clean/albedo.webp",
+          "source_png": "shared-assets/materials/interior_tile_clean/albedo.png",
+          "webp_bytes": 67074,
+          "webp_sha256": "eb6a035daa3075c7ddcc0d0192bd19a5d08bdeeb98e44056e9061e60b2b42c7f"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_floor_tiles_01/blue_floor_tiles_01_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/interior_tile_clean/normal.webp",
+          "source_png": "shared-assets/materials/interior_tile_clean/normal.png",
+          "webp_bytes": 67992,
+          "webp_sha256": "37e03f3df7756131015d0290039f7a6bdecb57e98ceb3f0d9fd3b98722a533f1"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_floor_tiles_01/blue_floor_tiles_01_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/interior_tile_clean/roughness.webp",
+          "source_png": "shared-assets/materials/interior_tile_clean/roughness.png",
+          "webp_bytes": 16160,
+          "webp_sha256": "cef588a7a8dd0e4a122b0fc697f74e5b858766bf77143b82003aa515722cac88"
+        }
+      }
+    },
+    {
+      "id": "road_asphalt_tropical",
+      "polyhaven_id": "asphalt_02",
+      "source_page": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0 1.0 Universal",
+      "usage": "Tropical weathered asphalt road surface",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/road_asphalt_tropical/albedo.webp",
+          "source_png": "shared-assets/materials/road_asphalt_tropical/albedo.png",
+          "webp_bytes": 96672,
+          "webp_sha256": "c4ffbaa6841389aa5f214adaf0c77e9fe81861ea29853ec9a02b90004fb1b4eb"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/road_asphalt_tropical/normal.webp",
+          "source_png": "shared-assets/materials/road_asphalt_tropical/normal.png",
+          "webp_bytes": 99710,
+          "webp_sha256": "2f052438a0c0072c3009221c490359f72542533b396e40d5e5e567d399117daa"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/road_asphalt_tropical/roughness.webp",
+          "source_png": "shared-assets/materials/road_asphalt_tropical/roughness.png",
+          "webp_bytes": 79810,
+          "webp_sha256": "c195508255d284681f1a5ce907aacc24fd12a3efadcdfb43542c2397cbd4c3d3"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_paver_sanya",
+      "polyhaven_id": "brick_pavement",
+      "source_page": "https://polyhaven.com/a/brick_pavement",
+      "license": "CC0 1.0 Universal",
+      "usage": "Sidewalk & promenade interlocking pavers",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement/brick_pavement_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/sidewalk_paver_sanya/albedo.webp",
+          "source_png": "shared-assets/materials/sidewalk_paver_sanya/albedo.png",
+          "webp_bytes": 32490,
+          "webp_sha256": "7edb73b93e6aa3073a5c1a5921f38c9eba828dca3924f15aa1e651a0e756a224"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement/brick_pavement_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/sidewalk_paver_sanya/normal.webp",
+          "source_png": "shared-assets/materials/sidewalk_paver_sanya/normal.png",
+          "webp_bytes": 53540,
+          "webp_sha256": "d7354debc4b8a282b0416442ea38c0aa576e335b1ae5d5a98b00eff9164fba2b"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement/brick_pavement_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/sidewalk_paver_sanya/roughness.webp",
+          "source_png": "shared-assets/materials/sidewalk_paver_sanya/roughness.png",
+          "webp_bytes": 1112,
+          "webp_sha256": "9d89ea9fbaac6de16564e8e654c8bfa78a32c6b78af75a5df52feb5d156d99ae"
+        }
+      }
+    },
+    {
+      "id": "nature_palm_bark",
+      "polyhaven_id": "palm_tree_bark",
+      "source_page": "https://polyhaven.com/a/palm_tree_bark",
+      "license": "CC0 1.0 Universal",
+      "usage": "Coconut palm ringed trunk bark",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_palm_bark/albedo.webp",
+          "source_png": "shared-assets/materials/nature_palm_bark/albedo.png",
+          "webp_bytes": 95676,
+          "webp_sha256": "3647b87eae09c12b4ae41053fd06c4419b0be9e4a10dcc5dd95c01301e555b6b"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_palm_bark/normal.webp",
+          "source_png": "shared-assets/materials/nature_palm_bark/normal.png",
+          "webp_bytes": 26258,
+          "webp_sha256": "30a25ff7ec76b399e76c516563cbf0fd4fd051e678b169ae473ed37f7ce1481d"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_palm_bark/roughness.webp",
+          "source_png": "shared-assets/materials/nature_palm_bark/roughness.png",
+          "webp_bytes": 52450,
+          "webp_sha256": "7ddef9ae94bfb852277cfe9f036746fb8ad43cf7bc30da85a1a48217ed276a8f"
+        }
+      }
+    },
+    {
+      "id": "nature_banyan_bark",
+      "polyhaven_id": "bark_brown_01",
+      "source_page": "https://polyhaven.com/a/bark_brown_01",
+      "license": "CC0 1.0 Universal",
+      "usage": "Banyan / Terminalia tropical hardwood bark",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_banyan_bark/albedo.webp",
+          "source_png": "shared-assets/materials/nature_banyan_bark/albedo.png",
+          "webp_bytes": 89550,
+          "webp_sha256": "13f14c03766a959c43efe6056005018313889ab6fbefbfb236f75770eb276d23"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_banyan_bark/normal.webp",
+          "source_png": "shared-assets/materials/nature_banyan_bark/normal.png",
+          "webp_bytes": 126090,
+          "webp_sha256": "57a3cb0df9cbf0d004e3f3a681f9c5445d4d9ef69c6d14db91919ae4abd181d7"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_banyan_bark/roughness.webp",
+          "source_png": "shared-assets/materials/nature_banyan_bark/roughness.png",
+          "webp_bytes": 13088,
+          "webp_sha256": "a33082a527cc75c0b17e32c441f0e41de0d957a99112b598e60403644cb4fe09"
+        }
+      }
+    },
+    {
+      "id": "nature_sanya_sand",
+      "polyhaven_id": "aerial_beach_03",
+      "source_page": "https://polyhaven.com/a/aerial_beach_03",
+      "license": "CC0 1.0 Universal",
+      "usage": "Sanya Bay coastal beach sand",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_beach_03/aerial_beach_03_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_sanya_sand/albedo.webp",
+          "source_png": "shared-assets/materials/nature_sanya_sand/albedo.png",
+          "webp_bytes": 45872,
+          "webp_sha256": "3316185df0012524bc899de5e0d9ddafac819b662017e2c01ab5539c9151af00"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_beach_03/aerial_beach_03_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_sanya_sand/normal.webp",
+          "source_png": "shared-assets/materials/nature_sanya_sand/normal.png",
+          "webp_bytes": 94048,
+          "webp_sha256": "93c5f5c13e9286262b3fdfe2d57c91dc5257df71d9dd6d2a7f606eab050b1f4b"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_beach_03/aerial_beach_03_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/nature_sanya_sand/roughness.webp",
+          "source_png": "shared-assets/materials/nature_sanya_sand/roughness.png",
+          "webp_bytes": 48942,
+          "webp_sha256": "5657fcf1ea1a8f913cc41ad9d22fd7d0c015f2f25e96ec4cb497d7c62c2fb0b5"
+        }
+      }
+    },
+    {
+      "id": "char_fabric_cotton",
+      "polyhaven_id": "cotton_jersey",
+      "source_page": "https://polyhaven.com/a/cotton_jersey",
+      "license": "CC0 1.0 Universal",
+      "usage": "Character casual shirt / T-shirt cotton weave",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/char_fabric_cotton/albedo.webp",
+          "source_png": "shared-assets/materials/char_fabric_cotton/albedo.png",
+          "webp_bytes": 2670,
+          "webp_sha256": "1bfa2ab5df94abf8031ef78cf574756e47e78a4e65f70ae12812e2b032730a2c"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/char_fabric_cotton/normal.webp",
+          "source_png": "shared-assets/materials/char_fabric_cotton/normal.png",
+          "webp_bytes": 5076,
+          "webp_sha256": "96ad10830112f20b5ecfe8c68281d63585a89e387efaa011fa80534f68fd04e2"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/char_fabric_cotton/roughness.webp",
+          "source_png": "shared-assets/materials/char_fabric_cotton/roughness.png",
+          "webp_bytes": 47112,
+          "webp_sha256": "48a2ab41c8fea16cae47ae86513ac1cfaa442f3465a645a41214c7b513d40a94"
+        }
+      }
+    },
+    {
+      "id": "char_fabric_denim",
+      "polyhaven_id": "denim_fabric",
+      "source_page": "https://polyhaven.com/a/denim_fabric",
+      "license": "CC0 1.0 Universal",
+      "usage": "Character trousers / shorts woven denim",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/char_fabric_denim/albedo.webp",
+          "source_png": "shared-assets/materials/char_fabric_denim/albedo.png",
+          "webp_bytes": 79244,
+          "webp_sha256": "5924142efc346fdb2e253157d07a545cf800002456c8067134f5b0ddeb74ab52"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/char_fabric_denim/normal.webp",
+          "source_png": "shared-assets/materials/char_fabric_denim/normal.png",
+          "webp_bytes": 27428,
+          "webp_sha256": "6eab630cb8d065e758beccf30feba88c174707bab59ae395acf3c552c3d47639"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/char_fabric_denim/roughness.webp",
+          "source_png": "shared-assets/materials/char_fabric_denim/roughness.png",
+          "webp_bytes": 37580,
+          "webp_sha256": "c4c09449575719e7073b6976ec317ec5dff8ed09416e23b40780130fa334e801"
+        }
+      }
+    },
+    {
+      "id": "interior_wood_warm",
+      "polyhaven_id": "american_walnut_veneer",
+      "source_page": "https://polyhaven.com/a/american_walnut_veneer",
+      "license": "CC0 1.0 Universal",
+      "usage": "Interior counters, benches & tropical woodwork",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/interior_wood_warm/albedo.webp",
+          "source_png": "shared-assets/materials/interior_wood_warm/albedo.png",
+          "webp_bytes": 18552,
+          "webp_sha256": "9e0bd475ea545999303d5cf11c2b2604c5242fe19b3fd6ff467de1cbf57738de"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/interior_wood_warm/normal.webp",
+          "source_png": "shared-assets/materials/interior_wood_warm/normal.png",
+          "webp_bytes": 5426,
+          "webp_sha256": "d5c5755a32e456fad92f00842c85def025767a8059ed2aba19d355417813dc98"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/interior_wood_warm/roughness.webp",
+          "source_png": "shared-assets/materials/interior_wood_warm/roughness.png",
+          "webp_bytes": 40448,
+          "webp_sha256": "c9a756403edd63d3a2e10126394d1e7bee366edb67475fe3b99cd13add36ef3f"
+        }
+      }
+    },
+    {
+      "id": "urban_metal_shutter",
+      "polyhaven_id": "corrugated_iron",
+      "source_page": "https://polyhaven.com/a/corrugated_iron",
+      "license": "CC0 1.0 Universal",
+      "usage": "Shop roller shutters, roofs & utility metal",
+      "resolution": 512,
+      "maps": {
+        "albedo": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron/corrugated_iron_diff_1k.jpg",
+          "runtime_webp": "shared-assets/materials/urban_metal_shutter/albedo.webp",
+          "source_png": "shared-assets/materials/urban_metal_shutter/albedo.png",
+          "webp_bytes": 55200,
+          "webp_sha256": "510ba3d2c0fd22bc5da682f46a1f27052509c7d331bdee1342f61437be48181e"
+        },
+        "normal": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron/corrugated_iron_nor_gl_1k.jpg",
+          "runtime_webp": "shared-assets/materials/urban_metal_shutter/normal.webp",
+          "source_png": "shared-assets/materials/urban_metal_shutter/normal.png",
+          "webp_bytes": 17394,
+          "webp_sha256": "870dddd3a589037b86ac40693929591ce6dd9e8aca011d48e96e2129c016652f"
+        },
+        "roughness": {
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron/corrugated_iron_rough_1k.jpg",
+          "runtime_webp": "shared-assets/materials/urban_metal_shutter/roughness.webp",
+          "source_png": "shared-assets/materials/urban_metal_shutter/roughness.png",
+          "webp_bytes": 13552,
+          "webp_sha256": "951d9ef78bb4678715a74ff9a69a6ddbbf2aaeea057052211f0aa479433720de"
+        }
+      }
+    }
+  ],
+  "total_runtime_webp_bytes": 1814354,
+  "total_runtime_webp_mb": 1.73
+}

@@ -1,0 +1,194 @@
+{
+  "archetypes": [
+    {
+      "id": "r4_char_player",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2714,
+      "lod0_bytes": 392424,
+      "lod1_bytes": 392424,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_resident_m",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2762,
+      "lod0_bytes": 393424,
+      "lod1_bytes": 393424,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_resident_f",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2698,
+      "lod0_bytes": 390184,
+      "lod1_bytes": 390184,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_student",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2910,
+      "lod0_bytes": 401832,
+      "lod1_bytes": 401832,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_tourist",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 3018,
+      "lod0_bytes": 416152,
+      "lod1_bytes": 416152,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_vendor",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2782,
+      "lod0_bytes": 395396,
+      "lod1_bytes": 395396,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_bus_driver",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2602,
+      "lod0_bytes": 385372,
+      "lod1_bytes": 385372,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_courier",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2970,
+      "lod0_bytes": 403308,
+      "lod1_bytes": 403308,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_hotel_staff",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2810,
+      "lod0_bytes": 393856,
+      "lod1_bytes": 393856,
+      "uv_layers": 1,
+      "materials": 6
+    },
+    {
+      "id": "r4_char_elder",
+      "bones": 21,
+      "actions": [
+        "Idle",
+        "Walk",
+        "Jog",
+        "Sit",
+        "Talk",
+        "Phone",
+        "Driving",
+        "Umbrella"
+      ],
+      "lod0_triangles": 2746,
+      "lod0_bytes": 394116,
+      "lod1_bytes": 394116,
+      "uv_layers": 1,
+      "materials": 6
+    }
+  ]
+}

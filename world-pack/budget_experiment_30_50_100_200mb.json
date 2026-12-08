@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-12-08T15:35:25.473Z",
+  "measured_round4_actuals_mb": {
+    "vite_app_shell_mb": 1.2,
+    "hainan_core_r4_mb": 12.31,
+    "sanya_full_gis_dem_tiles_mb": 8.72,
+    "legacy_r2_r3_core_pack_mb": 10.01,
+    "combined_local_sanya_full_mb": 32.24,
+    "optional_hd_pack_mb": 13.11
+  },
+  "experimental_budget_tiers": [
+    {
+      "tier_mb": 30,
+      "feasible_scope": "Hainan Core (12.3 MB) + Core Sanya Bay 1.11 km² (10 MB) + Full-Sanya Macro DEM & Spatial Index (~7.6 MB)",
+      "download_100mbps_sec": 2.5,
+      "recommendation": "CURRENT ROUND 4 BASELINE — Full 4-district GIS/DEM streaming + 10 SkinnedMesh chars + 7 vehicles + 14 CC0 PBR sets fits right at ~31 MB!"
+    },
+    {
+      "tier_mb": 50,
+      "feasible_scope": "30 MB baseline + 20 MB dedicated Sanya custom landmarks (Nanshan, Luhuitou, Yalong Bay, Haitang Duty-Free, Sanya HSR) + 1K KTX2 Trim Sheets",
+      "download_100mbps_sec": 4.2,
+      "recommendation": "OPTIMAL SWEET SPOT FOR FULL SANYA BETA — Unlocks 4-district landmark fidelity with fast ~4s cold load & 100% offline play."
+    },
+    {
+      "tier_mb": 100,
+      "feasible_scope": "50 MB + 20+ walk-in interiors across all 4 districts + 25 sculpted character variants + rich urban village & resort prop kits",
+      "download_100mbps_sec": 8.5,
+      "recommendation": "TARGET FOR FULL SANYA 1.0 RELEASE (split into 35 MB mandatory boot + 65 MB background district packs)."
+    },
+    {
+      "tier_mb": 200,
+      "feasible_scope": "100 MB + 2K/4K Optional HD Pack textures + high-res 5m regional DEM + multi-city federated Hainan Core + 3-4 partner cities",
+      "download_100mbps_sec": 17,
+      "recommendation": "OPTIONAL HD PACK + MULTI-CITY HAINAN FEDERATION CAP (never force 200 MB on initial single-city boot)."
+    }
+  ]
+}

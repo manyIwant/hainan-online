@@ -422,9 +422,8 @@ export async function createHeroUpgradesSystem(
     else if (sp.kind === "ban") heroBanyanMats.push(m);
     else heroTermMats.push(m);
   }
+  // Round 4 AUTH-VEG-002 cure: avoid double-spawning coconut palms directly on top of floraAndStreet palm_hero pits!
   group.add(
-    buildInstancedGlbGroup("r35_coconut_palm_a", heroPalmAMats, true),
-    buildInstancedGlbGroup("r35_coconut_palm_b", heroPalmBMats, true),
     buildInstancedGlbGroup("r35_banyan_tree", heroBanyanMats, true),
     buildInstancedGlbGroup("r35_terminalia_tree", heroTermMats, true)
   );

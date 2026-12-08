@@ -1,0 +1,35 @@
+{
+  "id": "sanya_full_dem_v1",
+  "source": "AWS Mapzen/Copernicus Terrarium Global Elevation Tiles (z=10)",
+  "license": "Open Data (SRTM/Copernicus/ASTER public fusion via AWS Open Data Registry)",
+  "authenticity_grade": "A",
+  "elevation_datum": "EGM96_MSL",
+  "bbox_wgs84": {
+    "minLon": 108.9,
+    "minLat": 18.12,
+    "maxLon": 109.85,
+    "maxLat": 18.65
+  },
+  "world_bounds_xz_m": {
+    "minX": -63551.62,
+    "maxX": 36875.58,
+    "minZ": -44862.49,
+    "maxZ": 13731.03
+  },
+  "grid_cols": 256,
+  "grid_rows": 192,
+  "scale_m_per_unit": 0.1,
+  "min_elev_m": -1637.0,
+  "max_elev_m": 1326.0,
+  "mean_land_elev_m": 209.46,
+  "binary_file": "cities/sanya/terrain/sanya_full_dem_i16.bin",
+  "binary_bytes": 98304,
+  "binary_sha256": "122d14e86e8677365aa10631f9ef7d8b84f85eac51b3c35c6619a899972389c3",
+  "tiles_fetched": 12,
+  "tile_urls_sample": [
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/821/457.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/822/457.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/823/457.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/10/824/457.png"
+  ]
+}

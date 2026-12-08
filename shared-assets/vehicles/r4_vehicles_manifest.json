@@ -1,0 +1,46 @@
+{
+  "vehicles": [
+    {
+      "id": "r4_sedan",
+      "lod0_triangles": 5056,
+      "lod0_bytes": 293544,
+      "lod1_bytes": 293544
+    },
+    {
+      "id": "r4_suv",
+      "lod0_triangles": 5056,
+      "lod0_bytes": 292768,
+      "lod1_bytes": 292768
+    },
+    {
+      "id": "r4_ev_taxi",
+      "lod0_triangles": 5056,
+      "lod0_bytes": 294720,
+      "lod1_bytes": 294720
+    },
+    {
+      "id": "r4_city_bus",
+      "lod0_triangles": 5724,
+      "lod0_bytes": 383168,
+      "lod1_bytes": 383168
+    },
+    {
+      "id": "r4_scooter",
+      "lod0_triangles": 1544,
+      "lod0_bytes": 104520,
+      "lod1_bytes": 104520
+    },
+    {
+      "id": "r4_bicycle",
+      "lod0_triangles": 1196,
+      "lod0_bytes": 78028,
+      "lod1_bytes": 78028
+    },
+    {
+      "id": "r4_yacht",
+      "lod0_triangles": 598,
+      "lod0_bytes": 43484,
+      "lod1_bytes": 43484
+    }
+  ]
+}

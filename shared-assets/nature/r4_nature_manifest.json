@@ -1,0 +1,24 @@
+{
+  "assets": [
+    {
+      "id": "r4_hero_coconut_palm",
+      "tris": 1024,
+      "lod0_bytes": 285324
+    },
+    {
+      "id": "r4_hero_banyan",
+      "tris": 488,
+      "lod0_bytes": 230624
+    },
+    {
+      "id": "r4_hero_terminalia",
+      "tris": 460,
+      "lod0_bytes": 233868
+    },
+    {
+      "id": "r4_hero_bougainvillea",
+      "tris": 32,
+      "lod0_bytes": 9076
+    }
+  ]
+}

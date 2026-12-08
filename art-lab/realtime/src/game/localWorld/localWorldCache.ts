@@ -115,17 +115,32 @@ export function installLocalWorldInterceptors(cacheName: string): void {
       rewritten = true;
     }
 
-    // Try persistent Cache Storage first for world-pack / art-lab static assets (zero-network offline play!)
-    if ("caches" in window && activeCacheName && (!init?.method || init.method === "GET")) {
+    // Try persistent Cache Storage across all local-world buckets (zero-network offline play!)
+    if ("caches" in window && (!init?.method || init.method === "GET")) {
       try {
-        const cache = await caches.open(activeCacheName);
-        const hit = await cache.match(urlStr);
+        const hit = await caches.match(urlStr);
         if (hit) return hit.clone();
       } catch {
         // ignore cache errors and fall back to network
       }
     }
-    return origFetch(rewritten ? urlStr : input, init);
+    const resp = await origFetch(rewritten ? urlStr : input, init);
+    if (
+      resp &&
+      resp.ok &&
+      "caches" in window &&
+      (!init?.method || init.method === "GET") &&
+      (urlStr.includes("/shared-assets/") ||
+        urlStr.includes("/cities/") ||
+        urlStr.includes("/examples/") ||
+        urlStr.includes("/art-lab/experiments/"))
+    ) {
+      caches
+        .open("hainan-app-shell-v4")
+        .then((c) => c.put(urlStr, resp.clone()))
+        .catch(() => {});
+    }
+    return resp;
   };
 }
 

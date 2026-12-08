@@ -1,0 +1,39 @@
+{
+  "assets": [
+    {
+      "id": "r4_hero_sanya_residential",
+      "tris": 4128,
+      "lod0_bytes": 677936
+    },
+    {
+      "id": "r4_arch_balcony_recessed",
+      "tris": 204,
+      "lod0_bytes": 301168
+    },
+    {
+      "id": "r4_arch_window_louver",
+      "tris": 120,
+      "lod0_bytes": 249856
+    },
+    {
+      "id": "r4_arch_ac_cage",
+      "tris": 96,
+      "lod0_bytes": 112108
+    },
+    {
+      "id": "r4_arch_antitheft_grille",
+      "tris": 108,
+      "lod0_bytes": 86348
+    },
+    {
+      "id": "r4_arch_shopfront_bay",
+      "tris": 204,
+      "lod0_bytes": 223260
+    },
+    {
+      "id": "r4_arch_rooftop_kit",
+      "tris": 180,
+      "lod0_bytes": 150312
+    }
+  ]
+}

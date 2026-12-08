@@ -1,0 +1,401 @@
+{
+  "generated_at_utc": "2026-12-08T14:58:52.253Z",
+  "files_optimized": 56,
+  "total_before_mb": 15.29,
+  "total_after_mb": 10.56,
+  "overall_saved_pct": 31,
+  "files": [
+    {
+      "file": "shared-assets/characters/lod0/r4_char_bus_driver.glb",
+      "before_kb": 376.3,
+      "after_kb": 264.2,
+      "saved_pct": 29.8,
+      "sha256": "f09468fac764cccb3c68e623eb4900943d7f7ee80c8c6b63d487a8bb45fc0ad2"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_courier.glb",
+      "before_kb": 393.9,
+      "after_kb": 270.7,
+      "saved_pct": 31.3,
+      "sha256": "8c69ecf6b6656e82f3459bacbf6e25925a144a411b424d079bcbc6e7a2a1df72"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_elder.glb",
+      "before_kb": 384.9,
+      "after_kb": 267.6,
+      "saved_pct": 30.5,
+      "sha256": "478457ea50ce02929619b23a31b2142182d5e861777d1cb2fc1a28605690f1ed"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_hotel_staff.glb",
+      "before_kb": 384.6,
+      "after_kb": 263.9,
+      "saved_pct": 31.4,
+      "sha256": "da447799e661869850629e1d21bd9c807196e90e960b63b2be2a21ce10d5cc70"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_player.glb",
+      "before_kb": 383.2,
+      "after_kb": 267.3,
+      "saved_pct": 30.3,
+      "sha256": "596cd197dbff0f71da89bf2bdc617aa4e06a243c62dda5c3a7b30cba81f69c9f"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_resident_f.glb",
+      "before_kb": 381,
+      "after_kb": 263.6,
+      "saved_pct": 30.8,
+      "sha256": "fdc996a3364e3cd19cc203a9ec4da0fe06ad0e3a8a87a6e4a12acf16543e5cbf"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_resident_m.glb",
+      "before_kb": 384.2,
+      "after_kb": 265.2,
+      "saved_pct": 31,
+      "sha256": "38dbbba9bffacd67d8417d6e3e2d82b03bffbbe8ab22d65a45dfff1f0c0d1719"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_student.glb",
+      "before_kb": 392.4,
+      "after_kb": 270.9,
+      "saved_pct": 31,
+      "sha256": "c3d95971a07674a245045585faf67a3e582822b9261f9f9380c179f29f982b68"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_tourist.glb",
+      "before_kb": 406.4,
+      "after_kb": 279.2,
+      "saved_pct": 31.3,
+      "sha256": "09474ea777cc561121ee05989657d890436ee9d51e12c9ffa541b16d4a8e0884"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_vendor.glb",
+      "before_kb": 386.1,
+      "after_kb": 268.7,
+      "saved_pct": 30.4,
+      "sha256": "63745e20c897e1bfe7a096e4fca2a2d78f430b41dc46fd2e17bfccef1cbe0a99"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_bus_driver.glb",
+      "before_kb": 376.3,
+      "after_kb": 264.2,
+      "saved_pct": 29.8,
+      "sha256": "f09468fac764cccb3c68e623eb4900943d7f7ee80c8c6b63d487a8bb45fc0ad2"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_courier.glb",
+      "before_kb": 393.9,
+      "after_kb": 270.7,
+      "saved_pct": 31.3,
+      "sha256": "8c69ecf6b6656e82f3459bacbf6e25925a144a411b424d079bcbc6e7a2a1df72"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_elder.glb",
+      "before_kb": 384.9,
+      "after_kb": 267.6,
+      "saved_pct": 30.5,
+      "sha256": "478457ea50ce02929619b23a31b2142182d5e861777d1cb2fc1a28605690f1ed"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_hotel_staff.glb",
+      "before_kb": 384.6,
+      "after_kb": 263.9,
+      "saved_pct": 31.4,
+      "sha256": "da447799e661869850629e1d21bd9c807196e90e960b63b2be2a21ce10d5cc70"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_player.glb",
+      "before_kb": 383.2,
+      "after_kb": 267.3,
+      "saved_pct": 30.3,
+      "sha256": "596cd197dbff0f71da89bf2bdc617aa4e06a243c62dda5c3a7b30cba81f69c9f"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_resident_f.glb",
+      "before_kb": 381,
+      "after_kb": 263.6,
+      "saved_pct": 30.8,
+      "sha256": "fdc996a3364e3cd19cc203a9ec4da0fe06ad0e3a8a87a6e4a12acf16543e5cbf"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_resident_m.glb",
+      "before_kb": 384.2,
+      "after_kb": 265.2,
+      "saved_pct": 31,
+      "sha256": "38dbbba9bffacd67d8417d6e3e2d82b03bffbbe8ab22d65a45dfff1f0c0d1719"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_student.glb",
+      "before_kb": 392.4,
+      "after_kb": 270.9,
+      "saved_pct": 31,
+      "sha256": "c3d95971a07674a245045585faf67a3e582822b9261f9f9380c179f29f982b68"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_tourist.glb",
+      "before_kb": 406.4,
+      "after_kb": 279.2,
+      "saved_pct": 31.3,
+      "sha256": "09474ea777cc561121ee05989657d890436ee9d51e12c9ffa541b16d4a8e0884"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_vendor.glb",
+      "before_kb": 386.1,
+      "after_kb": 268.7,
+      "saved_pct": 30.4,
+      "sha256": "63745e20c897e1bfe7a096e4fca2a2d78f430b41dc46fd2e17bfccef1cbe0a99"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_bicycle.glb",
+      "before_kb": 76.2,
+      "after_kb": 33.5,
+      "saved_pct": 56,
+      "sha256": "04d584cd845e92b22ff9bc9681ca9b4a54da2ff4d7e8e16dcf84cb86dd7387c0"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_city_bus.glb",
+      "before_kb": 374.2,
+      "after_kb": 107.9,
+      "saved_pct": 71.2,
+      "sha256": "2d20753a0360eb91f9f304c4ebc9596b66c557de3de4e614f4b6b409fbb02848"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_ev_taxi.glb",
+      "before_kb": 287.8,
+      "after_kb": 109.3,
+      "saved_pct": 62,
+      "sha256": "4cc85ebb5edd5b47e1869983b17e24189441630c2855e5018a53352bebe706ee"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_scooter.glb",
+      "before_kb": 102.1,
+      "after_kb": 49.7,
+      "saved_pct": 51.3,
+      "sha256": "781f2684f995c95ada54d2454190c606ec3b4c76dcb0c6b7e93f83fe14c6ff3b"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_sedan.glb",
+      "before_kb": 286.7,
+      "after_kb": 108.2,
+      "saved_pct": 62.2,
+      "sha256": "7e1534c74e9f9e4ffeab932dcea22a817df9c078ce480af1eeb05c1a1e95d3d7"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_suv.glb",
+      "before_kb": 285.9,
+      "after_kb": 107.9,
+      "saved_pct": 62.2,
+      "sha256": "a866b429b0b3d87675296abfa3c6f33016bd38d378c961687904ee63d358deb9"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_yacht.glb",
+      "before_kb": 42.5,
+      "after_kb": 24.5,
+      "saved_pct": 42.3,
+      "sha256": "8135f32e95ccf0890b272ac6042828e301c4ab8d98424b5c1bb2c7530a0d75bd"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_bicycle.glb",
+      "before_kb": 76.2,
+      "after_kb": 33.3,
+      "saved_pct": 56.3,
+      "sha256": "874dd9a2ffb45a696923c34f814357abbf2be91bd5518f20e7b323e20f795328"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_city_bus.glb",
+      "before_kb": 374.2,
+      "after_kb": 107.9,
+      "saved_pct": 71.2,
+      "sha256": "0b6b0ba1473f8cd941c42e62ca714a705bbf1510f9a471cfeff7b79a4c5120e8"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_ev_taxi.glb",
+      "before_kb": 287.8,
+      "after_kb": 104.6,
+      "saved_pct": 63.7,
+      "sha256": "194526b25202ac6e53ec7c8e458638424ba679c2d36f80e4402dcad10a4a2fa0"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_scooter.glb",
+      "before_kb": 102.1,
+      "after_kb": 50.5,
+      "saved_pct": 50.5,
+      "sha256": "1e2ff3740363b1d11913a8c72347b72d39c80b1254f1873cd858e0678fc71615"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_sedan.glb",
+      "before_kb": 286.7,
+      "after_kb": 103.5,
+      "saved_pct": 63.9,
+      "sha256": "4815db30692cd7b9438d204edd9561fa8860c6bb560a6b4d784d40963f61b60a"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_suv.glb",
+      "before_kb": 285.9,
+      "after_kb": 103.1,
+      "saved_pct": 63.9,
+      "sha256": "ffa9768acbd424efbfce7f5d4a0f11906fb394427b1d806d7e6dde9fc3067f0d"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_yacht.glb",
+      "before_kb": 42.5,
+      "after_kb": 24.4,
+      "saved_pct": 42.6,
+      "sha256": "25b76fc3189344cbac52245ef0e2657fbb649d5c5ba4e20c545ccf34402fe9f4"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_arch_ac_cage.glb",
+      "before_kb": 109.5,
+      "after_kb": 108.4,
+      "saved_pct": 1,
+      "sha256": "d4364ff553e07cdd6e12c1133b20780e9431bacb5b83a71530b217ddf614a8d3"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_arch_antitheft_grille.glb",
+      "before_kb": 84.3,
+      "after_kb": 77,
+      "saved_pct": 8.7,
+      "sha256": "216e529476a4a0864cae4039adb5c9b066d698e8158564c3c5364d50ea82b49c"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_arch_balcony_recessed.glb",
+      "before_kb": 294.1,
+      "after_kb": 290.3,
+      "saved_pct": 1.3,
+      "sha256": "7879ad0b6e2e2a18a0cbd6c38982c9d7ccb75df6aa9508b5383614aeec4ebc1a"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_arch_rooftop_kit.glb",
+      "before_kb": 146.8,
+      "after_kb": 141.9,
+      "saved_pct": 3.3,
+      "sha256": "da662a26a312cb83521806805dcfd46147a6df28220c47492be6605a7a321636"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_arch_shopfront_bay.glb",
+      "before_kb": 218,
+      "after_kb": 214.2,
+      "saved_pct": 1.8,
+      "sha256": "483b4189c81778602dd24e0ed4316d0c56ed93970f33660881d9238d209f1d5e"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_arch_window_louver.glb",
+      "before_kb": 244,
+      "after_kb": 242.2,
+      "saved_pct": 0.7,
+      "sha256": "9febdbd3c293eec9105451c9cdb2f6afdd45758a7683d2076454bbc55cf42e90"
+    },
+    {
+      "file": "shared-assets/architecture/lod0/r4_hero_sanya_residential.glb",
+      "before_kb": 662,
+      "after_kb": 421.7,
+      "saved_pct": 36.3,
+      "sha256": "bb42837bbe524a1ad3886dfb13c34363d4ff66a38d44186df6cc5d4d21330ab9"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_arch_ac_cage.glb",
+      "before_kb": 109.5,
+      "after_kb": 108.2,
+      "saved_pct": 1.2,
+      "sha256": "e6aace9bcd0944da6b8dcfa6d08325b097ff14aae55f3bc01f5e8af306a58231"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_arch_antitheft_grille.glb",
+      "before_kb": 84.3,
+      "after_kb": 76.9,
+      "saved_pct": 8.9,
+      "sha256": "c0bb48fe2679d84625ab6ec7de2c26258f58c49db4be07e221019ebec6323822"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_arch_balcony_recessed.glb",
+      "before_kb": 294.1,
+      "after_kb": 289.9,
+      "saved_pct": 1.4,
+      "sha256": "fce1bc7d8085e53f1055f095ce76279c00bf19d45deb80d31dc6dcb81d434e4a"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_arch_rooftop_kit.glb",
+      "before_kb": 146.8,
+      "after_kb": 141.9,
+      "saved_pct": 3.3,
+      "sha256": "da662a26a312cb83521806805dcfd46147a6df28220c47492be6605a7a321636"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_arch_shopfront_bay.glb",
+      "before_kb": 218,
+      "after_kb": 213.8,
+      "saved_pct": 1.9,
+      "sha256": "f6c1281a6d69371919a4e50a44abb011b7daa478dc759e3ad83a90e93ce949fd"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_arch_window_louver.glb",
+      "before_kb": 244,
+      "after_kb": 242,
+      "saved_pct": 0.8,
+      "sha256": "2978c98e115b14ca8a7f2deaf65efe8d1a5cd0673acfd4e948bf07096c88e64e"
+    },
+    {
+      "file": "shared-assets/architecture/lod1/r4_hero_sanya_residential.glb",
+      "before_kb": 662,
+      "after_kb": 420,
+      "saved_pct": 36.6,
+      "sha256": "c343a1aa6cb3601afad76e8c54d87987160d77cb30f771c2624a7f228a09f442"
+    },
+    {
+      "file": "shared-assets/nature/lod0/r4_hero_banyan.glb",
+      "before_kb": 225.2,
+      "after_kb": 213,
+      "saved_pct": 5.4,
+      "sha256": "69502f7f9842c4df5ef610ff16e5d5020ccac21d456826e1c2799d94abe07ac6"
+    },
+    {
+      "file": "shared-assets/nature/lod0/r4_hero_bougainvillea.glb",
+      "before_kb": 8.9,
+      "after_kb": 8.4,
+      "saved_pct": 5.3,
+      "sha256": "662a04565bc9f7e65e8820d050a5da9d62d093bdd7e29470a908652857031ad3"
+    },
+    {
+      "file": "shared-assets/nature/lod0/r4_hero_coconut_palm.glb",
+      "before_kb": 278.6,
+      "after_kb": 263.5,
+      "saved_pct": 5.4,
+      "sha256": "330c7b4804a744943772bdc54a9c9bfd511760778d9e7fc22fdd874457d4ceb3"
+    },
+    {
+      "file": "shared-assets/nature/lod0/r4_hero_terminalia.glb",
+      "before_kb": 228.4,
+      "after_kb": 213.8,
+      "saved_pct": 6.4,
+      "sha256": "61df436c157d8a1fddbe20394f31ee786a2ba7af2cbbc19c61fd3201caa21bb1"
+    },
+    {
+      "file": "shared-assets/nature/lod1/r4_hero_banyan.glb",
+      "before_kb": 225.2,
+      "after_kb": 211.4,
+      "saved_pct": 6.1,
+      "sha256": "6f4b38dd59517557d857dc0ece1edb4ed518ad52606c58d070404a557d8605e8"
+    },
+    {
+      "file": "shared-assets/nature/lod1/r4_hero_bougainvillea.glb",
+      "before_kb": 8.9,
+      "after_kb": 8.4,
+      "saved_pct": 5.3,
+      "sha256": "662a04565bc9f7e65e8820d050a5da9d62d093bdd7e29470a908652857031ad3"
+    },
+    {
+      "file": "shared-assets/nature/lod1/r4_hero_coconut_palm.glb",
+      "before_kb": 278.6,
+      "after_kb": 259.9,
+      "saved_pct": 6.7,
+      "sha256": "d4c05ef75f2dfdf055a17361322bf89b7d0a0dc4a697db43e587e87de82df5b1"
+    },
+    {
+      "file": "shared-assets/nature/lod1/r4_hero_terminalia.glb",
+      "before_kb": 228.4,
+      "after_kb": 212.3,
+      "saved_pct": 7,
+      "sha256": "1d2a464db4f8ba1a996e1d8068b351fed271608ac74c1bacfb54557274511089"
+    }
+  ]
+}

@@ -4,6 +4,8 @@ data/cache/
 *.tif
 *.tiff
 *.osm.pbf
+*.geojsonseq
+cities/*/gis/raw/
 *.parquet
 *.geoparquet
 *.state
