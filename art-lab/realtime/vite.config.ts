@@ -65,6 +65,7 @@ export default defineConfig({
       input: {
         living: path.resolve(__dirname, "living.html"),
         artlab3: path.resolve(__dirname, "artlab3.html"),
+        artlab4: path.resolve(__dirname, "artlab4.html"),
         artlab2: path.resolve(__dirname, "artlab2.html"),
         review_r3: path.resolve(__dirname, "review_r3.html"),
         city: path.resolve(__dirname, "city.html"),

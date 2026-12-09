@@ -1,0 +1,2877 @@
+{
+  "cold_boot_sec": 16.7,
+  "request_count": 478,
+  "total_first_visit_transfer_bytes": 5066771,
+  "total_first_visit_transfer_mb": 4.83,
+  "failed_status_count": 0,
+  "requests": [
+    {
+      "url": "/living.html?autostart=1&clean=1",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "status": 200,
+      "content_length": 711,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/perf-cH2LXSl2.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/CSM-B9P4LEr4.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/standardLight-DQN75NER.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/living-CucLtNoh.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/substanceLighting-BfbWZ7q3.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/meshopt_decoder.module-C3nb9Jlg.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/index-i9nb9f2y.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/chunkManager-CjzyF3kp.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/assets/three.module-CuGLm1OF.js",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/world-pack/manifest/world-pack-manifest.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/living.html",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/world-pack/manifest/world-pack-manifest.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/city_manifest.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/terrain_and_sdf.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round3/data/sanya_expansion_chunks.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_0_0.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_0_1.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_1_0.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_core_1_1.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_0_0.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_0_1.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_1_0.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_courier.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/data/chunks/chunk_outer_1_1.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_elder.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_courier.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_elder.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_player.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_player.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_resident_f.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_resident_f.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_resident_m.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_resident_m.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_tourist.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_tourist.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_char_vendor.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_char_vendor.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_bicycle.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_bicycle.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_city_bus.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_city_bus.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_ev_taxi.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_ev_taxi.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_scooter.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_scooter.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_sedan.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_sedan.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_suv.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_yacht.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_suv.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_yacht.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_balcony_unit.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_ac_unit_hd.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_qilou_arch_bay.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_rooftop_kit.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_shop_awning.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_window_louver.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_cafe_table_set.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_dining_table_set.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_drink_cooler.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_espresso_station.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_hainan_lantern.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_lobby_sofa_set.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_pendant_lamp.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_pos_counter.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_potted_monstera.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_store_gondola.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_banyan_tree.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_banyan_tree.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_coconut_palm_a.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_coconut_palm_a.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_coconut_palm_b.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_coconut_palm_b.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_street_bench.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_street_bench.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_street_bin_bollard.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_street_bin_bollard.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_street_lamp_hd.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_street_lamp_hd.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_terminalia_tree.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_terminalia_tree.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod0/r35_traffic_signal_hd.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/glb/lod1/r35_traffic_signal_hd.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_banyan_01.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_banyan_02.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_banyan_03.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_planter_qilou.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_shrub_bougainvillea.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_shrub_fern.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_terminalia_01.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_terminalia_02.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_terminalia_03.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/flora/r2_tree_pit.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_ac_unit.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_beach_umbrella.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_bench.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_bus_shelter.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_lifeguard_post.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_scooter.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_sedan.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_solar_heater.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_trash_bin.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_traffic_light.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/glb/urban/r2_water_tank.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_bicycle.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_city_bus.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_coconut_stall.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_suv.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round3/assets/glb/r3_yacht.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_rock/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_rock/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_rock/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/palm_bark/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/palm_bark/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/palm_bark/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_bark_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_leaf_cluster_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_bark_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_leaf_cluster_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/lod1_facade_atlas_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/lod1_facade_atlas_emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_frond_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_trunk_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_frond_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_trunk_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_markings.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_manhole.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_patch.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_sand_drift.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/skyline_impostor_atlas.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/signage_atlas_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/signage_atlas_emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/storefront_atlas_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/storefront_atlas_emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/terminalia_leaf_cluster_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/terminalia_leaf_cluster_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_plaster/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/oldtown_tile/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/weathered_concrete/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/asphalt_road/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/coastal_sand/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/tropical_grass/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/world-pack/runtime-assets/textures/boardwalk_wood/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/signage_atlas_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/signage_atlas_emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/storefront_atlas_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/storefront_atlas_emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/lod1_facade_atlas_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/lod1_facade_atlas_emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_bark_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_bark_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_leaf_cluster_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/banyan_leaf_cluster_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/terminalia_leaf_cluster_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/terminalia_leaf_cluster_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shrub_fern_bougainvillea_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_trunk_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_trunk_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_frond_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/palm_frond_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/sidewalk_paver_normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_markings.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_patch.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_manhole.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/road_decal_sand_drift.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_player.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_resident_m.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_resident_f.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_elder.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_vendor.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_courier.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_tourist.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_student.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_bus_driver.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/characters/lod0/r4_char_hotel_staff.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_hero_sanya_residential.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_balcony_recessed.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_window_louver.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_ac_cage.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_antitheft_grille.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_shopfront_bay.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/lod0/r4_arch_rooftop_kit.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_coconut_palm.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_banyan.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_terminalia.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "blob:/24ad67a6-cb83-4537-95cb-2abdc2c1dd8f",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/3eca71ae-7705-49d5-8409-876acba8004f",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/948e9e71-0786-42cf-b308-6140bee84b01",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/cf2a6cff-9e38-48a1-9c4b-5009b9a2816d",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d7cf354c-f7af-4da1-9ce3-b69123249509",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/2310a809-554f-4130-a327-4805fd98545e",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/65338297-cb39-4a3d-9a74-65efa6ad889b",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/1548dd05-5ca0-49ed-b5ea-5822b0196aef",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/737525e9-ee2a-4ba7-90c5-965a0e9510ec",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/db3095e9-5cc4-4248-a073-2e0cd4be4dda",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/fd9b8acc-3bde-45d3-a867-5d678d88b6a8",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/72a84ea3-86b0-4178-9d25-66f06da51029",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/8a9ab204-5df5-4f74-87eb-030bb1cd911b",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/0b0b882f-856c-4e9a-a488-866d1ef27390",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/77e7ee08-8606-4f24-98c1-952beff9f334",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6977d106-4564-4cb5-8a44-481dc182af7f",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/88e6e84a-f676-4053-97b1-b3af2f147ecb",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b259a5d5-bce9-467a-b169-4330085c81e1",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/4ab4ad56-2133-4dca-8ee3-417657870885",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d4eae58b-7006-4af1-bbdf-5740eef8d3dc",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e33310f3-dd20-432f-8f8f-c699158a0845",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/65dff150-e15f-4b4c-ba21-755888dfacdd",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/15efb36f-b3be-47b3-a9bf-734ef7b4d1d2",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e125eb5d-c4e7-4b88-ad30-372f0c8336c8",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/3eb01e6b-65e4-488f-b73a-eb26df43794b",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/7f93d395-9632-43be-87b8-89ab647089f7",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/09b27f9f-7c2c-462a-af0a-377828d56c99",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/08f28b8b-48c3-4a1f-af79-59c062eae546",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/90c5134b-eba7-4d9f-8486-da6040f58630",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/86812edf-caba-461a-abdb-77de4bde7d0f",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/39015220-4673-4ea7-8539-f744f84b44ce",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d7ddbfdd-5f6d-405e-b52b-67e71e09685d",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b8121aee-6e32-42c4-8f66-d7ee9e83f8bb",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c6b63a63-8fa8-42d7-ad15-3f17ad4cd389",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e11fd844-3f2c-438c-bfc5-4d8b6414a41b",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/7a240173-eea8-4ff8-9880-9b0ddee27005",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/68e87319-af20-4cdd-be8b-8289378c5d35",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/89d020ce-f74b-4f1b-aab0-9b7cfd505794",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ae8e4cf9-d72a-4bde-b68b-c031e4084056",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/af107c2c-60d5-4936-8a5f-46b988c45341",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/55384d85-f73f-40bd-ae4d-02500b368c87",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/77dff4b6-ad4e-47af-9984-bceaef9b7878",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/74be10bd-5b9e-4d88-8648-217ce91b5452",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/df7e7216-b3ba-4981-84f5-6d783c3f2c85",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/7f3e07dd-ad91-4497-94ea-bd11daa0f686",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/631d6ea6-2936-4bd6-a787-99357a0cef18",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/1f2ad5c3-7e31-4963-9c4c-69f421a3e95d",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/375b87f3-c87f-4b2a-814e-5d5422d101a2",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b33439df-a2e1-4f9f-b28e-89f244781c18",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/31cdeb9f-c8bc-4a3d-800b-45c9a7b6a663",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d8b7ca6b-3845-4f71-b29b-f2157b537a01",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/f802d336-724c-4f7b-8df3-78ea4bab0a18",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/98e88edf-0270-4163-9af0-260e042495a1",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/bc9bd008-d0bd-4d35-ac35-e39da50a0fa9",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ff70cc60-6422-47c7-8ccb-4cc4f3cfbd52",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c1cec75e-e35f-40fa-a22a-f6721fb9f229",
+      "status": 200,
+      "content_length": 7692,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/2f335de2-52d3-446d-bd65-7aa2843af49e",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/829ce1b8-48d7-49b6-a405-89906c0f8aa8",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/76cffdc9-20ca-4bf5-a028-8870d40f862d",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/4cfc4714-a79d-4bad-b230-b1111a6f80ac",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/10ca3b6e-29e1-4616-8505-e86e766e3a5d",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/27bf2f4f-c8d2-4261-bfd1-762209e17960",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/aa0d7511-d48f-4336-b1fc-3486082a16e2",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/af665297-0a1c-46f4-b138-2ac78ecc652c",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/34e574a3-c414-463c-8598-da76d02a977b",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/5583f846-a919-4c91-b5f0-a8515be4c0b7",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/287ca047-8af3-49fb-8ee7-1a2ba7fd7a84",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d83c671e-b2c6-4aba-b6e4-772004ec236a",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/647fe259-eed9-4ace-8358-160e8e6000b3",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d4a5c220-6245-4aa0-974c-5f97e3cd256e",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b105cb23-a49b-4de7-8c48-afd0aa2b8bbc",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/93495b7c-0f04-4e91-b6b9-15ff2bf98166",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ea4078aa-c14d-4469-9526-c37a8ff246a6",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/a1954efa-4e6e-4a5d-8e0e-8d68485bd42c",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/62de5ba6-fe04-46b6-bb83-e512390c732c",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/376a593a-6b72-4efc-93e8-ee516fdb712a",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/578a8ec5-2a65-4ff7-a0bb-d9851ba44cca",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6dd1c7a6-bc92-4049-8343-c0f22b739838",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/64e26720-c789-4d70-8665-45ba3407d015",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/975d6243-48de-4311-b629-8c2d278ccee3",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/191e9c88-0d70-4937-87af-59399243458f",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/4e06dd10-4049-4918-9127-53c4596434c6",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/fce03d39-3d30-4356-9833-1967d1bbc12a",
+      "status": 200,
+      "content_length": 1174,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ca3103fb-fc1b-4ec1-a862-a76dbd56bc3d",
+      "status": 200,
+      "content_length": 2184,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/8ee5abe8-65be-414b-bbfe-5bd115f10264",
+      "status": 200,
+      "content_length": 14648,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c5f90d81-3e41-4390-aabd-03c69958b71a",
+      "status": 200,
+      "content_length": 1908,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/4954aa33-29fe-4b6e-a068-c017d8a1a150",
+      "status": 200,
+      "content_length": 61920,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ad79d9ff-ff02-4aee-82a1-a1aef84b1d6b",
+      "status": 200,
+      "content_length": 9452,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/36d57f30-2ba4-4fd0-bdf2-6263e1c52c64",
+      "status": 200,
+      "content_length": 9268,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/244967ca-13f5-413d-9990-dca0ac33c1ba",
+      "status": 200,
+      "content_length": 1492,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/a58a10df-9ada-4e81-9c41-f2ce089db423",
+      "status": 200,
+      "content_length": 684,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/582b1aa7-da8a-4d6b-a11a-f775538152f5",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/7ee25bee-c82f-43d0-b1d3-2eaa84e67f67",
+      "status": 200,
+      "content_length": 1076,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/0630f994-0ec4-4e69-aadd-4c7073a0cc5e",
+      "status": 200,
+      "content_length": 22432,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/0207f25b-0550-4ff9-88ae-9c3fc8177e33",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/37ac7751-93c5-40a1-abc5-170463a081f0",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/9c94dd1d-1c21-452e-bbb8-aacaa7396a1f",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/679e7481-6234-4a40-a66c-06981c164184",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b669bf12-9fa6-479f-885d-17537419b194",
+      "status": 200,
+      "content_length": 1076,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d8a22385-2eb9-4e5a-9bff-ab659424d478",
+      "status": 200,
+      "content_length": 22432,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/1f9ebc98-b192-47b7-9386-d4a754ad8662",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/bd2bc8ad-96cd-4bff-909c-7989da2dc38e",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/eeb5b5cd-2071-4ddd-ae93-9ca0f6d3610f",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/97dc76d7-f6a0-4222-9b04-9063f9fa40ac",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/658df16b-e8a3-4feb-a4cc-5f2845abbbfb",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/226f7e0a-4241-4824-8f66-02ec5902b405",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/675bffdf-4529-4735-8b97-1e00669d5fed",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/11136ca1-293a-4f3f-b758-c573790296fb",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e00653dd-e007-4317-a88d-fdc797f130f4",
+      "status": 200,
+      "content_length": 32556,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/f96fca7a-5bc2-4e6d-8429-c94599b889d4",
+      "status": 200,
+      "content_length": 8668,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/16082a6c-b9f1-4484-a682-3d94c29722e6",
+      "status": 200,
+      "content_length": 49350,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/400f0d10-0d70-4fe5-9444-f44b64a3209b",
+      "status": 200,
+      "content_length": 3644,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/726444fe-e1a1-4ae6-8b4d-17c4881279bb",
+      "status": 200,
+      "content_length": 75938,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/32411003-820e-4ca9-b5e6-9674b1308c96",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/cfd12bed-8713-4c9f-ac58-10a9719d50a0",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/2ce2c29d-933b-407a-93e5-a3d65af6cea5",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/51e1a7e8-3212-4c79-9dac-5be250f8a316",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/2bd6ff2c-3cb7-402c-a382-989b064860e8",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/96bd32ff-0e69-460f-b825-dd23aca1e038",
+      "status": 200,
+      "content_length": 32556,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/717a8606-962a-4f6b-b821-27f7d2870f54",
+      "status": 200,
+      "content_length": 8668,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/3142fd55-0959-468f-8329-553051a8fad9",
+      "status": 200,
+      "content_length": 49350,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/614e5ac5-fb83-48f0-93c6-4400ea42ad6a",
+      "status": 200,
+      "content_length": 3644,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b8ccf091-222b-4555-b32f-6dc44a30d139",
+      "status": 200,
+      "content_length": 75938,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ead002d0-c31c-4a84-8a15-9d4711293fd1",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c502316b-5211-488a-a5c4-3487cdda3764",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/dcdc3171-e673-4302-91f1-8a89f45dff5f",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/823263ad-fe26-4e6f-9857-606d8db34862",
+      "status": 200,
+      "content_length": 18166,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/43c756bc-b633-43a5-8522-ba81b5c33705",
+      "status": 200,
+      "content_length": 30506,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/52e20611-edbc-4aa3-a5c7-78fecd94f022",
+      "status": 200,
+      "content_length": 2290,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/0f5b1485-d938-4fea-8aa7-ec64f100ab59",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e51a8614-7f26-4a3e-b5d0-6b78bd0ec27c",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/774b1bdd-521e-43e4-b6a9-d9473cfd1a73",
+      "status": 200,
+      "content_length": 32556,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e529a5bc-b6cd-4eb2-85f4-09139df1fc90",
+      "status": 200,
+      "content_length": 8668,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/317cd121-e524-4093-8a6e-6bcecd20ac74",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/15b33f3f-0f72-49c9-b6a6-8b8cc5a7be32",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ec30d95a-f982-428b-9105-4629434a864b",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/4d60cdff-f383-4a58-868f-5b4ecc471db7",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/112104a3-6415-411d-af86-a7928c814481",
+      "status": 200,
+      "content_length": 1076,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/7af4c2ae-bd0c-425b-83ec-4fa10395a334",
+      "status": 200,
+      "content_length": 22432,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e1043e70-757b-452d-a206-1666fc6e95fb",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/a1df42a5-8142-42e0-9899-b535580e45b4",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d9935a9d-62c5-4883-b25f-b4f499c9d1ac",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6398c440-27f3-42ef-bcce-ccaa1797deaf",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d08fca6b-e470-4653-b6f1-1e1135f0501c",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b0967a22-b741-420a-8483-9ef8296023bd",
+      "status": 200,
+      "content_length": 1076,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/0dcfddef-b159-4109-ac3e-d32c3615d78a",
+      "status": 200,
+      "content_length": 22432,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e464e201-21a1-406d-b6df-0d0ac803b04c",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/438737ed-d050-4568-ae37-0978ceefd858",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/5597f6f7-3a0c-4c82-865a-cfe05f2a9555",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/207193cc-72dd-4069-af0c-6b0e1ba41233",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d5a911d1-7db6-4ca8-8232-dced4132523b",
+      "status": 200,
+      "content_length": 93812,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/af76ecf0-923a-4de0-a65d-077fb9838588",
+      "status": 200,
+      "content_length": 42668,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6082f7d0-948a-4629-bc17-3ba497129359",
+      "status": 200,
+      "content_length": 15076,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/fbc1e716-20fb-4786-8ba0-035049f2d043",
+      "status": 200,
+      "content_length": 14038,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ea595df4-3ea5-45b8-b126-f5ce098f8a7b",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/1fa14f85-d1d5-4cb8-9f67-eef336d27a5c",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/91160955-d426-4b01-a912-cb2d24ccc0ae",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c5c17a26-f9f8-4753-8aa5-77420595cfe7",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/733787ba-6b88-4cc9-8cf4-66a1b429dced",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/723169bb-2470-4904-8802-9ad9111caf05",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e6e01f28-e121-4d1f-a51f-60977de15fa3",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/81ebce11-d0f0-41b8-b93f-a35eb2ed72d6",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6e59e2ab-9a2a-4ac7-985a-494df3d2d32f",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/9d6fe3d8-09ac-4a5d-b678-b02acee82acc",
+      "status": 200,
+      "content_length": 5772,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/711e025f-8e3d-4cd2-882a-8b1cb52643c3",
+      "status": 200,
+      "content_length": 1076,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6d1af32c-1a89-498a-8a67-d50a0570a3a8",
+      "status": 200,
+      "content_length": 22432,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e6286b96-435f-4daf-b7cb-11e10e5df7c5",
+      "status": 200,
+      "content_length": 32556,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d75ab302-aa44-4650-99eb-05462b3ad787",
+      "status": 200,
+      "content_length": 8668,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/21611218-24ad-4444-a28a-7ab8ec0ed152",
+      "status": 200,
+      "content_length": 49350,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6e6317ea-5858-429f-b757-af0da7fd72fc",
+      "status": 200,
+      "content_length": 3644,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d01d04b2-6079-4c93-a8c0-79430d910f1e",
+      "status": 200,
+      "content_length": 75938,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/a32aaae2-b2b4-4730-b23e-63373dc4e08e",
+      "status": 200,
+      "content_length": 18166,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/58fc141d-a789-48c8-80f8-84e543bdb492",
+      "status": 200,
+      "content_length": 30506,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e13183c9-4242-4eef-9a1c-5ba62d91e141",
+      "status": 200,
+      "content_length": 2290,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c1ab62f7-3941-4ef9-9384-f5f94be8d1ac",
+      "status": 200,
+      "content_length": 49350,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b297afc0-148d-4de6-90e6-a609d83c97bc",
+      "status": 200,
+      "content_length": 3644,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/0d7e3d60-43f6-44af-a796-9b3cf5f44b34",
+      "status": 200,
+      "content_length": 75938,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/79acd8d6-c54b-4360-b2b3-e6afda7359d6",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/717b5098-d3e9-4f0a-916e-1a5074a6b328",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/c77af67f-b185-4b2b-8ed6-118760b8884d",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ddd53525-6d8b-4dd9-8c62-9c5961c4bd1a",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/2029a7b0-0fd8-4d25-a7f5-a0211438679c",
+      "status": 200,
+      "content_length": 49350,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/f21c560f-1b64-44b4-837b-1b0e0d5eb066",
+      "status": 200,
+      "content_length": 3644,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/db3340df-8d6b-44d9-b3db-a94a6c994425",
+      "status": 200,
+      "content_length": 75938,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/8ab86756-baf0-44d7-93a3-a93556b85a24",
+      "status": 200,
+      "content_length": 53286,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d5ab6e2f-62bb-47c8-be73-8d8f6354374d",
+      "status": 200,
+      "content_length": 6956,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d9cd7898-2dee-4d4c-bf5f-03dffda950c8",
+      "status": 200,
+      "content_length": 10932,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/5b8c857f-d21c-4884-9c00-1b44de81c3ac",
+      "status": 200,
+      "content_length": 34696,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b123db15-5713-4bdd-90d9-d0ae7442ebc7",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/88fe9075-67cc-4576-be48-c18dac6ef4c3",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ecaa3a3e-9ba5-44bf-9513-a1314621c312",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/7af329bc-8610-47c8-98ae-e3ab0f876446",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "/shared-assets/nature/lod0/r4_hero_bougainvillea.glb",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_seaview_modern/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_seaview_modern/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_seaview_modern/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_seaview_modern/emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_old_sanya_tiled/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_old_sanya_tiled/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_old_sanya_tiled/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_old_sanya_tiled/emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_urban_village/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_urban_village/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_urban_village/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_urban_village/emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_resort_hotel/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_resort_hotel/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_resort_hotel/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_resort_hotel/emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_commercial_civic/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_commercial_civic/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_commercial_civic/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_commercial_civic/emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_rural_industrial/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_rural_industrial/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_rural_industrial/roughness.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/architecture/facade-atlases/facade_rural_industrial/emissive.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/materials/building_stucco_warm/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/materials/building_concrete_raw/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/albedo.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/materials/road_asphalt_tropical/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/shared-assets/materials/building_ceramic_tile/normal.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "/art-lab/experiments/D/scene_data.json",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "blob:/c8e7baa3-3219-4101-8192-e0b030270c0c",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/324e3397-5ca6-4762-9d8e-4b6b2db120f7",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/896f9312-920e-4996-9e53-e8389ce70578",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/e63a7729-bb98-4a33-9b9c-0715c22c25e9",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/37ff6768-e1c2-48a1-91bb-9fd74e6cc4aa",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/43734dae-7a1a-4fea-aa3b-088b54cf3ead",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/ff0b2d81-3fcf-46ea-aea9-a628c30150c3",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/bf1f9a67-5f41-4bad-a932-b2038f73df6c",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/3d532f35-9eec-48e7-accf-31137ba10945",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/b11d8a33-4c13-4e84-8fab-1b08c6ebe3de",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/846ab3db-1dda-4972-8cda-87e66d2daf32",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/94a982b2-341a-4439-8c05-73bf1ec1ab20",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/21b6b186-c671-4dbd-885e-3c379a80d758",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/14cd0b8b-a03d-42af-ac5a-10dabc196150",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/4f498571-a59b-45c2-9f0f-dfd5957ca185",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/a93a1262-db4c-42ea-b2f8-e01e096a6be7",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/6e31df59-a5ea-478f-80ef-5801066167c5",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/98c40724-8aca-46fd-862a-82a78faa2fd8",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/62fa9ba1-557d-48ae-b446-1436308991c4",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/dfcceb44-1d60-472a-82a7-88c63a7a3623",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/f5148bc6-3954-4a9a-b296-2bb4b2a7dbf4",
+      "status": 200,
+      "content_length": 87318,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/be102893-d60b-4d3f-b2f9-3a7d260ff7a3",
+      "status": 200,
+      "content_length": 10860,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/d1448d62-7243-4f37-941d-a7338deb3235",
+      "status": 200,
+      "content_length": 103136,
+      "from_sw": false
+    },
+    {
+      "url": "blob:/a58fdbcc-3295-4d14-b58b-651e5fd98523",
+      "status": 200,
+      "content_length": 3342,
+      "from_sw": false
+    },
+    {
+      "url": "/art-lab/round2/assets/textures/shared_webp/skyline_impostor_atlas.webp",
+      "status": 200,
+      "content_length": 0,
+      "from_sw": true
+    },
+    {
+      "url": "blob:/947d31fb-7897-4e6c-9ee4-06f12c0c2116",
+      "status": 200,
+      "content_length": 5230,
+      "from_sw": false
+    }
+  ]
+}

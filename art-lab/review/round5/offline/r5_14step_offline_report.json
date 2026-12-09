@@ -1,0 +1,55 @@
+{
+  "pack_prepared_before_offline": {
+    "activeSw": "activated",
+    "manifestFiles": 524,
+    "cachedOk": 524,
+    "packTotalMb": 11.45,
+    "storageUsageMb": 30.43
+  },
+  "offline_reopen_boot_sec": 4.84,
+  "offline_navigator_onLine": false,
+  "offline_districts_explored": {
+    "tianya": {
+      "loaded_tiles": 9,
+      "loaded_landmarks": [
+        "lm_coconut_dream_pavilion",
+        "lm_luhuitou_peak",
+        "lm_dadonghai_plaza"
+      ]
+    },
+    "jiyang": {
+      "loaded_tiles": 7,
+      "loaded_landmarks": [
+        "lm_coconut_dream_pavilion",
+        "lm_luhuitou_peak",
+        "lm_dadonghai_plaza"
+      ]
+    },
+    "haitang": {
+      "loaded_tiles": 9,
+      "loaded_landmarks": [
+        "lm_coconut_dream_pavilion",
+        "lm_luhuitou_peak",
+        "lm_dadonghai_plaza",
+        "lm_haitang_dutyfree"
+      ]
+    },
+    "yazhou": {
+      "loaded_tiles": 9,
+      "loaded_landmarks": [
+        "lm_coconut_dream_pavilion",
+        "lm_luhuitou_peak",
+        "lm_dadonghai_plaza",
+        "lm_haitang_dutyfree",
+        "lm_yazhou_ancient_gate"
+      ]
+    }
+  },
+  "offline_save_ok": true,
+  "offline_photo_ok": true,
+  "offline_failed_requests_count": 0,
+  "offline_failed_requests": [],
+  "offline_console_errors": [],
+  "online_recovery_verified": true,
+  "passed": true
+}

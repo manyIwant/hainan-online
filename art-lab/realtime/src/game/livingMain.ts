@@ -877,12 +877,37 @@ async function bootLivingIsland(): Promise<void> {
     return Number((bytes / (1024 * 1024)).toFixed(2));
   }
 
-  // 11. Expose Clean Automation, Full-Sanya & HAIWORLD Federation Verification Handle on window.__GAME__
+  // 11. Expose Clean Automation, Full-Sanya Continuous Exploration & HAIWORLD Federation API on window.__GAME__
   const gameApi = {
     ready: true,
-    version: "R4_Project_Sanya",
+    version: "R5_Project_Real_Sanya",
     getSanyaDiagnostics() {
       return fullSanyaSys.getDiagnostics();
+    },
+    getLandmarks() {
+      return fullSanyaSys.getLandmarks();
+    },
+    getVerifiedRoutes() {
+      return fullSanyaSys.getVerifiedRoutes();
+    },
+    sampleElevation(wx: number, wz: number) {
+      return fullSanyaSys.sampleFullSanyaElevation(wx, wz);
+    },
+    driveContinuousRouteStep(routeId: string, t01: number) {
+      const sample = fullSanyaSys.sampleRoutePose(routeId, t01);
+      if (!sample) return null;
+      player.setPose(sample.pos, sample.yaw, -0.04);
+      fullSanyaSys.update(player.position);
+      return { ...sample, diagnostics: fullSanyaSys.getDiagnostics() };
+    },
+    teleportToLandmark(lmId: string) {
+      const lm = fullSanyaSys.getLandmarks().find((l) => l.id === lmId);
+      if (!lm) return null;
+      const [lx, lz] = lm.world_xz;
+      const ly = Math.max(2.08, fullSanyaSys.sampleFullSanyaElevation(lx, lz) + 0.35);
+      player.setPose([lx, ly, lz + 34], Math.PI, -0.05);
+      fullSanyaSys.update(player.position);
+      return { landmark: lm, pos: [lx, ly, lz + 34], diagnostics: fullSanyaSys.getDiagnostics() };
     },
     teleportToDistrict(district: "jiyang" | "tianya" | "haitang" | "yazhou") {
       const pos = fullSanyaSys.getDistrictAnchorWorld(district);

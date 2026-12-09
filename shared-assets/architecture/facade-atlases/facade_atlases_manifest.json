@@ -1,0 +1,86 @@
+{
+  "generated_for": "Round 5 Project Real Sanya",
+  "resolution": 1024,
+  "atlases": [
+    {
+      "id": "facade_seaview_modern",
+      "base_cc0": "building_stucco_warm",
+      "accent_cc0": "building_concrete_raw",
+      "cols": 4,
+      "rows": 4,
+      "files": {
+        "albedo_webp_kb": 40.2,
+        "normal_webp_kb": 16.2,
+        "roughness_webp_kb": 5.0,
+        "emissive_webp_kb": 3.4
+      }
+    },
+    {
+      "id": "facade_old_sanya_tiled",
+      "base_cc0": "building_ceramic_tile",
+      "accent_cc0": "building_stucco_warm",
+      "cols": 4,
+      "rows": 4,
+      "files": {
+        "albedo_webp_kb": 33.4,
+        "normal_webp_kb": 24.3,
+        "roughness_webp_kb": 48.6,
+        "emissive_webp_kb": 3.7
+      }
+    },
+    {
+      "id": "facade_urban_village",
+      "base_cc0": "building_plaster_salt",
+      "accent_cc0": "building_concrete_raw",
+      "cols": 5,
+      "rows": 4,
+      "files": {
+        "albedo_webp_kb": 75.6,
+        "normal_webp_kb": 28.3,
+        "roughness_webp_kb": 6.8,
+        "emissive_webp_kb": 3.1
+      }
+    },
+    {
+      "id": "facade_resort_hotel",
+      "base_cc0": "building_stucco_warm",
+      "accent_cc0": "interior_wood_warm",
+      "cols": 3,
+      "rows": 4,
+      "files": {
+        "albedo_webp_kb": 23.9,
+        "normal_webp_kb": 13.1,
+        "roughness_webp_kb": 4.5,
+        "emissive_webp_kb": 4.3
+      }
+    },
+    {
+      "id": "facade_commercial_civic",
+      "base_cc0": "building_concrete_raw",
+      "accent_cc0": "building_stucco_warm",
+      "cols": 4,
+      "rows": 4,
+      "files": {
+        "albedo_webp_kb": 64.0,
+        "normal_webp_kb": 15.7,
+        "roughness_webp_kb": 10.5,
+        "emissive_webp_kb": 2.3
+      }
+    },
+    {
+      "id": "facade_rural_industrial",
+      "base_cc0": "building_stucco_warm",
+      "accent_cc0": "urban_metal_shutter",
+      "cols": 4,
+      "rows": 3,
+      "files": {
+        "albedo_webp_kb": 27.3,
+        "normal_webp_kb": 11.9,
+        "roughness_webp_kb": 4.1,
+        "emissive_webp_kb": 2.7
+      }
+    }
+  ],
+  "total_webp_kb": 472.9,
+  "total_webp_mb": 0.46
+}

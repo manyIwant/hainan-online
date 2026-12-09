@@ -1,0 +1,4682 @@
+{
+  "schema_version": "r5.0",
+  "generated_at_utc": "2026-12-08T23:13:07Z",
+  "tile_size_m": 2000.0,
+  "typologies": [
+    "seaview_highrise",
+    "modern_residential",
+    "old_tiled_residential",
+    "urban_village",
+    "commercial_street",
+    "commercial_mall",
+    "resort_hotel",
+    "coastal_villa",
+    "serviced_apartment",
+    "public_civic",
+    "education",
+    "medical",
+    "transport_hub",
+    "industrial_warehouse",
+    "rural_house",
+    "historic_qilou"
+  ],
+  "tile_count": 498,
+  "total_tile_bytes": 8565882,
+  "total_tile_mb": 8.17,
+  "total_fused_buildings": 131354,
+  "total_roads": 8488,
+  "landmarks": [
+    {
+      "id": "lm_phoenix_island",
+      "name_zh": "凤凰岛国际邮轮港",
+      "name_en": "Phoenix Island 5-Tower Complex",
+      "district": "tianya",
+      "lat": 18.2389,
+      "lon": 109.4908,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -1025.89,
+        675.14
+      ],
+      "ground_y": 1.0
+    },
+    {
+      "id": "lm_coconut_dream_pavilion",
+      "name_zh": "三亚湾椰梦长廊观海亭",
+      "name_en": "Coconut Dream Corridor Pavilion",
+      "district": "tianya",
+      "lat": 18.2618,
+      "lon": 109.4765,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -2537.94,
+        -1859.65
+      ],
+      "ground_y": 1.0
+    },
+    {
+      "id": "lm_phoenix_airport",
+      "name_zh": "三亚凤凰国际机场航站楼",
+      "name_en": "Sanya Phoenix Intl Airport Terminal (SYX)",
+      "district": "tianya",
+      "lat": 18.3029,
+      "lon": 109.4123,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -9324.74,
+        -6410.82
+      ],
+      "ground_y": 25.06
+    },
+    {
+      "id": "lm_tianya_haijiao",
+      "name_zh": "天涯海角海滨石碑广场",
+      "name_en": "Tianya Haijiao Coastal Monument",
+      "district": "tianya",
+      "lat": 18.2932,
+      "lon": 109.3492,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -15996.72,
+        -5341.56
+      ],
+      "ground_y": 17.77
+    },
+    {
+      "id": "lm_luhuitou_peak",
+      "name_zh": "鹿回头山顶雕塑观景台",
+      "name_en": "Luhuitou Peak Park Sculpture & Observatory",
+      "district": "jiyang",
+      "lat": 18.2215,
+      "lon": 109.4955,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -528.86,
+        2601.04
+      ],
+      "ground_y": 8.56
+    },
+    {
+      "id": "lm_dadonghai_plaza",
+      "name_zh": "大东海海滨广场拱门",
+      "name_en": "Dadonghai Coastal Promenade & Arch",
+      "district": "jiyang",
+      "lat": 18.2226,
+      "lon": 109.5245,
+      "kind": "landmark_verified",
+      "world_xz": [
+        2538.51,
+        2479.13
+      ],
+      "ground_y": 10.75
+    },
+    {
+      "id": "lm_sanya_hsr_station",
+      "name_zh": "三亚高铁站站房",
+      "name_en": "Sanya High-Speed Rail Station",
+      "district": "jiyang",
+      "lat": 18.293,
+      "lon": 109.4944,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -644.95,
+        -5312.82
+      ],
+      "ground_y": 14.65
+    },
+    {
+      "id": "lm_yalong_bay_totem",
+      "name_zh": "亚龙湾中心广场图腾柱",
+      "name_en": "Yalong Bay Central Plaza Totem",
+      "district": "jiyang",
+      "lat": 18.2255,
+      "lon": 109.6395,
+      "kind": "landmark_verified",
+      "world_xz": [
+        14701.95,
+        2152.74
+      ],
+      "ground_y": 1.0
+    },
+    {
+      "id": "lm_haitang_dutyfree",
+      "name_zh": "三亚国际免税城（海棠湾）",
+      "name_en": "Sanya International Duty-Free Complex",
+      "district": "haitang",
+      "lat": 18.3962,
+      "lon": 109.7408,
+      "kind": "landmark_verified",
+      "world_xz": [
+        25391.45,
+        -16752.08
+      ],
+      "ground_y": 7.15
+    },
+    {
+      "id": "lm_haitang_resort_arch",
+      "name_zh": "海棠湾标志性海滨拱门酒店",
+      "name_en": "Haitang Bay Iconic Coastal Arch Hotel (Stylized)",
+      "district": "haitang",
+      "lat": 18.3568,
+      "lon": 109.7385,
+      "kind": "landmark_stylized_inferred",
+      "world_xz": [
+        25154.14,
+        -12390.8
+      ],
+      "ground_y": 13.51
+    },
+    {
+      "id": "lm_yazhou_ancient_gate",
+      "name_zh": "崖州古城文明门",
+      "name_en": "Yazhou Ancient City Wenming South Gate",
+      "district": "yazhou",
+      "lat": 18.3564,
+      "lon": 109.1704,
+      "kind": "landmark_verified",
+      "world_xz": [
+        -34888.14,
+        -12361.64
+      ],
+      "ground_y": 11.0
+    },
+    {
+      "id": "lm_nanshan_cultural_plaza",
+      "name_zh": "南山滨海文化广场观海亭",
+      "name_en": "Nanshan Maritime Cultural Plaza",
+      "district": "yazhou",
+      "lat": 18.2965,
+      "lon": 109.2082,
+      "kind": "landmark_stylized_inferred",
+      "world_xz": [
+        -30903.74,
+        -5724.88
+      ],
+      "ground_y": 15.98
+    }
+  ],
+  "tiles": [
+    {
+      "id": "t_-10_-10",
+      "tx": -10,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 26,
+      "roads": 0,
+      "bytes": 1448
+    },
+    {
+      "id": "t_-10_-11",
+      "tx": -10,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 81,
+      "roads": 1,
+      "bytes": 4923
+    },
+    {
+      "id": "t_-10_-12",
+      "tx": -10,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 162,
+      "roads": 0,
+      "bytes": 8730
+    },
+    {
+      "id": "t_-10_-13",
+      "tx": -10,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 236,
+      "roads": 1,
+      "bytes": 13186
+    },
+    {
+      "id": "t_-10_-14",
+      "tx": -10,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 13,
+      "roads": 0,
+      "bytes": 757
+    },
+    {
+      "id": "t_-10_-15",
+      "tx": -10,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 16,
+      "roads": 1,
+      "bytes": 1383
+    },
+    {
+      "id": "t_-10_-16",
+      "tx": -10,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 275
+    },
+    {
+      "id": "t_-10_-18",
+      "tx": -10,
+      "tz": -18,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 116
+    },
+    {
+      "id": "t_-10_-4",
+      "tx": -10,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 1252,
+      "roads": 29,
+      "bytes": 69253
+    },
+    {
+      "id": "t_-10_-5",
+      "tx": -10,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 410,
+      "roads": 9,
+      "bytes": 24651
+    },
+    {
+      "id": "t_-10_-6",
+      "tx": -10,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 569,
+      "roads": 4,
+      "bytes": 31409
+    },
+    {
+      "id": "t_-10_-7",
+      "tx": -10,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 12,
+      "roads": 3,
+      "bytes": 2326
+    },
+    {
+      "id": "t_-10_-8",
+      "tx": -10,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 88,
+      "roads": 7,
+      "bytes": 8444
+    },
+    {
+      "id": "t_-10_-9",
+      "tx": -10,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 195,
+      "roads": 1,
+      "bytes": 11317
+    },
+    {
+      "id": "t_-11_-10",
+      "tx": -11,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 703,
+      "roads": 8,
+      "bytes": 39861
+    },
+    {
+      "id": "t_-11_-11",
+      "tx": -11,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 230,
+      "roads": 9,
+      "bytes": 16108
+    },
+    {
+      "id": "t_-11_-12",
+      "tx": -11,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 472,
+      "roads": 9,
+      "bytes": 29412
+    },
+    {
+      "id": "t_-11_-13",
+      "tx": -11,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 80,
+      "roads": 0,
+      "bytes": 4348
+    },
+    {
+      "id": "t_-11_-14",
+      "tx": -11,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 4,
+      "roads": 2,
+      "bytes": 1576
+    },
+    {
+      "id": "t_-11_-15",
+      "tx": -11,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 7,
+      "roads": 1,
+      "bytes": 1260
+    },
+    {
+      "id": "t_-11_-4",
+      "tx": -11,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 820,
+      "roads": 20,
+      "bytes": 45432
+    },
+    {
+      "id": "t_-11_-5",
+      "tx": -11,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 485,
+      "roads": 12,
+      "bytes": 27860
+    },
+    {
+      "id": "t_-11_-6",
+      "tx": -11,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 286,
+      "roads": 0,
+      "bytes": 14930
+    },
+    {
+      "id": "t_-11_-7",
+      "tx": -11,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 114
+    },
+    {
+      "id": "t_-11_-8",
+      "tx": -11,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 105,
+      "roads": 0,
+      "bytes": 5653
+    },
+    {
+      "id": "t_-11_-9",
+      "tx": -11,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 637,
+      "roads": 12,
+      "bytes": 39421
+    },
+    {
+      "id": "t_-12_-10",
+      "tx": -12,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 26,
+      "roads": 1,
+      "bytes": 1944
+    },
+    {
+      "id": "t_-12_-11",
+      "tx": -12,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 34,
+      "roads": 2,
+      "bytes": 2891
+    },
+    {
+      "id": "t_-12_-12",
+      "tx": -12,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 118,
+      "roads": 3,
+      "bytes": 7517
+    },
+    {
+      "id": "t_-12_-13",
+      "tx": -12,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 79,
+      "roads": 5,
+      "bytes": 6910
+    },
+    {
+      "id": "t_-12_-14",
+      "tx": -12,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 0,
+      "roads": 2,
+      "bytes": 778
+    },
+    {
+      "id": "t_-12_-15",
+      "tx": -12,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 47,
+      "roads": 0,
+      "bytes": 2560
+    },
+    {
+      "id": "t_-12_-16",
+      "tx": -12,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 13,
+      "roads": 0,
+      "bytes": 753
+    },
+    {
+      "id": "t_-12_-17",
+      "tx": -12,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 115
+    },
+    {
+      "id": "t_-12_-3",
+      "tx": -12,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 7,
+      "roads": 2,
+      "bytes": 586
+    },
+    {
+      "id": "t_-12_-4",
+      "tx": -12,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 391,
+      "roads": 30,
+      "bytes": 24559
+    },
+    {
+      "id": "t_-12_-5",
+      "tx": -12,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 215,
+      "roads": 1,
+      "bytes": 11652
+    },
+    {
+      "id": "t_-12_-6",
+      "tx": -12,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 65,
+      "roads": 0,
+      "bytes": 3474
+    },
+    {
+      "id": "t_-12_-7",
+      "tx": -12,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 276
+    },
+    {
+      "id": "t_-12_-8",
+      "tx": -12,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 132,
+      "roads": 1,
+      "bytes": 7649
+    },
+    {
+      "id": "t_-12_-9",
+      "tx": -12,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 92,
+      "roads": 0,
+      "bytes": 4961
+    },
+    {
+      "id": "t_-13_-10",
+      "tx": -13,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 11,
+      "roads": 0,
+      "bytes": 645
+    },
+    {
+      "id": "t_-13_-11",
+      "tx": -13,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 45,
+      "roads": 0,
+      "bytes": 2450
+    },
+    {
+      "id": "t_-13_-12",
+      "tx": -13,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 27,
+      "roads": 0,
+      "bytes": 1507
+    },
+    {
+      "id": "t_-13_-14",
+      "tx": -13,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 124,
+      "roads": 1,
+      "bytes": 7218
+    },
+    {
+      "id": "t_-13_-15",
+      "tx": -13,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 135,
+      "roads": 1,
+      "bytes": 7763
+    },
+    {
+      "id": "t_-13_-16",
+      "tx": -13,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 133,
+      "roads": 1,
+      "bytes": 7690
+    },
+    {
+      "id": "t_-13_-17",
+      "tx": -13,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 53,
+      "roads": 2,
+      "bytes": 3283
+    },
+    {
+      "id": "t_-13_-4",
+      "tx": -13,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 459,
+      "roads": 24,
+      "bytes": 27971
+    },
+    {
+      "id": "t_-13_-5",
+      "tx": -13,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 376,
+      "roads": 16,
+      "bytes": 23816
+    },
+    {
+      "id": "t_-13_-6",
+      "tx": -13,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 8,
+      "roads": 2,
+      "bytes": 1436
+    },
+    {
+      "id": "t_-13_-7",
+      "tx": -13,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 327
+    },
+    {
+      "id": "t_-13_-8",
+      "tx": -13,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 11,
+      "roads": 0,
+      "bytes": 644
+    },
+    {
+      "id": "t_-13_-9",
+      "tx": -13,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 9,
+      "roads": 0,
+      "bytes": 539
+    },
+    {
+      "id": "t_-14_-10",
+      "tx": -14,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 12,
+      "roads": 0,
+      "bytes": 696
+    },
+    {
+      "id": "t_-14_-11",
+      "tx": -14,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 43,
+      "roads": 2,
+      "bytes": 2945
+    },
+    {
+      "id": "t_-14_-12",
+      "tx": -14,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 6,
+      "roads": 0,
+      "bytes": 379
+    },
+    {
+      "id": "t_-14_-13",
+      "tx": -14,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 16,
+      "roads": 0,
+      "bytes": 917
+    },
+    {
+      "id": "t_-14_-14",
+      "tx": -14,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 22,
+      "roads": 0,
+      "bytes": 1232
+    },
+    {
+      "id": "t_-14_-15",
+      "tx": -14,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 78,
+      "roads": 1,
+      "bytes": 4796
+    },
+    {
+      "id": "t_-14_-16",
+      "tx": -14,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 54,
+      "roads": 0,
+      "bytes": 2953
+    },
+    {
+      "id": "t_-14_-17",
+      "tx": -14,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 76,
+      "roads": 1,
+      "bytes": 4369
+    },
+    {
+      "id": "t_-14_-18",
+      "tx": -14,
+      "tz": -18,
+      "district": "tianya",
+      "buildings": 41,
+      "roads": 0,
+      "bytes": 2243
+    },
+    {
+      "id": "t_-14_-4",
+      "tx": -14,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 132,
+      "roads": 8,
+      "bytes": 8588
+    },
+    {
+      "id": "t_-14_-5",
+      "tx": -14,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 527,
+      "roads": 55,
+      "bytes": 40689
+    },
+    {
+      "id": "t_-14_-7",
+      "tx": -14,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 327
+    },
+    {
+      "id": "t_-14_-8",
+      "tx": -14,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 54,
+      "roads": 1,
+      "bytes": 3384
+    },
+    {
+      "id": "t_-14_-9",
+      "tx": -14,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 272
+    },
+    {
+      "id": "t_-15_-10",
+      "tx": -15,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 184,
+      "roads": 1,
+      "bytes": 10225
+    },
+    {
+      "id": "t_-15_-11",
+      "tx": -15,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 114
+    },
+    {
+      "id": "t_-15_-12",
+      "tx": -15,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 23,
+      "roads": 2,
+      "bytes": 1941
+    },
+    {
+      "id": "t_-15_-13",
+      "tx": -15,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 116
+    },
+    {
+      "id": "t_-15_-14",
+      "tx": -15,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 58,
+      "roads": 2,
+      "bytes": 4015
+    },
+    {
+      "id": "t_-15_-15",
+      "tx": -15,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 71,
+      "roads": 2,
+      "bytes": 4740
+    },
+    {
+      "id": "t_-15_-16",
+      "tx": -15,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 117
+    },
+    {
+      "id": "t_-15_-17",
+      "tx": -15,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 167
+    },
+    {
+      "id": "t_-15_-4",
+      "tx": -15,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 200,
+      "roads": 11,
+      "bytes": 13604
+    },
+    {
+      "id": "t_-15_-5",
+      "tx": -15,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 112,
+      "roads": 15,
+      "bytes": 10094
+    },
+    {
+      "id": "t_-15_-7",
+      "tx": -15,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 123,
+      "roads": 4,
+      "bytes": 7177
+    },
+    {
+      "id": "t_-15_-8",
+      "tx": -15,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 148,
+      "roads": 0,
+      "bytes": 7809
+    },
+    {
+      "id": "t_-15_-9",
+      "tx": -15,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 15,
+      "roads": 0,
+      "bytes": 845
+    },
+    {
+      "id": "t_-16_-10",
+      "tx": -16,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 166,
+      "roads": 5,
+      "bytes": 10201
+    },
+    {
+      "id": "t_-16_-11",
+      "tx": -16,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 16,
+      "roads": 0,
+      "bytes": 908
+    },
+    {
+      "id": "t_-16_-12",
+      "tx": -16,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 10,
+      "roads": 0,
+      "bytes": 593
+    },
+    {
+      "id": "t_-16_-13",
+      "tx": -16,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 331
+    },
+    {
+      "id": "t_-16_-14",
+      "tx": -16,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 74,
+      "roads": 2,
+      "bytes": 5297
+    },
+    {
+      "id": "t_-16_-15",
+      "tx": -16,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 411,
+      "roads": 10,
+      "bytes": 24846
+    },
+    {
+      "id": "t_-16_-16",
+      "tx": -16,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 329
+    },
+    {
+      "id": "t_-16_-17",
+      "tx": -16,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 114
+    },
+    {
+      "id": "t_-16_-3",
+      "tx": -16,
+      "tz": -3,
+      "district": "yazhou",
+      "buildings": 110,
+      "roads": 31,
+      "bytes": 11907
+    },
+    {
+      "id": "t_-16_-4",
+      "tx": -16,
+      "tz": -4,
+      "district": "yazhou",
+      "buildings": 500,
+      "roads": 72,
+      "bytes": 40098
+    },
+    {
+      "id": "t_-16_-5",
+      "tx": -16,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 101,
+      "roads": 23,
+      "bytes": 8914
+    },
+    {
+      "id": "t_-16_-6",
+      "tx": -16,
+      "tz": -6,
+      "district": "yazhou",
+      "buildings": 326,
+      "roads": 4,
+      "bytes": 18318
+    },
+    {
+      "id": "t_-16_-7",
+      "tx": -16,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 241,
+      "roads": 24,
+      "bytes": 18770
+    },
+    {
+      "id": "t_-16_-8",
+      "tx": -16,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 143,
+      "roads": 2,
+      "bytes": 7777
+    },
+    {
+      "id": "t_-16_-9",
+      "tx": -16,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 351,
+      "roads": 3,
+      "bytes": 19988
+    },
+    {
+      "id": "t_-17_-10",
+      "tx": -17,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 224,
+      "roads": 6,
+      "bytes": 12993
+    },
+    {
+      "id": "t_-17_-11",
+      "tx": -17,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 132,
+      "roads": 2,
+      "bytes": 7602
+    },
+    {
+      "id": "t_-17_-12",
+      "tx": -17,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 22,
+      "roads": 3,
+      "bytes": 1923
+    },
+    {
+      "id": "t_-17_-13",
+      "tx": -17,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 6,
+      "roads": 0,
+      "bytes": 381
+    },
+    {
+      "id": "t_-17_-14",
+      "tx": -17,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 25,
+      "roads": 0,
+      "bytes": 1391
+    },
+    {
+      "id": "t_-17_-15",
+      "tx": -17,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 4,
+      "roads": 2,
+      "bytes": 1599
+    },
+    {
+      "id": "t_-17_-16",
+      "tx": -17,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 9,
+      "roads": 1,
+      "bytes": 1062
+    },
+    {
+      "id": "t_-17_-17",
+      "tx": -17,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 116
+    },
+    {
+      "id": "t_-17_-3",
+      "tx": -17,
+      "tz": -3,
+      "district": "yazhou",
+      "buildings": 122,
+      "roads": 25,
+      "bytes": 13380
+    },
+    {
+      "id": "t_-17_-4",
+      "tx": -17,
+      "tz": -4,
+      "district": "yazhou",
+      "buildings": 51,
+      "roads": 22,
+      "bytes": 9066
+    },
+    {
+      "id": "t_-17_-5",
+      "tx": -17,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 341,
+      "roads": 17,
+      "bytes": 22429
+    },
+    {
+      "id": "t_-17_-6",
+      "tx": -17,
+      "tz": -6,
+      "district": "yazhou",
+      "buildings": 182,
+      "roads": 4,
+      "bytes": 11074
+    },
+    {
+      "id": "t_-17_-7",
+      "tx": -17,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 990,
+      "roads": 20,
+      "bytes": 55845
+    },
+    {
+      "id": "t_-17_-8",
+      "tx": -17,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 335,
+      "roads": 7,
+      "bytes": 19928
+    },
+    {
+      "id": "t_-17_-9",
+      "tx": -17,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 65,
+      "roads": 2,
+      "bytes": 3774
+    },
+    {
+      "id": "t_-18_-10",
+      "tx": -18,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 162,
+      "roads": 3,
+      "bytes": 9461
+    },
+    {
+      "id": "t_-18_-11",
+      "tx": -18,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 125,
+      "roads": 3,
+      "bytes": 7260
+    },
+    {
+      "id": "t_-18_-12",
+      "tx": -18,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 115
+    },
+    {
+      "id": "t_-18_-4",
+      "tx": -18,
+      "tz": -4,
+      "district": "yazhou",
+      "buildings": 9,
+      "roads": 3,
+      "bytes": 1713
+    },
+    {
+      "id": "t_-18_-5",
+      "tx": -18,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 707,
+      "roads": 36,
+      "bytes": 48700
+    },
+    {
+      "id": "t_-18_-6",
+      "tx": -18,
+      "tz": -6,
+      "district": "yazhou",
+      "buildings": 936,
+      "roads": 47,
+      "bytes": 60163
+    },
+    {
+      "id": "t_-18_-7",
+      "tx": -18,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 1600,
+      "roads": 55,
+      "bytes": 92284
+    },
+    {
+      "id": "t_-18_-8",
+      "tx": -18,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 2641,
+      "roads": 53,
+      "bytes": 147781
+    },
+    {
+      "id": "t_-18_-9",
+      "tx": -18,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 217,
+      "roads": 4,
+      "bytes": 11978
+    },
+    {
+      "id": "t_-19_-10",
+      "tx": -19,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 208,
+      "roads": 4,
+      "bytes": 12402
+    },
+    {
+      "id": "t_-19_-11",
+      "tx": -19,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 13,
+      "roads": 0,
+      "bytes": 751
+    },
+    {
+      "id": "t_-19_-12",
+      "tx": -19,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 25,
+      "roads": 0,
+      "bytes": 1389
+    },
+    {
+      "id": "t_-19_-3",
+      "tx": -19,
+      "tz": -3,
+      "district": "yazhou",
+      "buildings": 5,
+      "roads": 7,
+      "bytes": 1472
+    },
+    {
+      "id": "t_-19_-4",
+      "tx": -19,
+      "tz": -4,
+      "district": "yazhou",
+      "buildings": 130,
+      "roads": 12,
+      "bytes": 9142
+    },
+    {
+      "id": "t_-19_-5",
+      "tx": -19,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 355,
+      "roads": 27,
+      "bytes": 24228
+    },
+    {
+      "id": "t_-19_-6",
+      "tx": -19,
+      "tz": -6,
+      "district": "yazhou",
+      "buildings": 743,
+      "roads": 62,
+      "bytes": 47022
+    },
+    {
+      "id": "t_-19_-7",
+      "tx": -19,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 1462,
+      "roads": 54,
+      "bytes": 85440
+    },
+    {
+      "id": "t_-19_-8",
+      "tx": -19,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 1188,
+      "roads": 43,
+      "bytes": 69694
+    },
+    {
+      "id": "t_-19_-9",
+      "tx": -19,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 225,
+      "roads": 1,
+      "bytes": 11888
+    },
+    {
+      "id": "t_-1_-1",
+      "tx": -1,
+      "tz": -1,
+      "district": "tianya",
+      "buildings": 767,
+      "roads": 74,
+      "bytes": 49497
+    },
+    {
+      "id": "t_-1_-10",
+      "tx": -1,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 110
+    },
+    {
+      "id": "t_-1_-11",
+      "tx": -1,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 0,
+      "roads": 1,
+      "bytes": 510
+    },
+    {
+      "id": "t_-1_-14",
+      "tx": -1,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 3,
+      "roads": 0,
+      "bytes": 214
+    },
+    {
+      "id": "t_-1_-2",
+      "tx": -1,
+      "tz": -2,
+      "district": "tianya",
+      "buildings": 1379,
+      "roads": 138,
+      "bytes": 92874
+    },
+    {
+      "id": "t_-1_-3",
+      "tx": -1,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 1515,
+      "roads": 143,
+      "bytes": 101721
+    },
+    {
+      "id": "t_-1_-4",
+      "tx": -1,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 1100,
+      "roads": 56,
+      "bytes": 65486
+    },
+    {
+      "id": "t_-1_-5",
+      "tx": -1,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 687,
+      "roads": 62,
+      "bytes": 44929
+    },
+    {
+      "id": "t_-1_-6",
+      "tx": -1,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 73,
+      "roads": 3,
+      "bytes": 4667
+    },
+    {
+      "id": "t_-1_-7",
+      "tx": -1,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 3,
+      "roads": 0,
+      "bytes": 214
+    },
+    {
+      "id": "t_-1_-8",
+      "tx": -1,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 39,
+      "roads": 10,
+      "bytes": 5239
+    },
+    {
+      "id": "t_-1_-9",
+      "tx": -1,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 115,
+      "roads": 17,
+      "bytes": 10548
+    },
+    {
+      "id": "t_-1_0",
+      "tx": -1,
+      "tz": 0,
+      "district": "tianya",
+      "buildings": 379,
+      "roads": 81,
+      "bytes": 35076
+    },
+    {
+      "id": "t_-1_1",
+      "tx": -1,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 1301,
+      "roads": 50,
+      "bytes": 74131
+    },
+    {
+      "id": "t_-1_2",
+      "tx": -1,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 120,
+      "roads": 19,
+      "bytes": 11371
+    },
+    {
+      "id": "t_-20_-10",
+      "tx": -20,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 41,
+      "roads": 3,
+      "bytes": 3716
+    },
+    {
+      "id": "t_-20_-11",
+      "tx": -20,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 43,
+      "roads": 2,
+      "bytes": 3080
+    },
+    {
+      "id": "t_-20_-12",
+      "tx": -20,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 19,
+      "roads": 1,
+      "bytes": 1580
+    },
+    {
+      "id": "t_-20_-4",
+      "tx": -20,
+      "tz": -4,
+      "district": "yazhou",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 312
+    },
+    {
+      "id": "t_-20_-5",
+      "tx": -20,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 10,
+      "roads": 0,
+      "bytes": 571
+    },
+    {
+      "id": "t_-20_-6",
+      "tx": -20,
+      "tz": -6,
+      "district": "yazhou",
+      "buildings": 205,
+      "roads": 2,
+      "bytes": 11143
+    },
+    {
+      "id": "t_-20_-7",
+      "tx": -20,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 2883,
+      "roads": 40,
+      "bytes": 155703
+    },
+    {
+      "id": "t_-20_-8",
+      "tx": -20,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 389,
+      "roads": 21,
+      "bytes": 23782
+    },
+    {
+      "id": "t_-20_-9",
+      "tx": -20,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 37,
+      "roads": 4,
+      "bytes": 3431
+    },
+    {
+      "id": "t_-21_-10",
+      "tx": -21,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 66,
+      "roads": 4,
+      "bytes": 5496
+    },
+    {
+      "id": "t_-21_-11",
+      "tx": -21,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 37,
+      "roads": 4,
+      "bytes": 2990
+    },
+    {
+      "id": "t_-21_-12",
+      "tx": -21,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 6,
+      "roads": 0,
+      "bytes": 379
+    },
+    {
+      "id": "t_-21_-6",
+      "tx": -21,
+      "tz": -6,
+      "district": "yazhou",
+      "buildings": 6,
+      "roads": 3,
+      "bytes": 955
+    },
+    {
+      "id": "t_-21_-7",
+      "tx": -21,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 315,
+      "roads": 50,
+      "bytes": 26320
+    },
+    {
+      "id": "t_-21_-8",
+      "tx": -21,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 140,
+      "roads": 18,
+      "bytes": 10900
+    },
+    {
+      "id": "t_-21_-9",
+      "tx": -21,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 31,
+      "roads": 2,
+      "bytes": 2989
+    },
+    {
+      "id": "t_-22_-10",
+      "tx": -22,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 3,
+      "roads": 2,
+      "bytes": 1353
+    },
+    {
+      "id": "t_-22_-11",
+      "tx": -22,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 41,
+      "roads": 3,
+      "bytes": 2474
+    },
+    {
+      "id": "t_-22_-12",
+      "tx": -22,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 2,
+      "roads": 1,
+      "bytes": 249
+    },
+    {
+      "id": "t_-22_-7",
+      "tx": -22,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 361,
+      "roads": 0,
+      "bytes": 18665
+    },
+    {
+      "id": "t_-22_-8",
+      "tx": -22,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 73,
+      "roads": 18,
+      "bytes": 8910
+    },
+    {
+      "id": "t_-22_-9",
+      "tx": -22,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 154,
+      "roads": 1,
+      "bytes": 8568
+    },
+    {
+      "id": "t_-23_-10",
+      "tx": -23,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 15,
+      "roads": 0,
+      "bytes": 865
+    },
+    {
+      "id": "t_-23_-11",
+      "tx": -23,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 47,
+      "roads": 2,
+      "bytes": 3537
+    },
+    {
+      "id": "t_-23_-12",
+      "tx": -23,
+      "tz": -12,
+      "district": "yazhou",
+      "buildings": 34,
+      "roads": 2,
+      "bytes": 2101
+    },
+    {
+      "id": "t_-23_-7",
+      "tx": -23,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 104,
+      "roads": 3,
+      "bytes": 6300
+    },
+    {
+      "id": "t_-23_-8",
+      "tx": -23,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 768,
+      "roads": 28,
+      "bytes": 47000
+    },
+    {
+      "id": "t_-23_-9",
+      "tx": -23,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 3,
+      "roads": 0,
+      "bytes": 217
+    },
+    {
+      "id": "t_-24_-11",
+      "tx": -24,
+      "tz": -11,
+      "district": "yazhou",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 166
+    },
+    {
+      "id": "t_-24_-7",
+      "tx": -24,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 113
+    },
+    {
+      "id": "t_-24_-8",
+      "tx": -24,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 91,
+      "roads": 18,
+      "bytes": 9584
+    },
+    {
+      "id": "t_-24_-9",
+      "tx": -24,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 192,
+      "roads": 1,
+      "bytes": 10831
+    },
+    {
+      "id": "t_-25_-10",
+      "tx": -25,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 6,
+      "roads": 1,
+      "bytes": 551
+    },
+    {
+      "id": "t_-25_-7",
+      "tx": -25,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 117,
+      "roads": 1,
+      "bytes": 6437
+    },
+    {
+      "id": "t_-25_-8",
+      "tx": -25,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 517,
+      "roads": 12,
+      "bytes": 31340
+    },
+    {
+      "id": "t_-25_-9",
+      "tx": -25,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 91,
+      "roads": 6,
+      "bytes": 7971
+    },
+    {
+      "id": "t_-26_-10",
+      "tx": -26,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 31,
+      "roads": 3,
+      "bytes": 2845
+    },
+    {
+      "id": "t_-26_-7",
+      "tx": -26,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 460,
+      "roads": 12,
+      "bytes": 26401
+    },
+    {
+      "id": "t_-26_-8",
+      "tx": -26,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 129,
+      "roads": 4,
+      "bytes": 8401
+    },
+    {
+      "id": "t_-26_-9",
+      "tx": -26,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 42,
+      "roads": 20,
+      "bytes": 7171
+    },
+    {
+      "id": "t_-27_-10",
+      "tx": -27,
+      "tz": -10,
+      "district": "yazhou",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 272
+    },
+    {
+      "id": "t_-27_-5",
+      "tx": -27,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 112
+    },
+    {
+      "id": "t_-27_-7",
+      "tx": -27,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 1249,
+      "roads": 19,
+      "bytes": 71232
+    },
+    {
+      "id": "t_-27_-8",
+      "tx": -27,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 69,
+      "roads": 1,
+      "bytes": 4221
+    },
+    {
+      "id": "t_-27_-9",
+      "tx": -27,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 14,
+      "roads": 0,
+      "bytes": 804
+    },
+    {
+      "id": "t_-28_-5",
+      "tx": -28,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 162
+    },
+    {
+      "id": "t_-28_-7",
+      "tx": -28,
+      "tz": -7,
+      "district": "yazhou",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 161
+    },
+    {
+      "id": "t_-28_-8",
+      "tx": -28,
+      "tz": -8,
+      "district": "yazhou",
+      "buildings": 59,
+      "roads": 7,
+      "bytes": 5269
+    },
+    {
+      "id": "t_-28_-9",
+      "tx": -28,
+      "tz": -9,
+      "district": "yazhou",
+      "buildings": 11,
+      "roads": 0,
+      "bytes": 646
+    },
+    {
+      "id": "t_-29_-5",
+      "tx": -29,
+      "tz": -5,
+      "district": "yazhou",
+      "buildings": 0,
+      "roads": 1,
+      "bytes": 728
+    },
+    {
+      "id": "t_-2_-10",
+      "tx": -2,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 33,
+      "roads": 0,
+      "bytes": 1793
+    },
+    {
+      "id": "t_-2_-16",
+      "tx": -2,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 52,
+      "roads": 5,
+      "bytes": 4444
+    },
+    {
+      "id": "t_-2_-2",
+      "tx": -2,
+      "tz": -2,
+      "district": "tianya",
+      "buildings": 343,
+      "roads": 19,
+      "bytes": 19990
+    },
+    {
+      "id": "t_-2_-3",
+      "tx": -2,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 1326,
+      "roads": 85,
+      "bytes": 80799
+    },
+    {
+      "id": "t_-2_-4",
+      "tx": -2,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 1617,
+      "roads": 50,
+      "bytes": 91546
+    },
+    {
+      "id": "t_-2_-5",
+      "tx": -2,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 944,
+      "roads": 53,
+      "bytes": 58624
+    },
+    {
+      "id": "t_-2_-6",
+      "tx": -2,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 115,
+      "roads": 14,
+      "bytes": 9444
+    },
+    {
+      "id": "t_-2_-7",
+      "tx": -2,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 24,
+      "roads": 2,
+      "bytes": 2217
+    },
+    {
+      "id": "t_-2_-8",
+      "tx": -2,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 9,
+      "roads": 6,
+      "bytes": 3199
+    },
+    {
+      "id": "t_-2_-9",
+      "tx": -2,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 100,
+      "roads": 5,
+      "bytes": 6962
+    },
+    {
+      "id": "t_-2_1",
+      "tx": -2,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 99,
+      "roads": 21,
+      "bytes": 8372
+    },
+    {
+      "id": "t_-2_2",
+      "tx": -2,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 52,
+      "roads": 8,
+      "bytes": 5648
+    },
+    {
+      "id": "t_-3_-10",
+      "tx": -3,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 35,
+      "roads": 0,
+      "bytes": 1884
+    },
+    {
+      "id": "t_-3_-11",
+      "tx": -3,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 113
+    },
+    {
+      "id": "t_-3_-13",
+      "tx": -3,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 113
+    },
+    {
+      "id": "t_-3_-16",
+      "tx": -3,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 165
+    },
+    {
+      "id": "t_-3_-17",
+      "tx": -3,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 8,
+      "roads": 1,
+      "bytes": 1032
+    },
+    {
+      "id": "t_-3_-3",
+      "tx": -3,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 1254,
+      "roads": 77,
+      "bytes": 77878
+    },
+    {
+      "id": "t_-3_-4",
+      "tx": -3,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 1364,
+      "roads": 124,
+      "bytes": 93294
+    },
+    {
+      "id": "t_-3_-5",
+      "tx": -3,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 684,
+      "roads": 55,
+      "bytes": 45300
+    },
+    {
+      "id": "t_-3_-6",
+      "tx": -3,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 131,
+      "roads": 1,
+      "bytes": 7185
+    },
+    {
+      "id": "t_-3_-7",
+      "tx": -3,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 261
+    },
+    {
+      "id": "t_-3_-8",
+      "tx": -3,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 72,
+      "roads": 1,
+      "bytes": 4391
+    },
+    {
+      "id": "t_-3_-9",
+      "tx": -3,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 192,
+      "roads": 5,
+      "bytes": 12560
+    },
+    {
+      "id": "t_-4_-10",
+      "tx": -4,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 5,
+      "roads": 1,
+      "bytes": 800
+    },
+    {
+      "id": "t_-4_-13",
+      "tx": -4,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 28,
+      "roads": 6,
+      "bytes": 3156
+    },
+    {
+      "id": "t_-4_-14",
+      "tx": -4,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 23,
+      "roads": 0,
+      "bytes": 1271
+    },
+    {
+      "id": "t_-4_-15",
+      "tx": -4,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 7,
+      "roads": 2,
+      "bytes": 1379
+    },
+    {
+      "id": "t_-4_-16",
+      "tx": -4,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 47,
+      "roads": 0,
+      "bytes": 2515
+    },
+    {
+      "id": "t_-4_-17",
+      "tx": -4,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 67,
+      "roads": 6,
+      "bytes": 6046
+    },
+    {
+      "id": "t_-4_-3",
+      "tx": -4,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 820,
+      "roads": 71,
+      "bytes": 56404
+    },
+    {
+      "id": "t_-4_-4",
+      "tx": -4,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 1563,
+      "roads": 102,
+      "bytes": 100826
+    },
+    {
+      "id": "t_-4_-5",
+      "tx": -4,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 743,
+      "roads": 16,
+      "bytes": 41829
+    },
+    {
+      "id": "t_-4_-6",
+      "tx": -4,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 445,
+      "roads": 4,
+      "bytes": 24399
+    },
+    {
+      "id": "t_-4_-7",
+      "tx": -4,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 138,
+      "roads": 4,
+      "bytes": 9434
+    },
+    {
+      "id": "t_-4_-8",
+      "tx": -4,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 131,
+      "roads": 5,
+      "bytes": 8489
+    },
+    {
+      "id": "t_-4_-9",
+      "tx": -4,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 321,
+      "roads": 4,
+      "bytes": 18800
+    },
+    {
+      "id": "t_-5_-10",
+      "tx": -5,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 82,
+      "roads": 0,
+      "bytes": 4364
+    },
+    {
+      "id": "t_-5_-11",
+      "tx": -5,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 49,
+      "roads": 0,
+      "bytes": 2627
+    },
+    {
+      "id": "t_-5_-12",
+      "tx": -5,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 20,
+      "roads": 0,
+      "bytes": 1111
+    },
+    {
+      "id": "t_-5_-13",
+      "tx": -5,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 65,
+      "roads": 4,
+      "bytes": 4729
+    },
+    {
+      "id": "t_-5_-14",
+      "tx": -5,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 139,
+      "roads": 7,
+      "bytes": 10805
+    },
+    {
+      "id": "t_-5_-15",
+      "tx": -5,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 101,
+      "roads": 3,
+      "bytes": 5972
+    },
+    {
+      "id": "t_-5_-16",
+      "tx": -5,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 130,
+      "roads": 3,
+      "bytes": 8045
+    },
+    {
+      "id": "t_-5_-17",
+      "tx": -5,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 28,
+      "roads": 1,
+      "bytes": 2010
+    },
+    {
+      "id": "t_-5_-3",
+      "tx": -5,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 946,
+      "roads": 97,
+      "bytes": 66091
+    },
+    {
+      "id": "t_-5_-4",
+      "tx": -5,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 413,
+      "roads": 36,
+      "bytes": 27962
+    },
+    {
+      "id": "t_-5_-5",
+      "tx": -5,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 74,
+      "roads": 19,
+      "bytes": 7829
+    },
+    {
+      "id": "t_-5_-6",
+      "tx": -5,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 58,
+      "roads": 12,
+      "bytes": 5761
+    },
+    {
+      "id": "t_-5_-7",
+      "tx": -5,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 81,
+      "roads": 8,
+      "bytes": 6959
+    },
+    {
+      "id": "t_-5_-8",
+      "tx": -5,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 32,
+      "roads": 0,
+      "bytes": 1727
+    },
+    {
+      "id": "t_-5_-9",
+      "tx": -5,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 171,
+      "roads": 7,
+      "bytes": 11704
+    },
+    {
+      "id": "t_-5_1",
+      "tx": -5,
+      "tz": 1,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 1,
+      "bytes": 322
+    },
+    {
+      "id": "t_-6_-10",
+      "tx": -6,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 837,
+      "roads": 3,
+      "bytes": 46217
+    },
+    {
+      "id": "t_-6_-11",
+      "tx": -6,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 196,
+      "roads": 4,
+      "bytes": 12187
+    },
+    {
+      "id": "t_-6_-12",
+      "tx": -6,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 15,
+      "roads": 1,
+      "bytes": 1485
+    },
+    {
+      "id": "t_-6_-13",
+      "tx": -6,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 167,
+      "roads": 4,
+      "bytes": 10545
+    },
+    {
+      "id": "t_-6_-14",
+      "tx": -6,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 117,
+      "roads": 12,
+      "bytes": 11938
+    },
+    {
+      "id": "t_-6_-15",
+      "tx": -6,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 0,
+      "roads": 2,
+      "bytes": 1076
+    },
+    {
+      "id": "t_-6_-20",
+      "tx": -6,
+      "tz": -20,
+      "district": "tianya",
+      "buildings": 0,
+      "roads": 1,
+      "bytes": 522
+    },
+    {
+      "id": "t_-6_-3",
+      "tx": -6,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 1019,
+      "roads": 82,
+      "bytes": 70935
+    },
+    {
+      "id": "t_-6_-4",
+      "tx": -6,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 960,
+      "roads": 102,
+      "bytes": 67072
+    },
+    {
+      "id": "t_-6_-5",
+      "tx": -6,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 595,
+      "roads": 30,
+      "bytes": 36014
+    },
+    {
+      "id": "t_-6_-6",
+      "tx": -6,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 45,
+      "roads": 5,
+      "bytes": 4124
+    },
+    {
+      "id": "t_-6_-7",
+      "tx": -6,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 8,
+      "roads": 0,
+      "bytes": 474
+    },
+    {
+      "id": "t_-6_-9",
+      "tx": -6,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 116,
+      "roads": 2,
+      "bytes": 7659
+    },
+    {
+      "id": "t_-7_-10",
+      "tx": -7,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 78,
+      "roads": 4,
+      "bytes": 6502
+    },
+    {
+      "id": "t_-7_-11",
+      "tx": -7,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 110,
+      "roads": 2,
+      "bytes": 6746
+    },
+    {
+      "id": "t_-7_-12",
+      "tx": -7,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 25,
+      "roads": 0,
+      "bytes": 1392
+    },
+    {
+      "id": "t_-7_-13",
+      "tx": -7,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 33,
+      "roads": 0,
+      "bytes": 1829
+    },
+    {
+      "id": "t_-7_-14",
+      "tx": -7,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 326
+    },
+    {
+      "id": "t_-7_-15",
+      "tx": -7,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 164
+    },
+    {
+      "id": "t_-7_-19",
+      "tx": -7,
+      "tz": -19,
+      "district": "tianya",
+      "buildings": 42,
+      "roads": 0,
+      "bytes": 2294
+    },
+    {
+      "id": "t_-7_-20",
+      "tx": -7,
+      "tz": -20,
+      "district": "tianya",
+      "buildings": 23,
+      "roads": 3,
+      "bytes": 2189
+    },
+    {
+      "id": "t_-7_-3",
+      "tx": -7,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 1501,
+      "roads": 91,
+      "bytes": 95353
+    },
+    {
+      "id": "t_-7_-4",
+      "tx": -7,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 783,
+      "roads": 46,
+      "bytes": 50820
+    },
+    {
+      "id": "t_-7_-5",
+      "tx": -7,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 245,
+      "roads": 19,
+      "bytes": 15750
+    },
+    {
+      "id": "t_-7_-6",
+      "tx": -7,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 34,
+      "roads": 0,
+      "bytes": 1842
+    },
+    {
+      "id": "t_-7_-7",
+      "tx": -7,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 46,
+      "roads": 6,
+      "bytes": 4633
+    },
+    {
+      "id": "t_-7_-8",
+      "tx": -7,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 166
+    },
+    {
+      "id": "t_-7_-9",
+      "tx": -7,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 31,
+      "roads": 1,
+      "bytes": 2209
+    },
+    {
+      "id": "t_-7_0",
+      "tx": -7,
+      "tz": 0,
+      "district": "tianya",
+      "buildings": 378,
+      "roads": 51,
+      "bytes": 31852
+    },
+    {
+      "id": "t_-8_-10",
+      "tx": -8,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 10,
+      "roads": 0,
+      "bytes": 589
+    },
+    {
+      "id": "t_-8_-11",
+      "tx": -8,
+      "tz": -11,
+      "district": "tianya",
+      "buildings": 47,
+      "roads": 1,
+      "bytes": 3030
+    },
+    {
+      "id": "t_-8_-12",
+      "tx": -8,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 19,
+      "roads": 2,
+      "bytes": 1668
+    },
+    {
+      "id": "t_-8_-13",
+      "tx": -8,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 114
+    },
+    {
+      "id": "t_-8_-14",
+      "tx": -8,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 46,
+      "roads": 1,
+      "bytes": 3016
+    },
+    {
+      "id": "t_-8_-15",
+      "tx": -8,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 32,
+      "roads": 1,
+      "bytes": 2228
+    },
+    {
+      "id": "t_-8_-16",
+      "tx": -8,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 35,
+      "roads": 0,
+      "bytes": 1889
+    },
+    {
+      "id": "t_-8_-17",
+      "tx": -8,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 11,
+      "roads": 0,
+      "bytes": 635
+    },
+    {
+      "id": "t_-8_-19",
+      "tx": -8,
+      "tz": -19,
+      "district": "tianya",
+      "buildings": 9,
+      "roads": 1,
+      "bytes": 1036
+    },
+    {
+      "id": "t_-8_-20",
+      "tx": -8,
+      "tz": -20,
+      "district": "tianya",
+      "buildings": 0,
+      "roads": 1,
+      "bytes": 191
+    },
+    {
+      "id": "t_-8_-3",
+      "tx": -8,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 419,
+      "roads": 79,
+      "bytes": 38438
+    },
+    {
+      "id": "t_-8_-4",
+      "tx": -8,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 113,
+      "roads": 16,
+      "bytes": 9276
+    },
+    {
+      "id": "t_-8_-5",
+      "tx": -8,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 152,
+      "roads": 5,
+      "bytes": 8966
+    },
+    {
+      "id": "t_-8_-6",
+      "tx": -8,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 706,
+      "roads": 0,
+      "bytes": 37102
+    },
+    {
+      "id": "t_-8_-7",
+      "tx": -8,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 526,
+      "roads": 4,
+      "bytes": 29433
+    },
+    {
+      "id": "t_-8_-8",
+      "tx": -8,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 3,
+      "roads": 0,
+      "bytes": 217
+    },
+    {
+      "id": "t_-8_-9",
+      "tx": -8,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 4,
+      "roads": 3,
+      "bytes": 1965
+    },
+    {
+      "id": "t_-8_0",
+      "tx": -8,
+      "tz": 0,
+      "district": "tianya",
+      "buildings": 76,
+      "roads": 40,
+      "bytes": 12803
+    },
+    {
+      "id": "t_-8_1",
+      "tx": -8,
+      "tz": 1,
+      "district": "tianya",
+      "buildings": 0,
+      "roads": 1,
+      "bytes": 457
+    },
+    {
+      "id": "t_-9_-10",
+      "tx": -9,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 3,
+      "roads": 0,
+      "bytes": 216
+    },
+    {
+      "id": "t_-9_-13",
+      "tx": -9,
+      "tz": -13,
+      "district": "tianya",
+      "buildings": 73,
+      "roads": 1,
+      "bytes": 4449
+    },
+    {
+      "id": "t_-9_-14",
+      "tx": -9,
+      "tz": -14,
+      "district": "tianya",
+      "buildings": 215,
+      "roads": 0,
+      "bytes": 11503
+    },
+    {
+      "id": "t_-9_-15",
+      "tx": -9,
+      "tz": -15,
+      "district": "tianya",
+      "buildings": 8,
+      "roads": 1,
+      "bytes": 1061
+    },
+    {
+      "id": "t_-9_-16",
+      "tx": -9,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 112
+    },
+    {
+      "id": "t_-9_-17",
+      "tx": -9,
+      "tz": -17,
+      "district": "tianya",
+      "buildings": 41,
+      "roads": 0,
+      "bytes": 2191
+    },
+    {
+      "id": "t_-9_-18",
+      "tx": -9,
+      "tz": -18,
+      "district": "tianya",
+      "buildings": 23,
+      "roads": 0,
+      "bytes": 1270
+    },
+    {
+      "id": "t_-9_-19",
+      "tx": -9,
+      "tz": -19,
+      "district": "tianya",
+      "buildings": 26,
+      "roads": 0,
+      "bytes": 1443
+    },
+    {
+      "id": "t_-9_-3",
+      "tx": -9,
+      "tz": -3,
+      "district": "tianya",
+      "buildings": 88,
+      "roads": 47,
+      "bytes": 13727
+    },
+    {
+      "id": "t_-9_-4",
+      "tx": -9,
+      "tz": -4,
+      "district": "tianya",
+      "buildings": 346,
+      "roads": 20,
+      "bytes": 22624
+    },
+    {
+      "id": "t_-9_-5",
+      "tx": -9,
+      "tz": -5,
+      "district": "tianya",
+      "buildings": 482,
+      "roads": 13,
+      "bytes": 28121
+    },
+    {
+      "id": "t_-9_-6",
+      "tx": -9,
+      "tz": -6,
+      "district": "tianya",
+      "buildings": 776,
+      "roads": 10,
+      "bytes": 44123
+    },
+    {
+      "id": "t_-9_-7",
+      "tx": -9,
+      "tz": -7,
+      "district": "tianya",
+      "buildings": 152,
+      "roads": 4,
+      "bytes": 9461
+    },
+    {
+      "id": "t_-9_-8",
+      "tx": -9,
+      "tz": -8,
+      "district": "tianya",
+      "buildings": 45,
+      "roads": 3,
+      "bytes": 3278
+    },
+    {
+      "id": "t_-9_-9",
+      "tx": -9,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 2,
+      "bytes": 1153
+    },
+    {
+      "id": "t_0_-1",
+      "tx": 0,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 1487,
+      "roads": 302,
+      "bytes": 125744
+    },
+    {
+      "id": "t_0_-10",
+      "tx": 0,
+      "tz": -10,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 109
+    },
+    {
+      "id": "t_0_-12",
+      "tx": 0,
+      "tz": -12,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 109
+    },
+    {
+      "id": "t_0_-16",
+      "tx": 0,
+      "tz": -16,
+      "district": "tianya",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 159
+    },
+    {
+      "id": "t_0_-2",
+      "tx": 0,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 1502,
+      "roads": 110,
+      "bytes": 93084
+    },
+    {
+      "id": "t_0_-3",
+      "tx": 0,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 1385,
+      "roads": 61,
+      "bytes": 77764
+    },
+    {
+      "id": "t_0_-4",
+      "tx": 0,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 900,
+      "roads": 46,
+      "bytes": 52006
+    },
+    {
+      "id": "t_0_-5",
+      "tx": 0,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 198,
+      "roads": 19,
+      "bytes": 13525
+    },
+    {
+      "id": "t_0_-6",
+      "tx": 0,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 105,
+      "roads": 0,
+      "bytes": 5411
+    },
+    {
+      "id": "t_0_-7",
+      "tx": 0,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 5,
+      "roads": 1,
+      "bytes": 748
+    },
+    {
+      "id": "t_0_-8",
+      "tx": 0,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 42,
+      "roads": 2,
+      "bytes": 3235
+    },
+    {
+      "id": "t_0_-9",
+      "tx": 0,
+      "tz": -9,
+      "district": "tianya",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 107
+    },
+    {
+      "id": "t_0_0",
+      "tx": 0,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 1632,
+      "roads": 130,
+      "bytes": 99597
+    },
+    {
+      "id": "t_0_1",
+      "tx": 0,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 742,
+      "roads": 141,
+      "bytes": 60343
+    },
+    {
+      "id": "t_10_-1",
+      "tx": 10,
+      "tz": -1,
+      "district": "haitang",
+      "buildings": 180,
+      "roads": 2,
+      "bytes": 9598
+    },
+    {
+      "id": "t_10_-10",
+      "tx": 10,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 84,
+      "roads": 1,
+      "bytes": 4982
+    },
+    {
+      "id": "t_10_-11",
+      "tx": 10,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 19,
+      "roads": 6,
+      "bytes": 2783
+    },
+    {
+      "id": "t_10_-12",
+      "tx": 10,
+      "tz": -12,
+      "district": "haitang",
+      "buildings": 29,
+      "roads": 5,
+      "bytes": 3096
+    },
+    {
+      "id": "t_10_-2",
+      "tx": 10,
+      "tz": -2,
+      "district": "haitang",
+      "buildings": 46,
+      "roads": 7,
+      "bytes": 4302
+    },
+    {
+      "id": "t_10_-3",
+      "tx": 10,
+      "tz": -3,
+      "district": "haitang",
+      "buildings": 464,
+      "roads": 23,
+      "bytes": 27649
+    },
+    {
+      "id": "t_10_-4",
+      "tx": 10,
+      "tz": -4,
+      "district": "haitang",
+      "buildings": 1246,
+      "roads": 84,
+      "bytes": 80509
+    },
+    {
+      "id": "t_10_-5",
+      "tx": 10,
+      "tz": -5,
+      "district": "haitang",
+      "buildings": 953,
+      "roads": 47,
+      "bytes": 56756
+    },
+    {
+      "id": "t_10_-6",
+      "tx": 10,
+      "tz": -6,
+      "district": "haitang",
+      "buildings": 571,
+      "roads": 47,
+      "bytes": 40000
+    },
+    {
+      "id": "t_10_-7",
+      "tx": 10,
+      "tz": -7,
+      "district": "haitang",
+      "buildings": 192,
+      "roads": 15,
+      "bytes": 13289
+    },
+    {
+      "id": "t_10_-8",
+      "tx": 10,
+      "tz": -8,
+      "district": "haitang",
+      "buildings": 276,
+      "roads": 10,
+      "bytes": 16674
+    },
+    {
+      "id": "t_10_-9",
+      "tx": 10,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 82,
+      "roads": 6,
+      "bytes": 7238
+    },
+    {
+      "id": "t_10_0",
+      "tx": 10,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 25,
+      "roads": 5,
+      "bytes": 3682
+    },
+    {
+      "id": "t_10_1",
+      "tx": 10,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 322,
+      "roads": 58,
+      "bytes": 26871
+    },
+    {
+      "id": "t_10_2",
+      "tx": 10,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 3,
+      "roads": 10,
+      "bytes": 3083
+    },
+    {
+      "id": "t_10_3",
+      "tx": 10,
+      "tz": 3,
+      "district": "jiyang",
+      "buildings": 5,
+      "roads": 0,
+      "bytes": 305
+    },
+    {
+      "id": "t_11_-1",
+      "tx": 11,
+      "tz": -1,
+      "district": "haitang",
+      "buildings": 67,
+      "roads": 9,
+      "bytes": 5188
+    },
+    {
+      "id": "t_11_-10",
+      "tx": 11,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 408,
+      "roads": 23,
+      "bytes": 27549
+    },
+    {
+      "id": "t_11_-11",
+      "tx": 11,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 27,
+      "roads": 26,
+      "bytes": 10391
+    },
+    {
+      "id": "t_11_-12",
+      "tx": 11,
+      "tz": -12,
+      "district": "haitang",
+      "buildings": 126,
+      "roads": 46,
+      "bytes": 19332
+    },
+    {
+      "id": "t_11_-13",
+      "tx": 11,
+      "tz": -13,
+      "district": "haitang",
+      "buildings": 62,
+      "roads": 16,
+      "bytes": 6487
+    },
+    {
+      "id": "t_11_-14",
+      "tx": 11,
+      "tz": -14,
+      "district": "haitang",
+      "buildings": 26,
+      "roads": 1,
+      "bytes": 1855
+    },
+    {
+      "id": "t_11_-2",
+      "tx": 11,
+      "tz": -2,
+      "district": "haitang",
+      "buildings": 176,
+      "roads": 27,
+      "bytes": 17728
+    },
+    {
+      "id": "t_11_-3",
+      "tx": 11,
+      "tz": -3,
+      "district": "haitang",
+      "buildings": 309,
+      "roads": 39,
+      "bytes": 24809
+    },
+    {
+      "id": "t_11_-4",
+      "tx": 11,
+      "tz": -4,
+      "district": "haitang",
+      "buildings": 698,
+      "roads": 34,
+      "bytes": 42635
+    },
+    {
+      "id": "t_11_-5",
+      "tx": 11,
+      "tz": -5,
+      "district": "haitang",
+      "buildings": 727,
+      "roads": 71,
+      "bytes": 52967
+    },
+    {
+      "id": "t_11_-6",
+      "tx": 11,
+      "tz": -6,
+      "district": "haitang",
+      "buildings": 1001,
+      "roads": 13,
+      "bytes": 53899
+    },
+    {
+      "id": "t_11_-7",
+      "tx": 11,
+      "tz": -7,
+      "district": "haitang",
+      "buildings": 372,
+      "roads": 33,
+      "bytes": 26820
+    },
+    {
+      "id": "t_11_-8",
+      "tx": 11,
+      "tz": -8,
+      "district": "haitang",
+      "buildings": 425,
+      "roads": 20,
+      "bytes": 26655
+    },
+    {
+      "id": "t_11_-9",
+      "tx": 11,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 634,
+      "roads": 55,
+      "bytes": 47001
+    },
+    {
+      "id": "t_11_0",
+      "tx": 11,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 4,
+      "roads": 1,
+      "bytes": 691
+    },
+    {
+      "id": "t_11_1",
+      "tx": 11,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 105
+    },
+    {
+      "id": "t_12_-1",
+      "tx": 12,
+      "tz": -1,
+      "district": "haitang",
+      "buildings": 1,
+      "roads": 1,
+      "bytes": 173
+    },
+    {
+      "id": "t_12_-10",
+      "tx": 12,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 391,
+      "roads": 23,
+      "bytes": 27098
+    },
+    {
+      "id": "t_12_-11",
+      "tx": 12,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 205,
+      "roads": 25,
+      "bytes": 19783
+    },
+    {
+      "id": "t_12_-12",
+      "tx": 12,
+      "tz": -12,
+      "district": "haitang",
+      "buildings": 212,
+      "roads": 27,
+      "bytes": 21364
+    },
+    {
+      "id": "t_12_-13",
+      "tx": 12,
+      "tz": -13,
+      "district": "haitang",
+      "buildings": 138,
+      "roads": 2,
+      "bytes": 8274
+    },
+    {
+      "id": "t_12_-14",
+      "tx": 12,
+      "tz": -14,
+      "district": "haitang",
+      "buildings": 187,
+      "roads": 9,
+      "bytes": 12809
+    },
+    {
+      "id": "t_12_-15",
+      "tx": 12,
+      "tz": -15,
+      "district": "haitang",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 266
+    },
+    {
+      "id": "t_12_-2",
+      "tx": 12,
+      "tz": -2,
+      "district": "haitang",
+      "buildings": 7,
+      "roads": 4,
+      "bytes": 1679
+    },
+    {
+      "id": "t_12_-5",
+      "tx": 12,
+      "tz": -5,
+      "district": "haitang",
+      "buildings": 529,
+      "roads": 33,
+      "bytes": 35402
+    },
+    {
+      "id": "t_12_-6",
+      "tx": 12,
+      "tz": -6,
+      "district": "haitang",
+      "buildings": 560,
+      "roads": 100,
+      "bytes": 56826
+    },
+    {
+      "id": "t_12_-7",
+      "tx": 12,
+      "tz": -7,
+      "district": "haitang",
+      "buildings": 1024,
+      "roads": 101,
+      "bytes": 74246
+    },
+    {
+      "id": "t_12_-8",
+      "tx": 12,
+      "tz": -8,
+      "district": "haitang",
+      "buildings": 1176,
+      "roads": 89,
+      "bytes": 78479
+    },
+    {
+      "id": "t_12_-9",
+      "tx": 12,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 414,
+      "roads": 58,
+      "bytes": 33076
+    },
+    {
+      "id": "t_12_0",
+      "tx": 12,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 3,
+      "roads": 2,
+      "bytes": 986
+    },
+    {
+      "id": "t_13_-10",
+      "tx": 13,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 532,
+      "roads": 48,
+      "bytes": 39183
+    },
+    {
+      "id": "t_13_-11",
+      "tx": 13,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 301,
+      "roads": 15,
+      "bytes": 20549
+    },
+    {
+      "id": "t_13_-12",
+      "tx": 13,
+      "tz": -12,
+      "district": "haitang",
+      "buildings": 181,
+      "roads": 42,
+      "bytes": 17752
+    },
+    {
+      "id": "t_13_-13",
+      "tx": 13,
+      "tz": -13,
+      "district": "haitang",
+      "buildings": 121,
+      "roads": 16,
+      "bytes": 11825
+    },
+    {
+      "id": "t_13_-14",
+      "tx": 13,
+      "tz": -14,
+      "district": "haitang",
+      "buildings": 93,
+      "roads": 4,
+      "bytes": 5949
+    },
+    {
+      "id": "t_13_-15",
+      "tx": 13,
+      "tz": -15,
+      "district": "haitang",
+      "buildings": 16,
+      "roads": 0,
+      "bytes": 879
+    },
+    {
+      "id": "t_13_-16",
+      "tx": 13,
+      "tz": -16,
+      "district": "haitang",
+      "buildings": 2,
+      "roads": 0,
+      "bytes": 165
+    },
+    {
+      "id": "t_13_-4",
+      "tx": 13,
+      "tz": -4,
+      "district": "haitang",
+      "buildings": 76,
+      "roads": 26,
+      "bytes": 10775
+    },
+    {
+      "id": "t_13_-7",
+      "tx": 13,
+      "tz": -7,
+      "district": "haitang",
+      "buildings": 64,
+      "roads": 12,
+      "bytes": 7176
+    },
+    {
+      "id": "t_13_-8",
+      "tx": 13,
+      "tz": -8,
+      "district": "haitang",
+      "buildings": 255,
+      "roads": 28,
+      "bytes": 19699
+    },
+    {
+      "id": "t_13_-9",
+      "tx": 13,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 905,
+      "roads": 41,
+      "bytes": 56005
+    },
+    {
+      "id": "t_14_-10",
+      "tx": 14,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 500,
+      "roads": 41,
+      "bytes": 33958
+    },
+    {
+      "id": "t_14_-11",
+      "tx": 14,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 75,
+      "roads": 14,
+      "bytes": 7789
+    },
+    {
+      "id": "t_14_-12",
+      "tx": 14,
+      "tz": -12,
+      "district": "haitang",
+      "buildings": 90,
+      "roads": 27,
+      "bytes": 11570
+    },
+    {
+      "id": "t_14_-13",
+      "tx": 14,
+      "tz": -13,
+      "district": "haitang",
+      "buildings": 233,
+      "roads": 25,
+      "bytes": 18224
+    },
+    {
+      "id": "t_14_-14",
+      "tx": 14,
+      "tz": -14,
+      "district": "haitang",
+      "buildings": 54,
+      "roads": 40,
+      "bytes": 11567
+    },
+    {
+      "id": "t_14_-15",
+      "tx": 14,
+      "tz": -15,
+      "district": "haitang",
+      "buildings": 10,
+      "roads": 0,
+      "bytes": 577
+    },
+    {
+      "id": "t_14_-16",
+      "tx": 14,
+      "tz": -16,
+      "district": "haitang",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 268
+    },
+    {
+      "id": "t_14_-4",
+      "tx": 14,
+      "tz": -4,
+      "district": "haitang",
+      "buildings": 3,
+      "roads": 8,
+      "bytes": 1931
+    },
+    {
+      "id": "t_14_-9",
+      "tx": 14,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 164,
+      "roads": 33,
+      "bytes": 15164
+    },
+    {
+      "id": "t_15_-10",
+      "tx": 15,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 67,
+      "roads": 3,
+      "bytes": 4552
+    },
+    {
+      "id": "t_15_-11",
+      "tx": 15,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 3,
+      "roads": 1,
+      "bytes": 432
+    },
+    {
+      "id": "t_15_-12",
+      "tx": 15,
+      "tz": -12,
+      "district": "haitang",
+      "buildings": 120,
+      "roads": 26,
+      "bytes": 14587
+    },
+    {
+      "id": "t_15_-13",
+      "tx": 15,
+      "tz": -13,
+      "district": "haitang",
+      "buildings": 85,
+      "roads": 19,
+      "bytes": 10038
+    },
+    {
+      "id": "t_15_-14",
+      "tx": 15,
+      "tz": -14,
+      "district": "haitang",
+      "buildings": 24,
+      "roads": 6,
+      "bytes": 3065
+    },
+    {
+      "id": "t_15_-9",
+      "tx": 15,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 26,
+      "roads": 0,
+      "bytes": 1376
+    },
+    {
+      "id": "t_16_-13",
+      "tx": 16,
+      "tz": -13,
+      "district": "haitang",
+      "buildings": 1,
+      "roads": 4,
+      "bytes": 819
+    },
+    {
+      "id": "t_1_-1",
+      "tx": 1,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 1296,
+      "roads": 59,
+      "bytes": 78495
+    },
+    {
+      "id": "t_1_-2",
+      "tx": 1,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 935,
+      "roads": 23,
+      "bytes": 52332
+    },
+    {
+      "id": "t_1_-3",
+      "tx": 1,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 1773,
+      "roads": 66,
+      "bytes": 99479
+    },
+    {
+      "id": "t_1_-4",
+      "tx": 1,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 1862,
+      "roads": 70,
+      "bytes": 105952
+    },
+    {
+      "id": "t_1_-5",
+      "tx": 1,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 852,
+      "roads": 18,
+      "bytes": 45607
+    },
+    {
+      "id": "t_1_-6",
+      "tx": 1,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 197,
+      "roads": 12,
+      "bytes": 13287
+    },
+    {
+      "id": "t_1_-7",
+      "tx": 1,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 20,
+      "roads": 1,
+      "bytes": 1494
+    },
+    {
+      "id": "t_1_-8",
+      "tx": 1,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 50,
+      "roads": 0,
+      "bytes": 2571
+    },
+    {
+      "id": "t_1_0",
+      "tx": 1,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 664,
+      "roads": 34,
+      "bytes": 38097
+    },
+    {
+      "id": "t_1_1",
+      "tx": 1,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 648,
+      "roads": 87,
+      "bytes": 45626
+    },
+    {
+      "id": "t_1_2",
+      "tx": 1,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 17,
+      "roads": 0,
+      "bytes": 886
+    },
+    {
+      "id": "t_2_-1",
+      "tx": 2,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 155,
+      "roads": 6,
+      "bytes": 10292
+    },
+    {
+      "id": "t_2_-2",
+      "tx": 2,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 196,
+      "roads": 18,
+      "bytes": 14022
+    },
+    {
+      "id": "t_2_-3",
+      "tx": 2,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 841,
+      "roads": 40,
+      "bytes": 48471
+    },
+    {
+      "id": "t_2_-4",
+      "tx": 2,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 945,
+      "roads": 32,
+      "bytes": 54169
+    },
+    {
+      "id": "t_2_-5",
+      "tx": 2,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 261,
+      "roads": 48,
+      "bytes": 20466
+    },
+    {
+      "id": "t_2_-6",
+      "tx": 2,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 537,
+      "roads": 35,
+      "bytes": 33927
+    },
+    {
+      "id": "t_2_-7",
+      "tx": 2,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 22,
+      "roads": 1,
+      "bytes": 1626
+    },
+    {
+      "id": "t_2_-8",
+      "tx": 2,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 17,
+      "roads": 0,
+      "bytes": 914
+    },
+    {
+      "id": "t_2_0",
+      "tx": 2,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 813,
+      "roads": 81,
+      "bytes": 51140
+    },
+    {
+      "id": "t_2_1",
+      "tx": 2,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 378,
+      "roads": 29,
+      "bytes": 22450
+    },
+    {
+      "id": "t_3_-1",
+      "tx": 3,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 661,
+      "roads": 22,
+      "bytes": 36765
+    },
+    {
+      "id": "t_3_-2",
+      "tx": 3,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 1562,
+      "roads": 60,
+      "bytes": 89587
+    },
+    {
+      "id": "t_3_-3",
+      "tx": 3,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 706,
+      "roads": 31,
+      "bytes": 40500
+    },
+    {
+      "id": "t_3_-4",
+      "tx": 3,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 65,
+      "roads": 18,
+      "bytes": 8332
+    },
+    {
+      "id": "t_3_-5",
+      "tx": 3,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 557,
+      "roads": 18,
+      "bytes": 33208
+    },
+    {
+      "id": "t_3_-6",
+      "tx": 3,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 253,
+      "roads": 7,
+      "bytes": 14271
+    },
+    {
+      "id": "t_3_-7",
+      "tx": 3,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 8,
+      "roads": 0,
+      "bytes": 469
+    },
+    {
+      "id": "t_3_0",
+      "tx": 3,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 507,
+      "roads": 14,
+      "bytes": 27983
+    },
+    {
+      "id": "t_3_1",
+      "tx": 3,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 53,
+      "roads": 12,
+      "bytes": 5329
+    },
+    {
+      "id": "t_3_2",
+      "tx": 3,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 87,
+      "roads": 13,
+      "bytes": 6635
+    },
+    {
+      "id": "t_3_3",
+      "tx": 3,
+      "tz": 3,
+      "district": "jiyang",
+      "buildings": 16,
+      "roads": 2,
+      "bytes": 1581
+    },
+    {
+      "id": "t_3_4",
+      "tx": 3,
+      "tz": 4,
+      "district": "jiyang",
+      "buildings": 4,
+      "roads": 3,
+      "bytes": 1405
+    },
+    {
+      "id": "t_4_-1",
+      "tx": 4,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 324,
+      "roads": 21,
+      "bytes": 21607
+    },
+    {
+      "id": "t_4_-2",
+      "tx": 4,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 842,
+      "roads": 31,
+      "bytes": 49069
+    },
+    {
+      "id": "t_4_-3",
+      "tx": 4,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 1672,
+      "roads": 55,
+      "bytes": 92342
+    },
+    {
+      "id": "t_4_-4",
+      "tx": 4,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 100,
+      "roads": 14,
+      "bytes": 9062
+    },
+    {
+      "id": "t_4_-5",
+      "tx": 4,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 61,
+      "roads": 23,
+      "bytes": 7588
+    },
+    {
+      "id": "t_4_-6",
+      "tx": 4,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 328,
+      "roads": 6,
+      "bytes": 18841
+    },
+    {
+      "id": "t_4_-7",
+      "tx": 4,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 163,
+      "roads": 14,
+      "bytes": 11751
+    },
+    {
+      "id": "t_4_-8",
+      "tx": 4,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 40,
+      "roads": 4,
+      "bytes": 2755
+    },
+    {
+      "id": "t_4_0",
+      "tx": 4,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 203,
+      "roads": 25,
+      "bytes": 13587
+    },
+    {
+      "id": "t_4_1",
+      "tx": 4,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 92,
+      "roads": 14,
+      "bytes": 6485
+    },
+    {
+      "id": "t_4_2",
+      "tx": 4,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 16,
+      "roads": 15,
+      "bytes": 3695
+    },
+    {
+      "id": "t_4_3",
+      "tx": 4,
+      "tz": 3,
+      "district": "jiyang",
+      "buildings": 1,
+      "roads": 2,
+      "bytes": 928
+    },
+    {
+      "id": "t_5_-1",
+      "tx": 5,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 493,
+      "roads": 56,
+      "bytes": 38805
+    },
+    {
+      "id": "t_5_-2",
+      "tx": 5,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 204,
+      "roads": 14,
+      "bytes": 13555
+    },
+    {
+      "id": "t_5_-3",
+      "tx": 5,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 724,
+      "roads": 59,
+      "bytes": 47610
+    },
+    {
+      "id": "t_5_-4",
+      "tx": 5,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 558,
+      "roads": 66,
+      "bytes": 42602
+    },
+    {
+      "id": "t_5_-5",
+      "tx": 5,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 40,
+      "roads": 6,
+      "bytes": 3004
+    },
+    {
+      "id": "t_5_-6",
+      "tx": 5,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 34,
+      "roads": 4,
+      "bytes": 3598
+    },
+    {
+      "id": "t_5_-7",
+      "tx": 5,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 185,
+      "roads": 8,
+      "bytes": 12408
+    },
+    {
+      "id": "t_5_-8",
+      "tx": 5,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 64,
+      "roads": 3,
+      "bytes": 4530
+    },
+    {
+      "id": "t_5_0",
+      "tx": 5,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 911,
+      "roads": 55,
+      "bytes": 55307
+    },
+    {
+      "id": "t_5_1",
+      "tx": 5,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 333,
+      "roads": 25,
+      "bytes": 22502
+    },
+    {
+      "id": "t_5_2",
+      "tx": 5,
+      "tz": 2,
+      "district": "jiyang",
+      "buildings": 204,
+      "roads": 21,
+      "bytes": 16955
+    },
+    {
+      "id": "t_5_3",
+      "tx": 5,
+      "tz": 3,
+      "district": "jiyang",
+      "buildings": 9,
+      "roads": 0,
+      "bytes": 514
+    },
+    {
+      "id": "t_6_-1",
+      "tx": 6,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 1345,
+      "roads": 113,
+      "bytes": 91201
+    },
+    {
+      "id": "t_6_-2",
+      "tx": 6,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 239,
+      "roads": 7,
+      "bytes": 13816
+    },
+    {
+      "id": "t_6_-3",
+      "tx": 6,
+      "tz": -3,
+      "district": "jiyang",
+      "buildings": 61,
+      "roads": 5,
+      "bytes": 4785
+    },
+    {
+      "id": "t_6_-4",
+      "tx": 6,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 391,
+      "roads": 36,
+      "bytes": 26039
+    },
+    {
+      "id": "t_6_-5",
+      "tx": 6,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 566,
+      "roads": 41,
+      "bytes": 37411
+    },
+    {
+      "id": "t_6_-6",
+      "tx": 6,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 493,
+      "roads": 22,
+      "bytes": 30443
+    },
+    {
+      "id": "t_6_-7",
+      "tx": 6,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 49,
+      "roads": 1,
+      "bytes": 3089
+    },
+    {
+      "id": "t_6_-8",
+      "tx": 6,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 204,
+      "roads": 3,
+      "bytes": 11229
+    },
+    {
+      "id": "t_6_-9",
+      "tx": 6,
+      "tz": -9,
+      "district": "jiyang",
+      "buildings": 0,
+      "roads": 1,
+      "bytes": 551
+    },
+    {
+      "id": "t_6_0",
+      "tx": 6,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 1295,
+      "roads": 151,
+      "bytes": 89614
+    },
+    {
+      "id": "t_6_1",
+      "tx": 6,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 121,
+      "roads": 9,
+      "bytes": 8506
+    },
+    {
+      "id": "t_6_3",
+      "tx": 6,
+      "tz": 3,
+      "district": "jiyang",
+      "buildings": 7,
+      "roads": 0,
+      "bytes": 397
+    },
+    {
+      "id": "t_6_4",
+      "tx": 6,
+      "tz": 4,
+      "district": "jiyang",
+      "buildings": 1,
+      "roads": 0,
+      "bytes": 103
+    },
+    {
+      "id": "t_7_-1",
+      "tx": 7,
+      "tz": -1,
+      "district": "jiyang",
+      "buildings": 306,
+      "roads": 31,
+      "bytes": 23188
+    },
+    {
+      "id": "t_7_-2",
+      "tx": 7,
+      "tz": -2,
+      "district": "jiyang",
+      "buildings": 177,
+      "roads": 6,
+      "bytes": 10219
+    },
+    {
+      "id": "t_7_-4",
+      "tx": 7,
+      "tz": -4,
+      "district": "jiyang",
+      "buildings": 6,
+      "roads": 0,
+      "bytes": 357
+    },
+    {
+      "id": "t_7_-5",
+      "tx": 7,
+      "tz": -5,
+      "district": "jiyang",
+      "buildings": 146,
+      "roads": 2,
+      "bytes": 8441
+    },
+    {
+      "id": "t_7_-6",
+      "tx": 7,
+      "tz": -6,
+      "district": "jiyang",
+      "buildings": 427,
+      "roads": 20,
+      "bytes": 29248
+    },
+    {
+      "id": "t_7_-7",
+      "tx": 7,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 372,
+      "roads": 20,
+      "bytes": 24553
+    },
+    {
+      "id": "t_7_-8",
+      "tx": 7,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 23,
+      "roads": 2,
+      "bytes": 2040
+    },
+    {
+      "id": "t_7_0",
+      "tx": 7,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 981,
+      "roads": 250,
+      "bytes": 93409
+    },
+    {
+      "id": "t_8_-1",
+      "tx": 8,
+      "tz": -1,
+      "district": "haitang",
+      "buildings": 86,
+      "roads": 1,
+      "bytes": 4641
+    },
+    {
+      "id": "t_8_-2",
+      "tx": 8,
+      "tz": -2,
+      "district": "haitang",
+      "buildings": 434,
+      "roads": 27,
+      "bytes": 28678
+    },
+    {
+      "id": "t_8_-3",
+      "tx": 8,
+      "tz": -3,
+      "district": "haitang",
+      "buildings": 136,
+      "roads": 0,
+      "bytes": 6967
+    },
+    {
+      "id": "t_8_-5",
+      "tx": 8,
+      "tz": -5,
+      "district": "haitang",
+      "buildings": 14,
+      "roads": 2,
+      "bytes": 937
+    },
+    {
+      "id": "t_8_-6",
+      "tx": 8,
+      "tz": -6,
+      "district": "haitang",
+      "buildings": 2,
+      "roads": 1,
+      "bytes": 618
+    },
+    {
+      "id": "t_8_-7",
+      "tx": 8,
+      "tz": -7,
+      "district": "jiyang",
+      "buildings": 0,
+      "roads": 5,
+      "bytes": 1266
+    },
+    {
+      "id": "t_8_-8",
+      "tx": 8,
+      "tz": -8,
+      "district": "jiyang",
+      "buildings": 20,
+      "roads": 8,
+      "bytes": 2438
+    },
+    {
+      "id": "t_8_-9",
+      "tx": 8,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 4,
+      "roads": 1,
+      "bytes": 419
+    },
+    {
+      "id": "t_8_0",
+      "tx": 8,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 44,
+      "roads": 22,
+      "bytes": 5453
+    },
+    {
+      "id": "t_9_-1",
+      "tx": 9,
+      "tz": -1,
+      "district": "haitang",
+      "buildings": 111,
+      "roads": 9,
+      "bytes": 7953
+    },
+    {
+      "id": "t_9_-10",
+      "tx": 9,
+      "tz": -10,
+      "district": "haitang",
+      "buildings": 9,
+      "roads": 0,
+      "bytes": 523
+    },
+    {
+      "id": "t_9_-11",
+      "tx": 9,
+      "tz": -11,
+      "district": "haitang",
+      "buildings": 3,
+      "roads": 0,
+      "bytes": 215
+    },
+    {
+      "id": "t_9_-2",
+      "tx": 9,
+      "tz": -2,
+      "district": "haitang",
+      "buildings": 106,
+      "roads": 3,
+      "bytes": 5917
+    },
+    {
+      "id": "t_9_-3",
+      "tx": 9,
+      "tz": -3,
+      "district": "haitang",
+      "buildings": 647,
+      "roads": 6,
+      "bytes": 34318
+    },
+    {
+      "id": "t_9_-4",
+      "tx": 9,
+      "tz": -4,
+      "district": "haitang",
+      "buildings": 328,
+      "roads": 25,
+      "bytes": 21617
+    },
+    {
+      "id": "t_9_-5",
+      "tx": 9,
+      "tz": -5,
+      "district": "haitang",
+      "buildings": 197,
+      "roads": 30,
+      "bytes": 17308
+    },
+    {
+      "id": "t_9_-6",
+      "tx": 9,
+      "tz": -6,
+      "district": "haitang",
+      "buildings": 127,
+      "roads": 21,
+      "bytes": 13355
+    },
+    {
+      "id": "t_9_-7",
+      "tx": 9,
+      "tz": -7,
+      "district": "haitang",
+      "buildings": 58,
+      "roads": 4,
+      "bytes": 4434
+    },
+    {
+      "id": "t_9_-8",
+      "tx": 9,
+      "tz": -8,
+      "district": "haitang",
+      "buildings": 6,
+      "roads": 2,
+      "bytes": 1172
+    },
+    {
+      "id": "t_9_-9",
+      "tx": 9,
+      "tz": -9,
+      "district": "haitang",
+      "buildings": 4,
+      "roads": 0,
+      "bytes": 261
+    },
+    {
+      "id": "t_9_0",
+      "tx": 9,
+      "tz": 0,
+      "district": "jiyang",
+      "buildings": 59,
+      "roads": 10,
+      "bytes": 4386
+    },
+    {
+      "id": "t_9_1",
+      "tx": 9,
+      "tz": 1,
+      "district": "jiyang",
+      "buildings": 24,
+      "roads": 4,
+      "bytes": 1725
+    }
+  ]
+}

@@ -1,0 +1,3160 @@
+{
+  "pack_id": "sanya-world-pack-v3",
+  "pack_version": "r5.0-1a50c74821df",
+  "generated_at_utc": "2026-12-08T23:53:49.981Z",
+  "file_count": 524,
+  "total_bytes": 12001257,
+  "total_mb": 11.45,
+  "breakdown_mb": {
+    "meta_and_road_graph_hlod": 0.68,
+    "z12_multi_tier_dem": 0.74,
+    "dedicated_11_landmarks_lod0": 1.86,
+    "spatial_498_tiles_131k_buildings": 8.17
+  },
+  "files": [
+    {
+      "url": "/cities/sanya/city-manifest.json",
+      "path": "cities/sanya/city-manifest.json",
+      "bytes": 7589,
+      "sha256": "2ac2e7b80705e8593ab5317e9935a31ca56f837d2a40ba73b4c41e60dc7f4f4e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/spatial_index.json",
+      "path": "cities/sanya/gis/r5/spatial_index.json",
+      "bytes": 84015,
+      "sha256": "63544314c6dd9cd4620301c66d5db22c7e1fc1d32e2cbbe60a04a534a4687831"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/sanya_road_graph.json",
+      "path": "cities/sanya/gis/r5/sanya_road_graph.json",
+      "bytes": 30961,
+      "sha256": "e7dc422401e2f60dc584df6afbd670a4e96fc1369466b8cb3aa77ec7ef7b936e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/sanya_hlod_clusters.json",
+      "path": "cities/sanya/gis/r5/sanya_hlod_clusters.json",
+      "bytes": 244380,
+      "sha256": "f3582330cb8c99545b74ea7c581d44236c1d0ca630d0846843fb15a2c243effb"
+    },
+    {
+      "url": "/cities/sanya/buildings/legacy_715_upgrade_ledger.json",
+      "path": "cities/sanya/buildings/legacy_715_upgrade_ledger.json",
+      "bytes": 334630,
+      "sha256": "9195e3ebac4416c97195d4d2cdd6fe5d6633f734046b773281f12e155af890fa"
+    },
+    {
+      "url": "/cities/sanya/buildings/r5/r5_gis_fusion_audit.json",
+      "path": "cities/sanya/buildings/r5/r5_gis_fusion_audit.json",
+      "bytes": 3678,
+      "sha256": "bb20dac6ae7ff73867c5b7866fc73eb8d707dd0ec8df72ed798d1842c532ef4f"
+    },
+    {
+      "url": "/examples/city-integration/test-harbor-city/city-manifest.json",
+      "path": "examples/city-integration/test-harbor-city/city-manifest.json",
+      "bytes": 4002,
+      "sha256": "5a64b68b9a416d193e8e7078141a530e8ee63b9078d325ea1d1b59cb479b02d3"
+    },
+    {
+      "url": "/examples/city-integration/alt-arch-port-town/city-adapter-manifest.json",
+      "path": "examples/city-integration/alt-arch-port-town/city-adapter-manifest.json",
+      "bytes": 2097,
+      "sha256": "ec570f955d91713a5cec017f19402f5475891a6d965f3cded3dd27a04b3e4426"
+    },
+    {
+      "url": "/examples/city-integration/alt-arch-port-town/parcels_zup.json",
+      "path": "examples/city-integration/alt-arch-port-town/parcels_zup.json",
+      "bytes": 1366,
+      "sha256": "f21f8607d4e12bbd1d41c645c190e85f7366d46450dfe111ba4401ee298ac305"
+    },
+    {
+      "url": "/cities/sanya/terrain/r5/dem_corridor_haitang_bay_i16.bin",
+      "path": "cities/sanya/terrain/r5/dem_corridor_haitang_bay_i16.bin",
+      "bytes": 98304,
+      "sha256": "febcf0d0b6971a3a44cfef905409c3feb7b3fdec31e2c04c700a6470c671b721"
+    },
+    {
+      "url": "/cities/sanya/terrain/r5/dem_corridor_jiyang_dadonghai_yalong_i16.bin",
+      "path": "cities/sanya/terrain/r5/dem_corridor_jiyang_dadonghai_yalong_i16.bin",
+      "bytes": 98304,
+      "sha256": "7f6215a3aa5871e10580ebbf222033ee62ed437f03ae8389b984e3e43886e25f"
+    },
+    {
+      "url": "/cities/sanya/terrain/r5/dem_corridor_tianya_sanyabay_i16.bin",
+      "path": "cities/sanya/terrain/r5/dem_corridor_tianya_sanyabay_i16.bin",
+      "bytes": 81920,
+      "sha256": "62504ec33e8c62d0bf3747005595f633108516554d61e129faab9bc0cf552f40"
+    },
+    {
+      "url": "/cities/sanya/terrain/r5/dem_corridor_yazhou_nanshan_i16.bin",
+      "path": "cities/sanya/terrain/r5/dem_corridor_yazhou_nanshan_i16.bin",
+      "bytes": 98304,
+      "sha256": "c7f12f132a71ebfd401d5bc9365d02db60ef8a8c95e0b3ee4a3cc67c0f07da50"
+    },
+    {
+      "url": "/cities/sanya/terrain/r5/sanya_r5_macro_512x384_i16.bin",
+      "path": "cities/sanya/terrain/r5/sanya_r5_macro_512x384_i16.bin",
+      "bytes": 393216,
+      "sha256": "42037ac77c2cfe99c209a7f4709fd450c13d4f8030076262beb2a683e21c8656"
+    },
+    {
+      "url": "/cities/sanya/terrain/r5/sanya_r5_terrain_manifest.json",
+      "path": "cities/sanya/terrain/r5/sanya_r5_terrain_manifest.json",
+      "bytes": 4761,
+      "sha256": "eb4225d5fdc3c61768fe6b9a7eb8f1b2f740a20ae035b8010d8c3d761f8e4e23"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_coconut_dream_pavilion.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_coconut_dream_pavilion.glb",
+      "bytes": 217252,
+      "sha256": "8ba98af4d53ff4957da8d06e3a4f2be7d074dba06ce5a7389bc7eccf9be152d6"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_dadonghai_plaza.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_dadonghai_plaza.glb",
+      "bytes": 99776,
+      "sha256": "f0b7d796e19131aa3c56046faa4e0a68ca7ee5865034975ecfe077b18a491ed9"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_haitang_dutyfree.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_haitang_dutyfree.glb",
+      "bytes": 158180,
+      "sha256": "3e184cac305d7c20e552cc5b083acc98389ead89f1ee58d32ea2f80aaaa444d0"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_haitang_resort_arch.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_haitang_resort_arch.glb",
+      "bytes": 102472,
+      "sha256": "ecfe9ba0dcdbed0d5746b4151f4756e50c01322bee872dfe059e3b78c89f9f41"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_luhuitou_peak.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_luhuitou_peak.glb",
+      "bytes": 169096,
+      "sha256": "a0e40f2d2fb64c379f11589e4eadfa22ced4ec64d6a5e6f9eb806eda39a7ff55"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_nanshan_cultural_plaza.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_nanshan_cultural_plaza.glb",
+      "bytes": 233624,
+      "sha256": "c73e79c9e38270aed4bfdadc2eb97b7d80e3251895ee06636fbf43756ba83a05"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_phoenix_airport.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_phoenix_airport.glb",
+      "bytes": 233804,
+      "sha256": "44226c9b3e491f3ed023b17444259a06abe4d44b944ad795ea4c2793824c0c9b"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_sanya_hsr_station.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_sanya_hsr_station.glb",
+      "bytes": 146176,
+      "sha256": "1337675ff24a9c03501b3d71cf2cdc32d47437fe1029f324b035c044dfacf3aa"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_tianya_haijiao.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_tianya_haijiao.glb",
+      "bytes": 170440,
+      "sha256": "0e01147f1dee5873679f9880aadd3cfec1d2640eddb8f17566d947d1f4728e87"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_yalong_bay_totem.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_yalong_bay_totem.glb",
+      "bytes": 187020,
+      "sha256": "9cdd88aceb4a92e542a63b72edcf2679427599fe5d3e1f0086353824c5b1b32e"
+    },
+    {
+      "url": "/cities/sanya/landmarks/lod0/lm_yazhou_ancient_gate.glb",
+      "path": "cities/sanya/landmarks/lod0/lm_yazhou_ancient_gate.glb",
+      "bytes": 230008,
+      "sha256": "63d36029e794fa7ec460cbaaecc90f85ec0c33bb92819a52272698ebb167b862"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-1.json",
+      "bytes": 49497,
+      "sha256": "d93190a8eac31f216dcb82b31a9f04e80c40ff947d872dcf108ff6a018d96413"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-10.json",
+      "bytes": 110,
+      "sha256": "52637beda6e4b4db47ee2ee8199ad0ad14340a071cae02dc1adb974c356a6de2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-11.json",
+      "bytes": 510,
+      "sha256": "e2c3dba947bbaacc42e6674a486e0b5f21e89640e5e62a2506afaf0de6b1a8c7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-14.json",
+      "bytes": 214,
+      "sha256": "58ef6d507ad4c96b8ff9b8ac4e7fa6d6f0a742ed8bd0e038dfc7d1b3a0763cfd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-2.json",
+      "bytes": 92874,
+      "sha256": "8d87ac826ea5bfe474d255effcdae2125bb5269d1edacbdeab90673663550c82"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-3.json",
+      "bytes": 101721,
+      "sha256": "23e622a06160dfaf1c0e2a4d8b9d6e24e43198f8f56162cd783fafcd4d3fb77a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-4.json",
+      "bytes": 65486,
+      "sha256": "4c78bfd85592e1197e626ef7b25b8de86f099a7c57ab0fe9ec128c1eadbba6f3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-5.json",
+      "bytes": 44929,
+      "sha256": "629463cd6880d2bc5e23c31d7cd36fe92a0111def22310155419d5a0aed5389f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-6.json",
+      "bytes": 4667,
+      "sha256": "5f1904b4ef34b4a1fa032ea43fc6cb4689b2e4ac8264bb8853fda57001c8bc87"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-7.json",
+      "bytes": 214,
+      "sha256": "f1291f953eb35182357fdc80161aa08c54a50fa9aaaf37c00be63408d9b660c3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-8.json",
+      "bytes": 5239,
+      "sha256": "9f05dfba03703702582df16cd33c9c7ca323b18248556a8bd680ab977a840147"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_-9.json",
+      "bytes": 10548,
+      "sha256": "b737a4ac6bd23eafcc9b60966795f9b3704431275fe7f2a8183d851c930c6674"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_0.json",
+      "bytes": 35076,
+      "sha256": "8ae5c361d5588563cb38ca5a39694ab342fa69f3741136a6ce02d21917619afe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_1.json",
+      "bytes": 74131,
+      "sha256": "32ab01178540f5d0686ca1057c1a8683f4a4f4d9289750bddba595327526d16e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-1_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-1_2.json",
+      "bytes": 11371,
+      "sha256": "73c93e4359ea0f667803bb2903e55fbe6e189d5e55958f2ef55853bc9e210030"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-10.json",
+      "bytes": 1448,
+      "sha256": "89ee0e60a5e3c1d343c26085300e48c22df0140ed5a5fb4c21264f1d6eec05b5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-11.json",
+      "bytes": 4923,
+      "sha256": "a28c7ed8cd5287e2518897136651618d47592c834e4a65c4d9fc6b768f8b1ecd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-12.json",
+      "bytes": 8730,
+      "sha256": "adf6b8763bc91d78d9d2f67598eaee9a91afe7c6c5331f83a56d2972b8d8f80b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-13.json",
+      "bytes": 13186,
+      "sha256": "c7c8d863516d67264a6ce22c4d6a1a9cdc732f805991d64b7566881bae784c03"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-14.json",
+      "bytes": 757,
+      "sha256": "1d0fd1c0166514f4792e8845b38d0549418edfec4565e60616eb86472bffd082"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-15.json",
+      "bytes": 1383,
+      "sha256": "99ac499f31d92bb5a2d67957aee046b8c12c804371f2fa73283c66ad6cf17d6c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-16.json",
+      "bytes": 275,
+      "sha256": "e09bd6bac3793e7d8bf5d1b9c84dd6589401620552d56ee415eb38be76dc84a2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-18.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-18.json",
+      "bytes": 116,
+      "sha256": "65d9f4697dd3c6efa593b33ff1bad19e1da42eba50b188d31cfb9298bb06f1d4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-4.json",
+      "bytes": 69253,
+      "sha256": "50b39ef825b2e9857726cf4c2abe86ec0371f06c65f0d06bc4f1733239ed98f4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-5.json",
+      "bytes": 24651,
+      "sha256": "822c0116ad7b280032943e31b0003f91e1e2f3a18c695115b3b20ee0e69e1803"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-6.json",
+      "bytes": 31409,
+      "sha256": "41bc93f49ed3a873b757abc89990e24bcb14d0e59597351afe20abd7de8583ba"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-7.json",
+      "bytes": 2326,
+      "sha256": "6e4fed99a6b6e68c93b9a8ce1515d4cbce71274ad5de7f255a6ebbab0a75dcf9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-8.json",
+      "bytes": 8444,
+      "sha256": "0780aae8011d248fff4864b0dbaa7955b0831052404250bcbd6953441461e72e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-10_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-10_-9.json",
+      "bytes": 11317,
+      "sha256": "f25f22edbbebc52b61194609b0eb322e10b7e610d907d3b9caf25734f1e10b46"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-10.json",
+      "bytes": 39861,
+      "sha256": "b298c5a46f4b052a87cc0e659811c5bb3de824da4489acaef9e4bc59719f94d6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-11.json",
+      "bytes": 16108,
+      "sha256": "710da18c3e8d271c81e221e298a38d47a2c4b82a7b0ca4fb8877e17f2e4f0973"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-12.json",
+      "bytes": 29412,
+      "sha256": "f8bbff75135ce2a6bf86076e72b3235bf9aa006514e490bf04470d7592e652e6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-13.json",
+      "bytes": 4348,
+      "sha256": "57cc02022ab9d53ed67327451f131ec452a68b388d9aad90e298b1363a0ec656"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-14.json",
+      "bytes": 1576,
+      "sha256": "9520ba340a1f162a76b01c16a041cf3fe0d375bfb86f1e9eb18974a7b9d3b350"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-15.json",
+      "bytes": 1260,
+      "sha256": "a9196acc2080c99195176355a86a6eacab62e496a650d108e94c74e27b797faf"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-4.json",
+      "bytes": 45432,
+      "sha256": "fc5cb41a10e97ee47903812c7bdd943abbd9cee2a917995c7095172b0c6148bc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-5.json",
+      "bytes": 27860,
+      "sha256": "6fba102d51b0aca141cc3e9a8f8e69f6872a2d7128ef1277756fe832969c65dc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-6.json",
+      "bytes": 14930,
+      "sha256": "8a84c6c8f3e2ed270e0493f5f0fa4f78eb93ac5a2f5c92a21d01312bd739b471"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-7.json",
+      "bytes": 114,
+      "sha256": "e8cc3d2d6cdf4d2a1d8f8b456537f3f3dbd1ee3c950a4283b6bcf45e450eccb7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-8.json",
+      "bytes": 5653,
+      "sha256": "fb485928f67c6a1582ebbed87c227c38c755f072e560e63dc6bd4de0c5728b73"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-11_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-11_-9.json",
+      "bytes": 39421,
+      "sha256": "be42cb3766a92452c191f9446797ac819cd34cb38d741abb23cc22e097993f07"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-10.json",
+      "bytes": 1944,
+      "sha256": "702e68d3b9e65596a2bd75d873951fc32b8f65667ab88dfe55deab9e66a3eb53"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-11.json",
+      "bytes": 2891,
+      "sha256": "08b6986a69332786466abc19878a1d7bfc84aef135feb5300dcd990b1f19d072"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-12.json",
+      "bytes": 7517,
+      "sha256": "ba25148dcc3cd7467a8f6ab0a75b06c2bca0f036703b3d49093406ef81f67f0c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-13.json",
+      "bytes": 6910,
+      "sha256": "db1b95aa1d3c07847fd958f823c2527535b6ef78bf05bdf82505f5f8dfd2ce1a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-14.json",
+      "bytes": 778,
+      "sha256": "4e50b8e33b10908b4ccb6d0f76999fb949697e7088fae66a98cbb3601bb2935d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-15.json",
+      "bytes": 2560,
+      "sha256": "af1821343e87c620f42b92ba201d8ed986679fc5918e47ed0912ba955ab074fe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-16.json",
+      "bytes": 753,
+      "sha256": "f607a9674e6399c1d2cf5936e9db26436ee5747b64e3204c6a06b26ed5ad8f10"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-17.json",
+      "bytes": 115,
+      "sha256": "c6112e225d2e5c8c5baaa5f54945926652f8295d91259248c82aa051d3e61490"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-3.json",
+      "bytes": 586,
+      "sha256": "2b5c58136f23e485662ad1a5d2e6527f9e5b11d85da63fe5a87dbd8ac93b7705"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-4.json",
+      "bytes": 24559,
+      "sha256": "95e98f7fc6e4460567a1c8558a5eb675ef945a94d8f645de496c4ef97ebe9b5f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-5.json",
+      "bytes": 11652,
+      "sha256": "4b5964c28419a7076c90dcb013c1f8c6e9fb25d3bc2cd9afa8b9a92b70a8f7dd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-6.json",
+      "bytes": 3474,
+      "sha256": "cdf849aa0750537b2bc1532af6b113bf495162f7666c65db591ca0fd10cce66e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-7.json",
+      "bytes": 276,
+      "sha256": "62dacd2b49c2e06299718593e1d8aa7a45497d54667bbf0978370d3f35582a3e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-8.json",
+      "bytes": 7649,
+      "sha256": "7fe385e36dbb7cb92a3cf8302d7ebbd5c64fa2dfa611b56a12ebd0a59d04f4e7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-12_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-12_-9.json",
+      "bytes": 4961,
+      "sha256": "a71436a60210def06815a5c497701769eff2ccd777d18e1745539b0ccc0fe8a8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-10.json",
+      "bytes": 645,
+      "sha256": "885e6b12fc9f6c0e56fc7a7bc5b004940b3c1151f82e8cbb77eaa80301ff7a64"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-11.json",
+      "bytes": 2450,
+      "sha256": "a4426df9acbb1140eadfb258bd7b7989af5af9c65730252bfad6d9caa5e81ac6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-12.json",
+      "bytes": 1507,
+      "sha256": "1ce03096218fd0ab92c463be8d0148b065e07897bdd9b6f370165a5f55ad9786"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-14.json",
+      "bytes": 7218,
+      "sha256": "bc9c9f591fe6ea9c00dd81737d2e7c35b0d0cab91a81117b04db62d4d126d09f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-15.json",
+      "bytes": 7763,
+      "sha256": "0df126a8c9a332fea33242fd947f95dd51ff411c2231876008adf09fb23a5945"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-16.json",
+      "bytes": 7690,
+      "sha256": "513bf9f421d866d241872f229b24d4bf3eaa7864b8c66e9ceac46733b20131d3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-17.json",
+      "bytes": 3283,
+      "sha256": "13d19cb23a95d0aa0b1961343b3bc5ca1cbd81fced7ccd4ab4ca13b0c9e085db"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-4.json",
+      "bytes": 27971,
+      "sha256": "9fa31b652063c62e8a5f8a41ad5d908fa46959a25695b017a1ff916a353c39ce"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-5.json",
+      "bytes": 23816,
+      "sha256": "af8c158fbf0bf9eb8ed2b6c91a9192c8d0ed1e55373eab6db1186f7ab47cdbc6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-6.json",
+      "bytes": 1436,
+      "sha256": "53766af56718ca8baa71b143868ab7bb395d8d6081d9821a56c20c29376ea21d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-7.json",
+      "bytes": 327,
+      "sha256": "7367b85156d8c10847e8501a7c3a66158770fd0b2dada812c35ce920921d452c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-8.json",
+      "bytes": 644,
+      "sha256": "12295a796f3aff5a588f8739944995b949b0d5bf1a216cee34b4883094361679"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-13_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-13_-9.json",
+      "bytes": 539,
+      "sha256": "d39ebb641f9fe76924d4f9d61022f6401f6903859fffbac10afaa11108daff1f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-10.json",
+      "bytes": 696,
+      "sha256": "f97ae62b9740d365857769e9e117e4583f04eb68cf06df2107fe3e99d4d4792c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-11.json",
+      "bytes": 2945,
+      "sha256": "7597e1f71c22c2b2be35fe122c2da3309899c61163755823c8f0f2d487c4d541"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-12.json",
+      "bytes": 379,
+      "sha256": "7712320568da743e531394d91038a39d9729f82a9fa0d83123f3c047b6f81a46"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-13.json",
+      "bytes": 917,
+      "sha256": "e8866af6cb3dcdd910d9fdba67309e764138fa40c5c8f0bb66d8cd094d503c47"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-14.json",
+      "bytes": 1232,
+      "sha256": "f1f6a7c28ee1c2fda3bd32d9c0937af8d4cbfa47adf082df43fb375005c3005f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-15.json",
+      "bytes": 4796,
+      "sha256": "b8e0205c448e3bd280ce3b15a89e4c2b4bd68f37d434a5d8483b0fcecfc31d6a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-16.json",
+      "bytes": 2953,
+      "sha256": "12dba30fffc81697feda1da21de86ce1631a036f68f4f3764d06bc8db7e1e129"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-17.json",
+      "bytes": 4369,
+      "sha256": "d56773d0d10ccdf5ab8d58c43f7a3fba65d404e5fa0f2f5d4fae052c1185bc49"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-18.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-18.json",
+      "bytes": 2243,
+      "sha256": "09c0649d55e2c4dd435f317056c3b94050fc6ec47d460f0e8af15f151380d08d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-4.json",
+      "bytes": 8588,
+      "sha256": "3a82afcad11c9d2991ee262c709df2815d5a50ca9a9c73d509983b7e5001ac44"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-5.json",
+      "bytes": 40689,
+      "sha256": "bddf32a33604efa1bf586952052e2f189974245a4304a3c5485f67f376114b80"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-7.json",
+      "bytes": 327,
+      "sha256": "0bf9e5d9a25c235e100e986bf5d19f7da7ebc81f9f16823ba807423ded41675f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-8.json",
+      "bytes": 3384,
+      "sha256": "ecbea2c160f2a984aeb7a319ce75556a5898498b0bd1309a56159a2fdd7f32f3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-14_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-14_-9.json",
+      "bytes": 272,
+      "sha256": "ebb6e6e0d4ba50031602335db141d33d9ca1938c67b36b48632351fc818a646e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-10.json",
+      "bytes": 10225,
+      "sha256": "1029740377291f749c90aeeb5508db0729c5f36b4566b0d901f2fc41d4bfc3b7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-11.json",
+      "bytes": 114,
+      "sha256": "357733816e28611d3f8b11e589761af3bb9f209bd463e7f879d67d614696843c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-12.json",
+      "bytes": 1941,
+      "sha256": "42e3bb3b6c053da609037938fef94720d01886a0757bbfaaaeb9cf632d036be2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-13.json",
+      "bytes": 116,
+      "sha256": "7c91b941f11435bb0c7ff6376083119a52d7e3ab6c9c551d56320fd16e0b3503"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-14.json",
+      "bytes": 4015,
+      "sha256": "498e2b72bc663bb25622bdd378a4d0991e539ee8093c8c20805d35d733e09e11"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-15.json",
+      "bytes": 4740,
+      "sha256": "a0de468b3fba88c3a6458945e7a2ffd175e1ce459589802e1df592327843bfb2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-16.json",
+      "bytes": 117,
+      "sha256": "962db28a756db215175d8c0f9fb9b064fae190920e39a9d384e6ceb398829f0d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-17.json",
+      "bytes": 167,
+      "sha256": "b2be6d53495caa2ede8c9503d56204a913810f8a4f5eea63fc42707b1780b719"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-4.json",
+      "bytes": 13604,
+      "sha256": "f9810551ae8edb249a5d65202f40ed6b51b0fcff7c9cce9fb907e7b16fbb43fc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-5.json",
+      "bytes": 10094,
+      "sha256": "6b1df905ecf62820d0b99fe4a9b3edb5b0120005182f575f70307090b8bc0c05"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-7.json",
+      "bytes": 7177,
+      "sha256": "65a5d56d4c71d84b5a934f0e395219edc77b1d94885bc59bd2c9dac2ae5d145b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-8.json",
+      "bytes": 7809,
+      "sha256": "fce8329e2869d153b66ce78d61f6fd06e7eb2ab9397f4f7e081518c7288c4da8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-15_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-15_-9.json",
+      "bytes": 845,
+      "sha256": "79181b76128d434c994def547803032d0519356bb973efb4d088101d72e1861d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-10.json",
+      "bytes": 10201,
+      "sha256": "92759efab063ffad77a43882f629d05ee7af4830b9899ec4243ae5b1b8f1e648"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-11.json",
+      "bytes": 908,
+      "sha256": "a2ab3f316c9f341c846ba838cb54f9bc015abe91fd2bbd270238d2f18d9ad2f8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-12.json",
+      "bytes": 593,
+      "sha256": "0fdcb1a8c7bd02d219db2bd6c0639aae789d64ea07db67cf185f1191c09b1174"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-13.json",
+      "bytes": 331,
+      "sha256": "e3b4f6bd1f55abcaf2ae620d495fdbb3ee2616b04e1ad9b721927c5ed5363936"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-14.json",
+      "bytes": 5297,
+      "sha256": "0fa28b04f2d3f9c2830b03b5aae6bcb96fc5d51f8c7d7daef8f3406c8d793f06"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-15.json",
+      "bytes": 24846,
+      "sha256": "fc69400d8ef0191c040d26dd30de8c1ac2d26f8f5c88bd0ce9d95f0148f5d430"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-16.json",
+      "bytes": 329,
+      "sha256": "803be73ea4e51bafd677d78a4365db89183a9b67a3ecedd97a50eb53b97214ca"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-17.json",
+      "bytes": 114,
+      "sha256": "ad1aa4642fda97741b4cb233f748336870d3dea4a61f5f04ac41ddc03c8b57a3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-3.json",
+      "bytes": 11907,
+      "sha256": "3d28bb5a3d74b840f74dff48fbfad592d49b400ae936aeabfe56e26a26c22830"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-4.json",
+      "bytes": 40098,
+      "sha256": "a16949f3a2881e9ef3f6358be4b9415e3ab6d9bab4ffbd49516adf44dc8f9ee5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-5.json",
+      "bytes": 8914,
+      "sha256": "eb59e8784ffd698f8a4acb335a804ca6da24da4e6bee96a2323c62f9e439c3b4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-6.json",
+      "bytes": 18318,
+      "sha256": "a3e53806798547656b597bf97ee88e18960d85ef5d2879d4339af27eb61fa2d3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-7.json",
+      "bytes": 18770,
+      "sha256": "d585e9f0380f3f6d2895b388383666e345730153e42cf1b8a50c1ccbb953831b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-8.json",
+      "bytes": 7777,
+      "sha256": "07f62cf5e0cd7d74790cb93c484d256eb7cd3d8a0b5f77f16d834bf3b133777a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-16_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-16_-9.json",
+      "bytes": 19988,
+      "sha256": "63c29de83d652db73317ed25c6afbf66c76bff61fc763c37d3a62fcc4799c938"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-10.json",
+      "bytes": 12993,
+      "sha256": "216fbd1e0549222f2436e1ce5564f8ae4fbe8d9207007ad0163b72d5a04facc0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-11.json",
+      "bytes": 7602,
+      "sha256": "0550975790cb7afc2624c2eb70b920fa0efa5c2fa0411500caf8b19a5fa08881"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-12.json",
+      "bytes": 1923,
+      "sha256": "4d0b89bd86acd67ab4cd0c9ada30c1e8397424e8c0c229c5451a469ea85e051d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-13.json",
+      "bytes": 381,
+      "sha256": "9f5762e4c57a81246c3c2336ac1a1273b8e5a4e5cfef1cf873f98bce9c05df49"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-14.json",
+      "bytes": 1391,
+      "sha256": "ec481924a59f839904ece51ca9e9f14e91c748c3c55b97e367e5a6a4216f0df5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-15.json",
+      "bytes": 1599,
+      "sha256": "5283e53dbf27d74d60b8d444902a24c1b5eee805e932d307c8be717bf4b87af5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-16.json",
+      "bytes": 1062,
+      "sha256": "60005fda144f23df8da7ec9826502ee6ab015480a8567bbe78190b8091a96ab9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-17.json",
+      "bytes": 116,
+      "sha256": "22f9b843170f95eabbc0e71bb2dc7e59d6eeb0b3564264c91db390f5630dbc7c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-3.json",
+      "bytes": 13380,
+      "sha256": "78c6f2a106d32815f5e43b4d41bf77ee23e36abf27d7c7d1e0b794a67c1696d7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-4.json",
+      "bytes": 9066,
+      "sha256": "45f131d92bdf087b9553137795a351584f748f1f57880b97b9f4e7280c50f028"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-5.json",
+      "bytes": 22429,
+      "sha256": "febdb6472af7a53cb29e6e2d761c14bac823eb5d97c7ef1cc1d811d907cf3536"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-6.json",
+      "bytes": 11074,
+      "sha256": "9ffaff89af83cb7b3835455ca1aebc24d3fc82a72ab3ea08c49cf4b8828b1943"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-7.json",
+      "bytes": 55845,
+      "sha256": "6337e9d8f6400dadab2277ec6f99a152839637022651935acc82c0e199f019ba"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-8.json",
+      "bytes": 19928,
+      "sha256": "3e9095944ef5371e9638b3aac7651ad7e603d6576da00462ccbd9e89405d3256"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-17_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-17_-9.json",
+      "bytes": 3774,
+      "sha256": "6ed8f20fcad466e29bdd21d1d5f8e107fb57167b0ecacbbf7899eea248ed5053"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-10.json",
+      "bytes": 9461,
+      "sha256": "a582320c9ae7a6035b130dc8e0ffca21fdd80c78281275fab859f4f7cb3d41a2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-11.json",
+      "bytes": 7260,
+      "sha256": "fd2b05c0349b020005b5221484520ada63fd10e81d9f5de61f3dc10ba7e7c977"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-12.json",
+      "bytes": 115,
+      "sha256": "bb3bf1187a5b8b116fe091c0407a08695bf8278d8e785ae2ff99bc4dc5ed978b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-4.json",
+      "bytes": 1713,
+      "sha256": "f3abdee50ab0df67accca7ed9a843fc20c24ae7c569c55d8774f1a8a4152bea4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-5.json",
+      "bytes": 48700,
+      "sha256": "341b21ba960556f8e4856492998e07b4a445336c5393684c4e7de7a50c1e7808"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-6.json",
+      "bytes": 60163,
+      "sha256": "84ab61ee4264cb0ce1b14f7499676b6acc420f24ac3672cac33054625a5fabac"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-7.json",
+      "bytes": 92284,
+      "sha256": "e060a946c0bd55883580c0f63294c0d5499fc696dbf27bb46c23fd2c26725dd1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-8.json",
+      "bytes": 147781,
+      "sha256": "f5389e73a90677b171ae01b133af307289f24aed06534a09af075b4f3016f50e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-18_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-18_-9.json",
+      "bytes": 11978,
+      "sha256": "3ad4d508862586b2a2b87d6483ecd4f60fa6b0abbf21cd52dc5ee64357dbe35c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-10.json",
+      "bytes": 12402,
+      "sha256": "68cfc9b9e30659841bba9d6276c19765f0674f6c2b87593536292adce4046407"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-11.json",
+      "bytes": 751,
+      "sha256": "d13d16dcbca7364f82c345ad6dd40d5dc0f31339a4ffd89a56000640e814a363"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-12.json",
+      "bytes": 1389,
+      "sha256": "fe861d2f61e26b33f7b6d4c3b9467f050a1c7eab3acdde2fd0ca48c16537481d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-3.json",
+      "bytes": 1472,
+      "sha256": "0b6450b2840460ce413e23d00b529c1c9c5746d628c42af7a4dfbb0180523a87"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-4.json",
+      "bytes": 9142,
+      "sha256": "53ef488c8ed1a9a6e954ee889a33886d321edc59e5b856b4885095f0d3eb1c99"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-5.json",
+      "bytes": 24228,
+      "sha256": "60eddd7b424d2c97f68b8059fa44fefa5be99753c6f96615c4a9de132d66cd64"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-6.json",
+      "bytes": 47022,
+      "sha256": "8c705cb948889b0668956e825a398bead50bd88f19bb245cae92bd99b1183eb1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-7.json",
+      "bytes": 85440,
+      "sha256": "0a00ddea07443f0455a6c739cf32171e86c6308535e053cdb397b50ec236f32f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-8.json",
+      "bytes": 69694,
+      "sha256": "f29cf1949bfcfc054f70b0927572730790133f07f4a723fe0d2fa58a0bf91575"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-19_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-19_-9.json",
+      "bytes": 11888,
+      "sha256": "68f542b3132c7b794c7fa9b870e0e4bc0d11e3c12ad49fbd77dcecc89acbc069"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-10.json",
+      "bytes": 1793,
+      "sha256": "705b4a5765d2d1b3a85402252d25b1e6b1c4993b94175dc959fc171043e65115"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-16.json",
+      "bytes": 4444,
+      "sha256": "7db3822ebf1400116cd9252ddb8a49c05d24df3c25481f1689b95026ae4562f4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-2.json",
+      "bytes": 19990,
+      "sha256": "3d0162f82991d9e28d4a3a72ef918ed4739d83c75481cfa379ed0ba4604773ea"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-3.json",
+      "bytes": 80799,
+      "sha256": "5423cc9c0bbd1a8ca23cfa38fbe01915b53eba8b7bc8eb9efd58b3a619344759"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-4.json",
+      "bytes": 91546,
+      "sha256": "5e33d15aaf81445e59ac35ff261ac18e34232532d01dfb93f13290a44bf66e77"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-5.json",
+      "bytes": 58624,
+      "sha256": "b7beca55ed4e1c6caacee98f826a0f24ec79d777e8c882132008b05e21782577"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-6.json",
+      "bytes": 9444,
+      "sha256": "73d198b78855abd81b27f33a164226a054196538891773fc85128c3233bac406"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-7.json",
+      "bytes": 2217,
+      "sha256": "550fbb16da967d74dbfa443bf305e4a86330b15ce80dbf8d6a32add87a8b01a8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-8.json",
+      "bytes": 3199,
+      "sha256": "3f6b2f7a03aaba2369a548b2f9b6a7dd8d658454243ee380d9ce48ae683b0c5f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_-9.json",
+      "bytes": 6962,
+      "sha256": "4246306c3357a5ff87933e2cdcb497eddf9971f427a3309b410205d9c02cc2a0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_1.json",
+      "bytes": 8372,
+      "sha256": "d6561f4332b5947736241c3966cd732d529a1609c7b611f7560475ce4cf6a89e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-2_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-2_2.json",
+      "bytes": 5648,
+      "sha256": "a0225c5db9da0de59f4f9ed7eeec041418242706ca3f0b3e1e015f271d869607"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-10.json",
+      "bytes": 3716,
+      "sha256": "ef0590103bd0c625fe12b3716ea2b507b5d7bde64144a733232abb76cd4205d5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-11.json",
+      "bytes": 3080,
+      "sha256": "6957cb6451958dfa6214cb88fe1c2562faa4553befcfa3526766b1ec35e1bb17"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-12.json",
+      "bytes": 1580,
+      "sha256": "810d7ae0229cb8991cea679760faeba8d315460e718fdf5fc0ca05ac7f7c4a76"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-4.json",
+      "bytes": 312,
+      "sha256": "914f3a3eba466d03cfc212af3ce7533ebd3963179a2b6116284a5296e54daa20"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-5.json",
+      "bytes": 571,
+      "sha256": "ebef90b336f1548aa225a134915cabae2859ddd8ef7146729fed29bfb44f2d77"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-6.json",
+      "bytes": 11143,
+      "sha256": "9a63453c7c3661ef5b77e3574d6e67b6eb10e221c6169e869dfd8409ac3b6ba2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-7.json",
+      "bytes": 155703,
+      "sha256": "81759293ff9db758db18fed47af575c3558a321eb59adc5aeb853231bd4007ac"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-8.json",
+      "bytes": 23782,
+      "sha256": "c53d31d56c90ecc82ad3fa3bcf4172d9bb34e739ddf5bfbbeb3bcb3b38c0f340"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-20_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-20_-9.json",
+      "bytes": 3431,
+      "sha256": "801cce78cec4831394fa59a1afca85cab235184d1f5f5d8a48e6b8bafc128e44"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-10.json",
+      "bytes": 5496,
+      "sha256": "e07f0e4c9715c7894931294e10c026bcac6a421c797ad6f9a70c6212422b983e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-11.json",
+      "bytes": 2990,
+      "sha256": "481bf4c08754ff449c572ec0266c6ed9b4cccb7764efa91ea37cfc47927e1fae"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-12.json",
+      "bytes": 379,
+      "sha256": "e1da40507b74e5dee81058f1dd9778239723c19cea009b448fe9e22d6817b98a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-6.json",
+      "bytes": 955,
+      "sha256": "ee6e111264f8bb81152b100ba7797a1cb48ecb0815d256f08be778ae32fb2338"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-7.json",
+      "bytes": 26320,
+      "sha256": "3d7d0e788a325936f9c4771d61c0ad87a12c93538ba6b7d43477b5ae2ba2293b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-8.json",
+      "bytes": 10900,
+      "sha256": "9da078326e7042574d18acb0777000060166bf117badb01bd069bc01271aac88"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-21_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-21_-9.json",
+      "bytes": 2989,
+      "sha256": "47a8550cfc37a9605bf84a55bff8e0b93d72b3acf10cfc8f029abf919ea1d7b8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-22_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-22_-10.json",
+      "bytes": 1353,
+      "sha256": "4c95250d1b2e285c50d3dbc6e85e133ca2ba64df465212d7d2ba035348e96511"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-22_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-22_-11.json",
+      "bytes": 2474,
+      "sha256": "d4a297f4bf1132c15fc0c59752ca18c1595ac0d56bf46ff4438021ddef4860a5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-22_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-22_-12.json",
+      "bytes": 249,
+      "sha256": "2f3be5f6944e8cbdb95d24657881c723ee19cc2132791405f8dde1444645f459"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-22_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-22_-7.json",
+      "bytes": 18665,
+      "sha256": "06e7022f7fb7122543892adcd156e3313aa654f057d61d62c86e29acf1168641"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-22_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-22_-8.json",
+      "bytes": 8910,
+      "sha256": "1dc374d57c086c9698bd4757e7e132f75e3aea1f65151ee59509e23080a18a2c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-22_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-22_-9.json",
+      "bytes": 8568,
+      "sha256": "fd8093145ae27754d1cae8bf44c47aae23c4909de499b99c72c23c13bf419384"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-23_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-23_-10.json",
+      "bytes": 865,
+      "sha256": "7e417d0923f8f60fdbd933581b9f7f09390f7695e2f3f12bc09a3a18168b785f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-23_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-23_-11.json",
+      "bytes": 3537,
+      "sha256": "56242b2699d0210ea95b88b817643926ffd616c9f03ceca284e408effaf0a557"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-23_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-23_-12.json",
+      "bytes": 2101,
+      "sha256": "0fec6c24f83f55448b2f1360ad7d2d6dde85f48bd34bf6a0c3231cd69a35fe99"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-23_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-23_-7.json",
+      "bytes": 6300,
+      "sha256": "cecb2d4c461f1690b6845782a3fec7471a7a5bf4c49e1eaaf1842a950492a293"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-23_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-23_-8.json",
+      "bytes": 47000,
+      "sha256": "6006ba8e7207d73116a01181131975ae6b5ea4e0d58fff4a2906a9d869d102c9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-23_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-23_-9.json",
+      "bytes": 217,
+      "sha256": "74d91e08ee874f02be28928914ec845adae334c99125d63eb1e8293f4caf5a58"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-24_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-24_-11.json",
+      "bytes": 166,
+      "sha256": "567ddae7b332b1bae125855e67a65740d10188fb6652befcf50f390c550db00f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-24_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-24_-7.json",
+      "bytes": 113,
+      "sha256": "d4a30e23d7afe87977e44ee304ba9c4cc1ac65e31abf45563a732eb82dab2e27"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-24_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-24_-8.json",
+      "bytes": 9584,
+      "sha256": "553082c5c08e842394dadce5a95f513089f969db9443288122744819908d27fd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-24_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-24_-9.json",
+      "bytes": 10831,
+      "sha256": "a58ffc364074b86956d0f4b907373d11129bc579dededd79bcd9832f1a2d337f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-25_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-25_-10.json",
+      "bytes": 551,
+      "sha256": "7cee7537ae7db1009cb4d85a88e7ddd2010d57c5d74fa620749d0e50228cb218"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-25_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-25_-7.json",
+      "bytes": 6437,
+      "sha256": "f1c0031dfe74a7104c16786afac1bd1f6876b8ced5ba8ad45c0af9d937139079"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-25_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-25_-8.json",
+      "bytes": 31340,
+      "sha256": "803f5102fa0c7eaf397e775a156c6675a7250ef8f1364da763d7c9d35d1fa8d2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-25_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-25_-9.json",
+      "bytes": 7971,
+      "sha256": "1134f3276a94bcc4c3274d71e2c55201f4b5d77776b35b38ffa1b97576a144a7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-26_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-26_-10.json",
+      "bytes": 2845,
+      "sha256": "9a11a709fd9836ef5957377bf68e3647768618313533d918211b037d8665aab9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-26_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-26_-7.json",
+      "bytes": 26401,
+      "sha256": "5309fa3b4b8e301291a93b66eb0161b9b5ef816fcb444132176510f2f204000d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-26_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-26_-8.json",
+      "bytes": 8401,
+      "sha256": "f2c4fa2b8a321fa4d169a2ee5075500632964a314e30a39e84eae2fcfe648794"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-26_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-26_-9.json",
+      "bytes": 7171,
+      "sha256": "c93842a159fe123a3215d809b84b3d0a3e175394bdf4ac5d1f18a7a4397c0574"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-27_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-27_-10.json",
+      "bytes": 272,
+      "sha256": "a75243702593f242ecf228e41a2bc5ea3f901cc2d11c6286d3325cc3ac5b5b06"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-27_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-27_-5.json",
+      "bytes": 112,
+      "sha256": "debc2be650d4feef66f37415f1bd90c4726eb25673fcf152b5bd89ae22c3c745"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-27_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-27_-7.json",
+      "bytes": 71232,
+      "sha256": "d7e19d140b2dd110dbabad63910700f2e4fc56e6516d4e831d14635da973703f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-27_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-27_-8.json",
+      "bytes": 4221,
+      "sha256": "6bd608f8acdb74608f10974cfca82fe88d912f5fb7531d52cea7179ec45b6080"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-27_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-27_-9.json",
+      "bytes": 804,
+      "sha256": "acc3b391a5cf07c767afaaee9debbc5b140b32bf5020c450c5cc60fe023762ec"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-28_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-28_-5.json",
+      "bytes": 162,
+      "sha256": "49c9a837ecd31ac50c98542f5bdb694fd9d5cf913513aef78d1a6322f71324d1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-28_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-28_-7.json",
+      "bytes": 161,
+      "sha256": "503dcb3a14d3ab25cafedd4924335e1626add21e41d87a26b995b465c1861d0e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-28_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-28_-8.json",
+      "bytes": 5269,
+      "sha256": "727876f5a1bdf9cdab7a137b4c248b29f7b77818d49d5e8dcae2ac0eb90176c6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-28_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-28_-9.json",
+      "bytes": 646,
+      "sha256": "3ecae92eafdb79cf4be323f24ef5af1559313e7b0d88754af9bbcee2d13b8b42"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-29_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-29_-5.json",
+      "bytes": 728,
+      "sha256": "1e14a91d69fc7cfa6b379254850fcaee5f33c0a4ed3edde1c22a43027bbd9a17"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-10.json",
+      "bytes": 1884,
+      "sha256": "f3fe5ef25f090db401fe0d182b91dd87cdb3ed0b6871d29269901919feace5a3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-11.json",
+      "bytes": 113,
+      "sha256": "ec7838f00d89c200ea3d8f34898a19c7852fa3ba399576934b269fb0692b5639"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-13.json",
+      "bytes": 113,
+      "sha256": "1226674f4dcd3e77d3289176db0689f205817a2fdcaffb5cbeb6694b1add47e1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-16.json",
+      "bytes": 165,
+      "sha256": "4eddbabf37061a400f1793102d8a6cd7a5f517e2de64b81da31dd6d6756ed541"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-17.json",
+      "bytes": 1032,
+      "sha256": "f533e85eeaa3135d0d48e9cd264f58e3d25cb60c0de92596a952dc379382ea97"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-3.json",
+      "bytes": 77878,
+      "sha256": "0ca15a257ac70dd03a159d28c627533e655ed65136b14f802e473e330d9edd42"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-4.json",
+      "bytes": 93294,
+      "sha256": "650c0b77db2979020d92747b2d912687cbdd6be4c42f8124d9821853fe18e0b1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-5.json",
+      "bytes": 45300,
+      "sha256": "4258274d521fbf1c526a2d99f8eb0f9d3b9e7b1444491f08d816bacf84a01eb6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-6.json",
+      "bytes": 7185,
+      "sha256": "982b4a0d26d50c7a423067f0cb706154678f97cf4491d789078e146506e9f227"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-7.json",
+      "bytes": 261,
+      "sha256": "244d798e423e4519e4009e1765620a5f9502ebd583a8aa632bd3cd1fcdb6950a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-8.json",
+      "bytes": 4391,
+      "sha256": "9a7338cc203b5eff55069e5f20ea5b980163c81b272d652afe500fab706b6156"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-3_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-3_-9.json",
+      "bytes": 12560,
+      "sha256": "895bc5f25b88c65ec0a3e00a8da6828cae1f24d0ebf2a1978e94f3f9a0e2e2ba"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-10.json",
+      "bytes": 800,
+      "sha256": "5a9a09f0362084577800c076541f5b1a01390f2ca52b3fce0b7b5bb6d2e6de8f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-13.json",
+      "bytes": 3156,
+      "sha256": "5d7d074ecdafbbc1b0da6811fd3ddb6650b221b02baf222dc7c79d594f7d2624"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-14.json",
+      "bytes": 1271,
+      "sha256": "5e984c57d249d42dc26f78c555c7330af391cfc8b06e0f714a37e78622279c8a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-15.json",
+      "bytes": 1379,
+      "sha256": "16a2cbe8fc5c1134c81cf60337d8383f272a1206a2ef0f508c693bd37fe07050"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-16.json",
+      "bytes": 2515,
+      "sha256": "3cb7488c7c5c0869f4331622d613a83b823fb89469312c7ee72d335bdb0de10a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-17.json",
+      "bytes": 6046,
+      "sha256": "8130667803b97a0d201206a7f8e2d3e76564856c1820286748359670101efa49"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-3.json",
+      "bytes": 56404,
+      "sha256": "c3828658d36a43c7c48879f9363b1ca53f404360b38d75aa3486e37e4354bae1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-4.json",
+      "bytes": 100826,
+      "sha256": "1660b800ab784714bd09a9748656c5a684cc64573a72edfc07e94c8e0869b7de"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-5.json",
+      "bytes": 41829,
+      "sha256": "5d839aeb208eae00288cbfee299a7453f949a4575fd0611fbd2658736b07520f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-6.json",
+      "bytes": 24399,
+      "sha256": "6be820498e89e7998a6b2f33a2cc9441c8aa536fc2bb326c1b52bfde240e9335"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-7.json",
+      "bytes": 9434,
+      "sha256": "766c7eed0201bd22ad6f99b0afc47fce2cc5829e71a7879083239da0e2c1aa00"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-8.json",
+      "bytes": 8489,
+      "sha256": "a5037704cae195c9f7c05e0773f9f85190bb3b54706f63dcde95a7fbc0b12d3a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-4_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-4_-9.json",
+      "bytes": 18800,
+      "sha256": "79884a509cfd6903f759cc38ae2db029aca25190d42d87b9c01cc64f73fc562b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-10.json",
+      "bytes": 4364,
+      "sha256": "4cab7db97ea7ea0d0cb37ce20dc6a1db6ac25648cfc68ea22d53cf54e356c765"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-11.json",
+      "bytes": 2627,
+      "sha256": "f0e7bdddd65a4dfa8efb29039057521487f616106506b4aa9251ca04ae078118"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-12.json",
+      "bytes": 1111,
+      "sha256": "7c8c5d7399460352083ee5cbebf0c71055dcd28a9626237bb9653e3ae81715c5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-13.json",
+      "bytes": 4729,
+      "sha256": "bbd4fb9fd1af1f4ce880148c8d52989286949ba527d9c987ea92d933d07cfbdb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-14.json",
+      "bytes": 10805,
+      "sha256": "f5bb590ec10a5bbf5fbb0ba6d29469baa04fe1a325b95724d7a49ac61cfa2a91"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-15.json",
+      "bytes": 5972,
+      "sha256": "1a65f5c3c637b4d94245386691df932c7357ed016ae595c3b24d8475e98aaa08"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-16.json",
+      "bytes": 8045,
+      "sha256": "bf8bc9371b21cce080824d2897e9b20dcfa04da2dbe3aea78ff32ea804cfe4c0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-17.json",
+      "bytes": 2010,
+      "sha256": "44adf52c20f48d741c7eb810b3f0c29797cb2a41523592b6c29d3ae5b4eab767"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-3.json",
+      "bytes": 66091,
+      "sha256": "a48e09fc2dbf016c8eadd6a0e3cfe73f6ecb34994db622ad72065b5171da67fe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-4.json",
+      "bytes": 27962,
+      "sha256": "e12d68642116084e8dfd49b1b43c4f84a564d64d70daf80f0bde59bf2f1e3680"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-5.json",
+      "bytes": 7829,
+      "sha256": "ba5e18904ab2705144511ea47665bb6f14c79b445d4923d87d4ccd2a506596f1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-6.json",
+      "bytes": 5761,
+      "sha256": "21d37abb7dd3e940255771dc9fbd67a87a9c95eca85d8b9d78be89e00f03b8cc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-7.json",
+      "bytes": 6959,
+      "sha256": "69382a49577dc4d53432ded6fff65951845d22408cc62efd733f893486647360"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-8.json",
+      "bytes": 1727,
+      "sha256": "3a31de3de3181c1ee29d9af831b0b9935ea3184987412c083101188c5fee3a6d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_-9.json",
+      "bytes": 11704,
+      "sha256": "9db8ac9142b737bd3644fed9facbf9e44b6a12e9b0206a9c88d067496bbd8452"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-5_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-5_1.json",
+      "bytes": 322,
+      "sha256": "1c804884163d409097d9fe6ef0d8c471dd1dc939be78ed003755371f58426509"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-10.json",
+      "bytes": 46217,
+      "sha256": "17b79314a0b79b7dcb497e3ab449d3bf00e113417c76573371b6bfee598133cb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-11.json",
+      "bytes": 12187,
+      "sha256": "8667536b2b1610924ce4b4021c7e556737f9d7e45d53cf8fd8ea3fa061e8e7ac"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-12.json",
+      "bytes": 1485,
+      "sha256": "e564a8ed931350f3fb065804805c3c4509f4307c729201d21408cecab8f9528f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-13.json",
+      "bytes": 10545,
+      "sha256": "b073bf12d86d44e22ecc370ffc24a8b227ad9300e86f3d6eaa25e119d886dd81"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-14.json",
+      "bytes": 11938,
+      "sha256": "1e13e4fe8027edc509570a22405aed278d97916663dc4639ebd5d14aca362093"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-15.json",
+      "bytes": 1076,
+      "sha256": "abce6ecac94fd97e7548438968e17fad85a33e131d51e377185fb745a5572574"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-20.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-20.json",
+      "bytes": 522,
+      "sha256": "8827401d4dfb3f087a3b762ae8b5250e91f5d5fe0b938bb7845f0d5a437a6f5d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-3.json",
+      "bytes": 70935,
+      "sha256": "49b9c9f857b23f7c265aa5c4a995926df8d6acab5c6179d431c5c6c464044919"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-4.json",
+      "bytes": 67072,
+      "sha256": "266970f09323959de484d34c121fc2b060c64004f9bcc214a6de1e9ef26c763d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-5.json",
+      "bytes": 36014,
+      "sha256": "cc71403851274c142d953d6085b55c73a27e2a765e5492b6dc2dd34078ef18df"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-6.json",
+      "bytes": 4124,
+      "sha256": "0ba29d6fb9e03aeb187b635c83662746a8fd5626d5f356bbe2333b6c149b305e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-7.json",
+      "bytes": 474,
+      "sha256": "b294c08bc3847bebc57a7b22621b8cbfc5d4876027fe5ef9172327c40ec9e808"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-6_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-6_-9.json",
+      "bytes": 7659,
+      "sha256": "42685c2308174ff7f3b8a7e2d7e4d7408a052c918844fb57914fc97cc3e53b91"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-10.json",
+      "bytes": 6502,
+      "sha256": "e0961d2971304d2180297537327f46731c694eee7954c614be50c2815fa94473"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-11.json",
+      "bytes": 6746,
+      "sha256": "1d685f8f27b1743cf2b324c40258af21c5119ce04e596efcb9839d9e9b6cbfe8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-12.json",
+      "bytes": 1392,
+      "sha256": "06da96f6a200175233c08c95ffe806aafe2040d5a0559976464742a7bcebe6a3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-13.json",
+      "bytes": 1829,
+      "sha256": "df3e1631d655b5b6facb62716910f71c9ad71d2ea165ae33419b7979ea28bb9b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-14.json",
+      "bytes": 326,
+      "sha256": "c267fb575368273c39b2a93511c484921fb11deba71e80c52990c695be3c3a95"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-15.json",
+      "bytes": 164,
+      "sha256": "98dbf016d7fbf4bd6e7a9fc38227e06b463ed92b93bcb3555e2e2f569a06b436"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-19.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-19.json",
+      "bytes": 2294,
+      "sha256": "8ec79370531e77dbd63752412494489fb20fe5da6eeb0d54065faef3d16f4fbd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-20.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-20.json",
+      "bytes": 2189,
+      "sha256": "6a1103c5f71b9d643c266fa2cd1077712cf9f15816f014c5e830a6a18f7071ce"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-3.json",
+      "bytes": 95353,
+      "sha256": "4b027780082b38ad0f7215c67338308cabeb467a597f712150b766b149566047"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-4.json",
+      "bytes": 50820,
+      "sha256": "234f9c430397efd7fb39a83766e6bc925e566de32f4999bcfe24b0dcf3b14e56"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-5.json",
+      "bytes": 15750,
+      "sha256": "51c8c64b67291d901d5640c67cd468e7d8f04be8319bc2830b03b71c9b1af9f1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-6.json",
+      "bytes": 1842,
+      "sha256": "de89fe52523df050e12d133f197b7d2d8dfcd9bde2de7fda9613684f8f212af9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-7.json",
+      "bytes": 4633,
+      "sha256": "79fbcea8655421fd7163e2572f38d14573d45d20757bc9ed7d76990b8912a622"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-8.json",
+      "bytes": 166,
+      "sha256": "ce8f3a05d42ac57dcc9c734e31caa3aeb43b28a1f7566b00560b404c0f845d01"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_-9.json",
+      "bytes": 2209,
+      "sha256": "672c5ff3d2fead5a1c50bd98a95b265e4fe5d5eb62e9d414246e76632275cd32"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-7_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-7_0.json",
+      "bytes": 31852,
+      "sha256": "d88aa6531d2a892d22db9de4c6342f932c64229cb7dce3a0ee7cb99099d463b9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-10.json",
+      "bytes": 589,
+      "sha256": "560a73bd5c5215113e7490c0161086960ac6c51f130ea3057184356c1f81b024"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-11.json",
+      "bytes": 3030,
+      "sha256": "5449206e927301dfcb7d36e18b85cecda8a73d3dfb74a4b68f9a2f000ada685d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-12.json",
+      "bytes": 1668,
+      "sha256": "ba88c61d7e412d0c73f981ca0e97c5fe83aeb2d713f090dfc4677f8166297099"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-13.json",
+      "bytes": 114,
+      "sha256": "366a68ed6bc45f02e5b57f71cf642c427e4ca69b64335e694148d7df9f88b484"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-14.json",
+      "bytes": 3016,
+      "sha256": "8e60876da6703898f6f59fabd87ef3e11cc21e75052763a878233134ff3b966b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-15.json",
+      "bytes": 2228,
+      "sha256": "4eaf83df7a603fd0974cf4c00a6d5a2452c6e2fbab964d12133054e6d18c2466"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-16.json",
+      "bytes": 1889,
+      "sha256": "86f095d8ad1b92aae4d50fa8e39d74cb7fb13aa7cab21c0551d70207601c5a3b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-17.json",
+      "bytes": 635,
+      "sha256": "9ca598ebe2dfa9d52da6d46eb818ee00dd1ec5d5846380c8b4396348216246d5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-19.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-19.json",
+      "bytes": 1036,
+      "sha256": "597d9084838093216aac224b19bc110a25ca33772825e84046461a02056e6785"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-20.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-20.json",
+      "bytes": 191,
+      "sha256": "3f801d302c54e9951a8fadc8df00cf501b4c73540b829b8185cbec6277dfc9eb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-3.json",
+      "bytes": 38438,
+      "sha256": "981c84449e02432067324a5f4ce1b4a1e4aef462fad2569c3132d20174222d69"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-4.json",
+      "bytes": 9276,
+      "sha256": "0fdddd701204457cf4cfe34a04f106ee34ae8998d443617ff53e4ae80b17c20a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-5.json",
+      "bytes": 8966,
+      "sha256": "d8e676d58dc5ad750aa2b72df8ed3431aedaf00333fbdd126841e9879fa88296"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-6.json",
+      "bytes": 37102,
+      "sha256": "b259cea3db70eed62d051bdeb93e1c554cdd5bf9d3a3cb616bf234edb1736487"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-7.json",
+      "bytes": 29433,
+      "sha256": "a8ea5fd3addbce2cc32fbf6f34f6c30a31ecaa1d3d548b72678a878a6bc22030"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-8.json",
+      "bytes": 217,
+      "sha256": "f0ee898a4dd805e3ae0fe9bf6a5c02de4af1036cf23b2db4f331d4632eba13d7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_-9.json",
+      "bytes": 1965,
+      "sha256": "81651e032946c572dfc0f10503bcbc7c89c2e0f03001296b342a73a3adfe69ab"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_0.json",
+      "bytes": 12803,
+      "sha256": "10da1b72f997063a39e9619c27a4f9e64b6922a5ceefa58092dfc7c8e501f342"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-8_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-8_1.json",
+      "bytes": 457,
+      "sha256": "4f89246318aef9197be59637d4560498e342b4d011333570a09a1011563b7fe5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-10.json",
+      "bytes": 216,
+      "sha256": "1aeb37f6001a3664c6401f681c75dfae73cba1cf4be41ad91bf13ede596f0295"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-13.json",
+      "bytes": 4449,
+      "sha256": "6a1d96ccf48a7598b059df24bc951e560c36ba409265960e70c2c2e317db2b3c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-14.json",
+      "bytes": 11503,
+      "sha256": "83d9001ba702da85587f3d0d725168c1547f555b62f5a556697ec26fff3b2f78"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-15.json",
+      "bytes": 1061,
+      "sha256": "ad58b1849ecd3856c10c027ff9c5e7d74a78ef4ab5334958e06ede6d6fc5b9c8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-16.json",
+      "bytes": 112,
+      "sha256": "7343fa864987715659044fc4e1a12a53f72232d07851b42dbc8acfe40c752ca1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-17.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-17.json",
+      "bytes": 2191,
+      "sha256": "13b47d213ecc92c8a6042eb0953e43fc263f02f87fe50ff0d86e88301c3fb2cb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-18.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-18.json",
+      "bytes": 1270,
+      "sha256": "2fdcc4b6f0f69a067fff27f66f122d7bba9ea0311463f3509561950681c60171"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-19.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-19.json",
+      "bytes": 1443,
+      "sha256": "5d778f7c4fe5f460c54fec7de3708b69538ae2685574613716f107a7b7dcec63"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-3.json",
+      "bytes": 13727,
+      "sha256": "d6f1e1e70e8a1c1828442052b437a4b60734b87e790d81672c1f8b3fedf69417"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-4.json",
+      "bytes": 22624,
+      "sha256": "37f6d75eb07d07feab1247de9e7ebde94536478e50288990171ad4c727404457"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-5.json",
+      "bytes": 28121,
+      "sha256": "6f236a923a6e5ae94a224287ebcb5747e1353add3a817338087f64aedaaf533f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-6.json",
+      "bytes": 44123,
+      "sha256": "99e6ac08d0957d98a3ddeede20935f3a4bb9a2f145dc6a176f952d9b9547524b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-7.json",
+      "bytes": 9461,
+      "sha256": "8ec0c32a96e6b93b777608de8907901bbe340fd9287b5fa85c64203fb4969731"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-8.json",
+      "bytes": 3278,
+      "sha256": "715cec875d79fd861970e220b83b18b0fffaef70004acd60ab9bc5064db91613"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_-9_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_-9_-9.json",
+      "bytes": 1153,
+      "sha256": "71936130e5f8c4d003b817b535dd4b3f32687b7bf99d667156069f9f9cdb7151"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-1.json",
+      "bytes": 125744,
+      "sha256": "60302827678f96c5c748e4a4c468c61c8f65b79198c1494a8f522071c53a1a3f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-10.json",
+      "bytes": 109,
+      "sha256": "f58e52b6dcacf260f49461aa3627580fc132212812230f45522253ea41f51588"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-12.json",
+      "bytes": 109,
+      "sha256": "4b48b7bba2144c9ce60b9b648579078d4f2702566e57c2fbc1afc94c28839fa2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-16.json",
+      "bytes": 159,
+      "sha256": "7ebd8f7f3e11caca61bb2937ed2828ed9efc57a08978ebbaee964278b6ef10fe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-2.json",
+      "bytes": 93084,
+      "sha256": "4230c724d969721f2fe2f5ef5f2ec6d75c43fa64ed35714188c1a12f18c06734"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-3.json",
+      "bytes": 77764,
+      "sha256": "0d581f79daab3f537e5c15162a952cfbe507fd95b1fe0b13f95de6c8c3932f24"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-4.json",
+      "bytes": 52006,
+      "sha256": "603b74e38e8e4fe1cb3afcd664299186f471a07829be370021c1489dd5768306"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-5.json",
+      "bytes": 13525,
+      "sha256": "85a45419e48be7c971d14c3770125aa0bffec54643abc618eb887464d5beaa45"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-6.json",
+      "bytes": 5411,
+      "sha256": "7e6382c37b1683ac9fc83831cbe960fca1d54d9bfa7621dd33abdeeba49df8fc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-7.json",
+      "bytes": 748,
+      "sha256": "87a4690b88833b9a2da83ff11372c7cd2a2f32a30fa72f223b6d7373b01d7161"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-8.json",
+      "bytes": 3235,
+      "sha256": "a39862ba52a24be517fccf8147c5bc7a91ca5a67341452af2397e0a9c31d13ee"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_-9.json",
+      "bytes": 107,
+      "sha256": "4a392ed4c9c0a920b26b2573708da86104386479500b59395abbadcba82c2fbf"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_0.json",
+      "bytes": 99597,
+      "sha256": "39ae32bdabc197a92aa3a4fa5836c96d9d8d9f49943b1923436ad41f5135442b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_0_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_0_1.json",
+      "bytes": 60343,
+      "sha256": "4bfa86fdfa28e0af7af6ce0b2ebfbdb3db91a478324e3fa27b7c493ef33b9a22"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-1.json",
+      "bytes": 78495,
+      "sha256": "3db7c14a7258b688c8c96bea879b9be27eb642976d61fd382dcce88c48cd9bb0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-2.json",
+      "bytes": 52332,
+      "sha256": "8eddd62d8b2810e7d66b73f3985254ec7c78459f073bad4e9711125697215a01"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-3.json",
+      "bytes": 99479,
+      "sha256": "6955d87738de000960acdc278c5606260d830bb168d5c4e8e10b4e8b597536b4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-4.json",
+      "bytes": 105952,
+      "sha256": "8c8b41d68dafb1fd456b0adadf443ff1f5ffe9922a107a51dbe7295eea4f0e0c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-5.json",
+      "bytes": 45607,
+      "sha256": "c34fbacae900d619418963e8dfabc027d6b1ac4142ec2e59081addd94185ef64"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-6.json",
+      "bytes": 13287,
+      "sha256": "1697d51de287a66163e4c7168bf4aa51068def6f73412dae65904722972bd64c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-7.json",
+      "bytes": 1494,
+      "sha256": "c3d39af0054d3f0e0f7d754d38aaf7f1f44677e163e6ac3523b7f67cab27d751"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_-8.json",
+      "bytes": 2571,
+      "sha256": "9d6582ad815cbf6c4a350c917434e1ba1295a23be36fb71298b7533c93d12944"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_0.json",
+      "bytes": 38097,
+      "sha256": "522ff4103a664b22a15b928f9f3c646d2da1aad2d7ebf8e86886bc239c52d407"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_1.json",
+      "bytes": 45626,
+      "sha256": "2cc29a5879f610c3a499d71a552307d6d68a1a5cd97000bae2f79e8bfa0973b1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_1_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_1_2.json",
+      "bytes": 886,
+      "sha256": "293739be77744d57fdc61d4b1c0e6d569102c5883709761aa1de42dc735b09de"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-1.json",
+      "bytes": 9598,
+      "sha256": "c31c08758e50f34d4db8f41299c0dddbfe41daeab50986e46113724a7d84c29d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-10.json",
+      "bytes": 4982,
+      "sha256": "110a1bd011c8118f18c96572ea374aaa0e7cab70fd08615e19223414e88e9c89"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-11.json",
+      "bytes": 2783,
+      "sha256": "70d3903e9bcfb4a138001ae50c4feed9b71cad743c39d1cd23dd53ed1b4ab78b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-12.json",
+      "bytes": 3096,
+      "sha256": "998da078716c1266ec90013ccf02130d22c6381e853b1e04a8ec02c2f0e001d8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-2.json",
+      "bytes": 4302,
+      "sha256": "e9e31172b44970a6218e6e1a1815e94c74c31105d0a0f2725279583a9b3101b8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-3.json",
+      "bytes": 27649,
+      "sha256": "456155aeb434202274d37cc488078e6cf563af42d0b630a99b1beed7b04d6414"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-4.json",
+      "bytes": 80509,
+      "sha256": "b5ac041d52a5567b9f69d2f720857b091896691cca2e52ef50b2a24f405cf2ed"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-5.json",
+      "bytes": 56756,
+      "sha256": "19041ca54dba9b9fa673d69731140c7a45b8e81cb66e40d24812cbd782f8eb8c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-6.json",
+      "bytes": 40000,
+      "sha256": "0560f4439bec91825d0db7106ebf90f88f3ee4a336341bdddbe352e086b16371"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-7.json",
+      "bytes": 13289,
+      "sha256": "7ebc8f49f843731bfa4f1d219eafe29364c96cfac89ebd58e1c21520f93c9fc7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-8.json",
+      "bytes": 16674,
+      "sha256": "7760e68ffe2f22c59e71643c6c31e370d0fb6307e2b2535d4848a1497cddd7eb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_-9.json",
+      "bytes": 7238,
+      "sha256": "7b59e78218ac822ae48d9bbad2f981402b3b596f2ac476620033952e20ebcbfe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_0.json",
+      "bytes": 3682,
+      "sha256": "deee36a7fcdab4f17f0cd25302ce1721baadd0819ea85e28ec6796d0a52afb45"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_1.json",
+      "bytes": 26871,
+      "sha256": "ba7cf1c61746badb2b801feec8db7c52738305b7ce67162406fee4fd6d22c4b8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_2.json",
+      "bytes": 3083,
+      "sha256": "f54d6096192ccd3305acf3d963dc6f2c235540be30d3b9bcd44ce80d1c7c4c86"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_10_3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_10_3.json",
+      "bytes": 305,
+      "sha256": "6fbb78beb18949ba80c1d3ba109bd13d4ec7c9aa3bbdcdcfc8c581608305f4a0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-1.json",
+      "bytes": 5188,
+      "sha256": "7d3588c732911b76d9f61450c80aa92ff92f69df522735652d284f1c8b15ab73"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-10.json",
+      "bytes": 27549,
+      "sha256": "1f7eb2bfe6c2994e6af32cb1383ac0e26685f470cc0fd9fb56a975f21ff3a358"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-11.json",
+      "bytes": 10391,
+      "sha256": "ab3ac112f6cc6437279c5ab1cde7b459fd975363a49b71cc61ac558af17a1e14"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-12.json",
+      "bytes": 19332,
+      "sha256": "4c079783a9e4eb8491075022d8127834a3ea57cefb9dc49b229979ecf5ee652a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-13.json",
+      "bytes": 6487,
+      "sha256": "ecc98ca3dc52f5d7172f25f478a7fde02241d34ee504d557b4118bed5b055843"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-14.json",
+      "bytes": 1855,
+      "sha256": "2cc98990c37b46dab67d7dbe001f95e21a4e9faba895fd4295f5617d797c329a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-2.json",
+      "bytes": 17728,
+      "sha256": "bb6eb2317fd766d4947ffaa1e41aaffdb9c404fbcabc1e076d6aac5614d0d6fe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-3.json",
+      "bytes": 24809,
+      "sha256": "541b2ba31a5aba5d5faa7d782e823ca79279e522f1c091af38c014f428f0f5ab"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-4.json",
+      "bytes": 42635,
+      "sha256": "1fb43c2ffe4813bb5f6f2994b15f0385801d62114f758a214bd3a0418be47544"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-5.json",
+      "bytes": 52967,
+      "sha256": "f867b19f8c73d89289fdb83817028b76d567818061e4d90c9e47565a772ccc34"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-6.json",
+      "bytes": 53899,
+      "sha256": "8013668d4d1ca94da333eea66507417f9646987207de2cb683e40c5ea74ca901"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-7.json",
+      "bytes": 26820,
+      "sha256": "7260ecd3544e03dedde98469266f10a6d144907bb1896f1771f7e8d2454c3268"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-8.json",
+      "bytes": 26655,
+      "sha256": "a70c8e40142bc1a62d9da47f076defdd2f06acec202c5e7f60bb1b8209483bdb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_-9.json",
+      "bytes": 47001,
+      "sha256": "386f5317e21a2e19d0bf133f822994e5412a3864afcbaacbe45a23d9b90b6943"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_0.json",
+      "bytes": 691,
+      "sha256": "0867c2131d2866e758e26e8bf0f70b57e06cece2fd86db975f7bef1fcbef4608"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_11_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_11_1.json",
+      "bytes": 105,
+      "sha256": "b0497c5851ffd2cd969d10279d6d41276b19818b3495fda5db45c5bf0339eda2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-1.json",
+      "bytes": 173,
+      "sha256": "d53c02d733dc285a0fda8ce1502f9a80d9fa64cdcd4b3e84e24bce577678a408"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-10.json",
+      "bytes": 27098,
+      "sha256": "416ea3d15b9dc4c5fd170adcba185aa32a3ee1391b269777a07dd4281024456a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-11.json",
+      "bytes": 19783,
+      "sha256": "fa2dc6c745243e493b83216ce263c8442ebddf96ecb5b4c1eb554ef2c57b37f7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-12.json",
+      "bytes": 21364,
+      "sha256": "ff6776a0bec526f1df0e571374079f8ef2cb3cd0d32d602de98371736d78ab17"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-13.json",
+      "bytes": 8274,
+      "sha256": "8ce1eb61f6f7133529713e8aa59a79e2f6c7f9b5b988cceacfe006fc32da1fab"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-14.json",
+      "bytes": 12809,
+      "sha256": "535f50307aa4fab7d6523a84f58decb8fe56f79301e290cb0b3c729b28d88696"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-15.json",
+      "bytes": 266,
+      "sha256": "0dd9826494d37fbd7a94215f21823eb4982c01b81e0971afa9af6dd9668fb95f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-2.json",
+      "bytes": 1679,
+      "sha256": "0bea26797e4977567dda4ecb4312a4d90716d14c5947f237a877200923e810f4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-5.json",
+      "bytes": 35402,
+      "sha256": "be0040c88d05e94c421c80fd64728f6698353fb2723a78625eb86c35525dcf7c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-6.json",
+      "bytes": 56826,
+      "sha256": "3bf8ac3084fec79bc46646884009e9f785651e082c52ec0eddec6f285b2fe27b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-7.json",
+      "bytes": 74246,
+      "sha256": "b58a266d1bdeabc4566448a0efbb9e5c0bd922a28e1e5fdea622f8b1cf713cc7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-8.json",
+      "bytes": 78479,
+      "sha256": "6d4f9ae4c697194f472b44920d3b47ce946d385d2b7b0ba3595d95230bdc489b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_-9.json",
+      "bytes": 33076,
+      "sha256": "61cd3abcc77aa06237143a076e919e0015c34917235dafef9f4b1022263ad4a8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_12_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_12_0.json",
+      "bytes": 986,
+      "sha256": "09d3823fc31e3bd9d2c33bfa2f82c572d3c41e6c03b71b0be483d686a77817bc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-10.json",
+      "bytes": 39183,
+      "sha256": "26def43cceb4ba64cec5cbed0a863639085789fd171bc64a76e30cfbb065c811"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-11.json",
+      "bytes": 20549,
+      "sha256": "e9801ff3448c4da5836aa99824f9cb68c4fcf6d037f9dab1e9785ab687904e9c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-12.json",
+      "bytes": 17752,
+      "sha256": "d9e026fa55b066980fce43cb5468924f45ccb4b787eb57b97d3a37664281ad43"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-13.json",
+      "bytes": 11825,
+      "sha256": "e9ff37af054ab7271753ee946f2424e3a0c7262672ea4665716ae5544484bf47"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-14.json",
+      "bytes": 5949,
+      "sha256": "68cb07b9efd2de4a4c2454c7d4885544c3ca525a057812601aa22086c72c3073"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-15.json",
+      "bytes": 879,
+      "sha256": "ba5d5ed8b8b59a550348164b6a852a04ccd1f1ae2ccddfba3ef385c9323c8608"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-16.json",
+      "bytes": 165,
+      "sha256": "fb4f2c2a72357b011411d8a023628c1164b32eb75c2b656e805a33a6ae354e36"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-4.json",
+      "bytes": 10775,
+      "sha256": "68d9f5438fd6972a52a40d28087f0a7641d5c0135e21348cb4222cd0f32b3d47"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-7.json",
+      "bytes": 7176,
+      "sha256": "2f46031c6cc8d2ff67dbc842066dbb534d914a7ac3725052478755ead7866cf4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-8.json",
+      "bytes": 19699,
+      "sha256": "1d28c2f6ff26cd2c0625e89ce76d3865fc8ba5559324a5bd03d7af8f43d922e2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_13_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_13_-9.json",
+      "bytes": 56005,
+      "sha256": "7823a08794f905a9128a586d7799afff3e55ebba9aec8519f4967657e38135c2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-10.json",
+      "bytes": 33958,
+      "sha256": "461886a62620042a74b1bc7f95a58f7d7ec0d3077e1f321187ee367cd4b82405"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-11.json",
+      "bytes": 7789,
+      "sha256": "ffa61ebfda3595c790a1911c9c4d8424014bcc7c62debbb8da8c4010fa5fbb4a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-12.json",
+      "bytes": 11570,
+      "sha256": "4f349552ae85a970f6db906d8a7ba9ca873bfa3aa44d343321b9e55e7f9ce4dd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-13.json",
+      "bytes": 18224,
+      "sha256": "b07ce1a17b1c57facf79bc899715e9ad1fc20d3ab4701b73ee5832fd8f18a43d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-14.json",
+      "bytes": 11567,
+      "sha256": "41510250e0a395f56402a220dbbf0673f51f0202c7191ac2741a9a8d92236134"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-15.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-15.json",
+      "bytes": 577,
+      "sha256": "22f930f9639079066184718f6e2a30d2d54e958e079d3869e768adbaa44b0393"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-16.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-16.json",
+      "bytes": 268,
+      "sha256": "4a02218e4c6621d007dec82ecc3a68ae304d3960123a0844e2c1f233c0fb3591"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-4.json",
+      "bytes": 1931,
+      "sha256": "befd514b83d5040f179ffe2f5e28950d9ff22ce9bddd0cb219dd301f32a32773"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_14_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_14_-9.json",
+      "bytes": 15164,
+      "sha256": "52d65eda099b410936f59b72a0fc2ab946a341a107bbd2978c7aed694dfb5409"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_15_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_15_-10.json",
+      "bytes": 4552,
+      "sha256": "fe947ac0de820d0b979ec5d8ffb6da6844f2a61832409e7c5927c664d3b554c5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_15_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_15_-11.json",
+      "bytes": 432,
+      "sha256": "3e6fcb9fa08587d205615f8150a4a95cdfe87a5c9552dc8b6aab266e910a2eaa"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_15_-12.json",
+      "path": "cities/sanya/gis/r5/tiles/t_15_-12.json",
+      "bytes": 14587,
+      "sha256": "da72a9766bae59fee1d1dfdc656a5b31b79ae99df87e60c0deafab21faa3b584"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_15_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_15_-13.json",
+      "bytes": 10038,
+      "sha256": "e43109bf28762cdae22733c4fffebf82415140845769620e194c304125362e2a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_15_-14.json",
+      "path": "cities/sanya/gis/r5/tiles/t_15_-14.json",
+      "bytes": 3065,
+      "sha256": "a8603902de663b069f115b252175c7418ad6b11962c9d7770c54184ecf0fc651"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_15_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_15_-9.json",
+      "bytes": 1376,
+      "sha256": "4cb7cfc453451fcd7a1f4178dca86539bab16211d9ad10584dba86467d01b7bd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_16_-13.json",
+      "path": "cities/sanya/gis/r5/tiles/t_16_-13.json",
+      "bytes": 819,
+      "sha256": "2c88da55a25983cbb2a5f99d5fafeba8dfb54b79fa9785835a32427428d11db1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-1.json",
+      "bytes": 10292,
+      "sha256": "699ad081e52cb23531ea28f59dcdab61de80641e650e72608c55eab3c0410afc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-2.json",
+      "bytes": 14022,
+      "sha256": "e261f7be929d23a5995c4ef77307a497be6131c0b975bf94c6f77844fa7c7628"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-3.json",
+      "bytes": 48471,
+      "sha256": "e1e3e290e9ed2c2f253b9e1ed8c8e938ea8fdccdc637e97b5e2ad39c2663f006"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-4.json",
+      "bytes": 54169,
+      "sha256": "3062e96911d488ea28fac1597bbf592987eb5f9445aed5adab9ec0eeff64c423"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-5.json",
+      "bytes": 20466,
+      "sha256": "1ba3391b30841f7a9e910b2b473c0dfc28f73ea36ecf25135ad083021cef1873"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-6.json",
+      "bytes": 33927,
+      "sha256": "74c504102fd6fe028212746863968b6cdee3866f995497d8c184ff40ce141a46"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-7.json",
+      "bytes": 1626,
+      "sha256": "d6896e5dbf0da56e27b4a66b1273d6d7dcd8a114de3bbfdd524a5162980513b4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_-8.json",
+      "bytes": 914,
+      "sha256": "6aa70660a30a2b0eb77bab5f2522a19f22a2629fe7490874374f3d7d9703be91"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_0.json",
+      "bytes": 51140,
+      "sha256": "8377a09e85279b6f2f2f538b77f6c47dfbb1a64a7291529763107d16598d0133"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_2_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_2_1.json",
+      "bytes": 22450,
+      "sha256": "986bd1ba3cca7e03b0616755c52039bcab29e14536d6304a0edf0e0dfd4e6ccb"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-1.json",
+      "bytes": 36765,
+      "sha256": "ced9b57bdc98395164c52db1f6f23d13cf009bc30ccc3dbdc5142e082f2303b9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-2.json",
+      "bytes": 89587,
+      "sha256": "70bad7e48b0727eafdfc07b6e114a096c483898ac7e5717b515eca5f52e4cbd1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-3.json",
+      "bytes": 40500,
+      "sha256": "fdfad5fa9c632590dc479d36da295ea45daa097dce3343d4e7df5133fc15a70e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-4.json",
+      "bytes": 8332,
+      "sha256": "33ef91ce91ad2cdbac8c0fe5c73b9d9d4172f01f876f05085534fbe64fbfbac4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-5.json",
+      "bytes": 33208,
+      "sha256": "642ec2422c521abc07ff1e7e624d686ea8d70ce8fe535bbb6abb49304ccf96f9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-6.json",
+      "bytes": 14271,
+      "sha256": "ef2ad4e4cad5dd1a09018761c983d892d5d4130bd38b2ed8b9ef4066a6620dc1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_-7.json",
+      "bytes": 469,
+      "sha256": "54e002b389558b58a530aeb7869b7d0ca3170723d8e5dfb50f1664db188a3ee6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_0.json",
+      "bytes": 27983,
+      "sha256": "0e4c3dca9064fdb368ceda3bd39b6b93f267874b7963ff83a3c085adea25ff20"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_1.json",
+      "bytes": 5329,
+      "sha256": "b64363d68c3db24ea212bdb5897f1377b15f99ab395e09d723ab7e39a7881163"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_2.json",
+      "bytes": 6635,
+      "sha256": "39fcabc1b167d28d03e86d8daa7cbc7c6cab00d0594a4731f01c2f70dc860529"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_3.json",
+      "bytes": 1581,
+      "sha256": "3f408725766ee650acae7fde178ba1d2c67994744505db1027351dd910e59c9d"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_3_4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_3_4.json",
+      "bytes": 1405,
+      "sha256": "65d12839b4ad053811e0905a73748f8a08f4c863b83147bec0c92bd0bd19a69b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-1.json",
+      "bytes": 21607,
+      "sha256": "a508d7084e3652ea57eda36f1d3929fb6e38b95e22901902dd677926e7114e39"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-2.json",
+      "bytes": 49069,
+      "sha256": "a99aec22820535c98bb421a668a6d032a8b2a31e786b2ee08430ba6dd988f53a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-3.json",
+      "bytes": 92342,
+      "sha256": "2ba99a31b76226e1c280a885b1746ee2e31d3f91f584118f01e440af306eb1c7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-4.json",
+      "bytes": 9062,
+      "sha256": "7bb9d957f401079c8f759595d8be9f554c56d73d48c8584a7fbc30b8290da54a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-5.json",
+      "bytes": 7588,
+      "sha256": "84a17825f70b6b035190e57e4749ca32bf47f685d3efc1cc98576fa677463685"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-6.json",
+      "bytes": 18841,
+      "sha256": "f19bc2f15885033f794970e5ba914f5410f3c57b1d7f8fc2d9076efc9182166e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-7.json",
+      "bytes": 11751,
+      "sha256": "37057b8d3acde27f54368da56f5166ec73b1717c165649e61e2b39c7af8c4a4f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_-8.json",
+      "bytes": 2755,
+      "sha256": "05024baafb02e2539801bb5dd067b6a0e3e3ac37db1a8975638db3c4c531f20b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_0.json",
+      "bytes": 13587,
+      "sha256": "e5bc97a96c1d8a3280eaf142c1a549dd31eb45e7cfe306d84b32c6c5d094fa2a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_1.json",
+      "bytes": 6485,
+      "sha256": "94a79a3eff65cececcf1af5b995bbaafb5aedd9087f38d9b17f7f0cec37b2424"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_2.json",
+      "bytes": 3695,
+      "sha256": "218f079e3d0047f170256f76c27e20fdc981efd90018bb500c4ff8e36f669b4e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_4_3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_4_3.json",
+      "bytes": 928,
+      "sha256": "f947b50968b1b4ee0e25f42cbcb28058a844e9d31eefb5d4245986105736e1b5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-1.json",
+      "bytes": 38805,
+      "sha256": "c6af6246ff4ce27666e74179625f979c88152c6b768e2d2f489ac8fae8a9adc7"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-2.json",
+      "bytes": 13555,
+      "sha256": "8898964572ba76143b71f5ebae2500571cdc583ec727932e63eda58f55e86e0f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-3.json",
+      "bytes": 47610,
+      "sha256": "799fc160f0203ce6eedc7ca934031b0edb01ce2595aa5e7ee035bec47de187ff"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-4.json",
+      "bytes": 42602,
+      "sha256": "5ba47d2bb17b5f82f66f1c965dd28b942dba56ff725c805707f52e8c805f22e5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-5.json",
+      "bytes": 3004,
+      "sha256": "a19a55512154d93441060380180c35e314cbcc887683e1066cee516d1b0f95e9"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-6.json",
+      "bytes": 3598,
+      "sha256": "1a9781ab6302ad0c7f7a9413eabfa908bf74df778d8f141dfa7da771e6e05584"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-7.json",
+      "bytes": 12408,
+      "sha256": "b9332e710322f38d5546162c1a9ce90128ada5c08b376791b210eabbbc60d353"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_-8.json",
+      "bytes": 4530,
+      "sha256": "ff58cb3f894522aa2e5fde41019fd20d5c5ea0e250cb22b9728c65da381aa730"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_0.json",
+      "bytes": 55307,
+      "sha256": "c9c832b150512ee551083f2d1602d945d6a3b66c51a9347e15c7a2c50cbecfd3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_1.json",
+      "bytes": 22502,
+      "sha256": "d93c34009f6f8da03024857237e35cd7cde4d3d906d16365d6799d43da920bd1"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_2.json",
+      "bytes": 16955,
+      "sha256": "ed043dc77b45a06727cb21ccbd915f13d59478dd28b313ca70a8a55225f4d0f0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_5_3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_5_3.json",
+      "bytes": 514,
+      "sha256": "883dc9889a5b93a4aa3ae4da46cc9aa1a5f14fd8c620545d079a155d9da19c24"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-1.json",
+      "bytes": 91201,
+      "sha256": "b3f9517082d19f66d0dfa37f8d18ef1ae8814ebbc1d8e4eb841c9ab01d1e82cc"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-2.json",
+      "bytes": 13816,
+      "sha256": "47eb4e091503c490eb75bd868db15b5a5f381364b835ce12072fb942e7beb1b8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-3.json",
+      "bytes": 4785,
+      "sha256": "1450f7be00bf467e3b3e5c76697e2c3704b32554918c9e918663c4f0e49899ff"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-4.json",
+      "bytes": 26039,
+      "sha256": "55d01e51e491408e273de3f528b2932ce066dfd80cb4ee930636f361ce5d447a"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-5.json",
+      "bytes": 37411,
+      "sha256": "584f2a30fd94d42603f4f11e5ee745a2e1635c1030643e1daaade52168c6a32f"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-6.json",
+      "bytes": 30443,
+      "sha256": "8f07699f71306a909f147366ecf7ca1792e176671efb88d97c469153d63ea1e3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-7.json",
+      "bytes": 3089,
+      "sha256": "0272099b32576e153b9e10e46f29a4310c1defab57b49740fb57712e070d06be"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-8.json",
+      "bytes": 11229,
+      "sha256": "b8592350179bc4245221b7f28d838fa9818d6bb6621b2928694525ee72c2a69e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_-9.json",
+      "bytes": 551,
+      "sha256": "4775e12c27a867509cedc89381659dccb111e19c5605160f64fbe29834031aff"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_0.json",
+      "bytes": 89614,
+      "sha256": "c7898aec8486e38548885e9570aab1638170f1a0040cc1213707893770a1a704"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_1.json",
+      "bytes": 8506,
+      "sha256": "6677e14a57c8ca7e85ffbe0026f640897a9d1ad31f4c296cbc3617b35735aaa5"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_3.json",
+      "bytes": 397,
+      "sha256": "4245bb267d551e309b97f32863e334d6211629d1a0943c69e166a7adca2799ec"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_6_4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_6_4.json",
+      "bytes": 103,
+      "sha256": "acf17c03c7e453a07b5c1dcb6c4cd14945e35705c9a1082ba21f11e3c66143ae"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-1.json",
+      "bytes": 23188,
+      "sha256": "7a6facf94dd093016cab397ec42461dd31f2fec1b81da9d8ef3644ade2f206fa"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-2.json",
+      "bytes": 10219,
+      "sha256": "a2db93d1843667ecf0dd366cec71c8ca1bc5edc32150be9ff5f29fdba5d92a17"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-4.json",
+      "bytes": 357,
+      "sha256": "780dff83ebfad044dff8f1239169462ced63bf67b1544e3ee1844dc003b632b8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-5.json",
+      "bytes": 8441,
+      "sha256": "e43f0f1f2894d7d95ecbb1c62a3a2c36c37cf20df681d331dc1c1c736ea963f6"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-6.json",
+      "bytes": 29248,
+      "sha256": "1778872c73b3aa33557d7ecf4b76babf2695eb8db080d57a096fe3c2d463fd15"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-7.json",
+      "bytes": 24553,
+      "sha256": "b56ca907877bfe8f8be11a3bf956b3aa30ad30b75d3e45ae9aa4a0f8599504f4"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_-8.json",
+      "bytes": 2040,
+      "sha256": "bc3472fb769191efe7c909e0f58a778c18018b59c33bece384f34df7035ba683"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_7_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_7_0.json",
+      "bytes": 93409,
+      "sha256": "1bbe2eda724e46e4f92350dcdc049f59404b70bbf49077f8f15fd4ae4377fbb3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-1.json",
+      "bytes": 4641,
+      "sha256": "b32f307196d50c015594e70bafca92764631ef0983c30c41aa22f5056da49fd2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-2.json",
+      "bytes": 28678,
+      "sha256": "da66434661c9310e9cc94720ebffdfea760831ad976fda4cd49b58a2a21c8fa2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-3.json",
+      "bytes": 6967,
+      "sha256": "f25d043fe1d7ad706dc32290ecf3e5dc57a3bb67026aed2326a660583026a4b8"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-5.json",
+      "bytes": 937,
+      "sha256": "f8e62489492cac42a83fd17258a1b0213b3b174915d08fd4f23a4e984cb8b576"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-6.json",
+      "bytes": 618,
+      "sha256": "acbe44f4ac9ccaff8865d01ca625addf39040d4e42c6bff9aa3dc9f6da2361b2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-7.json",
+      "bytes": 1266,
+      "sha256": "99e59d1b35cf7c0a571a8d58cac9f288ca644934e36d28b06404301dcdeabd2e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-8.json",
+      "bytes": 2438,
+      "sha256": "0c8ad822d88163573d3eee3ab786f9f4428f1e58d7c51e666d5ea9d688fb1207"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_-9.json",
+      "bytes": 419,
+      "sha256": "398328c2693f439bed6cd4009c437c7fee552934d0c0d1f1bdbc37f13dc3503e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_8_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_8_0.json",
+      "bytes": 5453,
+      "sha256": "4c12d97dfde5e84a511eea3df966135b7f390c86bb61fe423db3d991b4123acd"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-1.json",
+      "bytes": 7953,
+      "sha256": "76b803c19dbf3652e4123c6779713617ee50c5ad6ec21dc7f5f3a676db45306b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-10.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-10.json",
+      "bytes": 523,
+      "sha256": "9ef149da478bbdfb24e4712afe43e08c426a3e06d546ea41df98cd3948622699"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-11.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-11.json",
+      "bytes": 215,
+      "sha256": "3e58be8f4292de518feb8dd803743f18ac2029fa11ce80e2ce9d9dc2b43a0ddf"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-2.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-2.json",
+      "bytes": 5917,
+      "sha256": "8f02f536b8794fbf46ca073224c8e7eea5d129bd93b4e62ca3dd22070e9b7595"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-3.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-3.json",
+      "bytes": 34318,
+      "sha256": "f28e72f55b4e85302817bcc31909039bfee63777fbb9e38933e823b5a77c80a0"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-4.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-4.json",
+      "bytes": 21617,
+      "sha256": "2b9a084a20dcb33aaa01d1e36cbbe309f458cb107a4c232120e147dac1888f51"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-5.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-5.json",
+      "bytes": 17308,
+      "sha256": "a5aa1865a4b68466707ca5f25a95dc09d75ef3c1659f4cbd882d4a4e05b9024c"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-6.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-6.json",
+      "bytes": 13355,
+      "sha256": "d0f17e3446cace0c504d757341c68efdf7e6f95167a72783a660a195e4a008e2"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-7.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-7.json",
+      "bytes": 4434,
+      "sha256": "3e39917b206d061b6ffd8090759468f994d12bfa003f0e2a56cce9c78ee8252b"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-8.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-8.json",
+      "bytes": 1172,
+      "sha256": "27fce62a793f6bda6ea711ff31c66cdbd111c25bcf3160f6434a98d0f0d37a5e"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_-9.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_-9.json",
+      "bytes": 261,
+      "sha256": "1d0a489ed039a5454bf85fdee421659a572ec3445c1eecb56b3d7802800fecbe"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_0.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_0.json",
+      "bytes": 4386,
+      "sha256": "118b031071346a6679e77524749299051f8331eb89228d1c54375fcd34e6bcc3"
+    },
+    {
+      "url": "/cities/sanya/gis/r5/tiles/t_9_1.json",
+      "path": "cities/sanya/gis/r5/tiles/t_9_1.json",
+      "bytes": 1725,
+      "sha256": "7120d7aadd601a832fd01caa017dff8b4563c3c789752cb4ece0f59fc63f0ca4"
+    }
+  ]
+}

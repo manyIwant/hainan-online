@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-12-09T00:14:26Z",
+  "capture_classification": "cloud_swiftshader_low_fps_technical_capture",
+  "honesty_disclosure": "Captured sequentially on cloud Chromium ANGLE SwiftShader (CPU software WebGL2). NOT a real-time 24/30 FPS desktop Apple M5 gameplay capture; real 30 FPS 5-min desktop recording requires physical GPU.",
+  "output_mp4": "art-lab/review/round5/walkthrough/r5_real_sanya_continuous_capture.mp4",
+  "frames": 40,
+  "playback_fps": 4.0,
+  "duration_sec": 10.0,
+  "resolution": "800x450",
+  "size_kb": 978.9,
+  "capture_elapsed_sec": 419.81,
+  "segments": [
+    {
+      "name": "guangming_core_pedestrian",
+      "frames": [
+        0,
+        7
+      ]
+    },
+    {
+      "name": "continuous_osm_route_tianya_to_jiyang",
+      "frames": [
+        8,
+        16
+      ]
+    },
+    {
+      "name": "continuous_osm_route_jiyang_to_haitang",
+      "frames": [
+        17,
+        25
+      ]
+    },
+    {
+      "name": "continuous_osm_route_tianya_to_yazhou",
+      "frames": [
+        26,
+        34
+      ]
+    },
+    {
+      "name": "alt_arch_adapter_and_sanya_golden_return",
+      "frames": [
+        35,
+        39
+      ]
+    }
+  ]
+}

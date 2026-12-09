@@ -380,30 +380,33 @@ def assign_smooth_skin_weights(mesh_obj: bpy.types.Object, arm_obj: bpy.types.Ob
 
     for v in mesh_obj.data.vertices:
         p = v.co
-        # Classify anatomical zone to prevent cross-limb bleeding (e.g. hand sticking to hip!)
-        in_arm_l = (p.x > 0.165 and p.z > 0.65 and p.z < 1.48)
-        in_arm_r = (p.x < -0.165 and p.z > 0.65 and p.z < 1.48)
-        in_leg_l = (p.z < 0.89 and p.x >= 0.0)
-        in_leg_r = (p.z < 0.89 and p.x < 0.0)
+        # Smooth overlapping anatomical zones (fixes Round 4 hip-pelvis crease & shoulder seam!)
+        in_arm_l = (p.x > 0.145 and p.z > 0.65 and p.z < 1.48)
+        in_arm_r = (p.x < -0.145 and p.z > 0.65 and p.z < 1.48)
+        in_shoulder_l = (0.09 <= p.x <= 0.21 and 1.24 <= p.z <= 1.46)
+        in_shoulder_r = (-0.21 <= p.x <= -0.09 and 1.24 <= p.z <= 1.46)
+        in_hip_zone = (0.81 <= p.z <= 0.98)
+        in_leg_l = (p.z < 0.94 and p.x >= -0.015)
+        in_leg_r = (p.z < 0.94 and p.x <= 0.015)
 
         weights: list[tuple[str, float]] = []
         for bname, a, b in segs:
-            # Side & zone gating
-            if in_arm_l and not (bname.endswith(".L") and ("Arm" in bname or "Hand" in bname or "Shoulder" in bname)):
+            # Side & smooth zone gating
+            if in_arm_l and not in_shoulder_l and not (bname.endswith(".L") and ("Arm" in bname or "Hand" in bname or "Shoulder" in bname)):
                 continue
-            if in_arm_r and not (bname.endswith(".R") and ("Arm" in bname or "Hand" in bname or "Shoulder" in bname)):
+            if in_arm_r and not in_shoulder_r and not (bname.endswith(".R") and ("Arm" in bname or "Hand" in bname or "Shoulder" in bname)):
                 continue
-            if in_leg_l and not ((bname.endswith(".L") and ("Leg" in bname or "Foot" in bname or "Toe" in bname)) or bname == "Hips"):
+            if in_leg_l and not in_hip_zone and not ((bname.endswith(".L") and ("Leg" in bname or "Foot" in bname or "Toe" in bname)) or bname == "Hips"):
                 continue
-            if in_leg_r and not ((bname.endswith(".R") and ("Leg" in bname or "Foot" in bname or "Toe" in bname)) or bname == "Hips"):
+            if in_leg_r and not in_hip_zone and not ((bname.endswith(".R") and ("Leg" in bname or "Foot" in bname or "Toe" in bname)) or bname == "Hips"):
                 continue
-            if not (in_arm_l or in_arm_r) and ("Arm" in bname or "Hand" in bname):
+            if not (in_arm_l or in_arm_r or in_shoulder_l or in_shoulder_r) and ("Arm" in bname or "Hand" in bname):
                 continue
-            if not (in_leg_l or in_leg_r) and ("Leg" in bname or "Foot" in bname or "Toe" in bname):
+            if not (in_leg_l or in_leg_r or in_hip_zone) and ("Leg" in bname or "Foot" in bname or "Toe" in bname):
                 continue
 
             d = dist_point_seg(p, a, b)
-            sigma = 0.075 if ("Hand" in bname or "Head" in bname or "Foot" in bname) else 0.11
+            sigma = 0.075 if ("Hand" in bname or "Head" in bname or "Foot" in bname) else (0.14 if (in_hip_zone or in_shoulder_l or in_shoulder_r) else 0.11)
             w = math.exp(-(d * d) / (2.0 * sigma * sigma))
             if w > 0.01:
                 weights.append((bname, w))

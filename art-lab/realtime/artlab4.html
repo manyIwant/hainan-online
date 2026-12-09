@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art Lab 4.0 · 全域城市工厂 · Project Real Sanya</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; background: #0c1520; color: #e6f0f8; overflow: hidden; display: flex; height: 100vh; }
+    #sidebar { width: 270px; background: #101c2b; border-right: 1px solid #1f3348; display: flex; flex-direction: column; overflow-y: auto; padding: 14px 12px; gap: 6px; }
+    .brand-kicker { font-size: 11px; letter-spacing: 0.12em; color: #4cd4c0; font-weight: 700; }
+    .brand-title { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .nav-links { display: flex; gap: 6px; margin-bottom: 10px; }
+    .nav-links a { flex: 1; text-align: center; padding: 6px 8px; background: #18293c; border: 1px solid #2b445e; border-radius: 6px; color: #b9d5eb; text-decoration: none; font-size: 12px; }
+    .nav-links a:hover { background: #213852; color: #fff; }
+    .studio-btn { text-align: left; padding: 9px 10px; border-radius: 7px; border: 1px solid transparent; background: transparent; color: #b5cbe0; font-size: 13px; cursor: pointer; }
+    .studio-btn:hover { background: #17283a; color: #fff; }
+    .studio-btn.active { background: #163744; border-color: #2f8b8e; color: #6ff0dc; font-weight: 600; }
+    #main { flex: 1; display: flex; flex-direction: column; position: relative; min-width: 0; }
+    #topbar { height: 48px; background: #101c2b; border-bottom: 1px solid #1f3348; display: flex; align-items: center; gap: 10px; padding: 0 16px; }
+    #studio-heading { font-weight: 700; color: #f1c76e; font-size: 14px; margin-right: auto; }
+    .ctrl-btn, select { background: #192b3f; color: #d6e7f5; border: 1px solid #2e4b68; border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer; }
+    .ctrl-btn:hover { background: #233c57; }
+    #viewport-wrap { flex: 1; position: relative; overflow: hidden; }
+    #canvas-host { width: 100%; height: 100%; display: block; }
+    #panel-overlay { position: absolute; inset: 0; background: #0c1520; overflow-y: auto; padding: 20px 24px; display: none; }
+    #panel-overlay.visible { display: block; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 14px; }
+    .card { background: #132234; border: 1px solid #213850; border-radius: 10px; padding: 14px; }
+    .card h3 { font-size: 14px; color: #67e6d1; margin-bottom: 6px; }
+    .card p, .card li { font-size: 12px; color: #b9cfe0; line-height: 1.55; }
+    .card img { width: 100%; border-radius: 6px; margin-bottom: 8px; border: 1px solid #243b52; }
+    .badge { display: inline-block; padding: 2px 7px; border-radius: 99px; font-size: 11px; font-weight: 600; background: #193f4c; color: #6ef0dc; margin-right: 4px; }
+    .badge.warn { background: #4c3319; color: #f6c06f; }
+    pre { background: #09111a; border: 1px solid #1d3044; border-radius: 8px; padding: 12px; font-size: 12px; color: #a8d2ec; overflow-x: auto; margin-top: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 12px; }
+    th, td { border: 1px solid #1f3348; padding: 8px 10px; text-align: left; }
+    th { background: #152639; color: #7ae9d6; }
+  </style>
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand-kicker">ROUND 5 · PROJECT REAL SANYA</div>
+    <div class="brand-title">Art Lab 4.0 · 全域城市工厂</div>
+    <div class="nav-links">
+      <a href="/living.html">← 返回三亚在线</a>
+      <a href="/artlab3.html">Lab 3.0</a>
+    </div>
+    <div id="studio-list"></div>
+  </aside>
+  <main id="main">
+    <div id="topbar">
+      <div id="studio-heading">01 / Landmark Studio</div>
+      <select id="asset-select"></select>
+      <button class="ctrl-btn" id="btn-wire">线框 Wireframe</button>
+      <button class="ctrl-btn" id="btn-skel">骨骼 Skeleton</button>
+      <button class="ctrl-btn" id="btn-orbit">旋转视角</button>
+    </div>
+    <div id="viewport-wrap">
+      <div id="canvas-host"></div>
+      <div id="panel-overlay"></div>
+    </div>
+  </main>
+  <script type="module" src="/src/artlab4.ts"></script>
+</body>
+</html>

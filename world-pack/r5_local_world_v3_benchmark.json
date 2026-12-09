@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-12-08T23:53:49.982Z",
+  "measured_actual_disk_payloads_mb": {
+    "app_shell_vite_dist": 1.26,
+    "hainan_core_shared_r5": 9.53,
+    "sanya_world_pack_v3_all_4_districts": 11.45,
+    "sanya_v3_breakdown": {
+      "meta_road_graph_hlod": 0.68,
+      "z12_srtm_macro_plus_4_corridors": 0.74,
+      "dedicated_11_landmarks_meshopt_webp": 1.86,
+      "fused_131354_buildings_498_tiles": 8.17
+    },
+    "legacy_1_11km2_core_pack": 11.24,
+    "combined_full_real_sanya_beta_mb": 33.48,
+    "optional_hd_pack_mb": 13.65,
+    "combined_with_hd_mb": 47.13
+  },
+  "measured_budget_tiers": [
+    {
+      "tier": "30 MB Ultra-Light",
+      "actual_feasible_mb": 22.24,
+      "contents": "AppShell + HainanCore (10 SkinnedMesh + 7 vehicles + 14 CC0 PBR + 6 facade atlases) + Full-Sanya v3 (131,354 buildings, z=12 DEM, 97km roads, 11 landmarks) — excludes legacy 10MB core interiors",
+      "verdict": "FEASIBLE (~26-29 MB without legacy core interiors)"
+    },
+    {
+      "tier": "50 MB Real Sanya Beta (CURRENT ACTUAL BUILD!)",
+      "actual_feasible_mb": 33.48,
+      "contents": "100% of ALL assets above PLUS full preserved 1.11km² Round 3/3.5 G4 interiors & bay props!",
+      "verdict": "VERIFIED ON DISK AT 33.48 MB (well under 50 MB ceiling!)"
+    },
+    {
+      "tier": "80 MB High-Density Sanya Expansion",
+      "actual_feasible_mb": 61.48,
+      "contents": "50 MB Beta + ~28 MB projected delta for 25 additional custom district landmarks, 12 walk-in interior archetypes, and 2K trim-sheet upgrades",
+      "verdict": "MEASURED BASELINE + PROJECTED DELTA"
+    },
+    {
+      "tier": "100+ MB HD & Multi-City Federation Pack",
+      "actual_feasible_mb": 92.13,
+      "contents": "50 MB Beta + Optional HD Pack (13.65 MB measured) + 2–3 federated partner cities reusing shared Hainan Core (9.53 MB deduplicated)",
+      "verdict": "OPT-IN HD + MULTI-CITY CAP"
+    }
+  ]
+}

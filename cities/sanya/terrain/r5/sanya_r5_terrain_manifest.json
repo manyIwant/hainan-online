@@ -1,0 +1,157 @@
+{
+  "generated_at_utc": "2026-12-08T23:12:48Z",
+  "source": "AWS/Mapzen Terrarium z=12 (SRTM 30m N18E108/N18E109 + GMTED open elevation fusion)",
+  "license": "Open Data (SRTM Public Domain / AWS Open Data Registry)",
+  "elevation_datum": "EGM96_MSL",
+  "z12_tiles_fetched": 77,
+  "sample_urls": [
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3287/1832.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3288/1832.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3289/1832.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3290/1832.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3291/1832.png",
+    "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3292/1832.png"
+  ],
+  "tier1_macro": {
+    "id": "sanya_r5_macro_dem",
+    "bbox_wgs84": {
+      "minLon": 108.92817,
+      "minLat": 18.14384,
+      "maxLon": 109.80695,
+      "maxLat": 18.62509
+    },
+    "world_bounds_xz_m": {
+      "minX": -60561.76,
+      "maxX": 32337.99,
+      "minZ": -42097.64,
+      "maxZ": 11101.6
+    },
+    "grid_cols": 512,
+    "grid_rows": 384,
+    "posting_m": {
+      "east_m": 181.8,
+      "north_m": 138.9
+    },
+    "scale_m_per_unit": 0.1,
+    "min_elev_m": -145.51,
+    "max_elev_m": 1225.21,
+    "mean_land_elev_m": 209.14,
+    "binary_file": "cities/sanya/terrain/r5/sanya_r5_macro_512x384_i16.bin",
+    "binary_bytes": 393216,
+    "binary_sha256": "42037ac77c2cfe99c209a7f4709fd450c13d4f8030076262beb2a683e21c8656"
+  },
+  "tier2_urban_corridors": {
+    "tianya_sanyabay": {
+      "id": "dem_corridor_tianya_sanyabay",
+      "bbox_wgs84": {
+        "minLon": 109.33,
+        "minLat": 18.21,
+        "maxLon": 109.54,
+        "maxLat": 18.33
+      },
+      "world_bounds_xz_m": {
+        "minX": -18035.28,
+        "maxX": 4175.4,
+        "minZ": -9408.56,
+        "maxZ": 3865.5
+      },
+      "grid_cols": 256,
+      "grid_rows": 160,
+      "posting_m": {
+        "east_m": 87.1,
+        "north_m": 83.5
+      },
+      "scale_m_per_unit": 0.1,
+      "min_elev_m": -25.84,
+      "max_elev_m": 403.66,
+      "mean_land_elev_m": 30.83,
+      "binary_file": "cities/sanya/terrain/r5/dem_corridor_tianya_sanyabay_i16.bin",
+      "binary_bytes": 81920,
+      "binary_sha256": "62504ec33e8c62d0bf3747005595f633108516554d61e129faab9bc0cf552f40"
+    },
+    "jiyang_dadonghai_yalong": {
+      "id": "dem_corridor_jiyang_dadonghai_yalong",
+      "bbox_wgs84": {
+        "minLon": 109.48,
+        "minLat": 18.18,
+        "maxLon": 109.68,
+        "maxLat": 18.33
+      },
+      "world_bounds_xz_m": {
+        "minX": -2168.84,
+        "maxX": 18974.24,
+        "minZ": -9417.42,
+        "maxZ": 7194.26
+      },
+      "grid_cols": 256,
+      "grid_rows": 192,
+      "posting_m": {
+        "east_m": 82.9,
+        "north_m": 87.0
+      },
+      "scale_m_per_unit": 0.1,
+      "min_elev_m": -82.12,
+      "max_elev_m": 605.27,
+      "mean_land_elev_m": 89.13,
+      "binary_file": "cities/sanya/terrain/r5/dem_corridor_jiyang_dadonghai_yalong_i16.bin",
+      "binary_bytes": 98304,
+      "binary_sha256": "7f6215a3aa5871e10580ebbf222033ee62ed437f03ae8389b984e3e43886e25f"
+    },
+    "haitang_bay": {
+      "id": "dem_corridor_haitang_bay",
+      "bbox_wgs84": {
+        "minLon": 109.68,
+        "minLat": 18.28,
+        "maxLon": 109.81,
+        "maxLat": 18.46
+      },
+      "world_bounds_xz_m": {
+        "minX": 18979.69,
+        "maxX": 32691.4,
+        "minZ": -23824.74,
+        "maxZ": -3883.23
+      },
+      "grid_cols": 192,
+      "grid_rows": 256,
+      "posting_m": {
+        "east_m": 71.8,
+        "north_m": 78.2
+      },
+      "scale_m_per_unit": 0.1,
+      "min_elev_m": -179.52,
+      "max_elev_m": 1177.22,
+      "mean_land_elev_m": 32.75,
+      "binary_file": "cities/sanya/terrain/r5/dem_corridor_haitang_bay_i16.bin",
+      "binary_bytes": 98304,
+      "binary_sha256": "febcf0d0b6971a3a44cfef905409c3feb7b3fdec31e2c04c700a6470c671b721"
+    },
+    "yazhou_nanshan": {
+      "id": "dem_corridor_yazhou_nanshan",
+      "bbox_wgs84": {
+        "minLon": 109.08,
+        "minLat": 18.27,
+        "maxLon": 109.27,
+        "maxLat": 18.41
+      },
+      "world_bounds_xz_m": {
+        "minX": -44464.38,
+        "maxX": -24354.0,
+        "minZ": -18278.2,
+        "maxZ": -2818.17
+      },
+      "grid_cols": 256,
+      "grid_rows": 192,
+      "posting_m": {
+        "east_m": 78.9,
+        "north_m": 80.9
+      },
+      "scale_m_per_unit": 0.1,
+      "min_elev_m": -14.43,
+      "max_elev_m": 494.42,
+      "mean_land_elev_m": 77.46,
+      "binary_file": "cities/sanya/terrain/r5/dem_corridor_yazhou_nanshan_i16.bin",
+      "binary_bytes": 98304,
+      "binary_sha256": "c7f12f132a71ebfd401d5bc9365d02db60ef8a8c95e0b3ee4a3cc67c0f07da50"
+    }
+  }
+}

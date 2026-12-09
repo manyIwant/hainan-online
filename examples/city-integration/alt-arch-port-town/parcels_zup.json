@@ -1,0 +1,17 @@
+{
+  "format": "declarative_zup_parcels_v1",
+  "coordinateSystem": "utm_zone_49n_zup",
+  "note": "Synthetic Z-up Easting/Northing/Altitude parcel list proving CoordinateAdapter + AssetAdapter convert non-Sanya architectures cleanly into Three.js Y-up.",
+  "parcels": [
+    { "id": "alt-arch-port-town:harbor_customs_hall", "east_m": 0,   "north_m": 28,  "alt_m": 0, "width_m": 26, "depth_m": 16, "height_m": 14, "roof": "gabled", "colorHex": "#e6dfd2" },
+    { "id": "alt-arch-port-town:fish_market_shed",    "east_m": -34, "north_m": 18,  "alt_m": 0, "width_m": 22, "depth_m": 12, "height_m": 7,  "roof": "corrugated", "colorHex": "#cad8e0" },
+    { "id": "alt-arch-port-town:pier_lighthouse",     "east_m": 42,  "north_m": -22, "alt_m": 0, "width_m": 7,  "depth_m": 7,  "height_m": 26, "roof": "beacon", "colorHex": "#2aa8b8" },
+    { "id": "alt-arch-port-town:coastal_inn_01",      "east_m": 26,  "north_m": 44,  "alt_m": 0, "width_m": 18, "depth_m": 14, "height_m": 18, "roof": "flat", "colorHex": "#f0e5cf" },
+    { "id": "alt-arch-port-town:coastal_inn_02",      "east_m": -24, "north_m": 48,  "alt_m": 0, "width_m": 16, "depth_m": 14, "height_m": 15, "roof": "flat", "colorHex": "#e4d8c4" }
+  ],
+  "localExclusiveFeature": {
+    "featureId": "tidal_clock_board",
+    "labelZh": "潮汐时刻看板（异构模块专属功能）",
+    "tideHeightM": 1.42
+  }
+}
