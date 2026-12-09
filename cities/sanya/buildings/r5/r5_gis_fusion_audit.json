@@ -1,0 +1,135 @@
+{
+  "generated_at_utc": "2026-12-08T23:13:07Z",
+  "official_union_bbox_wgs84": {
+    "minLon": 108.92817,
+    "minLat": 18.14384,
+    "maxLon": 109.80695,
+    "maxLat": 18.62509
+  },
+  "district_areas_km2": {
+    "jiyang": 553.66,
+    "tianya": 1110.68,
+    "haitang": 327.06,
+    "yazhou": 479.46
+  },
+  "total_sanya_area_km2": 2470.86,
+  "sources_verified": [
+    {
+      "id": "osm_hainan",
+      "license": "ODbL-1.0",
+      "status": "ACTIVE_RUNTIME",
+      "buildings_inside_sanya": 26042
+    },
+    {
+      "id": "overture_2026_11_18_zenodo_8174931",
+      "license": "CC-BY-4.0 (via Overture Maps 2026-11-18.0)",
+      "status": "ACTIVE_RUNTIME",
+      "buildings_added_after_dedup": 105312
+    },
+    {
+      "id": "ms_global_ml_buildings",
+      "license": "ODbL-1.0",
+      "status": "VERIFIED_ZERO_COVERAGE_MAINLAND_CHINA",
+      "buildings_inside_sanya": 0
+    },
+    {
+      "id": "global_building_atlas",
+      "license": "CC-BY-NC-4.0",
+      "status": "STRICTLY_EXCLUDED_NON_COMMERCIAL",
+      "buildings_inside_sanya": 0
+    }
+  ],
+  "neighbor_county_buildings_clipped_out": 28046,
+  "spatial_overlap_duplicates_removed": 1371,
+  "total_fused_valid_buildings": 131354,
+  "by_district_total": {
+    "yazhou": 24785,
+    "tianya": 44206,
+    "jiyang": 42040,
+    "haitang": 20323
+  },
+  "by_district_and_source": {
+    "yazhou": {
+      "OpenStreetMap": 472,
+      "doi:10.5281/zenodo.8174931": 24313
+    },
+    "tianya": {
+      "OpenStreetMap": 7906,
+      "doi:10.5281/zenodo.8174931": 36300
+    },
+    "jiyang": {
+      "OpenStreetMap": 14388,
+      "doi:10.5281/zenodo.8174931": 27652
+    },
+    "haitang": {
+      "OpenStreetMap": 3276,
+      "doi:10.5281/zenodo.8174931": 17047
+    }
+  },
+  "typology_counts": {
+    "modern_residential": 12173,
+    "industrial_warehouse": 1537,
+    "rural_house": 62139,
+    "old_tiled_residential": 22792,
+    "public_civic": 33,
+    "resort_hotel": 986,
+    "commercial_street": 1190,
+    "seaview_highrise": 2055,
+    "transport_hub": 26,
+    "commercial_mall": 26,
+    "coastal_villa": 8860,
+    "urban_village": 15388,
+    "education": 99,
+    "serviced_apartment": 3835,
+    "medical": 29,
+    "historic_qilou": 186
+  },
+  "typology_pct": {
+    "modern_residential": 9.27,
+    "industrial_warehouse": 1.17,
+    "rural_house": 47.31,
+    "old_tiled_residential": 17.35,
+    "public_civic": 0.03,
+    "resort_hotel": 0.75,
+    "commercial_street": 0.91,
+    "seaview_highrise": 1.56,
+    "transport_hub": 0.02,
+    "commercial_mall": 0.02,
+    "coastal_villa": 6.75,
+    "urban_village": 11.71,
+    "education": 0.08,
+    "serviced_apartment": 2.92,
+    "medical": 0.02,
+    "historic_qilou": 0.14
+  },
+  "height_provenance_counts": {
+    "osm_levels_measured": 11589,
+    "typology_inferred": 119750,
+    "osm_height_measured": 15
+  },
+  "height_measured_pct": 8.83,
+  "g_maturity_building_counts": {
+    "G3": 127916,
+    "G4": 2776,
+    "G5": 662
+  },
+  "terrain_foundation_skirt_avg_m": 2.17,
+  "terrain_foundation_skirt_max_m": 18.0,
+  "coverage_gate_8_metrics_fixed_denominator": {
+    "denominator_total_fused_valid_buildings": 131354,
+    "1_real_footprint_coverage_pct": 100.0,
+    "2_typology_classification_pct": 100.0,
+    "3_measured_height_pct": 8.83,
+    "3b_reasonable_height_incl_inferred_pct": 100.0,
+    "4_r5_modular_facade_system_pct": 100.0,
+    "5_close_range_instanced_component_ready_pct": 100.0,
+    "6_usable_collision_coverage_pct": 100.0,
+    "7_independent_landmark_count": 12,
+    "8_active_g4_g5_life_building_count": 3438,
+    "8b_active_g4_g5_life_pct": 2.62
+  },
+  "spatial_tiles_count": 498,
+  "spatial_tiles_total_mb": 8.17,
+  "hlod_clusters_count": 5827,
+  "elapsed_sec": 87.13
+}

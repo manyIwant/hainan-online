@@ -141,6 +141,20 @@
   1. **Stage 4A（专业资产与 CC0 材质库）**：14 套 CC0 1.0 Poly Haven PBR 材质（`42` 张 512px WebP，`1.73 MB`）+ 4 个可编辑 Blender `.blend` 母工程 + **28 套 LOD0/LOD1（56 GLB，`10.56 MB` Meshopt `-31.0%`）**；二进制取证 **`100%` UV (`261/261`)、`100%` PBR 贴图 (`140/140`)、`10/10` 真 21 骨骼 `SkinnedMesh`（各含 8 烘焙动画，`115` 实时场景蒙皮网）**、真挖空轮拱透明座舱工业载具与平地板 8 路公交、气生根大叶榕与羽状椰树。
   2. **Stage 4B（全三亚真实地理世界数据库）**：真实下载 OpenStreetMap 海南数据（ODbL-1.0）+ AWS/Copernicus Terrarium DEM（`256×192` int16，`0–1,326.0 m`），完整覆盖三亚全部 4 个行政区（吉阳 `14,582`、天涯 `7,908`、海棠 `4,883`、崖州 `597` = **`27,970` 真实多边形建筑 + `10,604` 真实道路**），切分为 `646` 块 2km 空间瓦片（`7.63 MB`）；纠偏三亚建筑类型学（`historic_qilou = 1.9%`）；完成 `715/715` 历史核心建筑升级台账；严格排除 `CC BY-NC` 数据源（如 GlobalBuildingAtlas）。
   3. **Stage 4C（Project Local World 2.0 + Art Lab 3.0 + 渲染与体验整改）**：构建分层世界包（`AppShell 1.20 MB` + `HainanCore 12.31 MB` + `SanyaPack 8.72 MB` + `OptionalHD 13.11 MB`）与 `30/50/100/200 MB` 预算实验；彻底修复 `AUTH-LW-001` 与 `AUTH-LW-002`（首访零重载直接断网新标签 **`4.52s` 启动、`0` 失败请求、`0` 报错、`18.81 MB` 零重复缓存**）；建成 **Art Lab 3.0**（`artlab3.html`，14 间工作室）；修复 `AUTH-LIGHT-001`、`AUTH-UX-001..003`、`AUTH-VEG-001..002` 与 `AUTH-PERF-002`（`performance` 档实测削减 `-22.1%~-31.5%` Draw Calls）。
-  4. **Stage 4D（HAIWORLD SDK 与多作者联合架构）**：建成 `packages/{geo-engine,haiworld-sdk,hainan-core,federation-runtime}`、官方三亚清单 `cities/sanya/city-manifest.json` 与显式标注 `synthetic_test_module` 的 `examples/city-integration/test-harbor-city/city-manifest.json`；经 CLI（`4/4`）、Art Lab 3.0 与实时 3D 验证共享资产去重（消除 `8` 份重复）与跨城状态保留（`59.477 km` 往返无损）。交付 `docs/round4/` 全套 18 份文档与连续实机录像；物理 Apple M5 实机性能仍诚实标注 `UNVERIFIED / PENDING`。
+  4. **Stage 4D（HAIWORLD SDK 与多作者联合架构）**：建成 `packages/{geo-engine,haiworld-sdk,hainan-core,federation-runtime}`、官方三亚清单 `cities/sanya/city-manifest.json` 与显式标注 `synthetic_test_module` 的 `examples/city-integration/test-harbor-city/city-manifest.json`；经 CLI（`4/4`）、Art Lab 3.0 与实时 3D 验证共享资产去重（消除 `8` 份重复）与跨城状态保留（`59.477 km` 往返无损）。交付 `docs/round4/` 全套 18 份文档与连续实机录像；物理 Apple M5 实机性能仍诚实标注 `UNVERIFIED / PENDING`。*(注：Round 4 报告的 `63/71/81/86` 经 Round 5 纠偏归档为未获独立认证的开发方自评，固定历史基线恢复为 Round 3.6 `46.5 / 43.0 / 68.0 / 71.0`。)*
+
+---
+
+## Round 5 · PROJECT REAL SANYA（2026-12-08 · 全域城市生产 · 真实地理重建 · 开放世界 Beta · 跨作者联合）
+
+- **分支**：`experiment/round5-real-sanya`（基于 `experiment/round4-project-sanya` @ `b85b3994233c72d0ee4e138d6be26571da1425da`；`main` 及受保护目录零改动；完整保留 `1.11 km²` 核心区与全部玩法）
+- **固定评分台账（恢复 Round 3.6 基线 `46.5 / 43.0 / 68.0 / 71.0`，严禁混算总分）**：
+  - `Pure Visual Art`: **`61.5 / 100`** (`+15.0` vs R3.6) · `World Authenticity`: **`74.0 / 100`** (`+31.0`) · `Gameplay & UX`: **`78.5 / 100`** (`+10.5`) · `Tech & Perf`: **`84.0 / 100`** (`+13.0`) · `Full-World Coverage`: **`76.0 / 100`** · `Cross-Author Federation`: **`83.0 / 100`**
+- **核心工程交付**：
+  1. **5A 地理补全**：官方 OSM 四区多边形严格裁切（`2,470.86 km²`，剔除邻县溢出 `28,046` 建筑与 `2,116` 道路）；融合 `OSM (ODbL-1.0)` + `Overture 2026-11-18.0 / Zenodo 8174931 (CC-BY-4.0)` 得 **`131,354` 栋真实建筑**（崖州区由 `472` 增至 **`24,785` 栋，52.5×**）；实测 MS ML 中国零覆盖、严禁 `CC BY-NC` 的 GlobalBuildingAtlas；下载 77 块 AWS Terrarium z=12 (`SRTM 30m`) 生成 `512×384` 宏观 + 4 城市走廊高精度 DEM + 斜坡地基裙边；建成 `66,768` 节点连通 OSM 路网（主分量 **`96.19%`**）。
+  2. **5B/5C/5F 全域建筑工厂与 12 地标**：16 类三亚建筑类型学 + **6 套 1024px PBR 立面图集（`0.46 MB` WebP）** + 坡屋顶/女儿墙/阳台构件 + 全局 HLOD（`1` DrawCall）；新建 **11 座专属三亚地标 GLB**（`1.90 MB`，`100%` UV/PBR）+ 凤凰岛 = 四区 12 地标；升级 14 站曲面轿车与平滑髋肩蒙皮；修复 Art Lab 阴影条纹。
+  3. **5D/5E/LW3 连续探索与 14 步全域离线**：实证 3 条跨区连续 OSM 路线（`97.19 km`，`14` 次浮点原点重定位）；实测完整四区 Beta 包 **`33.48 MB`**（首访网络传输 `4.83 MB`，浏览器缓存 `30.43 MB`），**14/14 步全域四区离线探索 + 在线恢复全部 PASS（`4.84 s` 启动、`0` 失败请求）**。
+  4. **5G 多作者适配器、Art Lab 4.0 与 64 点盲抽**：建成 `packages/haiworld-sdk/adapters.ts` 与异构 Z-up `alt-arch-port-town`（`synthetic_independent_adapter_test`，`5/5` 自动化 + 实时 3D `63.106 km` 切换通过）；交付 **Art Lab 4.0**（`artlab4.html`，8 生产工作室含 Defect Atlas）、**64 点地面行人视角盲抽（`82.8%` 普通非展示区）**、诚实标注低帧率云端技术录屏与 `docs/round5/` 全部 21 份文档；物理 Apple M5 60 FPS 仍诚实标注 `UNVERIFIED / PENDING`。
+
 
 

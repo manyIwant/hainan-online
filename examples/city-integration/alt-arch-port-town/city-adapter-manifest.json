@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.1.0",
+  "cityId": "alt-arch-port-town",
+  "version": "1.0.0",
+  "moduleKind": "synthetic_independent_adapter_test",
+  "displayName": {
+    "zh": "异构架构适配测试港镇（合成适配验证模块，非真实海口作者作品）",
+    "en": "Alt-Arch Port Town (Synthetic Independent Adapter Test — NOT a real external author city)"
+  },
+  "author": {
+    "name": "Hainan Online Round 5 Federation QA (Synthetic Test Fixture)",
+    "independentArchitectureNote": "Intentionally built with Z-up UTM-style coordinates, declarative JSON parcel geometry instead of Sanya 2km tile arrays, isolated IndexedDB save slot, and partial capabilities (no interiors, no multiplayer) to prove non-invasive HAIWORLD SDK adaptation."
+  },
+  "coordinateSystem": "utm_zone_49n_zup",
+  "originAnchor": {
+    "lat": 18.5050,
+    "lon": 110.0360,
+    "alt": 3.0
+  },
+  "assetFormat": "procedural_json_parcels",
+  "saveDriver": "indexeddb",
+  "capabilities": {
+    "freeExplore": true,
+    "firstPerson": true,
+    "thirdPerson": true,
+    "publicTransit": true,
+    "interiors": false,
+    "cityMissions": false,
+    "multiplayerSync": false,
+    "sharedVehicles": true,
+    "sharedCharacters": true,
+    "customUiOverlay": true,
+    "rendererTier": "webgl2",
+    "authMode": "guest_offline_first"
+  },
+  "sharedAssetRefs": [
+    "hainan-core:r4_char_player",
+    "hainan-core:r4_char_resident_m",
+    "hainan-core:r4_sedan",
+    "hainan-core:r4_city_bus",
+    "hainan-core:r4_hero_coconut_palm",
+    "hainan-core:building_stucco_warm"
+  ],
+  "localAssetPrefix": "alt-arch-port-town:",
+  "parcelDataFile": "examples/city-integration/alt-arch-port-town/parcels_zup.json",
+  "connectionNodes": [
+    {
+      "id": "alt_port_g98_south",
+      "corridor": "G98 Hainan Ring Expressway (Synthetic Link)",
+      "mode": "highway",
+      "wgs84": { "lat": 18.4980, "lon": 110.0250, "alt": 4.0 }
+    },
+    {
+      "id": "alt_port_ferry_pier",
+      "corridor": "South China Sea Coastal Ferry",
+      "mode": "ferry",
+      "wgs84": { "lat": 18.5020, "lon": 110.0420, "alt": 1.5 }
+    }
+  ]
+}

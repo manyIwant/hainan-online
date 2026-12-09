@@ -1,9 +1,9 @@
 # HAINAN ONLINE · Art Direction Lab 持久化项目交接文档（HANDOVER）
 
-> **当前阶段**：`Round 4（PROJECT SANYA — 完整三亚世界重建 · 专业资产生产 · 多作者城市联合架构）云端建设完成 · 独立 4+2 分项评分（无混合总分）：Pure Art 63/100 · World Authenticity 71/100 · Gameplay UX 81/100 · Tech/Perf 86/100 · Full-World Coverage 68/100 · Cross-Author Federation 79/100；待物理 Apple M5 实机性能签字`  
-> **Git 分支 / 远端**：`experiment/round4-project-sanya`（基于 `experiment/round36-authenticity` @ `9bcae62` ← `experiment/round35-substance` @ `6733601`）→ `https://github.com/manyIwant/hainan-online.git`（`main` 保持未改动；正式目录 `runtime/`、`city_forge/`、`assets/`、`data/` 保持零改动；Draft PR 不自动合并）  
+> **当前阶段**：`Round 5（PROJECT REAL SANYA — 全域城市生产 · 真实地理重建 · 开放世界 Beta · 跨作者联合）云端建设与 64 点盲抽独立审计完成 · 独立 6 维分项评分（已恢复 R3.6 真值基线 46.5/43.0/68.0/71.0，严禁混算总分）：Pure Art 61.5 · World Authenticity 74.0 · Gameplay UX 78.5 · Tech/Perf 84.0 · Full-World Coverage 76.0 · Cross-Author Federation 83.0；物理 Apple Silicon M5 实机签字 UNVERIFIED / PENDING`  
+> **Git 分支 / 远端**：`experiment/round5-real-sanya`（基于 `experiment/round4-project-sanya` @ `b85b3994`）→ `https://github.com/manyIwant/hainan-online.git`（`main` 及受保护目录 `runtime/`、`city_forge/`、`assets/`、`data/` 零改动；Draft PR 不自动合并）  
 > **最后更新**：2026-12-08  
-> **原则**：本文档为单一权威交接源。任何云端或本地新会话接管时，请直接读取本文档、[`ROUND_LOG.md`](docs/ROUND_LOG.md)、[`docs/round4/FINAL_REPORT.md`](../docs/round4/FINAL_REPORT.md)、[`docs/round4/INDEPENDENT_VISUAL_REVIEW.md`](../docs/round4/INDEPENDENT_VISUAL_REVIEW.md)、[`docs/round4/LOCAL_WORLD_V2.md`](../docs/round4/LOCAL_WORLD_V2.md)、[`docs/round4/HAIWORLD_SDK.md`](../docs/round4/HAIWORLD_SDK.md) 与 [`docs/round4/KNOWN_LIMITATIONS.md`](../docs/round4/KNOWN_LIMITATIONS.md)。
+> **原则**：本文档为单一权威交接源。任何云端或本地新会话接管时，请直接读取本文档、[`ROUND_LOG.md`](docs/ROUND_LOG.md)、[`docs/round5/FINAL_REPORT.md`](../docs/round5/FINAL_REPORT.md)、[`docs/round5/INDEPENDENT_ART_REVIEW.md`](../docs/round5/INDEPENDENT_ART_REVIEW.md)、[`docs/round5/DEFECT_REGISTER.md`](../docs/round5/DEFECT_REGISTER.md)、[`docs/round5/LOCAL_WORLD_V3.md`](../docs/round5/LOCAL_WORLD_V3.md) 与 [`docs/round5/FEDERATION_ADAPTERS.md`](../docs/round5/FEDERATION_ADAPTERS.md)。
 
 ---
 
@@ -11,14 +11,12 @@
 
 | 阶段 / 模块 | 状态 | 产物与说明 |
 |---|---|---|
-| **Round 0**（基建、参考图、Parity、V1 基线） | **DONE** | `art-lab/review/round0/{parity_board,parity_std_board,v1_baseline_board}.png`，18 张 Wikimedia 参考照（`refs/photos/PROVENANCE.json`），统一校准 `THREE.AgXToneMapping @ exposure=0.90` |
-| **Round 1 · 实验 A–E（15 套方案）** | **DONE** | 135 PNG、36 MP4、83 JSON、15 份 `README.md`、29 个 GLB、36 张纹理/图集、9 张正式评审板、`AD_REVIEW_REPORT.md`、`UNIFIED_ART_DIRECTION.md` |
-| **Round 2 · 统一城市切片（`city.html`）** | **DONE（云端 PASS）** | `400m × 300m` 三亚湾真实 GIS 城市切片；独立 AD H2 `4.05/5.0`、9/9 稳定性通过、Transfer `18.33 MB`、4 张评审板 + 3 段 HD 录像；后续轮次零回归保持完好 |
-| **Round 3 · R3.0–R3.7 活城开放世界（`living.html`）** | **DONE（云端 PASS）** | `~1.11 km²` 连续三亚湾开放世界、4 座无缝 G4 室内、38 命名市民、8 路公交与游艇、三闭环与空间音频；独立 Cloud Gate H3 `4.15/5.0` PASS |
-| **Round 3.5 · PROJECT SUBSTANCE** | **DONE（PR #2 Draft）** | 38 套初版 Blender GLB + Project Local World v1（`10.01 MB`）+ Art Lab 2.0；经 Round 3.6 独立取证指出 `0%` UV/纹理、`0/7` SkinnedMesh、零重载离线失败与 `2.1×` 缓存重复 |
-| **Round 3.6 · PROJECT AUTHENTICITY** | **DONE（PR #3 Draft）** | 独立真机取证审计报告（`docs/round36/` 12 份文档）：剥离混合评分，诚实定级 Pure Art `41/100`、World Authenticity `52/100`、Gameplay `74/100`、Tech `78/100`，确立 Route B 专业资产重建路线 |
-| **Round 4 · PROJECT SANYA（完整三亚 + 专业资产 + 联合架构）** | **DONE（Draft PR · 4+2 独立分项审验完成）** | **Stage 4A**：14 套 CC0 1.0 Poly Haven PBR 材质（`1.73 MB` WebP）+ **28 套 LOD0/LOD1（56 GLB，`10.56 MB` Meshopt `-31%`）**，二进制取证 **`100%` UV (`261/261`)、`100%` PBR 贴图 (`140/140`)、`10/10` 真 21 骨骼 `SkinnedMesh` 角色（每套 8 烘焙动画，`115` 运行时活跃蒙皮网）**、真挖空轮拱透明座舱载具（平地板 8 路公交）、气生根大叶榕与羽状椰树；**Stage 4B**：三亚四行政区全覆盖真实 OpenStreetMap（`27,970` 真实建筑、`10,604` 真实道路、`646` 块 2km 空间瓦片 `7.63 MB`）+ AWS/Copernicus Terrarium DEM（`0–1,326 m`）+ 真实建筑类型学（`historic_qilou` 由 `43.6%` 纠偏至 `1.9%`）+ `715/715` 核心建筑升级台账；**Stage 4C**：**Project Local World 2.0** 彻底修复 `AUTH-LW-001` 与 `AUTH-LW-002`（首访零重载直接断网新标签 **`4.52s` 启动、`0` 失败请求、`0` 报错、`18.81 MB` 零重复缓存**）+ `30/50/100/200 MB` 预算实验 + **Art Lab 3.0**（`artlab3.html` 14 实验室）+ 真画质分层（`performance` 砍 `-22.1%~-31.5%` Draw Calls）；**Stage 4D**：**HAIWORLD SDK**（`packages/{geo-engine,haiworld-sdk,hainan-core,federation-runtime}`、`cities/sanya/city-manifest.json`、`examples/city-integration/test-harbor-city/` 显式标注 `synthetic_test_module`），跨城切换 `sanya ↔ test-harbor-city`（`59.477 km`）与共享资产去重（消除 `8` 份重复）经 CLI + Art Lab 3.0 + 实时 3D 全部验证通过；完整交付 `docs/round4/` 18 份文档与连续实机录像 |
-| **物理 Apple Silicon M5 实机性能签字** | **UNVERIFIED / PENDING** | 云端仅为 SwiftShader CPU WebGL2，**严禁伪造 M5 帧率**；待物理 Mac 执行 `node asset-pipeline/validation/benchmark_apple_silicon_r4.mjs`（脚本强制拒绝 SwiftShader） |
+| **Round 0–3** | **DONE** | Parity 校准 + 15 方案实验 + `400m×300m` 三亚湾切片 + `1.11 km²` 活城开放世界（完整保留，零缩减） |
+| **Round 3.5（PR #2 Draft）** | **DONE** | 初版 38 套 GLB + Local World v1 + Art Lab 2.0 |
+| **Round 3.6（PR #3 Draft）** | **DONE（已认证历史基线）** | 独立终审定级（恢复为固定基线）：**Pure Art `46.5` · World Authenticity `43.0` · Gameplay `68.0` · Tech `71.0`** |
+| **Round 4（PR #4 Draft）** | **DONE（开发方自评待复核）** | 初版 28 套 R4 资产、OSM 27,970 栋、Local World 2.0、HAIWORLD SDK；自评 `63/71/81/86` 标注为未获独立认证的开发方自评 |
+| **Round 5 · PROJECT REAL SANYA（全域三亚 Beta + 跨作者适配）** | **DONE（Draft PR #5 · 64 点盲抽与 14 步全域离线实测完成）** | **5A 真实地理补全**：官方 OSM 四区多边形严格裁切（`2,470.86 km²`，剔除邻县 `28,046` 栋建筑与 `2,116` 条道路）；多源融合 `OSM ODbL-1.0` + `Overture 2026-11-18.0 / Zenodo 8174931 (CC-BY-4.0)` = **`131,354` 栋真实建筑**（崖州区由 `472` 跃升至 **`24,785` 栋，52.5×**）；下载 **77 块 AWS Terrarium z=12 (`SRTM 30m`)** 建成 `512×384` 宏观 + 4 城市走廊高精度 DEM + 斜坡地基裙边（均值 `2.17 m`）；建成 `66,768` 节点 OSM 连通拓扑路网（主连通分量 **`96.19%`**）。**5B 全域建筑工厂**：16 类三亚建筑类型学 + **6 套 1024px PBR 立面图集（`0.46 MB` WebP，`Albedo+Normal+Rough+Emissive`）** + 坡屋顶/女儿墙/阳台构件 + 全局 HLOD（`1` DrawCall），彻底消除外围四区白模。**5C/5F 地标与工艺精修**：新建 **11 座三亚专属地标 GLB**（`1.90 MB`，`100%` UV/PBR）+ 凤凰岛 = 12 地标覆盖四区；平滑人物髋肩权重 + 14 站流线轿车曲面 + 修复 Art Lab 阴影条纹。**5D/5E 连续三亚**：实证 3 条跨区 OSM 连续路线（`97.19 km`，14 次浮点原点重定位）。**Local World 3.0**：实测完整四区 Beta 包 **`33.48 MB`**（远低于 50 MB 上限；首访网络传输 `4.83 MB`；浏览器缓存 `30.43 MB`），**14/14 步全域四区离线探索 + 恢复在线全部 PASS（`4.84 s` 启动、`0` 失败请求）**。**5G 多作者适配与 Art Lab 4.0**：`packages/haiworld-sdk/adapters.ts` + 异构 Z-up `alt-arch-port-town`（显式标注 `synthetic_independent_adapter_test`，`5/5` 测试 + 实时 3D `63.106 km` 切换通过）；**Art Lab 4.0**（8 生产工作室含 Defect Atlas）；**64 点地面盲抽（`82.8%` 普通非展示区）** + `docs/round5/` 全部 21 份文档 |
+| **物理 Apple Silicon M5 实机性能签字** | **UNVERIFIED / PENDING** | 云端仅为 SwiftShader，严禁伪造 M5 帧率；实机执行 `node asset-pipeline/validation/benchmark_apple_silicon_r5.mjs` 完成 10 场景硬件签字 |
 
 ---
 

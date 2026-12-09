@@ -1,0 +1,60 @@
+{
+  "generated_for": "Round 5 Project Real Sanya",
+  "landmarks": [
+    {
+      "id": "lm_coconut_dream_pavilion",
+      "lod0_kb": 4001.6,
+      "lod1_kb": 4001.6
+    },
+    {
+      "id": "lm_phoenix_airport",
+      "lod0_kb": 3992.6,
+      "lod1_kb": 3992.6
+    },
+    {
+      "id": "lm_tianya_haijiao",
+      "lod0_kb": 2936.1,
+      "lod1_kb": 2936.1
+    },
+    {
+      "id": "lm_luhuitou_peak",
+      "lod0_kb": 2946.6,
+      "lod1_kb": 2946.6
+    },
+    {
+      "id": "lm_dadonghai_plaza",
+      "lod0_kb": 2758.9,
+      "lod1_kb": 2758.9
+    },
+    {
+      "id": "lm_sanya_hsr_station",
+      "lod0_kb": 3669.0,
+      "lod1_kb": 3669.0
+    },
+    {
+      "id": "lm_yalong_bay_totem",
+      "lod0_kb": 2907.8,
+      "lod1_kb": 2907.8
+    },
+    {
+      "id": "lm_haitang_dutyfree",
+      "lod0_kb": 3687.0,
+      "lod1_kb": 3687.0
+    },
+    {
+      "id": "lm_haitang_resort_arch",
+      "lod0_kb": 2829.6,
+      "lod1_kb": 2829.6
+    },
+    {
+      "id": "lm_yazhou_ancient_gate",
+      "lod0_kb": 4043.1,
+      "lod1_kb": 4043.1
+    },
+    {
+      "id": "lm_nanshan_cultural_plaza",
+      "lod0_kb": 4025.4,
+      "lod1_kb": 4025.4
+    }
+  ]
+}

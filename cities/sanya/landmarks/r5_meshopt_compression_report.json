@@ -1,0 +1,402 @@
+{
+  "generated_at_utc": "2026-12-08T23:20:15.923Z",
+  "sharp_webp_enabled": true,
+  "files_optimized": 56,
+  "total_before_mb": 84.27,
+  "total_after_mb": 7.56,
+  "overall_saved_pct": 91,
+  "files": [
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_coconut_dream_pavilion.glb",
+      "before_kb": 4001.6,
+      "after_kb": 212.2,
+      "saved_pct": 94.7,
+      "sha256": "8ba98af4d53ff4957da8d06e3a4f2be7d074dba06ce5a7389bc7eccf9be152d6"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_dadonghai_plaza.glb",
+      "before_kb": 2758.9,
+      "after_kb": 97.4,
+      "saved_pct": 96.5,
+      "sha256": "f0b7d796e19131aa3c56046faa4e0a68ca7ee5865034975ecfe077b18a491ed9"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_haitang_dutyfree.glb",
+      "before_kb": 3687,
+      "after_kb": 154.5,
+      "saved_pct": 95.8,
+      "sha256": "3e184cac305d7c20e552cc5b083acc98389ead89f1ee58d32ea2f80aaaa444d0"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_haitang_resort_arch.glb",
+      "before_kb": 2829.6,
+      "after_kb": 100.1,
+      "saved_pct": 96.5,
+      "sha256": "ecfe9ba0dcdbed0d5746b4151f4756e50c01322bee872dfe059e3b78c89f9f41"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_luhuitou_peak.glb",
+      "before_kb": 2946.6,
+      "after_kb": 165.1,
+      "saved_pct": 94.4,
+      "sha256": "a0e40f2d2fb64c379f11589e4eadfa22ced4ec64d6a5e6f9eb806eda39a7ff55"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_nanshan_cultural_plaza.glb",
+      "before_kb": 4025.4,
+      "after_kb": 228.1,
+      "saved_pct": 94.3,
+      "sha256": "c73e79c9e38270aed4bfdadc2eb97b7d80e3251895ee06636fbf43756ba83a05"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_phoenix_airport.glb",
+      "before_kb": 3992.6,
+      "after_kb": 228.3,
+      "saved_pct": 94.3,
+      "sha256": "44226c9b3e491f3ed023b17444259a06abe4d44b944ad795ea4c2793824c0c9b"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_sanya_hsr_station.glb",
+      "before_kb": 3669,
+      "after_kb": 142.8,
+      "saved_pct": 96.1,
+      "sha256": "1337675ff24a9c03501b3d71cf2cdc32d47437fe1029f324b035c044dfacf3aa"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_tianya_haijiao.glb",
+      "before_kb": 2936.1,
+      "after_kb": 166.4,
+      "saved_pct": 94.3,
+      "sha256": "0e01147f1dee5873679f9880aadd3cfec1d2640eddb8f17566d947d1f4728e87"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_yalong_bay_totem.glb",
+      "before_kb": 2907.8,
+      "after_kb": 182.6,
+      "saved_pct": 93.7,
+      "sha256": "9cdd88aceb4a92e542a63b72edcf2679427599fe5d3e1f0086353824c5b1b32e"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod0/lm_yazhou_ancient_gate.glb",
+      "before_kb": 4043.1,
+      "after_kb": 224.6,
+      "saved_pct": 94.4,
+      "sha256": "63d36029e794fa7ec460cbaaecc90f85ec0c33bb92819a52272698ebb167b862"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_coconut_dream_pavilion.glb",
+      "before_kb": 4001.6,
+      "after_kb": 49.1,
+      "saved_pct": 98.8,
+      "sha256": "2f1d612de79baea55a4d09d22f0d932ebf1437c2cf287ac2506d7192f844003f"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_dadonghai_plaza.glb",
+      "before_kb": 2758.9,
+      "after_kb": 33.6,
+      "saved_pct": 98.8,
+      "sha256": "2debbb7e7e850c1f98f24e00bb18d087157829415ea30ff6cb590b8c23b02757"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_haitang_dutyfree.glb",
+      "before_kb": 3687,
+      "after_kb": 52.7,
+      "saved_pct": 98.6,
+      "sha256": "527e41de0dd527ac83704e659c855bfa8cd01ea3342711a278c3835b26e6f2ae"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_haitang_resort_arch.glb",
+      "before_kb": 2829.6,
+      "after_kb": 39,
+      "saved_pct": 98.6,
+      "sha256": "a7d4f04d0a8576378d44728300653507bf59faa47e29382b040b0772923c917d"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_luhuitou_peak.glb",
+      "before_kb": 2946.6,
+      "after_kb": 44.5,
+      "saved_pct": 98.5,
+      "sha256": "8cae8e3b40a57e4e5830208c821e24c51950bba21011c9e5a726313cf361333a"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_nanshan_cultural_plaza.glb",
+      "before_kb": 4025.4,
+      "after_kb": 64.4,
+      "saved_pct": 98.4,
+      "sha256": "77ed4fe1405f81a4469b6b9a7779288ad70e1520458b94ff9146fd1a2a615b1b"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_phoenix_airport.glb",
+      "before_kb": 3992.6,
+      "after_kb": 64.5,
+      "saved_pct": 98.4,
+      "sha256": "130517a03c2842c98709ba0bc4dc4c4ac01f45236cbbba9b34da051b62116d25"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_sanya_hsr_station.glb",
+      "before_kb": 3669,
+      "after_kb": 41.6,
+      "saved_pct": 98.9,
+      "sha256": "c841582deb09de2fd4196901c76478a4d61b7a5c6f94d1c4c574475fd72cd1d6"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_tianya_haijiao.glb",
+      "before_kb": 2936.1,
+      "after_kb": 46,
+      "saved_pct": 98.4,
+      "sha256": "e245bb92d9e7e4305b462bb5945783c1158ccf0d051046dd665e309f79350369"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_yalong_bay_totem.glb",
+      "before_kb": 2907.8,
+      "after_kb": 49.1,
+      "saved_pct": 98.3,
+      "sha256": "43c439b877010c6e2981e6739995eab58bed6b45551517d88182f235282179f4"
+    },
+    {
+      "file": "cities/sanya/landmarks/lod1/lm_yazhou_ancient_gate.glb",
+      "before_kb": 4043.1,
+      "after_kb": 61.3,
+      "saved_pct": 98.5,
+      "sha256": "ee6e53c290a915ac14f2f4db04ec1d74a1affa345a5340cf075eac3aacbd2a9d"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_bus_driver.glb",
+      "before_kb": 376.3,
+      "after_kb": 246.7,
+      "saved_pct": 34.4,
+      "sha256": "41dc06707a17451e7740f03858941fb025fd4dc74b71f7c5a15a4a8c6321798c"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_courier.glb",
+      "before_kb": 393.9,
+      "after_kb": 254.1,
+      "saved_pct": 35.5,
+      "sha256": "ffe8dfbb5c4a6d12bfa24dd623d5c5463ba2a80140b9ddebd71c2b4dfa9f05b0"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_elder.glb",
+      "before_kb": 384.9,
+      "after_kb": 252.2,
+      "saved_pct": 34.5,
+      "sha256": "9c18c6ec49f954237bf105d85c352f8b2dc99d7edf5bfc07efe0352566ec2f5e"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_hotel_staff.glb",
+      "before_kb": 384.6,
+      "after_kb": 248.3,
+      "saved_pct": 35.5,
+      "sha256": "400dc67ccad76c3273bae7b9470e43d26a0d000e772c6baa6596dcdc7518cd75"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_player.glb",
+      "before_kb": 383.2,
+      "after_kb": 250,
+      "saved_pct": 34.8,
+      "sha256": "73b1ff97f08fabbe207e5787e1fa94d1f7847103f9418368a6f8b6ed941543b9"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_resident_f.glb",
+      "before_kb": 381,
+      "after_kb": 246.8,
+      "saved_pct": 35.2,
+      "sha256": "6394d36da9ff5f884676157980ecd30136f4ac7d3230c955b4dcd9b24d876ec4"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_resident_m.glb",
+      "before_kb": 384.2,
+      "after_kb": 249.4,
+      "saved_pct": 35.1,
+      "sha256": "9fca8f4c3ac357593f2cbefcdb69b7f6a7fceaa146e1f9b40649821c706995bb"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_student.glb",
+      "before_kb": 392.4,
+      "after_kb": 254.6,
+      "saved_pct": 35.1,
+      "sha256": "2216336eb245e20d17f1db810b0a92656b1432eb3c8982016465122b0b97ae54"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_tourist.glb",
+      "before_kb": 406.4,
+      "after_kb": 262.4,
+      "saved_pct": 35.4,
+      "sha256": "b40b74a9d3348f3a8860bd2b2fb046584b9b46f751c8536a7415fc8d0e326875"
+    },
+    {
+      "file": "shared-assets/characters/lod0/r4_char_vendor.glb",
+      "before_kb": 386.1,
+      "after_kb": 251.9,
+      "saved_pct": 34.8,
+      "sha256": "a38c7f3bfb6720a32e42e6121b2749f8cc3b0f7617ea96b3a09beadce9f41905"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_bus_driver.glb",
+      "before_kb": 376.3,
+      "after_kb": 166.4,
+      "saved_pct": 55.8,
+      "sha256": "fb7f6c944b2d2ed0670b9616f408f383bbb165d972ec93a5fd6c305dc41331ea"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_courier.glb",
+      "before_kb": 393.9,
+      "after_kb": 173.8,
+      "saved_pct": 55.9,
+      "sha256": "7ae37280f4cae1d4ba324d5f2b27408f77b75aa8b5eda34f5fa952a4bad4fccb"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_elder.glb",
+      "before_kb": 384.9,
+      "after_kb": 171.9,
+      "saved_pct": 55.3,
+      "sha256": "e89501df5f8be37d5998a78cef2b353e523dad3e1b3f02e16afe9a87b9c094c3"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_hotel_staff.glb",
+      "before_kb": 384.6,
+      "after_kb": 168,
+      "saved_pct": 56.3,
+      "sha256": "ec20af25ffe291684b5b3eda48bbb8ae31b7422d7fb255422b55ac6229130728"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_player.glb",
+      "before_kb": 383.2,
+      "after_kb": 169.7,
+      "saved_pct": 55.7,
+      "sha256": "1ed389f9a3942c4f30b5da7397cbfaef66fcec96109c12cf10a48fc7c6511f5a"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_resident_f.glb",
+      "before_kb": 381,
+      "after_kb": 166.5,
+      "saved_pct": 56.3,
+      "sha256": "a1d814cda2cad20ee9bf374a1a71c33990a98bb2f6dbc4399c43ed56e7be3192"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_resident_m.glb",
+      "before_kb": 384.2,
+      "after_kb": 169.1,
+      "saved_pct": 56,
+      "sha256": "230984e8293352ada9db33d1891f9d1e1ce5d450a927d76b079b0400f25a3da9"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_student.glb",
+      "before_kb": 392.4,
+      "after_kb": 174.3,
+      "saved_pct": 55.6,
+      "sha256": "8a08baf8d8388bba00e7a80b22a11308b9ea8f6e0f08c307c7a562619920e6a0"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_tourist.glb",
+      "before_kb": 406.4,
+      "after_kb": 182.1,
+      "saved_pct": 55.2,
+      "sha256": "91dd1d8e313c38a1b2a7dd0838588e71222bbd1580d2b3ed07788d43219a7a50"
+    },
+    {
+      "file": "shared-assets/characters/lod1/r4_char_vendor.glb",
+      "before_kb": 386.1,
+      "after_kb": 171.6,
+      "saved_pct": 55.6,
+      "sha256": "c75d0ab425779eb135beb5bcc95740afa4e6f51f1b512644c34fe8da8dc41cae"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_bicycle.glb",
+      "before_kb": 76.2,
+      "after_kb": 33.2,
+      "saved_pct": 56.4,
+      "sha256": "44046671a8766dac7af7c1ba424c5398d883d336e9d8d55ae369120fe44569e0"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_city_bus.glb",
+      "before_kb": 374.9,
+      "after_kb": 108.5,
+      "saved_pct": 71.1,
+      "sha256": "678ee2fbba7adf3bfce5b7646de54446fee1152a9590ef37a788868f88b0ee8a"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_ev_taxi.glb",
+      "before_kb": 295.8,
+      "after_kb": 113.2,
+      "saved_pct": 61.7,
+      "sha256": "fd327ac4ce486e37ec2ba258d4635c483fb8d6a81b1b6cf5b04be24d88ee6673"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_scooter.glb",
+      "before_kb": 102.1,
+      "after_kb": 49.4,
+      "saved_pct": 51.6,
+      "sha256": "406cabcbcb5d15de210194749085385f2fcad1a5e12962e8c681bbae0f5a1267"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_sedan.glb",
+      "before_kb": 293.1,
+      "after_kb": 109.8,
+      "saved_pct": 62.5,
+      "sha256": "6068bd40b8ca22eb508903a525d431cfd16b8478353a5028dbca0293008d235b"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_suv.glb",
+      "before_kb": 291.2,
+      "after_kb": 109.2,
+      "saved_pct": 62.5,
+      "sha256": "6788824dff2f29b1dbd1bbb0e3aeeabced624e74a9aebc7aaf65ace41986878d"
+    },
+    {
+      "file": "shared-assets/vehicles/lod0/r4_yacht.glb",
+      "before_kb": 42.5,
+      "after_kb": 24.4,
+      "saved_pct": 42.7,
+      "sha256": "1bc1d24ed65716ac365a129df908a20bde0176b391dbf70117e5bb02e147d986"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_bicycle.glb",
+      "before_kb": 76.2,
+      "after_kb": 31.9,
+      "saved_pct": 58.2,
+      "sha256": "237e497df607796a4a2aa36176c2f3665457eb8560714f5c61c99ca64148eea2"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_city_bus.glb",
+      "before_kb": 374.9,
+      "after_kb": 109.5,
+      "saved_pct": 70.8,
+      "sha256": "9b307d8a5e860c6f3b13a549f13fd26b9192dc0ec62354382ba93344a698eeae"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_ev_taxi.glb",
+      "before_kb": 295.8,
+      "after_kb": 104.4,
+      "saved_pct": 64.7,
+      "sha256": "637f30184319aa6572b82804f818a1f7fa6a649a22fd92a8c55b247c551e5f93"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_scooter.glb",
+      "before_kb": 102.1,
+      "after_kb": 49.1,
+      "saved_pct": 51.9,
+      "sha256": "595536393c053f78c41e42aa75c632822c542eb411513329ff3c94210ffdc8a3"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_sedan.glb",
+      "before_kb": 293.1,
+      "after_kb": 100.7,
+      "saved_pct": 65.6,
+      "sha256": "6a6a42bc2f5bbcf1483dafaf6787b036ecb2c1362de118b6cbfe185cd265dc2f"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_suv.glb",
+      "before_kb": 291.2,
+      "after_kb": 100,
+      "saved_pct": 65.6,
+      "sha256": "c6ddc109f8de638529e128b6a0897ae4c1dd1eaa0cbc1792bcab4c6e17dd8b6d"
+    },
+    {
+      "file": "shared-assets/vehicles/lod1/r4_yacht.glb",
+      "before_kb": 42.5,
+      "after_kb": 23.9,
+      "saved_pct": 43.6,
+      "sha256": "ff220f29ca22cf736c8d3b4aa9776f0561ba5e65bd9af350847e626edcddebec"
+    }
+  ]
+}

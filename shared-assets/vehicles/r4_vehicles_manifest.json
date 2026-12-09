@@ -2,27 +2,27 @@
   "vehicles": [
     {
       "id": "r4_sedan",
-      "lod0_triangles": 5056,
-      "lod0_bytes": 293544,
-      "lod1_bytes": 293544
+      "lod0_triangles": 5598,
+      "lod0_bytes": 300132,
+      "lod1_bytes": 300132
     },
     {
       "id": "r4_suv",
-      "lod0_triangles": 5056,
-      "lod0_bytes": 292768,
-      "lod1_bytes": 292768
+      "lod0_triangles": 5568,
+      "lod0_bytes": 298176,
+      "lod1_bytes": 298176
     },
     {
       "id": "r4_ev_taxi",
-      "lod0_triangles": 5056,
-      "lod0_bytes": 294720,
-      "lod1_bytes": 294720
+      "lod0_triangles": 5598,
+      "lod0_bytes": 302872,
+      "lod1_bytes": 302872
     },
     {
       "id": "r4_city_bus",
       "lod0_triangles": 5724,
-      "lod0_bytes": 383168,
-      "lod1_bytes": 383168
+      "lod0_bytes": 383912,
+      "lod1_bytes": 383912
     },
     {
       "id": "r4_scooter",

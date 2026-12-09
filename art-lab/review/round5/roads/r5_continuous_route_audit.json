@@ -1,0 +1,374 @@
+{
+  "note": "Accelerated continuous traversal stepping smoothly along verified Dijkstra OSM road waypoints (not start->end teleportation)",
+  "routes": {
+    "tianya_to_jiyang": {
+      "steps": 11,
+      "total_dist_km": 20.83,
+      "unique_tiles_streamed": 27,
+      "districts_traversed": [
+        "jiyang"
+      ],
+      "max_draw_calls": 561,
+      "max_floating_origin_rebases": 3,
+      "samples": [
+        {
+          "t01": 0.0,
+          "dist_km": 0,
+          "district": "jiyang",
+          "elev_m": 2.43,
+          "loaded_tiles": 1,
+          "floating_origin_rebases": 0,
+          "draw_calls": 561,
+          "triangles": 1587997
+        },
+        {
+          "t01": 0.1,
+          "dist_km": 2.08,
+          "district": "jiyang",
+          "elev_m": 7.12,
+          "loaded_tiles": 9,
+          "floating_origin_rebases": 0,
+          "draw_calls": 106,
+          "triangles": 841044
+        },
+        {
+          "t01": 0.2,
+          "dist_km": 4.17,
+          "district": "jiyang",
+          "elev_m": 12.94,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 0,
+          "draw_calls": 103,
+          "triangles": 776342
+        },
+        {
+          "t01": 0.3,
+          "dist_km": 6.25,
+          "district": "jiyang",
+          "elev_m": 132.74,
+          "loaded_tiles": 9,
+          "floating_origin_rebases": 0,
+          "draw_calls": 80,
+          "triangles": 600086
+        },
+        {
+          "t01": 0.4,
+          "dist_km": 8.33,
+          "district": "jiyang",
+          "elev_m": 12.19,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 1,
+          "draw_calls": 83,
+          "triangles": 578574
+        },
+        {
+          "t01": 0.5,
+          "dist_km": 10.41,
+          "district": "jiyang",
+          "elev_m": 2.28,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 1,
+          "draw_calls": 95,
+          "triangles": 625806
+        },
+        {
+          "t01": 0.6,
+          "dist_km": 12.5,
+          "district": "jiyang",
+          "elev_m": 32.49,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 2,
+          "draw_calls": 80,
+          "triangles": 578464
+        },
+        {
+          "t01": 0.7,
+          "dist_km": 14.58,
+          "district": "jiyang",
+          "elev_m": 31.22,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 2,
+          "draw_calls": 79,
+          "triangles": 572372
+        },
+        {
+          "t01": 0.8,
+          "dist_km": 16.66,
+          "district": "jiyang",
+          "elev_m": 8.97,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 2,
+          "draw_calls": 112,
+          "triangles": 632128
+        },
+        {
+          "t01": 0.9,
+          "dist_km": 18.75,
+          "district": "jiyang",
+          "elev_m": 8.49,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 3,
+          "draw_calls": 89,
+          "triangles": 601792
+        },
+        {
+          "t01": 1.0,
+          "dist_km": 20.83,
+          "district": "jiyang",
+          "elev_m": 12.21,
+          "loaded_tiles": 5,
+          "floating_origin_rebases": 3,
+          "draw_calls": 78,
+          "triangles": 586092
+        }
+      ]
+    },
+    "jiyang_to_haitang": {
+      "steps": 11,
+      "total_dist_km": 33.29,
+      "unique_tiles_streamed": 28,
+      "districts_traversed": [
+        "haitang",
+        "jiyang"
+      ],
+      "max_draw_calls": 1959,
+      "max_floating_origin_rebases": 8,
+      "samples": [
+        {
+          "t01": 0.0,
+          "dist_km": 0,
+          "district": "jiyang",
+          "elev_m": 10.15,
+          "loaded_tiles": 0,
+          "floating_origin_rebases": 4,
+          "draw_calls": 1959,
+          "triangles": 2041904
+        },
+        {
+          "t01": 0.1,
+          "dist_km": 3.33,
+          "district": "jiyang",
+          "elev_m": 8.74,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 4,
+          "draw_calls": 114,
+          "triangles": 621134
+        },
+        {
+          "t01": 0.2,
+          "dist_km": 6.66,
+          "district": "jiyang",
+          "elev_m": 11.09,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 4,
+          "draw_calls": 82,
+          "triangles": 577014
+        },
+        {
+          "t01": 0.3,
+          "dist_km": 9.99,
+          "district": "jiyang",
+          "elev_m": 6.33,
+          "loaded_tiles": 2,
+          "floating_origin_rebases": 5,
+          "draw_calls": 101,
+          "triangles": 702360
+        },
+        {
+          "t01": 0.4,
+          "dist_km": 13.32,
+          "district": "jiyang",
+          "elev_m": 15.38,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 5,
+          "draw_calls": 113,
+          "triangles": 689216
+        },
+        {
+          "t01": 0.5,
+          "dist_km": 16.64,
+          "district": "jiyang",
+          "elev_m": 25.33,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 6,
+          "draw_calls": 73,
+          "triangles": 562340
+        },
+        {
+          "t01": 0.6,
+          "dist_km": 19.97,
+          "district": "jiyang",
+          "elev_m": 44.73,
+          "loaded_tiles": 2,
+          "floating_origin_rebases": 7,
+          "draw_calls": 69,
+          "triangles": 502868
+        },
+        {
+          "t01": 0.7,
+          "dist_km": 23.3,
+          "district": "haitang",
+          "elev_m": 8.31,
+          "loaded_tiles": 2,
+          "floating_origin_rebases": 7,
+          "draw_calls": 86,
+          "triangles": 595152
+        },
+        {
+          "t01": 0.8,
+          "dist_km": 26.63,
+          "district": "haitang",
+          "elev_m": 24.64,
+          "loaded_tiles": 0,
+          "floating_origin_rebases": 8,
+          "draw_calls": 79,
+          "triangles": 619036
+        },
+        {
+          "t01": 0.9,
+          "dist_km": 29.96,
+          "district": "haitang",
+          "elev_m": 18.17,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 8,
+          "draw_calls": 114,
+          "triangles": 654700
+        },
+        {
+          "t01": 1.0,
+          "dist_km": 33.29,
+          "district": "haitang",
+          "elev_m": 6,
+          "loaded_tiles": 6,
+          "floating_origin_rebases": 8,
+          "draw_calls": 93,
+          "triangles": 599204
+        }
+      ]
+    },
+    "tianya_to_yazhou": {
+      "steps": 11,
+      "total_dist_km": 43.07,
+      "unique_tiles_streamed": 22,
+      "districts_traversed": [
+        "jiyang",
+        "tianya",
+        "yazhou"
+      ],
+      "max_draw_calls": 457,
+      "max_floating_origin_rebases": 14,
+      "samples": [
+        {
+          "t01": 0.0,
+          "dist_km": 0,
+          "district": "jiyang",
+          "elev_m": 2.43,
+          "loaded_tiles": 0,
+          "floating_origin_rebases": 9,
+          "draw_calls": 457,
+          "triangles": 1597165
+        },
+        {
+          "t01": 0.1,
+          "dist_km": 4.31,
+          "district": "tianya",
+          "elev_m": 12.76,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 9,
+          "draw_calls": 77,
+          "triangles": 705464
+        },
+        {
+          "t01": 0.2,
+          "dist_km": 8.61,
+          "district": "tianya",
+          "elev_m": 14.89,
+          "loaded_tiles": 1,
+          "floating_origin_rebases": 10,
+          "draw_calls": 91,
+          "triangles": 697776
+        },
+        {
+          "t01": 0.3,
+          "dist_km": 12.92,
+          "district": "tianya",
+          "elev_m": 13.99,
+          "loaded_tiles": 0,
+          "floating_origin_rebases": 11,
+          "draw_calls": 89,
+          "triangles": 671708
+        },
+        {
+          "t01": 0.4,
+          "dist_km": 17.23,
+          "district": "tianya",
+          "elev_m": 9.3,
+          "loaded_tiles": 2,
+          "floating_origin_rebases": 11,
+          "draw_calls": 77,
+          "triangles": 546972
+        },
+        {
+          "t01": 0.5,
+          "dist_km": 21.54,
+          "district": "tianya",
+          "elev_m": 10.15,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 12,
+          "draw_calls": 83,
+          "triangles": 567224
+        },
+        {
+          "t01": 0.6,
+          "dist_km": 25.84,
+          "district": "tianya",
+          "elev_m": 21.16,
+          "loaded_tiles": 2,
+          "floating_origin_rebases": 12,
+          "draw_calls": 96,
+          "triangles": 553324
+        },
+        {
+          "t01": 0.7,
+          "dist_km": 30.15,
+          "district": "tianya",
+          "elev_m": 15.53,
+          "loaded_tiles": 3,
+          "floating_origin_rebases": 13,
+          "draw_calls": 80,
+          "triangles": 550360
+        },
+        {
+          "t01": 0.8,
+          "dist_km": 34.46,
+          "district": "tianya",
+          "elev_m": 27.29,
+          "loaded_tiles": 4,
+          "floating_origin_rebases": 13,
+          "draw_calls": 77,
+          "triangles": 544616
+        },
+        {
+          "t01": 0.9,
+          "dist_km": 38.76,
+          "district": "yazhou",
+          "elev_m": 55.3,
+          "loaded_tiles": 0,
+          "floating_origin_rebases": 14,
+          "draw_calls": 79,
+          "triangles": 595504
+        },
+        {
+          "t01": 1.0,
+          "dist_km": 43.07,
+          "district": "yazhou",
+          "elev_m": 11.35,
+          "loaded_tiles": 2,
+          "floating_origin_rebases": 14,
+          "draw_calls": 114,
+          "triangles": 807800
+        }
+      ]
+    }
+  }
+}

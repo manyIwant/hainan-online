@@ -297,32 +297,42 @@ def build_car_archetype(
     wb_y = length * 0.31
     track_x = width * 0.46
 
-    # 1. Sculpted lower chassis body (extruded side profile -> tapered front/rear -> beveled -> real wheel arches!)
+    # 1. Sculpted aerodynamic lower chassis body (14-station curved profile + 7 convex tumblehome slices!)
     bm = bmesh.new()
-    # Side profile along Y (-Y = front, +Y = rear) and Z
     hl = length * 0.5
-    z0 = wr * 0.58  # ground clearance
+    z0 = wr * 0.54
     z_belt = z0 + body_h
     prof_yz = [
-        (-hl, z0 + 0.08),
-        (-hl + 0.14, z0),
-        (hl - 0.16, z0),
-        (hl, z0 + 0.10),
-        (hl - 0.05, z_belt - 0.02),
-        (hl * 0.56, z_belt + 0.03),
-        (-hl * 0.44, z_belt + 0.02),
-        (-hl + 0.12, z_belt - 0.14),
+        (-hl, z0 + 0.13),
+        (-hl + 0.08, z0 + 0.03),
+        (-hl + 0.24, z0),
+        (hl - 0.24, z0),
+        (hl - 0.06, z0 + 0.06),
+        (hl, z0 + 0.18),
+        (hl - 0.02, z_belt - 0.12),
+        (hl - 0.12, z_belt + 0.01),
+        (hl * 0.58, z_belt + 0.045),
+        (0.0, z_belt + 0.035),
+        (-hl * 0.42, z_belt + 0.015),
+        (-hl * 0.72, z_belt - 0.075),
+        (-hl + 0.18, z_belt - 0.16),
+        (-hl + 0.04, z_belt - 0.24),
     ]
-    # Loft 5 cross-width slices for subtle convex door tumblehome & tapered nose/tail
-    slices_x = [-width * 0.50, -width * 0.46, 0.0, width * 0.46, width * 0.50]
+    # 7 smooth cross-width slices for convex automotive doors, hood crown dome, & tapered bumper ends
+    slices_x = [-width * 0.50, -width * 0.48, -width * 0.34, 0.0, width * 0.34, width * 0.48, width * 0.50]
     verts_grid = []
     for sx in slices_x:
-        edge_factor = 0.94 if abs(sx) > width * 0.48 else 1.0
+        ax = abs(sx) / (width * 0.50)
+        edge_y = 0.91 if ax > 0.97 else (0.97 if ax > 0.90 else 1.0)
+        crown_z = (1.0 - ax * ax) * 0.055  # subtle domed hood & trunk crown
         row = []
         for py, pz in prof_yz:
-            # Taper front nose & rear bumper horizontally
-            yt = 0.93 if (abs(py) > hl * 0.85 and abs(sx) > width * 0.45) else 1.0
-            row.append(bm.verts.new(Vector((sx * yt, py * edge_factor, pz))))
+            # Smooth horizontal front/rear bumper taper + upper beltline tumblehome
+            end_ratio = max(0.0, (abs(py) - hl * 0.65) / (hl * 0.35))
+            x_taper = 1.0 - 0.14 * (end_ratio ** 1.7)
+            tumble = 0.94 if (pz > z_belt - 0.15 and ax > 0.8) else 1.0
+            dz = crown_z if pz > z0 + body_h * 0.55 else 0.0
+            row.append(bm.verts.new(Vector((sx * x_taper * tumble, py * edge_y, pz + dz))))
         verts_grid.append(row)
 
     n_p = len(prof_yz)
@@ -331,13 +341,12 @@ def build_car_archetype(
             pn = (pi + 1) % n_p
             f = bm.faces.new((verts_grid[si][pi], verts_grid[si][pn], verts_grid[si + 1][pn], verts_grid[si + 1][pi]))
             f.smooth = True
-    # Cap left & right sides
     f_l = bm.faces.new(verts_grid[0][::-1])
     f_r = bm.faces.new(verts_grid[-1])
-    f_l.smooth = False
-    f_r.smooth = False
+    f_l.smooth = True
+    f_r.smooth = True
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-    bmesh.ops.bevel(bm, geom=list(bm.edges), offset=0.075, segments=3, affect="EDGES", clamp_overlap=True)
+    bmesh.ops.bevel(bm, geom=list(bm.edges), offset=0.045, segments=2, affect="EDGES", clamp_overlap=True)
 
     me_body = bpy.data.meshes.new(f"{vid}_BodyMesh")
     bm.to_mesh(me_body)
